@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T05:22+00:00",
- "headline": "MAPA | Los resultados de las elecciones generales de 2026, municipio a municipio",
+ "generated_at": "2026-11-30T06:57+00:00",
+ "headline": "MAPA | ¿Qué votaron tus vecinos el 29N? Los resultados de las elecciones generales de 2026, calle a calle",
  "headline_sec": "politica",
  "sources_ok": 47,
  "sources_total": 49,
@@ -10,127 +10,106 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Un terremoto de magnitud 7,4 sacude las islas Aleutianas, en Alaska",
-   "summary": "Por lo remoto de la zona, se prevé que el terremoto tenga un impacto limitado en la población y la economía.",
-   "link": "https://www.20minutos.es/internacional/un-terremoto-magnitud-7-4-sacude-las-islas-aleutianas-alaska_7067385_0.html",
-   "source": "20minutos",
-   "date": "2026-11-30T06:15:25+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/30/6b0d0647d51ec3-58773831.png",
-   "id": "s1"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Silvia Abril, sobre su infancia en Barcelona: «A mí me crio mi abuela, una mujer de Murcia trabajadora del campo, una señora muy seca y muy dura»",
-   "summary": "Silvia Abril es uno de los rostros más conocidos del humor y la televisión española. Sin embargo, antes de alcanzar la fama, la actriz catalana, de 55 años, tuvo una infancia muy diferente a la que ahora vive su hija. Criada en Mataró (Barcelona), en una familia de cuatro hermanas, Abril pasó buena parte de sus primeros años al cuidado de su abuela materna…",
-   "link": "https://www.abc.es/espana/cataluna/silvia-abril-sobre-infancia-barcelona-crio-abuela-20261130051500-nt.html",
+   "title": "Trump: «España tiene la oportunidad de ser grande otra vez»",
+   "summary": "Donald Trump ha celebrado el resultado electoral en las elecciones generales de España con un guiño a su propio movimiento político, el llamado MAGA, 'Make America Great Again', 'Hacer a EE.UU. grande otra vez'.«España tiene la oportunidad de ser grande otra vez», escribió este domingo al filo de la medianoche, ya en la mañana del lunes en España, en su red…",
+   "link": "https://www.abc.es/espana/trump-espana-oportunidad-grande-vez-20261130071547-nt.html",
    "source": "ABC",
-   "date": "2026-11-30T05:15:06+01:00",
+   "date": "2026-11-30T07:46:02+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/26/1_20261126164755-kbgE-RC2O8UbtyrumJ5QDNkCkIgP-1200x840@diario_abc.PNG",
-   "id": "s2"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/30/1521008121-kYKH-U40626905147XBH-1200x840@diario_abc.JPG",
+   "id": "s1",
+   "ai": {
+    "esencial": "Donald Trump felicitó públicamente a Alberto Núñez Feijóo por su victoria electoral y calificó de desastre el mandato de Pedro Sánchez.",
+    "porque": "La sintonía inicial entre la Casa Blanca y el nuevo liderazgo español condicionará las relaciones diplomáticas bilaterales y comerciales.",
+    "contexto": "El mensaje de felicitación del presidente estadounidense llegó tras confirmarse la derrota del bloque progresista en las urnas. A pesar de los estrechos lazos mantenidos previamente entre su entorno y Santiago Abascal, Trump centró su respaldo institucional en Feijóo, omitiendo menciones a Vox de cara a una hipotética coalición de gobierno. Las fricciones previas con el Ejecutivo saliente habían enfriado el canal oficial entre ambos países.",
+    "cafe": "Ilustra cómo los cambios políticos en España resuenan de inmediato en la geopolítica global y alteran las alianzas estratégicas internacionales. Atenta a: la primera conversación telefónica oficial entre Washington y el nuevo presidente del Gobierno.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Encendido de luces de Navidad en Pamplona hoy: horario, calles iluminadas, dónde están los árboles y los belenes",
-   "summary": "Pamplona ya está lista para dar la bienvenida a la Navidad . Las luces están instaladas en las calles de la ciudad y comenzarán a brillar este lunes por casi 90 calles y plazas del Casco Antiguo, los Ensanches y los distintos barrios de la capital navarra, llenando de ambiente festivo sus principales espacios.Tradicionalmente, Pamplona inaugura su…",
-   "link": "https://www.abc.es/espana/navarra/encendido-luces-navidad-pamplona-hoy-horario-calles-20261130050000-nt.html",
+   "title": "El legendario Dwayne 'The Rock' Johnson reaparece en la WWE y deja caer su retiro: \"Treinta años de esta increíble aventura\"",
+   "summary": "El diez veces campeón mundial tomó la palabra durante el evento Survivor Series, donde su discurso y un gesto particular apuntan a una despedida.",
+   "link": "https://www.20minutos.es/deportes/legendario-dwayne-the-rock-johnson-reaparece-wwe-deja-caer-su-retiro-treinta-anos-esta-increible-aventura_7067328_0.html",
+   "source": "20minutos",
+   "date": "2026-11-30T07:33:39+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/29/6b0c9873e7eed6-92959881.png",
+   "id": "s2",
+   "ai": {
+    "esencial": "Dwayne Johnson reapareció en la WWE durante el evento Survivor Series para conmemorar tres décadas desde su debut en el cuadrilátero.",
+    "porque": "El tono emotivo de sus declaraciones y su despedida simbólica del público sugieren el cierre definitivo de su etapa en la lucha libre.",
+    "contexto": "El luchador e icono de Hollywood conmemoró su trayectoria recordando sus inicios en Florida con veintitrés años antes de consolidarse en la gran pantalla. Aunque evitó confirmar un adiós definitivo o anunciar un combate pendiente, su discurso estuvo centrado en agradecer el apoyo familiar y de los aficionados congregados en Houston, repasando su evolución desde los combates previos sin repercusión mediática hasta la fama mundial.",
+    "cafe": "Muestra el peso de la nostalgia en la cultura de masas cuando los ídolos de la infancia cierran etapas históricas de su carrera profesional. Atenta a: si la empresa confirma definitivamente su retirada de los espectáculos en directo.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Jorge Climent, exentrenador de Topuria, sobre la derrota de Ilia ante Gaethje: \"Perdió parte del hambre\"",
+   "summary": "Los hermanos Climent fueron entrenadores del Matador hasta mayo de 2025.",
+   "link": "https://www.20minutos.es/deportes/jorge-climent-exentrenador-topuria-sobre-derrota-ilia-ante-gaethje-perdio-parte-hambre-rodearse-gente-nueva_7066640_0.html",
+   "source": "20minutos",
+   "date": "2026-11-30T07:33:14+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/11/27/6b095b539f95a2-01557534.r_d.233-130-1.png",
+   "id": "s3",
+   "ai": {
+    "esencial": "Jorge Climent atribuyó la derrota de Ilia Topuria ante Justin Gaethje a una pérdida de motivación motivada por su entorno reciente.",
+    "porque": "El análisis de su exentrenador señala que el exceso de confort y el foco mediático perjudicaron el rendimiento deportivo del luchador hispano-georgiano.",
+    "contexto": "Los hermanos Climent dirigieron la carrera del deportista hasta mayo de 2025, justo antes de que se coronara campeón del peso ligero. El revés sufrido en junio de 2026 supuso la primera derrota profesional de su trayectoria en las artes marciales mixtas. Desde entonces, se debate su futuro sobre el octágono, barajándose un combate contra Paddy Pimblett como una de las opciones más lucrativas y con mayor carga de rivalidad personal.",
+    "cafe": "Evidencia que en el deporte de élite la gestión del éxito y el círculo de confianza son tan determinantes como el entrenamiento físico diario. Atenta a: la fecha oficial del regreso de Topuria al circuito profesional de la UFC.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Marc Márquez, desatado en su despedida: \"¡Yo soy español, español, español!\"",
+   "summary": "El diez veces campeón del mundo vibró en el podio y entonó el cántico junto a la afición y Raúl Fernández, que se llevó la victoria en el GP de Valencia.",
+   "link": "https://www.20minutos.es/deportes/deportes_motor/motogp/marc-marquez-desatado-su-despedida-yo-soy-espanol-espanol-espanol_7067330_0.html",
+   "source": "20minutos",
+   "date": "2026-11-30T07:32:33+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/29/6b0c8b31c44c70-20306697.jpeg",
+   "id": "s4",
+   "ai": {
+    "esencial": "Marc Márquez cerró su etapa deportiva en Valencia celebrando un podio íntegramente español junto al ganador Raúl Fernández.",
+    "porque": "La emotiva despedida del piloto de Cervera ante su afición marca el punto y final a una de las trayectorias más laureadas del motociclismo.",
+    "contexto": "El circuito Ricardo Tormo acogió el último gran premio de la temporada con un ambiente volcado en homenajear al diez veces campeón mundial, ocho de ellos en la categoría reina. Tras cruzar la meta en segunda posición, el piloto se unió a los cánticos de la grada junto al resto de integrantes del podio. Durante la ceremonia oficial, los aficionados corearon consignas para pedir su continuidad mientras sonaba el himno nacional.",
+    "cafe": "Simboliza el fin de una era dorada para el deporte español que deja un vacío difícil de replicar en las próximas temporadas. Atenta a: cómo se reconfigurará la categoría reina de MotoGP tras la retirada de su gran referente histórico.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Encendido de luces de Navidad en Bilbao hoy: horario, calles iluminadas, dónde están los árboles y los belenes",
+   "summary": "Este lunes, 30 de noviembre, se encienden las luces de Navidad en Bilbao . Como es costumbre, entrado el otoño se celebra la inauguración del alumbrado navideño en la ciudad, una cita que vecinos, familias y turistas esperan con ilusión cada año.Miles de personas podrán seguir hoy el primer encendido de la temporada desde el acto inaugural en el Parque Doña…",
+   "link": "https://www.abc.es/espana/pais-vasco/encendido-luces-navidad-bilbao-hoy-horario-calles-20261130050000-nt.html",
    "source": "ABC",
-   "date": "2026-11-30T05:00:09+01:00",
+   "date": "2026-11-30T07:27:35+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/30/navidad-pamplona-RrbgnCkqHPQmASM1Sg815IO-1200x840@diario_abc.jpg",
-   "id": "s3"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "El relato se rompió",
-   "summary": "\"Tenemos ciudadanos libres y responsables, partidos conscientes de lo que hace falta y unas instituciones que han resistido el ataque de unos desalmados. Tenemos lo necesario para superar esta hora triste que acabamos de superar\".",
-   "link": "https://www.20minutos.es/nacional/relato-se-rompio_7067378_3.html",
-   "source": "20minutos",
-   "date": "2026-11-30T05:00:00+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/30/6b0cc840ac06b9-12003626.jpeg",
-   "id": "s4"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Las palabras de Pablo Iglesias dedicadas a Irene Montero tras su dimisión: \"Tu dignidad insobornable\"",
-   "summary": "\"Nos llevamos con nosotros, como Cyrano, un inmenso orgullo\", escribió el fundador de partido a su pareja en su cuenta de X.",
-   "link": "https://www.20minutos.es/nacional/palabras-pablo-iglesias-dedicadas-irene-montero-dimision-dignidad-insobornable-valor-lealtad_7067366_0.html",
-   "source": "20minutos",
-   "date": "2026-11-30T05:00:00+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/07/01/europapress-5989640-exvicepresidente-gobierno-pablo-iglesias-candidata-podemos-elecciones.jpeg",
-   "id": "s5"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "El Hierro afronta al límite una emergencia migratoria que se alarga: \"Faltan recursos para atender a estas personas con dignidad\"",
-   "summary": "\"Cuando llueve, los sanitarios tienen que trabajar con botas de agua\", cuenta a 20minutos Luis González, director médico del hospital de la isla, que cuenta que en el CATE de San Andrés el agua y el barro llegan a cubrir el suelo del puesto médico en los días de lluvia.",
-   "link": "https://www.20minutos.es/nacional/hierro-afronta-limite-una-emergencia-migratoria-que-se-alarga-faltan-recursos-para-atender-estas-personas-con-dignidad_7066396_0.html",
-   "source": "20minutos",
-   "date": "2026-11-30T05:00:00+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/27/6b095a7ed7a662-48312622.jpeg",
-   "id": "s6"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Rafael Guzmán, doctor en Medicina Clínica: \"La típica frase de 'estoy tan cansado que no me puedo dormir' es un absurdo biológico\"",
-   "summary": "El psiconeuroinmunólogo mantiene una conversación con '20bien' sobre cómo la población está normalizando tener problemas para dormir y conciliar el sueño.",
-   "link": "https://www.20minutos.es/salud/rafael-guzman-doctor-medicina-clinica-tipica-frase-tan-cansado-no-puedo-dormir-absurdo-biologico_7065217_0.html",
-   "source": "20minutos",
-   "date": "2026-11-30T05:00:00+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/24/6b057fee5a5061-51419207.jpeg",
-   "id": "s7"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Crimen de Lavadores: la dificultad de juzgar a un enfermo incurable",
-   "summary": "La familia de Mari Carmen, asesinada en Vigo por su hermano esquizofrénico, reclama la responsabilidad de la Xunta por su posible muerte antes de la vista oral",
-   "link": "https://elpais.com/espana/2026-11-30/crimen-de-lavadores-es-necesario-que-un-enfermo-incurable-llegue-vivo-a-su-juicio.html",
-   "source": "El País",
-   "date": "2026-11-30T04:30:01+00:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.elpais.com/resizer/v2/6D6PTDBIUNHF7DZEIFIVIY24JI.jpg?auth=a37632f4e7f58bb424df86bdb374cbc23062984bc199fcced07203194b7df741",
-   "id": "s8"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Reforestar zonas de difícil acceso con drones: el nuevo proyecto piloto del Ayuntamiento en Valdebebas",
-   "summary": "El parque forestal de Valdebebas-Felipe VI no es solo uno de los grandes pulmones de la capital, sino también un campo de pruebas para distintos proyectos de restauración ecológica. El último, un proyecto piloto municipal que plantea usar drones para sembrar zonas degradadas y de difícil acceso con el objeto de dispersar semillas de forma rápida y precisa…",
-   "link": "https://www.abc.es/espana/madrid/reforestar-zonas-dificil-acceso-drones-nuevo-proyecto-20261130030942-nt.html",
-   "source": "ABC",
-   "date": "2026-11-30T03:55:03+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/27/Rebano-participante-en-proyecto-de-pastoreo-en-zona-Valdebebas-1500x1000-RYNveR6SlLVhaJjMwQjjNZN-1200x840@diario_abc.jpg",
-   "id": "s9"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/26/bilbao-kpj-U40532018301Of-1200x840@diario_abc.jpg",
+   "id": "s5",
+   "ai": {
+    "esencial": "Todo el despliegue festivo arranca de forma simultánea este lunes 30 de noviembre a las 18:00 horas y lucirá hasta el Día de Reyes.",
+    "porque": "La cita marca el inicio de la campaña comercial de invierno, un periodo clave para el consumo local, la hostelería y la atracción de visitantes.",
+    "contexto": "El Ayuntamiento aún no ha detallado el calendario definitivo de esta campaña 2026/27, pero históricamente los focos permanecen encendidos cada tarde hasta las diez de la noche, aunque hasta 2022 los fines de semana y vísperas se alargaban una hora más. La inauguración central será en el Parque Doña Casilda, donde en ediciones previas instalaron un túnel musical de setenta metros. Otros enclaves habituales son la Plaza Moyúa, con un abeto de veinte metros, la fachada consistorial y la Gran Vía, cuya iluminación deja atrás el azul clásico para estrenar nuevos colores.",
+    "cafe": "Si estudias o trabajas por el centro, el tramo de la tarde reunirá los mayores picos de afluencia, especialmente en las zonas con pases musicales y en los ejes comerciales principales. Además, este tipo de actos suelen implicar cortes puntuales de tráfico y desvíos en las líneas de transporte público durante la hora punta vespertina. Para evitar aglomeraciones en los recorridos habituales, conviene consultar los avisos municipales de movilidad. Atenta a: la publicación oficial de la ruta completa de belenes y calles para confirmar los horarios exactos.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
@@ -140,31 +119,117 @@
    "summary": "Cerca de 10.000 pacientes fueron atendidos en el Hospital de Emergencias Isabel Zendal durante la pandemia. Una vez que el virus remitió, y la normalidad volvió a la red sanitaria madrileña, el centro se transformó. En la actualidad, cuenta con un espacio pionero y de referencia europea destinado a la recuperación del daño cerebral y medular en niños y…",
    "link": "https://www.abc.es/espana/madrid/madrid-comenzara-enero-construir-centro-especializado-rehabilitacion-20261129195120-nt.html",
    "source": "ABC",
-   "date": "2026-11-30T02:55:18+01:00",
+   "date": "2026-11-30T07:15:51+01:00",
    "others": [],
    "score": 1,
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/1493685704-Re3P84wJkCxzT8ojxrD94eK-1200x840@diario_abc.JPG",
-   "id": "s10"
+   "id": "s6",
+   "ai": {
+    "esencial": "El Gobierno regional adjudica 8,1 millones de euros para levantar un área diurna con capacidad para 1.123 pacientes al año y 596 terapias diarias.",
+    "porque": "La nueva infraestructura reforzará la atención pública a personas con daño cerebral adquirido y lesión medular, facilitando la implicación directa de sus cuidadores.",
+    "contexto": "Situado en Valdebebas, el complejo atendió a diez mil contagiados durante la pandemia antes de transformarse en espacio para quince quirófanos ambulatorios, sede del SUMMA 112, laboratorio autonómico de salud pública, centro de vacunación y unidad para enfermos de ELA. Según el consejero Miguel Ángel García Martín, cinco millones de la inversión irán al pabellón uno, que dispondrá de 216 plazas infantiles y adultas con robótica, realidad virtual, fisioterapia, logopedia y terapia ocupacional en coordinación con el SERMAS. El pabellón dos acogerá otra instalación complementaria.",
+    "cafe": "A los veintipocos solemos asociar la sanidad con urgencias puntuales, pero los traumatismos o los ictus también afectan a gente joven y requieren meses de recuperación intensa. Contar con dispositivos públicos de atención diurna evita que las familias tengan que costear clínicas privadas o dejar sus empleos para cuidar a tiempo completo, un reto enorme cuando existen listas de espera. Además, la apuesta por nuevas tecnologías terapéuticas marca hacia dónde evoluciona la medicina recuperadora. Atenta a: los plazos de ejecución en el segundo pabellón y cómo se asignarán las primeras plazas.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Qué fue de Keane, el grupo pop británico que conquistó los 2000 con 'Somewhere Only We Know'",
+   "summary": "El grupo encontró su sonido de manera casual, tras la marcha del guitarrista, y tras alcanzar el éxito tuvieron que hacer un parón por el ingreso en una clínica del vocalista.",
+   "link": "https://www.20minutos.es/gente/que-fue-keane-grupo-pop-britanico-que-conquisto-los-2000-con-somewhere-only-we-know_7061723_0.html",
+   "source": "20minutos",
+   "date": "2026-11-30T07:14:54+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/16/6afb1963ca7e57-94565467.jpeg",
+   "id": "s7",
+   "ai": {
+    "esencial": "La banda halló su sonido distintivo tras la salida de su guitarrista, apostando por el piano y bases grabadas en un portátil.",
+    "porque": "Su trayectoria ilustra cómo la presión de la fama repentina fracturó la amistad entre sus miembros y obligó al vocalista a pausar la gira para rehabilitarse.",
+    "contexto": "Tim Rice-Oxley y Richard Hughes fundaron el proyecto en 1995 en Sussex junto a Dominic Scott, sumando a Tom Chaplin dos años después. En 2002, Rice-Oxley compuso su mayor himno en el salón familiar tomando como referencia a David Bowie. Tras debutar en el sello Fierce Panda con «Everybody's Changing», firmaron por Island y lanzaron «Hopes and Fears», segundo disco más vendido en Reino Unido y ganador de dos premios BRIT en 2005. Durante la grabación de «Under the Iron Sea», el deterioro personal del grupo estalló y, en agosto de 2006, Chaplin ingresó en la clínica The Priory por sus adicciones.",
+    "cafe": "Seguro que has escuchado ese clásico en algún recopilatorio nostálgico o en vídeos virales de redes sociales, donde el pop melódico de principios de siglo vive una segunda juventud entre la generación Z. Detrás de la etiqueta de música amable, la historia de estos músicos recuerda el coste emocional que escondía la industria antes de la era del streaming, cuando las giras interminables y los roces internos se tapaban bajo el éxito en ventas. Atenta a: nuevos aniversarios discográficos o reediciones que suelen devolver estos catálogos a las listas actuales.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Dani J, referente de la bachata en España y finalista del 'Benidorm Fest 2026': \"Me quedé con la espinita de ir a 'Eurovisión\"",
+   "summary": "El artista presenta a '20minutos' su disco, 'Nuestro Momento', en homenaje a sus 10 años en la música y expandiendo el género latinoamericano por el país.",
+   "link": "https://www.20minutos.es/gente/dani-j-referente-bachata-espana-finalista-benidorm-fest-2026-me-quede-con-espinita-ir-eurovision_7055509_0.html",
+   "source": "20minutos",
+   "date": "2026-11-30T07:14:11+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2025/10/10/68e8e9850a851.r_d.872-432.jpeg",
+   "id": "s8",
+   "ai": {
+    "esencial": "El cantante publica «Nuestro Momento», un disco de quince canciones sobre el amor con el que celebra diez años de carrera musical.",
+    "porque": "El lanzamiento consolida la expansión de un género latinoamericano tradicionalmente rodeado de prejuicios desde nuestro país hacia escenarios internacionales.",
+    "contexto": "Tras estrenarse con «Mi momento» en 2016, el intérprete explica que aquel título individualista ha dado paso a un reconocimiento colectivo hacia quienes sostuvieron su trayectoria. Después de firmar más de un centenar de composiciones, el álbum incluye temas como «Delito», donde reflexiona sobre el daño sentimental. Más allá de la música, repasa los obstáculos de la industria discográfica, los conflictos vividos con un antiguo representante y el coste personal que asumió para proteger su salud mental tras su paso por la preselección eurovisiva.",
+    "cafe": "Más allá de las listas comerciales, la escena española de ritmos latinos lleva años llenando salas de baile y festivales propios fuera del circuito radiofónico habitual. El testimonio del músico también pone foco sobre dos asuntos muy presentes en tu generación: el cuidado del bienestar psicológico ante la exigencia laboral y los contratos opacos con intermediarios que sufren muchos creadores al empezar. Además, certámenes televisivos como el alicantino siguen funcionando como un escaparate clave para estilos menos visibles. Atenta a: las fechas de su próxima gira y posibles colaboraciones tras esta etapa.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "en",
+   "region": null,
+   "title": "Monday briefing: How the far right broke through in Spain",
+   "summary": "In today’s newsletter: Pedro Sánchez’s early election call sees eight years of Socialist-led rule come to an end, and paves the way for the far-right Vox to help form the next government Good morning. The gamble has backfired. Late last night, Spain’s incumbent left-wing prime minister Pedro Sánchez, who called an election eight months early, failed to win…",
+   "link": "https://www.theguardian.com/world/2026/nov/30/monday-briefing-how-the-far-right-broke-through-in-spain",
+   "source": "The Guardian · Spain",
+   "date": "2026-11-30T06:44:28+00:00",
+   "others": [],
+   "score": 1,
+   "image": "https://i.guim.co.uk/img/media/0cf66516a4bb30388950e591fad5fcbac3cbdc11/433_0_4248_3398/master/4248.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=505f55e51237ee6fc47c45c02334f939",
+   "id": "s9",
+   "ai": {
+    "esencial": "La derrota de Pedro Sánchez tras adelantar los comicios ocho meses deja a Alberto Núñez Feijóo al frente, aunque dependiente de Vox para sumar 176 escaños.",
+    "porque": "El resultado pone fin a ocho años de gobierno socialista y abre la puerta a que la extrema derecha entre en el Ejecutivo español por primera vez desde 1975.",
+    "contexto": "Se trataba de la sexta convocatoria a las urnas en once años, adelantada respecto al calendario previsto. Al cierre de los colegios electorales a las ocho de la tarde, las primeras estimaciones ya proyectaban para el bloque conservador una horquilla entre los 175 y más de doscientos diputados. Hacia las once de la noche, con el escrutinio avanzado, el todavía jefe del Ejecutivo reconoció la derrota reivindicando que el país abierto y progresista que defiende no termina con esta votación. Ahora se abre un periodo de negociaciones entre ambas fuerzas de la derecha para definir la fórmula de coalición.",
+    "cafe": "Un cambio de ciclo político de este calibre suele traducirse en giros rápidos sobre asuntos que afectan directamente a tu día a día, desde la regulación del alquiler y el precio del transporte joven hasta las leyes de igualdad, becas o empleo. Cuando ningún partido alcanza la mayoría absoluta en solitario, las exigencias del socio minoritario en el pacto de investidura marcan qué ministerios y qué medidas acaban aplicándose. Atenta a: si los populares integran finalmente a la formación ultra en el Consejo de Ministros o buscan un acuerdo parlamentario externo.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "De Mirasierra a Sarrià: los 25 barrios más demandados con casas de más de un millón",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR0F4RWdDdlc4WmNpU1RZT2F4X0dQRGpFTzAxVTJQMTJTQ2lydXZSNHRlczF3SGNiMGVzQy1oZkVRZGNqdG5ieUlKVFRhMnlrRUJ4aGJvMGJJd1ZWYWQzR3dtNmQzTnBMZjM3Rjhib3hJNzRtOW1CTEVQWW9HUkMzNUwtcW9meHVoeGN0V2p0elNpdGJhR2puYnFVSGxxSllqeXZaWF9FWDdEVTZ0cE9mWDNUWDBNdnBITUtoNW5UTlRHNS11eVI0cndNRHpFaXR1U0Q4RlhJVjZtMEhMeTlENTJfTEN1ZEpK0gHuAUFVX3lxTE1HNXZpM1R4eTktcVhGMzBkeWtVWW10R1RlM05PVnZhUHp5Yk5CVHRIbzhvSnlxcEhzREVaM21ENHhLdUFaRVlBU0FyU0dVeGdmLU14Y3QxTXhnaDVtWjRiMFpDRWpQTVJ5TEJmbDBhVzFYMUszTXVUS01ZVExiOXZKY3YxRUs0eWt1V0w0WjdvcGV2OHRTdTZiYU90Sjhxb1JZa0paTHlQd3JqUjB3X3JHUklMbTRKZ1JOZEJlY3I0RU5hNEUtd0wyNWNlN3V1dzdjS2txczBDeGVoNEJqOWxCVU1USU91V1NsSHl4Vmc?oc=5",
+   "source": "Idealista",
+   "date": "2026-11-30T06:30:01+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s10",
+   "ai": {
+    "esencial": "",
+    "porque": "El auge de la demanda en el segmento de lujo refleja la polarización del mercado inmobiliario urbano, capaz de encarecer las zonas colindantes y dificultar el acceso residencial a las rentas medias y bajas.",
+    "contexto": "Los distritos residenciales madrileño y barcelonés citados en el titular concentran históricamente parte de la oferta unifamiliar y de gran tamaño en las dos principales áreas metropolitanas españolas. En los últimos años, el encarecimiento sostenido de la vivienda en España ha ido acompañado de un fuerte dinamismo en el segmento de alto valor, impulsado por compradores con gran poder adquisitivo, tanto nacionales como extranjeros, frente a una oferta limitada de obra nueva en zonas consolidadas. La información disponible no detalla el listado completo de ubicaciones ni los precios exactos.",
+    "cafe": "Aunque un inmueble de siete cifras quede muy lejos de tu presupuesto actual, la presión compradora en las zonas más exclusivas acaba generando un efecto dominó sobre toda la ciudad. Cuando los precios tocan techo en estos entornos, los inversores y compradores con mayor renta se desplazan hacia distritos vecinos más asequibles, acelerando la subida de alquileres y habitaciones compartidas para estudiantes o jóvenes profesionales. Atenta a: si el empuje del mercado residencial más caro sigue desplazando la demanda hacia barrios periféricos y tensionando las cuotas mensuales.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "MAPA | Los resultados de las elecciones generales de 2026, municipio a municipio",
-   "summary": "Consulta los mapas y gráficos con los resultados de las elecciones generales 2026: el voto a cada partido, quién es el más votado, los que suben y bajan respecto a 2023 y el reparto de escaños en cada provincia Directo - Elecciones 2026: última hora del resultado y escrutinio ChartsGenerales.initBarras(); ChartsGenerales.initMapaMaplibre()…",
-   "link": "https://www.eldiario.es/politica/mapa-resultados-elecciones-generales-2026-municipio-municipio_1_13693268.html",
+   "title": "MAPA | ¿Qué votaron tus vecinos el 29N? Los resultados de las elecciones generales de 2026, calle a calle",
+   "summary": "Consulta en este mapa qué partido fue el primero, segundo o tercero en cada manzana y en qué calles cambió el ganador respecto a las anteriores Directo - Elecciones 2026: sigue la última hora de la jornada electoral ChartsGenerales.initBarras(); ChartsGenerales.initMapaCensales(); ChartsGenerales.initTablaResultados(); // Provisional: la configuración de…",
+   "link": "https://www.eldiario.es/politica/mapa-votaron-vecinos-29n-resultados-elecciones-generales-2026-calle-calle_1_13701304.html",
    "source": "elDiario.es",
-   "date": "2026-11-30T04:35:29+01:00",
+   "date": "2026-11-30T07:35:33+01:00",
    "others": [
     {
-     "source": "RTVE.es",
-     "title": "Elecciones generales 2026: mapa de los resultados por municipio",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ1hRaWEydWp5eVJsVnIyU2J2NUtjN3Nyb2F3ZDByclMzVWVENjV5dXhDMHBYRllKRzA2cFA4UHEzZExpVWlaVnlSVy1pbkg0cGZxZGdqOVpWb2EyTHpSalpqNWtGTV94NWdBd1dJSDFNaDJoMlJjbzA4eEVUNjRzaktEZkk0c0R6ekp3eU1qM0ZRQUxnWXFaWjhn?oc=5"
-    },
-    {
-     "source": "Ayto. Algeciras",
-     "title": "Resultados de las elecciones a Cortes Generales en Algeciras con el cien por cien de los votos escrutados",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUEFkTTh0akhNbnR5NFotRGhvczhxX0dZLTdBV1VmVnBZdDB4Zi1iTmROR0dQTXRkMU1BN3VST2ZLUUM1aUxycHBSUzNjZHVXZWJ2Q0h6ZkQwVUJudjc4ZHBMcnpIS1J4dW5lRDJDV1RIZ2RwLXZoLW1Tcm9OTWc2ajdJZW9JQkphWE9wTHctUDlFYjlTaEw4cGVYMTdaVUZjdm9RM3VIak13MVRKMWVoZHJsanVRTF83RldmQkxvV0hzTWxrdEVKUnZTd0E2d2E2YlZGWmtVM2syNzMtNFhtUkRKQktZTDVKVjc4Vl9qNVY?oc=5"
+     "source": "LaSexta",
+     "title": "Resultado en Tudela de las elecciones generales de 2026",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wN2ZmV0RlamVna1Rqd1dtQzBRU3Nlek5iOFJlX1hWeEdub3ZQb1NscVlGaUl3SEFMd2t1dTlfcGEtcEtFdi05X1oya1pXVldoZGhIUVhOSXhaWkQ5dDFZcl8tdE9hV2M3djhkQWlsLWtwOWRnbEhzXzR2UXpXd9IBfkFVX3lxTE9tVkItR1BGOEV3TVZmLTFYSm1tQ2hVZnl0U2pWX2tOV3h6WGZoYk10a1k0a29VR19TYXhweXUyY0sxSE5CZ0lacUJTdDhNTGZmODJGYWQwZFUtaEdfRHlOTHZxcjFLRXBZbUVuQ0JwbGhleThLaVdZZF9sTWdGQQ?oc=5"
     },
     {
      "source": "Ayuntamiento de Ronda",
@@ -177,62 +242,29 @@
      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzFQbWRwSHBBeGdyQnFoSDhPMUc3bm9DZ2tNVk14ZTVMQU90VmRUR3B5Qld0ZkhuYWNDN280U1pvZ25UYUtvYml0RkZQdWNnd2U2ZUU2aEVHVU5nVWJELWJpN1JpUjVfUWtWNG5wcWt5XzF2TUMzX0xDMG02R0x6LU9HamV6azNuaHJzdkhiSEo4c1h4ZlhoYjUycjhPZmltMVlkSG5XTkZJY1Y5cHQzYVp2Qzd0MERld25xaHhiYmZ2SkdZeUFJNlVtWkoyNkUtSnI3TV9IVTVKWVEzZnBRYjVOWWxsWE5kTXZST0ItX3phMUtVOFh3QVF1M19iZ3oxcE5WM3UwQQ?oc=5"
     },
     {
+     "source": "EL PAÍS",
+     "title": "Los resultados de las elecciones generales del 29-N, calle a calle",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeWN0NW0wOHpSQ0x2UEY1dlZxbjZsNkx1T3ZUNVhqcERhNXlESFROR1RjeFVVWFNUczBlMFozNFRVcjF2UmxnM1pfdUFLTEcwX3JQSkVmbWEzZUVJSWp3SlA1cVpjbzRMc2hrdkdPZV9yUVFRSElSNDJibjRlV3RaRVpJNHMtVXVOUmZLdGFnNU5DSi1xanIxME8zcFNidzBKbFM5bDZYcUdxNUhKQ2pFS0hOV0dyWElRN1pNYUJVOGhpWExvbGFF?oc=5"
+    },
+    {
      "source": "La Vanguardia",
      "title": "España, a la derecha",
      "link": "https://www.lavanguardia.com/politica/20261130/11696490/espana-derecha.html"
     },
     {
      "source": "ABC",
-     "title": "Estos fueron los resultados y los votos de Podemos en las últimas elecciones generales en España",
-     "link": "https://www.abc.es/espana/resultados-votos-podemos-ultimas-elecciones-generales-espana-irene-montero-20261129170000-nt.html"
+     "title": "El mapa de los resultados de las elecciones generales del 29N, calle a calle",
+     "link": "https://www.abc.es/espana/mapa-resultados-elecciones-generales-29n-calle-calle-20261130071036-nt.html"
     }
    ],
    "score": 7,
-   "image": "https://static.eldiario.es/clip/f2be9e9e-fe36-40a0-8e8b-66fea56863e7_16-9-discover-aspect-ratio_default_0.jpg",
-   "id": "s11"
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "Adelante Andalucía irrumpe en el Congreso con cuatro diputados tras rentabilizar la caída de la izquierda tradicional",
-   "summary": "El partido soberanista, anticapitalista y de izquierdas, fundado por Teresa Rodríguez en 2019, fagocita al Frente Amplio, crece a costa del PSOE y consigue dos diputados por Sevilla, uno por Cádiz y otro por Málaga. PP y Vox consolidan su hegemonía en Andalucía con 2,7 millones de votantes Elecciones 2026 en Andalucía: el mapa de los resultados de las…",
-   "link": "https://www.eldiario.es/andalucia/adelante-andalucia-rentabiliza-caida-izquierda-tradicional-e-irrumpe-congreso-cuatro-diputados_1_13703140.html",
-   "source": "elDiario.es",
-   "date": "2026-11-30T01:48:10+01:00",
-   "others": [
-    {
-     "source": "RTVE.es",
-     "title": "Adelante Andalucía irrumpe en el Congreso con cuatro escaños en el estreno nacional de la izquierda regionalista",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQlBmYTFva3R4YzlTVWNVbmh0YjFqOFE4NkJ4NThXcUdyckpRaHlEamtwcXNRTG9UNkV2aHRXb2JnNEpERWx1S1hNNFVKTV9SUHp6OFliN01QWTN2RXlGVUg4dG12OWIwWlg0a1dQZUFRbHRIZjF2bzAtdlNTSFVxMXYtZUpiVVRDX19JdWxDZEdOVEprUVl3V3lpdGh2TThnb1VRS1RLTnpUUQ?oc=5"
-    },
-    {
-     "source": "La Vanguardia",
-     "title": "10 escaños y un penalti",
-     "link": "https://www.lavanguardia.com/politica/20261130/11696483/10-escanos-penalti.html"
-    },
-    {
-     "source": "El Mundo",
-     "title": "Irene Montero deja la política con un ridículo 1% en Madrid en la noche mágica de Adelante Andalucía, escisión de Podemos",
-     "link": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c72e1e85eceb27d8b4589.html"
-    },
-    {
-     "source": "La Vanguardia",
-     "title": "Podemos toca fondo e Irene Montero abandona la política institucional",
-     "link": "https://www.lavanguardia.com/politica/20261129/11696446/irene-montero-anuncia-abandona-politica-institucional.html"
-    }
-   ],
-   "score": 5,
-   "image": "https://static.eldiario.es/clip/4400875f-d358-4ae5-8c3d-52a85b45b6ae_16-9-discover-aspect-ratio_default_0.jpg",
-   "more": [
-    "Deja el acta de eurodiputada tras lograr el 0,32% nacional, a la par del Frente Obrero / En Andalucía, el partido fundado de Teresa Rodríguez se queda el espacio de Sumar-IU-Podemos Leer"
-   ],
-   "id": "s12",
+   "image": "https://static.eldiario.es/clip/8acfdcf3-a146-42dd-b856-ceeee566afd3_16-9-discover-aspect-ratio_default_0.jpg",
+   "id": "s11",
    "ai": {
-    "esencial": "Adelante Andalucía logra cuatro escaños en el Congreso con más de medio millón de votos, rentabilizando el desplome de la izquierda tradicional.",
-    "porque": "El espacio a la izquierda del PSOE se reconfigura drásticamente en el Parlamento, desplazando a formaciones estatales en favor del andalucismo.",
-    "contexto": "Con el 97% escrutado en los comicios generales, la formación soberanista rozó el quinto escaño que le habría dado grupo propio. Este estreno nacional contrasta con la caída del Frente Amplio —heredero de la coalición que concurrió en 2023—, cuyos principales candidatos se quedaron fuera de la Cámara Baja.",
-    "cafe": "Ver a un partido de tu comunidad autónoma entrar con fuerza en Madrid cambia el foco de los debates sobre financiación autonómica y becas universitarias. Atenta a: si logran coordinarse con otros grupos territoriales para condicionar las leyes presupuestarias.",
+    "esencial": "El mapa electoral interactivo detalla el voto en las 36.000 secciones censales de España, mostrando los cambios calle a calle frente a 2023.",
+    "porque": "Permite analizar el trasvase de votantes a microescala y comprobar cómo el método D'Hondt y la concentración geográfica benefician a unos partidos frente a otros.",
+    "contexto": "Las candidaturas compiten en 52 circunscripciones repartidas por provincias, más Ceuta y Melilla, bajo una ley que asigna un suelo mínimo de dos diputados por provincia y el resto en función de la población. Para entrar en el reparto mediante el sistema proporcional es obligatorio superar el umbral del 3% de los votos válidos. Las opciones que concurren incluyen a los principales bloques estatales y formaciones nacionalistas o regionalistas como ERC, Junts, PNV, EH Bildu, BNG y Coalición Canaria. La ruptura previa de Sumar ha dejado a Frente Amplio y Podemos presentándose por separado.",
+    "cafe": "Si estás pensando en cómo afecta esto al mapa de tu barrio o a las cuentas de tu alquiler, ten en cuenta que el tamaño y la demografía de cada municipio condicionan el peso real de sus papeletas. Atenta a: los análisis detallados que publicarán los medios sobre el comportamiento electoral por franjas de edad y tipología de municipio en los próximos días.",
     "v": 2
    }
   },
@@ -247,9 +279,9 @@
    "date": "2026-11-30T00:53:33+00:00",
    "others": [
     {
-     "source": "Europa Press",
-     "title": "El PSOE gana las elecciones, pero PP y Vox podrían sumar mayoría absoluta, según SW Demoscopia para La Séptima",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcVNJVjhSV0hVMEhTVUNobllZZXN6dzZtdjZ6ZGdWOGtOMjlkVEV3STJKYUZnTkZkY1lqUzVsVWJQU2NoWUNBUU9EaFF4bWJQQUhsMm9FSnd6dWhDUG05R3REeFBScEFNcDE2R0N5bTZrc3lvSnpmTnA4V1diX0FybVpzRl9iUUp5YUVubjFFYlZMdWFPX0tma296ZHVScjZydUhGQmJGazJvZDFVUTh2NDJmb3Z6R2xobkhlTE9aMEQ5WnY0Y3lvaXRrS2xpNlh4MTlOOVpnUmg4aGNJ?oc=5"
+     "source": "RTVE.es",
+     "title": "El PP revalida la mayoría absoluta en el Senado aunque no llega a los tres quintos con Vox",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUXNlT0p3QjZaLXZIODl4Z25HTy02emNKeEVDX2NxeXJHM2g4NWpyZXNYanZUS3c5M0stTWhIaVlVMUFMbzROVThCZWpQWjl4V0pIcFVhWWxzWmtFVExZc3BQSXRGN0JBcllFT0lzWkR6YTl1clVna0pKNlJYcEM3SmpJOF80QjBhRTNxWi1rQWtJWkd4MDQ2VDd3?oc=5"
     },
     {
      "source": "El Mundo",
@@ -257,14 +289,14 @@
      "link": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c747c21efa0267e8b4570.html"
     },
     {
-     "source": "La Vanguardia",
-     "title": "El PSOE descarrila",
-     "link": "https://www.lavanguardia.com/politica/20261130/11696469/psoe-descarrila.html"
+     "source": "elDiario.es",
+     "title": "El PP revalida su mayoría absoluta en el Senado sin llegar a los tres quintos para controlar el Constitucional",
+     "link": "https://www.eldiario.es/politica/pp-revalida-mayoria-absoluta-senado-llegar-tres-quintos-controlar-constitucional_1_13703299.html"
     }
    ],
    "score": 4,
    "image": "https://imagenes.elpais.com/resizer/v2/G5ANRF5OPJKHZPJ5RT2LKYS424.jpg?auth=11495f35abe0efb786232d514ebe1a64925a1c1a0fb298de9a033f099f8b047d",
-   "id": "s13",
+   "id": "s12",
    "ai": {
     "esencial": "PP y Vox consiguen 156 asientos en el Senado, superando la mayoría absoluta fijada en 135 escaños.",
     "porque": "El control de la Cámara alta condiciona la tramitación de leyes y el ritmo de aprobación de las normas que emanan del Congreso.",
@@ -272,31 +304,6 @@
     "cafe": "Aunque el Congreso acapare los titulares, un Senado controlado por la oposición puede frenar leyes de vivienda o de empleo juvenil aprobadas por los diputados. Atenta a: la composición definitiva de los senadores autonómicos que designarán los parlamentos regionales.",
     "v": 2
    }
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "¿Ya nos gobierna el fascismo?",
-   "summary": "La participación masiva, récord, cimienta la legitimidad de un resultado. Ahora ya nos gobierna el fascismo. Felicidades. Es un resultado muy legítimo y legitimado. España ha cambiado de rumbo. Lo ha hecho con un poco de timidez, pero bueno. Por fin podremos tener a las mujeres en las cocinas y a los gais en los armarios. ¡Al fin! Estáis legitimados para…",
-   "link": "https://www.abc.es/espana/juan-soto-ivars-gobierna-fascismo-20261129235428-nt.html",
-   "source": "ABC",
-   "date": "2026-11-30T02:57:26+01:00",
-   "others": [
-    {
-     "source": "El Debate",
-     "title": "¿Quién ha ganado en Ripoll, el pueblo que gobierna Sílvia Orriols, que no se ha presentado a las elecciones?",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVmhSUV9JREYwbmRNcTNpQmZzUGowZzE2cWttVVVMRXE2TlRvUzlfMlRyTm5yZ3ZkSGRRY0hRODVpYzZQcmJHYkQyV01HWlZ3eFlGaERsNkREeHY1UVQ0aE1XNDFOQWdfTXlLbTh3dm9ELWZTQ25fLUNBTlRNdXFhVExLODlLeFR0RFQwaDlRcTJSRmVSRmtPWVNpNUMwbGZOQjUzNG92cXNaVU5mRUt3UjJ3QTlaMFdGVGZJRFBPblVEN2ZoX3JFdTFlQlVyQ3F5ZlBn0gHYAUFVX3lxTE1TMkF3Nm1QWFBQN21Zd1NyLWFDejJRMzR2MGlDdGFLbUFaZlNmbkhoQm9KMUdwZ2NNNk5qUHY2dHRjSmI0T2tySmNYX3M5OW5OS0F4alRYSExYTFBrczdhQkZVc2M5dktITTNiRzJKSFRZeWt1cGtWRU9wN2hJTXRCSDV2LUh3TVpFcDlTcWFOSnRVaE9RTzBsUHJQYkUzdHNRTGZMZFhIM0NaeWhLVnNrNDBSRTRWem9xUkRuZzdYN2YwWjRnSC1yS253TTA1VlZuZ1NsaTVDZg?oc=5"
-    },
-    {
-     "source": "La Vanguardia",
-     "title": "¿Quién ha ganado en tu municipio?",
-     "link": "https://www.lavanguardia.com/politica/20261129/11696405/ganado-municipio.html"
-    }
-   ],
-   "score": 3,
-   "image": "https://www.lavanguardia.com/files/og_thumbnail/images/default.jpg",
-   "id": "s14"
   },
   {
    "sec": "politica",
@@ -321,7 +328,14 @@
    ],
    "score": 3,
    "image": "https://static.eldiario.es/clip/978f0bfd-8949-405f-85d9-f0bc8de5dc83_16-9-discover-aspect-ratio_default_0_x1863y534.jpg",
-   "id": "s15"
+   "id": "s13",
+   "ai": {
+    "esencial": "El Partido Popular ha ganado las elecciones generales con 134 escaños y podrá gobernar con el respaldo de los 52 diputados de Vox.",
+    "porque": "La suma de ambos alcanza los 186 asientos, superando holgadamente la mayoría absoluta y poniendo fin a ocho años de gobiernos de coalición de izquierda.",
+    "contexto": "Con una participación récord superior al 79% y más de 38 millones de ciudadanos llamados a las urnas, los comicios han estado marcados por la entrada de más de un millón y medio de nuevos votantes jóvenes. El PSOE se sitúa en 116 representantes y el espacio a la izquierda del PSOE sufre un fuerte descalabro: Frente Amplio se queda en 13 e Irene Montero pierde el escaño por Madrid, mientras que Podemos se queda sin representación en solitario. En el ámbito territorial, EH Bildu supera al PNV en Euskadi y Adelante Andalucía irrumpe con cuatro diputados.",
+    "cafe": "Un cambio de ciclo político en la Moncloa suele traducirse en modificaciones fiscales, revisión de becas, leyes de vivienda o normativas laborales que impactan de lleno en tu bolsillo y tu acceso al mercado laboral. Atenta a: los pactos de investidura y la composición definitiva del nuevo Consejo de Ministros.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -348,38 +362,100 @@
    "image": "",
    "more": [
     "Los nacionalistas igualan su récord histórico de representación parlamentaria tras el descalabro de Frente Amplio, mientras el PP conserva sus 13 diputados en Galicia Leer",
-    "El nacionalismo gallego obtiene diputados por A Coruña y Pontevedra y queda lejos de alcanzarlos en el interior de la comunidad Hemeroteca - Néstor Rego, candidato del BNG: “No damos ninguna batalla por perdida, trabajamos para que no haya gobierno de las derechas” El BNG ha obtenido tres escaños en el Congreso y ha igualado su mejor resultado histórico…"
+    "El nacionalismo gallego obtiene diputados por A Coruña y Pontevedra y queda lejos de alcanzarlos en el interior de la comunidad El mapa de los resultados electorales, municipio a municipio El BNG ha obtenido tres escaños en el Congreso y ha igualado su mejor resultado histórico. Néstor Rego, diputado desde 2019, repetirá por A Coruña, donde, al 93%…"
    ],
-   "id": "s16"
+   "id": "s14",
+   "ai": {
+    "esencial": "Según elDiario.es, la formación iguala su máximo histórico tras el retroceso de Frente Amplio, logrando asientos en A Coruña y Pontevedra.",
+    "porque": "El Mundo señala que este salto multiplica por tres su peso anterior en las Cortes, pero no reduce los trece escaños que retiene el Partido Popular en la comunidad.",
+    "contexto": "Néstor Rego, quien ocupa un asiento desde 2019, revalida su acta en la provincia coruñesa con el noventa y tres por ciento del voto escrutado. Según los análisis publicados sobre el mapa municipal, el voto soberanista se concentra en las provincias atlánticas y queda a distancia de conseguir representación en el interior de la autonomía. La comparación mediática sitúa este techo electoral a la altura de la etapa liderada históricamente por Xosé Manuel Beiras.",
+    "cafe": "Para quienes viven o estudian en territorios con partidos propios, este reparto muestra cómo las formaciones autonómicas compiten por el mismo electorado que las coaliciones estatales de izquierdas cuando estas pierden impulso. Contar con mayor visibilidad en Madrid suele traducirse en capacidad para negociar infraestructuras, becas o transferencias regionales a cambio de apoyo parlamentario. Atenta a: si los números finales del Congreso convierten a estos parlamentarios en decisivos para futuras votaciones o si quedan relegados a la oposición.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "ERC sube a 11 diputados pero Rufián lamenta la mayoría de las derechas: \"Es una mala noche para la democracia\"",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmpCX0hYRExjUFNtWnJ2X1pfVU1LN2haeWx6N01DS0Q4UXdHZDlxbUlDQ1B3QzJyNFV1N2pJeGtHT2I0cUwyeHc5VUF2ZEQ0emFBQldyVWZkWjlHYURGdzdleFpHYUlyWm9lRWNtVGw5Q0JDemVJNl91SWhiZFNSTjNLQmNSZnkySUxkSm1LSTJ1MnVIaEVsSU5Bb1E4MkJjNVdRQ0ZwNEpzdXp4b3otQ1p2MVN2eC1DTVowbFpZSFI?oc=5",
-   "source": "RTVE.es",
-   "date": "2026-11-29T23:48:18+01:00",
+   "title": "Adelante Andalucía irrumpe en el Congreso con cuatro diputados tras rentabilizar la caída de la izquierda tradicional",
+   "summary": "El partido soberanista, anticapitalista y de izquierdas, fundado por Teresa Rodríguez en 2019, fagocita al Frente Amplio, crece a costa del PSOE y consigue dos diputados por Sevilla, uno por Cádiz y otro por Málaga. PP y Vox consolidan su hegemonía en Andalucía con 2,7 millones de votantes Elecciones 2026 en Andalucía: el mapa de los resultados de las…",
+   "link": "https://www.eldiario.es/andalucia/adelante-andalucia-rentabiliza-caida-izquierda-tradicional-e-irrumpe-congreso-cuatro-diputados_1_13703140.html",
+   "source": "elDiario.es",
+   "date": "2026-11-30T07:01:52+01:00",
    "others": [
     {
-     "source": "elDiario.es",
-     "title": "Sin fiesta en ERC a pesar de los buenos resultados de Rufián: \"El problema son las izquierdas españolas, no es opinable\"",
-     "link": "https://www.eldiario.es/catalunya/fiesta-erc-pesar-buenos-resultados-rufian-problema-son-izquierdas-espanolas-no-opinable_1_13703488.html"
-    },
-    {
-     "source": "La Vanguardia",
-     "title": "Un Rufián “sin nada a celebrar” dispara a ERC hasta los 11 escaños y logra ser cuarta fuerza en el Congreso",
-     "link": "https://www.lavanguardia.com/politica/20261129/11696421/rufian-celebrar-dispara-erc-11-escanos-logra-cuarta-fuerza-congreso.html"
+     "source": "ABC",
+     "title": "Adelante irrumpe por la izquierda con cuatro escaños y erosiona a Montero",
+     "link": "https://www.abc.es/espana/andalucia/reacciones-adelante-andalucia-elecciones-generales-29n-20261129185851-nts.html"
     }
    ],
-   "score": 3,
-   "image": "",
-   "more": [
-    "El líder republicano ha lanzado un mensaje velado al Frente Amplio, a quien ha pedido \"una reflexión\" y compromiso para organizar \"espacios de colaboración real en el Congreso\" Resultados de las elecciones generales del 29N, en directo A pesar de los buenos resultados de ERC en estas elecciones, Gabriel Rufián ha llegado visiblemente apocado al campus…",
-    "El candidato republicano destaca que es “una buena noche” para su partido, pero una “mala para la democracia” y apela a todos los partidos catalanistas a la “reconstrucción y a defenderse” ante el PP y Vox"
+   "score": 2,
+   "image": "https://static.eldiario.es/clip/4400875f-d358-4ae5-8c3d-52a85b45b6ae_16-9-discover-aspect-ratio_default_0.jpg",
+   "id": "s15",
+   "ai": {
+    "esencial": "Adelante Andalucía logra cuatro escaños en el Congreso con más de medio millón de votos, rentabilizando el desplome de la izquierda tradicional.",
+    "porque": "El espacio a la izquierda del PSOE se reconfigura drásticamente en el Parlamento, desplazando a formaciones estatales en favor del andalucismo.",
+    "contexto": "Con el 97% escrutado en los comicios generales, la formación soberanista rozó el quinto escaño que le habría dado grupo propio. Este estreno nacional contrasta con la caída del Frente Amplio —heredero de la coalición que concurrió en 2023—, cuyos principales candidatos se quedaron fuera de la Cámara Baja.",
+    "cafe": "Ver a un partido de tu comunidad autónoma entrar con fuerza en Madrid cambia el foco de los debates sobre financiación autonómica y becas universitarias. Atenta a: si logran coordinarse con otros grupos territoriales para condicionar las leyes presupuestarias.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "El PP de Juanma Moreno logra, esta vez sí, el pleno al ocho y se reivindica como \"motor del cambio\"",
+   "summary": "Los populares superan por primera vez al PSOE en Sevillla, el histórico corazón del socialismo andaluz Leer",
+   "link": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c72a6e85ece8b158b4589.html",
+   "source": "El Mundo",
+   "date": "2026-11-30T06:57:28+01:00",
+   "others": [
+    {
+     "source": "ABC",
+     "title": "Juanma Moreno: «El PP gana en las ocho provincias andaluzas en las generales por primera vez en la historia»",
+     "link": "https://www.abc.es/espana/andalucia/reacciones-pp-andalucia-elecciones-generales-29n-20261130190158-nts.html"
+    }
    ],
-   "id": "s17"
+   "score": 2,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/29/17959875810948.jpg",
+   "more": [
+    "En la sede andaluza del Partido Popular, a pocos metros de la antigua Fábrica de Tabacos de Sevilla, nadie miraba solo las pantallas con los datos del recuento en Andalucía, pero todos respiraron aliviados cuando avanzaba el escrutinio en las ocho provincias. El PP vence en votos al PSOE en las ocho provincias por primera vez en la historia y se impone en…"
+   ],
+   "id": "s16",
+   "ai": {
+    "esencial": "Según ABC y los datos del escrutinio del 29 de noviembre, los populares aventajan por primera vez al PSOE en Sevilla, logrando en la comunidad un 34,5 % frente al 28 % socialista.",
+    "porque": "Este resultado amplía a seis puntos la distancia respecto a 2023 y sitúa al partido en la región dos puntos por encima de su media estatal, apuntalando la victoria nacional de Alberto Núñez Feijóo.",
+    "contexto": "Aunque ambas formaciones ceden dos escaños en esta cita, la provincia sevillana era el único territorio que se resistía a los conservadores en comicios estatales tras 37 años de gobiernos socialistas autonómicos hasta el giro de diciembre de 2018. El presidente regional del partido desde 2014 suma su sexta victoria seguida desde la mayoría absoluta autonómica de 2022, pasando por municipales, generales, europeas y las elecciones de mayo pasado. Por su parte, la candidatura encabezada por María Jesús Montero recupera casi 400.000 papeletas respecto a mayo —cuando no alcanzó el millón—, pero firma un mínimo porcentual histórico ante la elevada participación.",
+    "cafe": "Andalucía reparte un volumen enorme de representantes al Congreso, por lo que dominar todas sus circunscripciones inclina cualquier mayoría en Madrid. Para una joven andaluza o de fuera, este mapa consolida un ciclo político estable en la Junta que ahora refuerza su peso para negociar financiación autonómica, ayudas al empleo juvenil o inversiones en transporte ferroviario con el futuro Gobierno central. Atenta a: cómo traduce el liderazgo andaluz esta ventaja electoral en carteras ministeriales o acuerdos presupuestarios para el sur.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "La derecha se dispara en Cataluña con el PSC en retroceso",
+   "summary": "ERC amasa el voto independentista, al lograr 11 diputados, y Junts se queda solo con cinco perse a haber roto con Sánchez Leer",
+   "link": "https://www.elmundo.es/cataluna/2026/11/30/6b0cb43fe9cf4acb4c8b4587.html",
+   "source": "El Mundo",
+   "date": "2026-11-30T06:53:07+01:00",
+   "others": [
+    {
+     "source": "ABC",
+     "title": "Cataluña, en la trinchera",
+     "link": "https://www.abc.es/espana/cataluna/analisis-cataluna-20261129195417-nt.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/30/17959946378883.jpg",
+   "id": "s17",
+   "ai": {
+    "esencial": "Según la crónica de Víctor Mondelo y ABC, los socialistas vuelven a ganar en la comunidad pese a ceder cuatro escaños, mientras ERC logra once actas y Junts baja a cinco.",
+    "porque": "El crecimiento de populares y de la formación de Santiago Abascal —tres diputados más cada uno, catorce en total— abre a Alberto Núñez Feijóo la puerta de La Moncloa.",
+    "contexto": "Pese al llamamiento de Salvador Illa en la recta final para movilizar el voto en favor de Pedro Sánchez, los independentistas reordenaron su apoyo tras la ruptura de los posconvergentes con el Gobierno. Impulsados por Xavier García Albiol hasta la tercera plaza, los conservadores logran su mejor resultado en quince años y entran en las cuatro provincias, incluida Gerona —donde también obtiene plaza Vox, que solo queda fuera en Lérida—. Los precedentes de 2000, 2011 y 2016 vinculan conseguir representación gerundense con el triunfo estatal del centro-derecha.",
+    "cafe": "Este vuelco reduce el peso negociador de las fuerzas catalanas en el Congreso, ya que una mayoría alternativa en Madrid deja de depender de sus escaños para aprobar leyes o presupuestos. Para quienes viven o trabajan en la comunidad, también reconfigura el equilibrio de poder entre el Ejecutivo autonómico y el futuro Gobierno central. Atenta a: si los dos partidos del bloque conservador pactan una coalición o solo apoyos puntuales para gobernar.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -415,34 +491,6 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "Eva Cárdenas rompe dos años de discreción y reaparece junto a Feijóo: las imágenes de la pareja en la jornada electoral",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUmI0XzlGalJPNzkycGtkX1Fsd3Q2Y2E1eHJtQ1NOSXhDQzRxZTkxbnRoUTlCdGtTTXRYTEVscWVPMU03T1BVdEV0TTN2dWY4N2JTck5FNTVYWlZ4R1BhZm1yb1I5dWE4OTFTbjRPNTNxYnhlSGQyMU16UjZqQXU0X2JEdWtIUDM0R0F4U3NvX3lVb1YzTE0yWS1KLXVvYnBod3ZhRFVsZGZYdkxYYy0wN0dRMU1xYzBUNWI2UUFNQm5Md3lnOHczOGo0QU1TODRDREZINnpIT0xYTHNMM2xfeU56cXNwWHhQT3Q0RkM2MFdVU0wybUHSAfsBQVVfeXFMTWhRc2xEcmZ4WUlxUmNfd2JjcTU3OFM0NXlzbEVodlVTVC1idkV1d2FGbm1XN21IS3R2Y21Gcm9YaHFJRWQ4RHdjZjhKN2JVcHA4M2R5MzFOTWp0a3lza1BkbENtc2QydDVSSEFCVV9UdGtuSmVzbXFPbVlhVUlsUlZhQVRlMkgtdkZ2d1dHNlU0Z0t4OFlDUTRhMkphbmJqTXNWQTNfMkdkUGpmOUFuTUNFRUNFRUR2R09kWmdKOEJqNV82RFYxQmNrUWZuSUZjTzY3ZmN1cDFZU1hiZjVKWFBHdklCQXFyQS1FRldySHJBS1dHM2V3ZWJaSzQ?oc=5",
-   "source": "El Español",
-   "date": "2026-11-30T05:05:52+00:00",
-   "others": [
-    {
-     "source": "ELLE",
-     "title": "Eva Cárdenas, la desconocida mujer de Alberto Núñez Feijóo que es directiva de Inditex",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXlRb3ExNjNqa1FHdW9aekdPOWI4dGdfb1hFVlNWRkpoUk1pMDNkbUFpZlFFZURUbGdpcjkwYWJzXzR6WmwtRlBiekQ1eGxyNFhrZXFIX25JbDA5dk5JUWxqQndtREVhWml5alk5TDF3M09HV1NMRTMwblVMWURRMU5hNEpEQnl0dW9jeHdfbXU1YktsN0pUcE1BTG1ucnVJLXF3alpubGpJaV9oLUE?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "",
-   "more": [],
-   "id": "s19",
-   "ai": {
-    "esencial": "",
-    "porque": "Según análisis habituales de comunicación política, mostrar el entorno familiar en las urnas busca proyectar cercanía y estabilidad personal ante el electorado.",
-    "contexto": "De acuerdo con la revista ELLE, la acompañante del candidato ejerce como directiva en el grupo textil Inditex. Durante los veinticuatro meses previos a esta cita electoral, optó por un perfil reservado y alejado de los actos públicos vinculados a la actividad del líder del Partido Popular. En las jornadas de votación en España, la aparición de las parejas de los aspirantes suele generar interés gráfico como contrapunto humano a la campaña. Sin embargo, el material disponible no especifica ni el colegio al que acudieron ni si realizaron declaraciones ante la prensa.",
-    "cafe": "En la era de las redes sociales, la exposición controlada de la vida privada forma parte de la estrategia electoral tanto como los mítines o los programas. Si te interesa el marketing o el periodismo, estas imágenes ilustran cómo se gestiona el equilibrio entre la intimidad profesional y la proyección institucional de quienes optan a gobernar. Atenta a: si este gesto puntual marca un cambio hacia una presencia más frecuente en futuros actos de partido o si vuelve a un plano apartado de los focos.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
    "title": "Un mapa (casi) todo azul",
    "summary": "La elevadísima participación de estas elecciones confirma la extrema polarización de la sociedad española. Sólo superada por las elecciones de 1982, cuando el país dio un vuelco político. Más recientemente, podríamos remontarnos a diciembre del 2017 en Catalunya, después de la declaración de independencia fallida y el encarcelamiento de los líderes del…",
    "link": "https://www.lavanguardia.com/politica/20261130/11696459/mapa-azul.html",
@@ -457,12 +505,39 @@
    ],
    "score": 2,
    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0cae758e798.r_d.1888-1087-0.jpeg",
-   "id": "s20",
+   "id": "s19",
    "ai": {
     "esencial": "Según 20minutos, el PP gana en nueve autonomías frente a cuatro del PSOE, que pierde seis escaños ante el empuje del bloque conservador.",
     "porque": "De acuerdo con la crónica electoral, el desenlace obliga a negociar la entrada de Vox en el Ejecutivo y abre un debate interno sobre los liderazgos de la izquierda ante las municipales de mayo.",
     "contexto": "El análisis del texto sitúa la participación en cotas históricas, solo por detrás de 1982, y la compara con Catalunya en diciembre de 2017 para explicar por qué una alta movilización no bastó al bando progresista. La pieza atribuye el desgaste socialista a casos de corrupción y acuerdos con el independentismo, y añade que el Frente Amplio no logró recomponer el espacio alternativo. En la derecha, Alberto Núñez Feijóo evitó chocar con Santiago Abascal, a diferencia de 2023, una táctica que, según el artículo, consolida esa alianza pero refuerza al socio minoritario.",
     "cafe": "Cuando cambia el signo político de un Ejecutivo y de varios gobiernos territoriales, pueden variar las prioridades en becas, acceso a la vivienda, impuestos o empleo joven, ya que buena parte de esas competencias se deciden en cada comunidad. Además, si la nueva mayoría parlamentaria depende de acuerdos entre dos formaciones distintas, cada ley clave exigirá pactos previos antes de votarse. Atenta a: si Pedro Sánchez plantea algún relevo a corto plazo y qué ministerios reclama la otra fuerza de la coalición para facilitar la investidura.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "Estos fueron los resultados y los votos de Podemos en las últimas elecciones generales en España",
+   "summary": "Las elecciones generales del 29 de noviembre presentan varias incógnitas. La principal es saber ﻿cuál será la primera fuerza: PP o PSOE. La segunda (y más importante), quién gobernará: una coalición de PP-Vox o una del PSOE y Frente Amplio.Pero más allá de esas claves, hay algunos resultados que pueden tener mucha repercusión la noche electoral. Uno de…",
+   "link": "https://www.abc.es/espana/resultados-votos-podemos-ultimas-elecciones-generales-espana-irene-montero-20261129170000-nt.html",
+   "source": "ABC",
+   "date": "2026-11-30T04:35:29+01:00",
+   "others": [
+    {
+     "source": "Ayto. Algeciras",
+     "title": "Resultados de las elecciones a Cortes Generales en Algeciras con el cien por cien de los votos escrutados",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUEFkTTh0akhNbnR5NFotRGhvczhxX0dZLTdBV1VmVnBZdDB4Zi1iTmROR0dQTXRkMU1BN3VST2ZLUUM1aUxycHBSUzNjZHVXZWJ2Q0h6ZkQwVUJudjc4ZHBMcnpIS1J4dW5lRDJDV1RIZ2RwLXZoLW1Tcm9OTWc2ajdJZW9JQkphWE9wTHctUDlFYjlTaEw4cGVYMTdaVUZjdm9RM3VIak13MVRKMWVoZHJsanVRTF83RldmQkxvV0hzTWxrdEVKUnZTd0E2d2E2YlZGWmtVM2syNzMtNFhtUkRKQktZTDVKVjc4Vl9qNVY?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/29/newspaint-1795706918144-1200x840-RVMPDCSITTofEAWKPQqBabI-1200x840@diario_abc.jpg",
+   "id": "s20",
+   "ai": {
+    "esencial": "Según el análisis previo al escrutinio del 29 de noviembre, las encuestas de campaña situaban a la candidatura de Irene Montero entre cero y un escaño.",
+    "porque": "La formación se juega conservar su presencia en el Congreso de los Diputados tras concurrir por separado en unos comicios donde también se decide entre una coalición conservadora o progresista.",
+    "contexto": "En las elecciones del 23 de julio de 2023, la organización participó dentro de Sumar, candidatura liderada por Yolanda Díaz que cosechó 3.044.996 votos —el 12,33 %— y 31 asientos. Cinco correspondieron al partido fundado en 2014 por Pablo Iglesias, Íñigo Errejón, Carolina Bescansa, Luis Alegre y Juan Carlos Monedero: Ione Belarra, Javier Sánchez Serna, Noemí Santana, Martina Velarde y Lilith Verstrynge. Sin embargo, los diputados pasaron al Grupo Mixto tras romper con la alianza y, tras la renuncia de Verstrynge por salud en 2024, el acta pasó a Catalunya en Comú. En esta campaña, la cabeza de lista ha compartido actos en tándem con Gabriel Rufián, de ERC.",
+    "cafe": "Si una fuerza que llegó a formar parte del Consejo de Ministros entre 2020 y 2023 cae por debajo del umbral necesario o queda con un único representante en el Grupo Mixto, pierde casi toda su capacidad de iniciativa legislativa y visibilidad pública. Para el electorado joven de izquierdas, esto ilustra cómo la fragmentación de listas en provincias pequeñas penaliza enormemente en actas a quienes compiten divididos frente al sistema electoral. Atenta a: el dato definitivo del recuento para saber si la marca conserva voz parlamentaria o queda fuera del hemiciclo.",
     "v": 2
    }
   },
@@ -478,16 +553,11 @@
    "others": [
     {
      "source": "FXStreet",
-     "title": "Pronóstico del EUR/USD: Parece vulnerable por encima de 1.0900 ante la inminencia del IPC alemán",
+     "title": "EUR/USD Previsión del Precio: Parece vulnerable por encima de 1.0900 a la espera del IPC alemán",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONW81Vm9Sdll1S2VGMFRORFdPSkp5U1FLcldBMTc5MWJJQXNsbVFqVFpmYmNHZjAySlMxc2pnM08yVmZCR2luNi1wUFhvWWNzcUlERnlMay12cG9HZUlheFRXWmxna0Z1ZjkwU1hKTDl1eDV1Zjc1QkVRalZaYjN6Y0E2bllDNGNyVVo4OEZVVXpudS0xU0oxYXM1ejhjdGIwRC00OUVseEhBMlllRU1uR3YwTjRTeW51WUZrcDFTb2FZSXFRb211MFR1eDlGaC1w?oc=5"
-    },
-    {
-     "source": "Expansión",
-     "title": "Pensión de viudedad en 2027: cuánto subirá por el IPC a partir de enero en España",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUkx4T0twTUpGQnU3QkhybTdEbzk5Y1pGSWE5a1FkSzd4X0h5bHNkemJfN0ZLOEFBdnBwMGphR3BqUUdZRnBwckdNMnlyaEZWTjNXdkpUTEhvUVVsSFIwanlnVjk1YUV6aEFhYXhDRXptblhNX3JtWlF1dUlJZkZsWE1sVzZ3TkhBcHMwX0FxbzlMeXBFcHhCLVcxOVU4cVNpMFBsb1E2X2JUQzBHNzhN0gGvAUFVX3lxTE5lYVRZSlhUZGtCcThJRTljNENaQTRPbnpIZ3VPNjZqWFBBTEtWQWhNRWFTcEhnc0g3V1ZURlBxbXlhd2hvMG10dUdiaXlMLV9NOTM4aWVaaE1yb1U4VzlhSDRfT3A0RVI4Z3lNT3puNzhrNUU4dUIzSThCRkxJTnlrV19jNlgwdjNuWlFRNGxYRWg1WnpCZHpmN19yY3dYWUdhRGFDYldBaXQwTHpvTlE?oc=5"
     }
    ],
-   "score": 6,
+   "score": 4,
    "image": "",
    "inst": "Datos oficiales",
    "sub": "bolsillo",
@@ -521,24 +591,66 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "¿Qué cambiará en el nuevo BCE que presidirá el español De Cos?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX2x5WDQ5WmNvUDZ6aThSNm44N0VVaHdNaUttRUE2U2g3S0ZLWlNZWjNmZWE1NUQzc1hPZ0FuY0dIREhXQm84UEVRdWdCT2oySnZ1dXEtc0FFajNSVl9GLXB3SnRMOGE0N3VtcjBHcmxVaXNmTThITHcwV1lHY2JBbHBVdWlsYmNDU0wxd0dhZ0J0RVVzRlHSAZYBQVVfeXFMT1gwR2M5N3lrNVFYXzV1OEpsN29kYkZDbVV5YmFGbGpjM0VnclVyWHMxVnlzZncyWktUYk0yV0hodTc0SkRzeTBZRWFCajIzYzJuRnAxdzNKVEs5Zzcxcm9xWEV5T0tXSXVqZ0pla3RNWUVXTlczWV9pVzlwSzJvSmJiMXVsblRVd1lfcXljN2hjbmt1emRR?oc=5",
-   "source": "Expansión",
-   "date": "2026-11-29T23:32:00+00:00",
+   "title": "Los resultados de las elecciones generales del 29-N, municipio a municipio",
+   "summary": "Explore los datos y decenas de combinaciones para ver el voto.",
+   "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/los-resultados-de-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
+   "source": "Cinco Días",
+   "date": "2026-11-29T20:06:26+00:00",
    "others": [
     {
-     "source": "RTVE.es",
-     "title": "Un español lidera el BCE, más permiso por duelo, arte paleolítico en Elche y otras buenas noticias de la semana",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUh4RjQ1RjBuMWRsYmVLMHZHcGcxVXhndVlPSGE1OEdfak8wUElsNlA5YjJlYmdUQmExbjhXYmlxQjR0U19sd3d6TGprVTBPb0s1cndsNG1pYnRiYkJ4UU8wMlB2UjRxaDlKVE9IVEpfclVrcXVYcDUtVVZ4RndSLUd0cHBTVElkcnRYdXVZM3RZV09vemJ1dmhzNU5MTG9QWk9PSUxoMnFmSEt2blFaWg?oc=5"
+     "source": "El Economista",
+     "title": "La Seguridad Social garantiza por ley la subida de las pensiones con el IPC tras las elecciones generales, pero el incremento no es automático: el Congreso puede tumbarlo si no se blinda en la Constitución",
+     "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNMVk2YTRGa1dLNlJiQ0s1YlBZVG50LVBLY21LcG9heTlDMDFFYzJtR1pqNUdQdklFd2ZxbTFQZ2c1bFFJX09GcW9OVmdKM0dWQzZKb2ZicWk3U0d0ME55VEdtWDFtMHhydDVCVGgwY0c5ajVtTElsMzNQNU1xeW03RE5ORXlGNEFvTElDZ0lhS0ozZ2dVLTVPZThleG1paFNBaFg1SHpCNlgtUS03OExJSFJiVjhyYjNfV1dtdGNYdUItM0lDZVZWcWhNa3poZGVxMTltUmJiYkJ6c2hrRHVsT1BtRWEtQTJnaS1vOE1RVjVqMy1FV05MUGJHOHdXd0NMZVNjQWlOUkNWU0hLbXRWeVM0cEczZ0p0b0t2R2QtaEhsdzBVcG12VGJSQ3l3NHZka3FjLW1PcjhqT1JDY0pMdHFpWmw2Z21Zd0kybWo0UUpzQ0U3WXpvSGpRMExBMVBIMEZyeXhjR0F1dzB4aVBWQ1hJUnZRUndJeGVMNUEzb0dwcUxKZmc?oc=5"
+    },
+    {
+     "source": "Traders Union",
+     "title": "España mantiene por ley la revalorización de pensiones con el IPC, pero el Congreso puede bloquearla",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGRUbGpMVlFDbmpBUGFoYk1vRnZuN3VqY1JsNmFOYWN6ZWlseVBrendOWFJVZ2pzZjczcVB0S191QV9pbFZfTndINV9zRXNySWZ4TlBjVHlMTGJkM2J2eDBVV2F1UndKOGcxNDA2a0RucXYyYVcyd2UzVDhDT0hlOUdsemJmcDBsTF9mSnBqNzNMb3drRzVGTE9n?oc=5"
     }
    ],
    "score": 4,
    "image": "",
-   "inst": "BCE",
+   "inst": "Datos oficiales",
    "sub": "mundo",
-   "more": [],
-   "id": "s23"
+   "id": "s23",
+   "ai": {
+    "esencial": "Con el escrutinio detallado ya consultable, la Seguridad Social recuerda que la revalorización de las pensiones según el IPC no es automática sin blindaje constitucional.",
+    "porque": "Las mayorías resultantes de las urnas decidirán si se mantienen los compromisos de gasto social actuales o si el nuevo hemiciclo revisa una prestación clave para millones de hogares.",
+    "contexto": "Los visores geográficos permiten observar cómo varía el apoyo a cada partido entre grandes ciudades, áreas metropolitanas y zonas rurales, revelando fisuras territoriales que los datos agregados esconden. En el plano económico, la fórmula de actualización ligada al coste de la vida carece del máximo rango jurídico, de modo que una nueva correlación de fuerzas podría alterarla o suspenderla. Quedan por conocerse las alianzas poselectorales que determinarán qué grupo logra articular los apoyos suficientes para gobernar y sostener los próximos presupuestos.",
+    "cafe": "Aunque la jubilación te quede lejos, esta noticia toca dos temas que te afectan ya: cuánto pesa el voto de tu municipio frente al de otros territorios y cómo se financia el Estado del bienestar que pagas con tus cotizaciones cuando trabajas. Entender que una norma común se cambia con una mayoría parlamentaria simple, mientras que reformar la Constitución exige consensos mucho más amplios, explica por qué tantos derechos económicos siguen siendo reversibles tras cada legislatura. Atenta a: los pactos de investidura y al futuro de las pagas de jubilación.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "en",
+   "region": null,
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Business",
+   "date": "2026-11-30T06:02:15+00:00",
+   "others": [
+    {
+     "source": "BBC · Technology",
+     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+     "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
+   "sub": "empresas",
+   "more": [
+    "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+   ],
+   "id": "s24",
+   "ai": {
+    "esencial": "Según BBC News, el recién restituido consejero delegado responde el martes a puerta cerrada sobre su relación con Alice Huang, presunta espía china, y un posible desvío de microprocesadores.",
+    "porque": "Está en juego determinar si la fabricante antepuso sus ventas a la seguridad nacional estadounidense al eludir los vetos de exportación tecnológica hacia Pekín.",
+    "contexto": "El directivo retomó el cargo once días después de dimitir tras revelarse relaciones extramatrimoniales y abrirse tres investigaciones, incluidas pesquisas de la propia firma y de autoridades de Washington. Según relata el medio británico, la exjefa de Megaspeed en Singapur —el mayor comprador de la compañía en el Sudeste Asiático— habría podido canalizar componentes avanzados prohibidos desde 2022. China ha negado cualquier acusación de espionaje, mientras el consejo de administración asegura que no hay pruebas de riesgo estratégico y el propio empresario, cercano a Donald Trump, defiende su compromiso con el país pese a haber criticado antes esos límites comerciales.",
+    "cafe": "Los procesadores de inteligencia artificial de esta empresa sostienen desde servicios en la nube hasta herramientas que usas para estudiar o generar contenido. Si las pesquisas derivan en sanciones, multas o controles más estrictos a la exportación, podrían encarecerse los servidores y frenarse el desarrollo de nuevas aplicaciones tecnológicas en Europa y América. Además, este caso ilustra cómo las tensiones geopolíticas entre Washington y Pekín afectan directamente a las grandes cotizadas. Atenta a: las conclusiones de las pesquisas oficiales tras la comparecencia parlamentaria y su impacto bursátil.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -564,7 +676,7 @@
    "score": 3,
    "image": "https://imagenes.elpais.com/resizer/v2/KW2AM3JTCJFUVI7ERQ54QXRINI.png?auth=0f29df3281c9670e63e313ee80929b7b24fba26d2936701b30e619d06a3b8862",
    "sub": "empresas",
-   "id": "s24",
+   "id": "s25",
    "ai": {
     "esencial": "La subida entrará en vigor el 13 de enero de 2027 y costará de media 3,9 euros más al mes en fibra y móvil.",
     "porque": "Presiona el gasto fijo de los hogares y pone a prueba la fidelidad de los clientes en un mercado donde es fácil cambiar de compañía.",
@@ -593,7 +705,7 @@
    "image": "",
    "inst": "FMI",
    "sub": "empresas",
-   "id": "s25",
+   "id": "s26",
    "ai": {
     "esencial": "El organismo multilateral recortó su previsión de expansión económica para el país sudamericano, que pierde puestos en la clasificación mundial.",
     "porque": "Un menor ritmo de avance dificulta la recuperación del empleo, reduce la entrada de capital extranjero y complica el cumplimiento de las metas de deuda acordadas con el propio fondo.",
@@ -606,30 +718,40 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "Los resultados de las elecciones generales del 29-N, municipio a municipio",
-   "summary": "Explore los datos y decenas de combinaciones para ver el voto.",
-   "link": "https://elpais.com/espana/elecciones-generales/2026-11-29/los-resultados-de-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
-   "source": "Cinco Días",
-   "date": "2026-11-29T20:06:26+00:00",
-   "others": [
-    {
-     "source": "El Economista",
-     "title": "La Seguridad Social garantiza por ley la subida de las pensiones con el IPC tras las elecciones generales, pero el incremento no es automático: el Congreso puede tumbarlo si no se blinda en la Constitución",
-     "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNMVk2YTRGa1dLNlJiQ0s1YlBZVG50LVBLY21LcG9heTlDMDFFYzJtR1pqNUdQdklFd2ZxbTFQZ2c1bFFJX09GcW9OVmdKM0dWQzZKb2ZicWk3U0d0ME55VEdtWDFtMHhydDVCVGgwY0c5ajVtTElsMzNQNU1xeW03RE5ORXlGNEFvTElDZ0lhS0ozZ2dVLTVPZThleG1paFNBaFg1SHpCNlgtUS03OExJSFJiVjhyYjNfV1dtdGNYdUItM0lDZVZWcWhNa3poZGVxMTltUmJiYkJ6c2hrRHVsT1BtRWEtQTJnaS1vOE1RVjVqMy1FV05MUGJHOHdXd0NMZVNjQWlOUkNWU0hLbXRWeVM0cEczZ0p0b0t2R2QtaEhsdzBVcG12VGJSQ3l3NHZka3FjLW1PcjhqT1JDY0pMdHFpWmw2Z21Zd0kybWo0UUpzQ0U3WXpvSGpRMExBMVBIMEZyeXhjR0F1dzB4aVBWQ1hJUnZRUndJeGVMNUEzb0dwcUxKZmc?oc=5"
-    }
-   ],
-   "score": 3,
+   "title": "El Oro retrocede desde máximos de una semana mientras las expectativas de una subida de la Fed impulsan al USD",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORUlxRmJFZjJZazd4N3FnS0VmbUpLRDlFcDFpWE9HVEhNYS1kWUc5X1RlN3pUN1QyNGhqSm5BcE9tQ0p5SVVRWDYwdlcyTkhJTUI1dlRKZUZ2NGlSbFA3QUdqTDNrVVFpaW9BNy1EZHMxV3NibXdsN1c0RTZ3WjZjd0Q2bkZXclllbHRMWW9RZl82c3BlcTlVa1dJb1pGa2JCc0c0ME9mQlVxdG8tUnVXT1VySDgwRGs1VnhkYkxUb29GYlNBVUtRRUVwMV9yRTB6TEtTcmhZcXdsMWRyb3lwTG5qby1TN21TM0xhaXFNU2NkaXk1TS1nV29pRlZvWkEt?oc=5",
+   "source": "FXStreet",
+   "date": "2026-11-30T06:05:55+00:00",
+   "others": [],
+   "score": 2,
    "image": "",
-   "inst": "Datos oficiales",
+   "inst": "Fed",
    "sub": "mundo",
-   "id": "s26",
+   "id": "s27",
    "ai": {
-    "esencial": "Con el escrutinio detallado ya consultable, la Seguridad Social recuerda que la revalorización de las pensiones según el IPC no es automática sin blindaje constitucional.",
-    "porque": "Las mayorías resultantes de las urnas decidirán si se mantienen los compromisos de gasto social actuales o si el nuevo hemiciclo revisa una prestación clave para millones de hogares.",
-    "contexto": "Los visores geográficos permiten observar cómo varía el apoyo a cada partido entre grandes ciudades, áreas metropolitanas y zonas rurales, revelando fisuras territoriales que los datos agregados esconden. En el plano económico, la fórmula de actualización ligada al coste de la vida carece del máximo rango jurídico, de modo que una nueva correlación de fuerzas podría alterarla o suspenderla. Quedan por conocerse las alianzas poselectorales que determinarán qué grupo logra articular los apoyos suficientes para gobernar y sostener los próximos presupuestos.",
-    "cafe": "Aunque la jubilación te quede lejos, esta noticia toca dos temas que te afectan ya: cuánto pesa el voto de tu municipio frente al de otros territorios y cómo se financia el Estado del bienestar que pagas con tus cotizaciones cuando trabajas. Entender que una norma común se cambia con una mayoría parlamentaria simple, mientras que reformar la Constitución exige consensos mucho más amplios, explica por qué tantos derechos económicos siguen siendo reversibles tras cada legislatura. Atenta a: los pactos de investidura y al futuro de las pagas de jubilación.",
+    "esencial": "El metal precioso cotiza a la baja tras registrar máximos semanales, lastrado por la fortaleza del dólar estadounidense.",
+    "porque": "Las previsiones de un endurecimiento monetario encarecen la divisa de referencia, lo que desincentiva la inversión en activos refugio cotizados en esa moneda.",
+    "contexto": "",
+    "cafe": "Si tenías pensado regalar o empeñar joyas familiares, el momento de mayor retribución por gramo se ha enfriado ligeramente respecto a los últimos días. Atenta a: la próxima publicación de actas oficiales de la Reserva Federal, que marcará la tendencia definitiva de los tipos de interés.",
     "v": 2
    }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "La bolsa hoy: IBEX 35, Euro Dólar, BCE, Fed y OPEP+",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM3c0WEFuTXU0dzBrbGctQ2tKTXI1SDNENWdDWGZIUVZySElWUW5yY2k4eWpXdkxFaU15QXZMdDZ0OEZiemk4VVVuYXc1TGtpWXhZUXltSlFxbDNFUWIzc0lGVi1wNHB3UnAzcGFkd3g3alQ0NnAzNVVUUENicVZ5MFg4Y2t6UU9neE1aUmtldzQ4UmlrWU5sSmNuaE9mTUpObnRidA?oc=5",
+   "source": "Investing.com España",
+   "date": "2026-11-30T05:56:00+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "BCE",
+   "sub": "mundo",
+   "id": "s28"
   },
   {
    "sec": "economia",
@@ -653,35 +775,12 @@
    "more": [
     "La Agencia Tributaria todavía no ha devuelto la renta a unos 340.000 contribuyentes, estima TaxDown."
    ],
-   "id": "s27",
+   "id": "s29",
    "ai": {
     "esencial": "TaxDown estima que la Agencia Tributaria todavía adeuda la devolución de la renta a unos 340.000 contribuyentes al cierre del año.",
     "porque": "Si el organismo fiscal no liquida esos pagos antes del 31 de diciembre, deberá abonar intereses de demora, mientras mantiene el alivio sobre el coste del transporte.",
     "contexto": "En la normativa española del IRPF correspondiente a la campaña 2025, la administración dispone de seis meses desde el final del plazo voluntario en junio para efectuar los reintegros sin recargo. Cuando un expediente sigue en tramitación al concluir el ejercicio, el complemento compensatorio se genera automáticamente sin reclamación previa, salvo que el retraso sea culpa del declarante. En paralelo, prolongar la bonificación a los carburantes en el último tramo del calendario busca contener el gasto energético durante una etapa de numerosos desplazamientos por carretera, aunque no se detallan cifras sobre el coste presupuestario de ambas líneas.",
     "cafe": "Si trabajaste con contrato temporal o hiciste prácticas remuneradas el año pasado y presentaste el borrador para recuperar retenciones, entra en la sede electrónica por si falta algún dato bancario o hay un requerimiento pendiente. Y si tienes coche o compartes gastos de viaje para volver a casa en fiestas, el ajuste en el surtidor supone ahorrar unos diez euros por cada depósito de cincuenta litros. Atenta a: las notificaciones de tu carpeta ciudadana antes de fin de año y a si el Gobierno prorroga el apoyo al combustible en enero.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "El Oro fracasa cerca de 3.700$ mientras las expectativas de subida de tasas de la Fed y la geopolítica impulsan al USD",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORUlxRmJFZjJZazd4N3FnS0VmbUpLRDlFcDFpWE9HVEhNYS1kWUc5X1RlN3pUN1QyNGhqSm5BcE9tQ0p5SVVRWDYwdlcyTkhJTUI1dlRKZUZ2NGlSbFA3QUdqTDNrVVFpaW9BNy1EZHMxV3NibXdsN1c0RTZ3WjZjd0Q2bkZXclllbHRMWW9RZl82c3BlcTlVa1dJb1pGa2JCc0c0ME9mQlVxdG8tUnVXT1VySDgwRGs1VnhkYkxUb29GYlNBVUtRRUVwMV9yRTB6TEtTcmhZcXdsMWRyb3lwTG5qby1TN21TM0xhaXFNU2NkaXk1TS1nV29pRlZvWkEt?oc=5",
-   "source": "FXStreet",
-   "date": "2026-11-30T04:31:56+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "Fed",
-   "sub": "mundo",
-   "id": "s28",
-   "ai": {
-    "esencial": "",
-    "porque": "Un dólar más fuerte encarece las materias primas cotizadas en esa divisa para compradores extranjeros y resta atractivo a activos sin rendimiento frente a la renta fija.",
-    "contexto": "En los mercados financieros, el precio del metal amarillo suele evolucionar de forma inversa al interés de los bonos emitidos por el Tesoro estadounidense. Cuando los operadores anticipan un endurecimiento monetario por parte del banco central de Estados Unidos, el capital busca rentabilidad segura en el billete norteamericano. Aunque la inestabilidad internacional suele impulsar la demanda de valores refugio, en esta sesión el peso de la moneda de reserva ha frenado el avance hacia nuevos máximos. La información difundida no detalla ni el cierre exacto de la jornada ni el conflicto concreto citado.",
-    "cafe": "Aunque no inviertas en minería ni en lingotes, estos vaivenes tienen efectos cotidianos en Europa: encarecen los viajes fuera de la zona euro y presionan al alza la factura energética o la tecnología importada que se paga internacionalmente en moneda extranjera. Además, un entorno de tipos elevados hace que las cuentas remuneradas y los fondos conservadores compitan con más fuerza por el ahorro frente a otras opciones. Atenta a: la próxima reunión de política monetaria en Washington y a si el euro cede terreno frente a su par estadounidense.",
     "v": 2
    }
   },
@@ -704,7 +803,7 @@
    "score": 2,
    "image": "https://imagenes.elpais.com/resizer/v2/6KAAMK4EXZCYTKXD4J55DMN5P4.jpg?auth=f07d7077730a2ea4c4458060e91bcbf9b54b20734dba09880328d825070a8209",
    "sub": "bolsillo",
-   "id": "s29",
+   "id": "s30",
    "ai": {
     "esencial": "Los tribunales españoles reciben demandas por discriminación contra centros estéticos que deniegan intervenciones, como los trasplantes capilares, a personas seropositivas.",
     "porque": "Las resoluciones judiciales fijan compensaciones económicas y sientan precedente sobre el derecho a acceder a servicios privados sin exclusiones injustificadas por motivos de salud.",
@@ -732,7 +831,7 @@
    "score": 2,
    "image": "https://imagenes.elpais.com/resizer/v2/OPXF7JMN35DO3KGMCABMMZD7RU.png?auth=feed9958caec9d0354393a4deedf3312944e28bca739caddc5ee2a91bfcb0361",
    "sub": "mundo",
-   "id": "s30",
+   "id": "s31",
    "ai": {
     "esencial": "El presidente ejecutivo de esta compañía de gastronomía y espectáculos reivindica en una entrevista sus raíces en Asturias y su paisaje natural.",
     "porque": "Este tipo de perfiles empresariales muestran cómo los directivos del ocio y la restauración vinculan su marca personal y la cocina tradicional con los viajes de alto valor añadido.",
@@ -760,43 +859,12 @@
    "score": 2,
    "image": "https://imagenes.elpais.com/resizer/v2/Y7LXCJNDFBKZBOOSX77563COK4.jpg?auth=f266737920fb32e6a3c446b34b5b2000529d1258cda2e6d35290a946d6dcb5ce",
    "sub": "bolsillo",
-   "id": "s31",
+   "id": "s32",
    "ai": {
     "esencial": "El Ibex se mantiene cerca de máximos históricos tras el resultado electoral ante la expectativa de políticas favorables al mercado.",
     "porque": "Un giro hacia menor presión fiscal y menos trabas administrativas alteraría la rentabilidad de sectores estratégicos y marcaría el rumbo económico de la próxima legislatura.",
     "contexto": "Las bolsas suelen descontar por adelantado los cambios de ciclo político tras unas elecciones. En este caso, el eventual respaldo de la formación de Abascal a una investidura de Feijóo abre la puerta a revertir gravámenes temporales aplicados en los últimos años a grandes corporaciones y a relajar normativas en ámbitos regulados como las eléctricas, la banca y el sector inmobiliario. No obstante, el detalle final dependerá del reparto de poder parlamentario y de la letra pequeña de un pacto aún por negociar.",
     "cafe": "Aunque no inviertas en bolsa, lo que pase con estas cotizadas toca tu bolsillo: desde el recibo de la luz hasta el precio de los pisos en alquiler o las condiciones de una futura hipoteca. Cuando los inversores premian la perspectiva de un marco más laxo, el debate está en si esa liquidez abarata tu acceso a la vivienda y al crédito o si solo engorda dividendos empresariales. Atenta a: los acuerdos programáticos entre ambas fuerzas para confirmar qué tributos suprimen primero.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "Jensen Huang ante el Congreso: la seguridad nacional, la mano de Trump y otros temas por los que cuestionarán el jefe de Nvidia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMFBRUmNCRi1WcVRUNVI1NjJWQnJ1Z1o2UzRGdk11NG9kdzcxbTBRWkFCa3VkelBNN1k4S3gzVWtjampfLUVuZmJvcGZxdXJpZDFLZkNsXzdfanU2ekU4dVNVem9fcmNIZG1PZVR6aEFMa3Z0dThkZXBzN05lcjF6N2VOVGlsdWo4c0dMTXJuVVQxNEhEbjE0TzlCX2xxbno2ZGlCY1djRDRSdDMxdWFQWDI1WlMwN0paTFJPcF9YTjdPdlVjb1lFUnJLQ1RtaTEwOHc0SUplSTRVRHl4eHRERHBDRmhaRDNCNFNZZmxzeFJrajJ1d3fSAYoCQVVfeXFMUDhocDBQOHRXX3BtN01BcFNqOHpYcW5VZW81enNmUzRGRTd6Q3ZCMkVPRS1qZk1xLXpPV3VrVTVUSkdmdW1rWUtnN19UNWo2dDlkbldWQVRjYnN6WTIyaThiQXZoRWs3dXRtVVlPbXFsMW44RFVYUzVJOWt0TVByMktzSGFRUjQ0RFA1LW1ldGhDanROQVBDcFZ3TGtBZndvMlJlMFluQThKWE03YjNqS2EtTkFkc0IxWFc5RElQM05oeV9QdXBFZ0lSbUJSbkRQNjA1SDdOTEZENXVUNWlWZktJQ3JkdjRNS3paUUh0MzQ3a1ZKOUZvNnV4ZHNkeFNDbGpQTXJvcndKU1E?oc=5",
-   "source": "EL PAÍS",
-   "date": "2026-11-30T04:30:00+00:00",
-   "others": [
-    {
-     "source": "The Guardian · Technology",
-     "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
-     "link": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang"
-    }
-   ],
-   "score": 2,
-   "image": "",
-   "sub": "empresas",
-   "more": [
-    "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15m If the Republicans’ thumping rejection in the midterms was meant as a rebuke over voters’ fears about rising corruption, Donald Trump’s brazen actions over Nvidia suggest he was oblivious. Trump’s dramatic intervention to pressure the…"
-   ],
-   "id": "s32",
-   "ai": {
-    "esencial": "La presión presidencial para restituir al directivo habría elevado la riqueza personal en 15 millones de dólares, avivando acusaciones de corrupción.",
-    "porque": "Está en juego la credibilidad ética del Ejecutivo y el control parlamentario sobre posibles conflictos de interés en una industria tecnológica estratégica.",
-    "contexto": "La comparecencia llega tras un duro revés republicano en las elecciones de medio mandato, interpretado como un voto de castigo de los votantes ante el temor por el aumento de prácticas ilícitas en Washington. Pese a ese clima en las urnas, la Casa Blanca intervino abiertamente en la cúpula de esta fabricante de semiconductores clave para el desarrollo de la inteligencia artificial, un gesto percibido como un desdén hacia las preocupaciones ciudadanas. Queda por conocer qué explicaciones dará el líder tecnológico bajo juramento sobre las conversaciones mantenidas con la Administración estadounidense.",
-    "cafe": "Cada vez que usas una herramienta de inteligencia artificial o juegas en un ordenador potente, detrás suelen operar los procesadores que diseña esta empresa californiana. Por eso, cuando el poder político interfiere en quién lleva las riendas de la firma, no es un simple lío de despachos: decide quién controla el suministro del hardware más codiciado del planeta y si las reglas económicas responden al interés público o a favores privados. Atenta a: las preguntas concretas de los legisladores sobre llamadas presidenciales y las posibles medidas disciplinarias posteriores.",
     "v": 2
    }
   },
@@ -808,35 +876,30 @@
    "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
    "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
    "source": "BBC · Europe",
-   "date": "2026-11-30T04:37:03+00:00",
+   "date": "2026-11-30T06:53:54+00:00",
    "others": [
     {
      "source": "BBC",
-     "title": "Spain election: PM Pedro Sánchez concedes election defeat with right-wing parties holding majority",
+     "title": "Spain's right-wing parties win majority in election as PM Sánchez concedes",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RN1NUbkZoRFFZNUFuNVpUY2ZRZ1gzNDgyZzB0WGlBWk9od3M4UDNvQWh3eVd6MFZoY1docWc1b1NfNGVQQWVKSVFpYWV6QW9nZjFPY3lR?oc=5"
     },
     {
      "source": "The Guardian · World",
-     "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
-     "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+     "title": "Spain’s rightwing parties win majority, ending Sánchez era",
+     "link": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
     },
     {
      "source": "Al Jazeera",
-     "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss"
+     "title": "Pedro Sanchez concedes defeat in Spanish election",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss"
     },
     {
      "source": "NPR · World",
      "title": "Why Spain's upcoming election matters to the world",
      "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
-    },
-    {
-     "source": "Politico Europe",
-     "title": "The biggest winners and losers of Spain’s election night",
-     "link": "https://www.politico.eu/article/spain-election-2026-winners-losers-alberto-nunez-feijoo-santiago-abascal-pedro-sanchez/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
     }
    ],
-   "score": 6,
+   "score": 5,
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
    "id": "s33",
    "ai": {
@@ -849,30 +912,86 @@
   },
   {
    "sec": "international",
-   "lang": "es",
-   "region": "europe",
-   "title": "Costa, Von der Leyen o Macron felicitan a Feijóo y confían en que trabaje para seguir fortaleciendo Europa",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzhPWUxnbE91dFlLRVl2c2lZRWtvNXdYRVpPdUMzVFd1RmplTzF2R0ZibkRiTURQa3lWQU9qV3lEamdkSXRJWmhSOTZfampwSjd1ZERIdE5nejZkaWdJT3NZZ0tLSlM0SU9GdEhpVW1UWWIzeFZMOVphTUR6SUpHb29pdUl3WklzWGtLUjU1U25rU1dVdlJOeVZYMnQtMHVKSU1ocGtFWUpMYVFLM3JZR1dB0gGyAUFVX3lxTE1JMW94V2N6UVNoT0lVNnFvMGRRZTc3X3RhUG0yVUJ0ZkRtaWJ4cUIzVVlxNWRXV0JtTkdPTXJpejFvT2VOc2pvSkRfRzRnSTgwSDJEeFpzanJKa0FaT2d4NW1xZDA1b3N4QWVEWGM2YVNzOWRVYmZBMTg2U1ZhOFJZdTQyeWRWRExIbVhWcmV1OXlPcGo4QnB1ellvNllncFdvNFk5alFUczA3OFJhZnpaZVE?oc=5",
-   "source": "El Periódico de España",
-   "date": "2026-11-29T23:48:23+00:00",
+   "lang": "en",
+   "region": "asia",
+   "title": "Kim Jong Un to visit China, says state media",
+   "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Asia",
+   "date": "2026-11-30T06:37:43+00:00",
    "others": [
     {
-     "source": "Diari de Tarragona",
-     "title": "Von der Leyen y Costa felicitan a Feijóo por su victoria en las elecciones españolas",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT3JYdzNmdnhwTEtBenI4bHNqNTJVSG1aN2djSW9MRmJMMExYRkdEUENES2tfdGxpaVdzOXhiSkd6VENveGhIMmZGS1ByY2hPck5QMlhxbGhyM2pVZHVnV05FS2NEdHZwOUpvdFBoYm1Jd0lrc3otY0VLSFQtZkEtS3B3TW03QjZJdk9oaWV5aEFoSkVxVVpWWEZKVjAtTGxhem45M0FFczNwZEFtMmVGa0R2cU5GRW54cmfSAb8BQVVfeXFMTUNIR0NoSmZpcHM2WXZkR0JTaElNdVhoLUc2bUdOcHdmY1lKd3JXMjNQSWNNSzBBRlBUM1lKTjFMQkt2ZWJFVFNNVW15TG1FUTNpOW5CVms1dHpEbmhCUTE1ZGRqUEYxLUdpNGwtd3JFZEgxaTZlZXJJUlBJaVNydS01ZVc5VlhIZmF6S0hXbzZkejVwV1lpUkhFZGRPSXJ1ckxhQUVBTV9ydEphUDJ4NW5OLU1aVGxZU3pCWjVfN1E?oc=5"
+     "source": "BBC",
+     "title": "North Korea's Kim Jong Un to visit China, says state media",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2MGEyOVhvM3daRTJOQ21ZZXJYZTdxUmQxSjdlS055MHBPS1cwb3lXVnYtdVU5Q1hYQ1BLajJ2QkdmTktNcWlTRmlFbWJwbDBjRUpPTmFKYkdJcEhjWFE?oc=5"
     },
     {
-     "source": "El Debate",
-     "title": "Von der Leyen felicita a Feijóo con indirecta a Sánchez: «Una España fuerte hace una Europa más fuerte»",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN29PRThJYklwS25XQjRLcUljWi1UTjQ5NEVMUVp6VmstREU3emV4b2xmd2gyLU5QamxVNV9PdDI1TFhscVM0Vm11Z2x3X0NsV3lrc1NZd21OQnpQUmQ4OGRydlc4UDdYa1ZKR3JzdlhDZmZGMnUyQzJPYkswY1NGbEswWnlkUE9sUVlPcEtkVWNTelE2RHNYdzZER19TSW0tRWM5TzJhMk85V2N6OTNuSGhZNklwdEVlRHA1R0hFOXU4aFNaTmVtU0FRbTRWUdIB0wFBVV95cUxOemQtVGhpVzJmcTgtR216WWJUYVVSUHZ3QTYxSnYwZW5KN05hVjQtU0dIM2xvT3FwTGtWTFNRRmh4cFN5ZmFRN2xiaVl5Y2xPa1Q5Q2NWZGhpRlFfbVl3aGVkUk85dlBnX2drZzdBd20wMHA1TjNaVUhKLXA4RlVfb0NFUWh1V09NaXhZcjNqLTc5S3NCMExuZU40SHhrWEhVbkdLYlJuUmxWQ2I3bzVSX19vbWZxazJ5MVctZ0ZGV0JRVE9zYVcwallDd1VFVUQxbkZN?oc=5"
+     "source": "The Guardian · World",
+     "title": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
+     "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
     }
    ],
-   "score": 5,
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+   "id": "s34",
+   "ai": {
+    "esencial": "El líder norcoreano, Kim Jong Un, viajará en tren a China para reunirse en Pekín con el presidente Xi Jinping.",
+    "porque": "La cumbre bilateral busca alinear posturas antes de la llegada de Xi a Florida para reunirse con Donald Trump en el G20.",
+    "contexto": "El viaje se produce después de una cumbre tripartita en Shenzhen entre Xi, Trump y Vladímir Putin, donde se emitió una declaración conjunta sobre desarme nuclear que no logró concretar un encuentro directo entre Washington y Pionyang. En los últimos días, los medios estatales norcoreanos han mostrado la expansión de su arsenal atómico y la fabricación de ojivas, reafirmando una doctrina que considera su estatus nuclear irreversible y justificándolo por la hostilidad fronteriza con el sur.",
+    "cafe": "Aunque estas cumbres internacionales parezcan lejanas de tu día a día, marcan la estabilidad geopolítica global y la cotización de materias primas o divisas que influyen en la economía diaria. Atenta a: los acuerdos concretos que surjan de la cita entre Xi y Trump en el G20 respecto al bloqueo comercial.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "es",
+   "region": "europe",
+   "title": "Von der Leyen felicita a Feijóo y fija las prioridades de Bruselas",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDJOZ054TFBsWjI2ODAxRVlCcWZCRTlKd2VTNzNRSTF2SmJxQkJvTV9FV3lzWk8yYnpnWnY4UkxKM1RDczVjUk93UzBzMDhKbkZrQXVNeXczSnNnbmRXaDNDM192Z2FVUERqb1VLWWRiRnpUb1RVcG1QX000Y0w2cTlCLU1jc1Q3emltZ001SWtHamdNZUJqU1FuRDNxZ0I0LVF2NURmVmNJc0xzTDBZTlp6V0NKQ3dyM2fSAb8BQVVfeXFMTkxVUGpGanVadUVhVHpydkZVQWpmcExFMWpySXJYdGVJRlVIWnN3SFpkY3B6RG9feVctcVhoV1lXZ3RfbnZhWXBqVDNkUHIzR0hFYVN5X1I0X3JkQzFXTGRjYVJIU01HeUpEdTJxNnllWXY0U0RCNkVESTdJZEFTS1pwVDAzOFFpNllRVXBEblpDWVBBcWRPdHZtRGd2STB1ZjlqNGRueEtEQXBiYzlISjM2SHR6WV93YUk1WFpJRHM?oc=5",
+   "source": "Negocios.com",
+   "date": "2026-11-30T06:00:23+00:00",
+   "others": [
+    {
+     "source": "La Razón",
+     "title": "Von der Leyen y Costa felicitan a Feijóo por su victoria en las elecciones",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdU1wNEV5alJiVEZxS2hDbUNWWVJzamtZbF90c2pBMnI5V0trZ3FsbXlYM1BjeDdHMm9POG83YXNZMDcxT0RkYnVKMWNQQk54d01IcUJjc21vcXllWGRzZzd4TjZLNkNPMlBUY3k5MEc3bldpOFRyWXRacmhUOTRhQnB2VkZFUFh0S0k3QlNpbTh0VmY2bTk3NkFzWjNWVFpCQ1dIVVN6ajlxa1MyMFRySW5rSTFBWWl5UVZjTTV2eDZvV1lrdHRKYjNmb9IB3wFBVV95cUxPc2J2REg5cUdNWm5MVXhxMXRiUmpndC0zeVZOSE5FY0stREZwaVV0dVp6R0MxNkZZV0JYQUJsX3NsY1ZqVjR1OURXRlNTdXpKWkFJZ2lYczJEWEhRSjA4Uk1rLVF6NHN1SGpzTjFHa19UZzI4d0ZBMkUxNTRTcklteS1qMFFWdFZMbUczVDQ3WUVaTms0eXd0aVhjdlZBUnVwYnZCUjdsOURqNWRadEtPeXNMZWF2MWVHNldiQ1hsQ295Rm9VMHFsUjZXeDhXaExBcU9PS1ZsZGRiOXJ5RUJr?oc=5"
+    }
+   ],
+   "score": 3,
    "image": "",
    "inst": "UE",
+   "id": "s35",
+   "ai": {
+    "esencial": "Según informa La Razón, también António Costa trasladó su enhorabuena al líder popular tras imponerse en los comicios generales en España.",
+    "porque": "El mensaje conjunto de las presidencias de la Comisión y del Consejo Europeo marca el inicio de la interlocución institucional entre el futuro Ejecutivo español y la Unión Europea.",
+    "contexto": "La información disponible no detalla todavía las exigencias concretas trasladadas desde las instituciones comunitarias, aunque este tipo de contactos protocolarios suelen producirse tras conocerse los resultados electorales en un Estado miembro. En el plano político europeo, la dirigente alemana pertenece a la familia conservadora del Partido Popular Europeo, la misma que encabeza el vencedor en España, mientras que el ex primer ministro portugués procede del ámbito socialdemócrata, lo que refleja una coordinación plural en la cúpula comunitaria.",
+    "cafe": "Aunque parezca un saludo diplomático, la sintonía entre Madrid y las capitales europeas condiciona desde la llegada de fondos comunitarios para becas o transición ecológica hasta la postura española en leyes sobre vivienda, inteligencia artificial o fronteras. Cuando cambian las mayorías nacionales, el nuevo Gobierno debe renegociar plazos de reformas y objetivos de déficit con el Ejecutivo comunitario. Atenta a: los primeros viajes oficiales a la capital belga y qué compromisos presupuestarios o legislativos concreta la próxima administración.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "es",
+   "region": "global",
+   "title": "La ONU vuelve a distinguir a BanSabadell Pensiones por su inversión responsable",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNanF2eVRPTnUyRjk3YjI0TngtQ1BPRnAyXzRxa2VLY3pNUno1c3p6czlpOTNmOWU4ci12dDA3M051WkVfMHlBaEl3d2hrUlFxbXdqMHVKZ2RpMzlJSkJsanZ3WFpiZ1dLRVhOZmhoRnBrSnpVRVBtSWpTUV92b3h1VG9zdEo1SmRDbmVCYWpuY3M2Wk5YOHZTSWRadFdvT2xjbnBtZ2w3UXVhX2dROTNUUUh6SFgzbTlIOWthUk9mQmZSZmfSAcgBQVVfeXFMUHR5UjFZNGRDQ0NkaW9jUndmT1VqdWdwQ01zQWd6ZTd1UU5SMkVxWWZhV3E2bnJxQkNOMmVRSHFnejNsU2IwVmhESGU3SUFoOTBZT1pEcGh3VzBSRGhuWjBIMm1sVWlkT0V2UUJyX1d6aGVpalBRZ0tMcFdCZFczbUFHQ0VyWk96QlcxRjRtZTNjQV9rMWF4bXNUM29ZTjQtZXN3UGRTVUE4MzVxazlpVU9EeEdlYVRwQ3kxZFBKRVhrSXJUZTRpZUo?oc=5",
+   "source": "La Vanguardia",
+   "date": "2026-11-30T05:00:00+00:00",
+   "others": [],
+   "score": 3,
+   "image": "",
+   "inst": "ONU",
    "more": [],
-   "id": "s34"
+   "id": "s36",
+   "ai": {
+    "esencial": "",
+    "porque": "Estos sellos evalúan si el ahorro a largo plazo evita sectores controvertidos y prioriza empresas con buenas prácticas ambientales, sociales y de gobernanza.",
+    "contexto": "Cada vez más gestoras financieras adhieren sus carteras a principios respaldados por organismos internacionales para responder a la demanda de transparencia y sostenibilidad. Renovar este tipo de reconocimiento indica que la entidad ha mantenido sus criterios de análisis frente al cambio climático, los derechos laborales y la ética corporativa durante varias evaluaciones consecutivas. Al contar únicamente con el enunciado, faltan por conocer la calificación exacta recibida, la categoría concreta del galardón y qué porcentaje real de sus activos cumple estas exigencias.",
+    "cafe": "Aunque la jubilación te quede lejos, los fondos privados mueven sumas enormes de dinero en bolsa y deuda pública, decidiendo qué compañías consiguen financiación barata y cuáles no. Si en el futuro contratas un producto de ahorro o quieres saber qué hace tu banco con tu dinero, estas etiquetas ayudan a filtrar opciones alejadas de los combustibles fósiles o el armamento, aunque siempre conviene revisar la letra pequeña para descartar el maquillaje verde. Atenta a: la publicación de las memorias anuales de sostenibilidad para comprobar en qué empresas concretas invierten.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
@@ -900,7 +1019,7 @@
    "more": [
     "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
    ],
-   "id": "s35",
+   "id": "s37",
    "ai": {
     "esencial": "El exmandatario, de 81 años, se convierte este lunes en el primer líder asiático juzgado en La Haya en un proceso con unos cien testigos.",
     "porque": "El fallo sentará un precedente histórico sobre la rendición de cuentas de antiguos jefes de Estado ante la justicia internacional, poniendo a prueba la capacidad de este tribunal para castigar abusos cometidos desde el poder.",
@@ -926,18 +1045,78 @@
     },
     {
      "source": "NPR · World",
-     "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-     "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+     "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
     }
    ],
    "score": 3,
    "image": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=28ecf233c528c926874bf4763071d21e",
-   "id": "s36",
+   "more": [
+    "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement."
+   ],
+   "id": "s38",
    "ai": {
     "esencial": "Tras reunirse este domingo, el exgeneral centrista ha evitado pactar un reparto de poder con su rival antes del límite del 6 de diciembre.",
     "porque": "El bloqueo pone en juego la continuidad política del líder más longevo del país y la capacidad de la oposición para articular un Ejecutivo estable.",
     "contexto": "Los comicios de octubre dejaron un parlamento fragmentado de 120 escaños: la alianza encabezada por el líder de Yashar obtuvo 48, mientras las fuerzas afines al jefe del Likud bajaron a 53. Encargado desde hace casi tres semanas por el presidente Isaac Herzog de formar gobierno, el aspirante compitió con un discurso anticorrupción calificando a su adversario de incapaz para gobernar. El sábado, el mandatario había ofrecido en redes sociales ser primer ministro alterno al inicio de la legislatura, un día después de que su oponente lo acusara de frenar las negociaciones y renunciara a una prórroga de 14 días.",
     "cafe": "La pieza que falta para entender este rompecabezas son los 19 diputados obtenidos por los partidos árabes, un avance inédito que los hace decisivos. Aunque la oposición necesitaría su respaldo matemático para gobernar, parte de sus bases rechaza trabajar con ellos tras una campaña tensa marcada por acusaciones infundadas de fraude electoral. Es un ejemplo claro de cómo las alianzas posibles sobre el papel chocan con vetos identitarios. Atenta a: si surge un acuerdo inesperado o el país vuelve a las urnas.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "mea",
+   "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+   "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+   "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Africa",
+   "date": "2026-11-30T05:46:03+00:00",
+   "others": [
+    {
+     "source": "BBC",
+     "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85Vl9xcVd2RW9ob1Zuelg1VjVBVmlFVGpDd1VxZFFRUGJJYjNIQ0JZZmY1Mi1qdDhsRnNNdG15Z3Y5VFpCakN3TjZEdUFJdndxNS04dEp1OVBCTC05S1E?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/544d/live/68897d80-e9a6-11f1-b880-15b494ba858d.jpg",
+   "id": "s39",
+   "ai": {
+    "esencial": "Al menos siete personas murieron y decenas desaparecieron al naufragar frente a Gambia una patera con 200 personas rumbo al archipiélago español.",
+    "porque": "El colapso de los servicios de emergencia locales y la escasez de medios agravan una ruta atlántica donde fallecen cerca de mil personas al año.",
+    "contexto": "Kaddy Jammeh, de 26 años, sobrevivió a su segundo intento de llegar a las islas tras volcar la embarcación de madera. El trayecto dura hasta dos semanas en condiciones climatológicas adversas. Recientemente, El Hierro declaró el estado de emergencia tras recibir 2.000 llegadas en un solo día, lo que obligó al Gobierno a solicitar refuerzos aéreos a la agencia Frontex. Testigos denuncian que la armada local solo disponía de una lancha con capacidad para ocho pasajeros.",
+    "cafe": "Mientras en Europa se debate el control fronterizo, en origen las redes de tráfico aprovechan la desesperación económica y exigen abusos inadmisibles para conseguir una plaza en estas embarcaciones. Atenta a: los próximos acuerdos presupuestarios comunitarios para determinar si se incrementan los recursos de salvamento marítimo en el Atlántico.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "asia",
+   "title": "Albanese under pressure after Labor wiped out in Australian state election",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc1Vjbm1jd0FCWGRxTGZsTE9zZlpzWmZPMXIzbW1kRWNvRl9fRXdaU2ItaTMyTXhQa0dkb3lEa193eER2MmVHTC1YNFh4MHlsRGR3d1VVTHNWMkI1cHZoN042US1qX21NQ0N4aU9sUi1VbG5FVGpIQVZDZnhnQlZUUktnMjI?oc=5",
+   "source": "Financial Times",
+   "date": "2026-11-30T05:41:31+00:00",
+   "others": [
+    {
+     "source": "The Guardian · World",
+     "title": "One Nation, a Greens-Labor bloc and a socialist: what the Victorian election results could mean for the upper house",
+     "link": "https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb"
+    }
+   ],
+   "score": 2,
+   "image": "",
+   "more": [
+    "Pauline Hanson’s party falls short of wielding the balance of power, while Animal Justice, Legalise Cannabis and the Libertarians look set to depart Victorian election results: live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast The Victorian Socialists may get their first elected member in the state…"
+   ],
+   "id": "s40",
+   "ai": {
+    "esencial": "El primer ministro australiano afronta tensiones políticas tras la debacle de su formación en los comicios regionales de Victoria.",
+    "porque": "Este revés electoral debilita su liderazgo a nivel federal y altera la correlación de fuerza parlamentaria con la irrupción de formaciones minoritarias.",
+    "contexto": "El recuento en la cámara alta del estado australiano refleja un escenario fragmentado con la posible entrada de los socialistas, mientras formaciones como Los Verdes y partidos ecologistas o de reformas legales negocian cuotas de influencia institucional. La pérdida de apoyo territorial erosiona la hoja de ruta del Ejecutivo central de cara a las próximas citas con las urnas.",
+    "cafe": "Un cambio en las mayorías legislativas suele paralizar leyes medioambientales o fiscales importantes en el país austral, afectando a los visados de trabajo para jóvenes extranjeros. Atenta a: la reacción del gabinete federal para remodelar su estrategia y recuperar terreno electoral en las grandes urbes.",
     "v": 2
    }
   },
@@ -954,7 +1133,7 @@
    "score": 2,
    "image": "",
    "inst": "ONU",
-   "id": "s37",
+   "id": "s41",
    "ai": {
     "esencial": "",
     "porque": "Las condiciones presupuestarias en materia militar podrían decidir el equilibrio de un eventual pacto de coalición y la posición internacional de España frente a sus aliados.",
@@ -966,22 +1145,22 @@
   {
    "sec": "international",
    "lang": "es",
-   "region": "global",
-   "title": "La ONU vuelve a distinguir a BanSabadell Pensiones por su inversión responsable",
+   "region": "europe",
+   "title": "La mentira de Von der Leyen con limitar la venta de híbridos chinos: permite aumentar los envíos un 15%",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNanF2eVRPTnUyRjk3YjI0TngtQ1BPRnAyXzRxa2VLY3pNUno1c3p6czlpOTNmOWU4ci12dDA3M051WkVfMHlBaEl3d2hrUlFxbXdqMHVKZ2RpMzlJSkJsanZ3WFpiZ1dLRVhOZmhoRnBrSnpVRVBtSWpTUV92b3h1VG9zdEo1SmRDbmVCYWpuY3M2Wk5YOHZTSWRadFdvT2xjbnBtZ2w3UXVhX2dROTNUUUh6SFgzbTlIOWthUk9mQmZSZmfSAcgBQVVfeXFMUHR5UjFZNGRDQ0NkaW9jUndmT1VqdWdwQ01zQWd6ZTd1UU5SMkVxWWZhV3E2bnJxQkNOMmVRSHFnejNsU2IwVmhESGU3SUFoOTBZT1pEcGh3VzBSRGhuWjBIMm1sVWlkT0V2UUJyX1d6aGVpalBRZ0tMcFdCZFczbUFHQ0VyWk96QlcxRjRtZTNjQV9rMWF4bXNUM29ZTjQtZXN3UGRTVUE4MzVxazlpVU9EeEdlYVRwQ3kxZFBKRVhrSXJUZTRpZUo?oc=5",
-   "source": "La Vanguardia",
-   "date": "2026-11-30T05:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmVuOHFzUVNTbHUyNzE4dDl5RUZrVjhZS2VaaW4tc3lKMVJheVBvX0wtcGdNdmh3VE5oaDBkOGl5Y3ozSi1hd3UyQzRheFF6bFhGYlUxbk9vSzJZV1JYc01VVEU1bFEtRzdYMmdnb2tVdl9PbnlXa19Nd0xJVnM0TzByajdSdXdPUDhHRExob3BPLWFobjNQcGthNndCZWRfQ1Q1RUg1bmNMQ3pkQVNNTDdqeTDSAboBQVVfeXFMTm9ZdTlLOWhaOW1YejhIRmhVeEdxMlJHMHBNaVRqTURFY2xmWEFRUTZtVzdDNlMtNDJpaEFaalAxblVBYjhTZ1FtOVRhZ1FqYUFwOWp5Nm9UdGU1cDVRRnlvQndBSmJYUXFGZ2RjNXhjUnFNRlRXdWF0VGdxdXYtVUJpUlBOd250c25vNjZSUVhvZ2hnOFh1enJYd28xaUJpTm94UXMtNEZFWmdYZ1BCS3h6aFJJempZU3B3?oc=5",
+   "source": "OkDiario",
+   "date": "2026-11-30T04:45:38+00:00",
    "others": [],
    "score": 2,
    "image": "",
-   "inst": "ONU",
-   "id": "s38",
+   "inst": "UE",
+   "id": "s42",
    "ai": {
-    "esencial": "",
-    "porque": "Estos sellos evalúan si el ahorro a largo plazo evita sectores controvertidos y prioriza empresas con buenas prácticas ambientales, sociales y de gobernanza.",
-    "contexto": "Cada vez más gestoras financieras adhieren sus carteras a principios respaldados por organismos internacionales para responder a la demanda de transparencia y sostenibilidad. Renovar este tipo de reconocimiento indica que la entidad ha mantenido sus criterios de análisis frente al cambio climático, los derechos laborales y la ética corporativa durante varias evaluaciones consecutivas. Al contar únicamente con el enunciado, faltan por conocer la calificación exacta recibida, la categoría concreta del galardón y qué porcentaje real de sus activos cumple estas exigencias.",
-    "cafe": "Aunque la jubilación te quede lejos, los fondos privados mueven sumas enormes de dinero en bolsa y deuda pública, decidiendo qué compañías consiguen financiación barata y cuáles no. Si en el futuro contratas un producto de ahorro o quieres saber qué hace tu banco con tu dinero, estas etiquetas ayudan a filtrar opciones alejadas de los combustibles fósiles o el armamento, aunque siempre conviene revisar la letra pequeña para descartar el maquillaje verde. Atenta a: la publicación de las memorias anuales de sostenibilidad para comprobar en qué empresas concretas invierten.",
+    "esencial": "La normativa comunitaria sobre vehículos híbridos procedentes de gigantes asiáticos contempla un margen de crecimiento del 15% en las importaciones.",
+    "porque": "Esta discrepancia entre el anuncio político inicial y el umbral real de entrada genera tensiones comerciales dentro del sector automovilístico europeo.",
+    "contexto": "",
+    "cafe": "Si estás ahorrando para comprar un coche más eficiente, esta flexibilidad aduanera puede traducirse en una mayor variedad de modelos enchufables a precios más competitivos en los concesionarios. Atenta a: los aranceles definitivos que Bruselas decida aplicar a lo largo del año para frenar o permitir la expansión asiática.",
     "v": 2
    }
   },
@@ -998,7 +1177,7 @@
    "score": 2,
    "image": "",
    "inst": "UE",
-   "id": "s39",
+   "id": "s43",
    "ai": {
     "esencial": "",
     "porque": "Esta iniciativa educativa busca acercar el funcionamiento de las instituciones comunitarias a los jóvenes y reforzar su participación democrática frente a la desafección política.",
@@ -1028,7 +1207,7 @@
    "more": [
     "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks."
    ],
-   "id": "s40",
+   "id": "s44",
    "ai": {
     "esencial": "Tres petroleros chocaron con minas navales este domingo y Washington asegura haber destruido un buque minador, mientras los contactos diplomáticos siguen sin avances.",
     "porque": "El cierre y el minado de esta ruta paralizan una arteria vital del comercio mundial de crudo y disparan el riesgo de una escalada bélica directa en la región.",
@@ -1038,68 +1217,68 @@
    }
   },
   {
-   "sec": "international",
-   "lang": "en",
-   "region": "europe",
-   "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
-   "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Rightwing leaders across Europe have leapt on the victory of the People’s party (PP) and Vox in Spain’s general election as a signal of a…",
-   "link": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
-   "source": "The Guardian · World",
-   "date": "2026-11-30T03:17:40+00:00",
-   "others": [],
-   "score": 2,
-   "image": "https://i.guim.co.uk/img/media/2f55a3e6ff30b0869de54184ae7374fcb0084438/960_0_4800_3840/master/4800.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e93c5596319e3aaaafbffeb037d1834b",
-   "more": [
-    "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Rightwing leaders across Europe have leapt on the victory of the People’s party (PP) and Vox in Spain’s general election as a signal of a…"
-   ],
-   "id": "s41"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "europe",
-   "title": "Newcomer Lisnard surges into third place in new French election poll",
-   "summary": "The Cannes mayor would win 18% of the vote share if he were the only conservative candidate on the ballot.",
-   "link": "https://www.politico.eu/article/newcomer-lisnard-surges-into-third-place-in-new-french-presidential-election-2027-poll/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "Politico Europe",
-   "date": "2026-11-30T03:00:00+00:00",
-   "others": [],
-   "score": 2,
-   "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/28/GettyImages-2306698048-scaled.jpg",
-   "more": [
-    "The Cannes mayor would win 18% of the vote share if he were the only conservative candidate on the ballot."
-   ],
-   "id": "s42"
-  },
-  {
-   "sec": "international",
+   "sec": "moda",
    "lang": "es",
-   "region": "global",
-   "title": "La Secretaria General de ONU Turismo presenta su programa de reformas durante la reunión del Consejo Ejecutivo en Abu Dabi - Gaceta del Turismo -",
+   "region": null,
+   "title": "Cyber Monday 2026: 35 productos que una editora de Vogue incorporará a su cesta de la compra",
+   "summary": "Todo lo que una editora de ‘Vogue' no va a dejar escapar aprovechando los descuentos del Cyber Monday 2026",
+   "link": "https://www.vogue.es/galerias/black-friday-cyber-monday-mejores-productos-comprar-descuentos-30-11-2026",
+   "source": "Vogue España",
+   "date": "2026-11-30T06:35:48+00:00",
+   "others": [
+    {
+     "source": "Vogue España",
+     "title": "Medicube zero pore pad: Las almohadillas exfoliantes coreanas que eliminan los puntos negros y limpian los poros al instante son nuestra nueva obsesión (y están rebajadas en el Cyber Monday)",
+     "link": "https://www.vogue.es/articulos/almohadillas-coreanas-puntos-negros-medicube-zero-pore-pad-cyber-monday"
+    },
+    {
+     "source": "The Guardian · Technology",
+     "title": "The 200 very best Cyber Monday deals and sales – vetted by Guardian US",
+     "link": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals"
+    }
+   ],
+   "score": 3,
+   "image": "https://media.vogue.es/photos/672ced66ea008e08fbd899da/master/pass/GettyImages-2127838216.jpg",
+   "more": [
+    "Las almohadillas exfoliantes Medicube Zero Pore Pad atesoran más de 40.000 reseñas positivas en Amazon y son un producto viral en TikTok",
+    "You’ll find countless deals on Cyber Monday, but our editors have narrowed the list down to the very few actually worth your time The best Cyber Monday streaming deals Over Black Friday weekend, our editors and product reviewers vetted an endless sea of deals to help you save on holiday gifts , TV streaming , winter gear , household supplies , plastic-free…"
+   ],
+   "id": "s45",
+   "ai": {
+    "esencial": "Las webs de marcas y grandes almacenes extienden sus descuentos este lunes para liquidar el stock remanente tras el Black Friday.",
+    "porque": "Concentra una parte importante del consumo de última hora en tecnología, cosmética y fondo de armario antes de la campaña de Navidad.",
+    "contexto": "La jornada de rebajas incluye este año selecciones especializadas en dispositivos de cuidado facial con múltiples tecnologías de cabina, sérums con péptidos y planchas de pelo inteligentes capaces de modular la temperatura de forma automática midiendo el grosor del cabello. Las recomendaciones de los expertos en moda se centran en artículos virales de plataformas como TikTok y marcas de distribución masiva y lujo accesible.",
+    "cafe": "Si tenías pensado renovar tu abrigo de invierno o comprar algún regalo navideño, hoy es el último día para aprovechar las bajadas de precio antes de que se dispongan las tarifas habituales. Atenta a: los plazos de entrega y las políticas de devolución, ya que la avalancha de pedidos logísticos suele retrasar los envíos en diciembre.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Cómo vestir bien con muy poco: las 7 blazers de Zara que elevarán tus looks de otoño e invierno",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX3NOX011NDhrMzVFZllkT1I3RXdlTEp2OEJLM3hrOXRVdFVDOEgzSk1ab091MXI3NXRGel92eHdraTluNzJ1MlVuU1lqdFI3Wkw5Nk1wV2JpN1N4Z1VXc2hNbUFsY2pqeGRwTWk1QW13N2hMekdTUnptVlgyNnd6VkN1SWM5a2dEMjk4cFktb0tjX3Q4d1prd1RrVEdKT0tETVBHUE1qckpuYTlaRm1QdEJWdzNpektTeW9uazd1eDZjOE5WYlFMaXI4MWpHQkpMY1dvNHdoV3BpUEhNUDNqSFY3bFVJLXBvSTM0bHhnWkRDZw?oc=5",
-   "source": "Gaceta del Turismo -",
-   "date": "2026-11-30T02:58:00+00:00",
-   "others": [],
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRVRhU3pEVXFxbWFxY3JwMDdITFRfVEpSTjRoVUV1Q1JZeU1PYkV5NVJVTks4TVdiTkdSanJSc2RUdkhud0NwZ213eDAzcmx4UFhadVNlZmlMRnhWOFBLN045dW5NMm41c2JybFRGOEo0SkpCQncwM0xJT0VNNlZkcllZdmh3dEFKRVMyZVJ3?oc=5",
+   "source": "ELLE",
+   "date": "2026-11-30T06:11:15+00:00",
+   "others": [
+    {
+     "source": "Mujerhoy",
+     "title": "Lo mejor de las colecciones de invierno de Zara, Sfera, Sézane y eseOese: las compras imprescindibles de la semana",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORDNsZXoweFBxdkZRRVg1bkRDWEV5bTU4ck4wUWszOVphYXNhY2x4OTZCcDdqSnd1LTBFR3ZDWWhxWWhCSGpuUnFOQUxzYVFsMXdKbzg2OFR3ZndwTExyQWVuU0wzaW82VXpES1BfQ3ZGenZjdTllQkJmbDdwdjFGc2M4b2hvRlhJcXhXZGxhdjdyY1o0MmpLVVBZNlhIb0U2bkVEZGN4bGg0cnJ2V2V4c00tMNIBuAFBVV95cUxOUlV6TGl4V0RhMGtlLVlFSXJhd3p6Q1l0ZEdFN2p6bDFXeUZKSXgxMUZxSThQcHc3aFdvOWswTXliM0IxRS1nQ19CUmsxUlMtOERkTXFFLUZ0cUx0cnU4MWt1SXhNYzZvY0I2UnNwSFFBOEMwdWIxYlZ2OHBKczd1ODBpX2RJZ2VpczJVRmh2djM5Q3hFZFBMZGtxVDV5c3QtRnRrTFJRaVVzendKSWN3bXpFb29LSkxs?oc=5"
+    }
+   ],
    "score": 2,
    "image": "",
-   "inst": "ONU",
-   "id": "s43"
-  },
-  {
-   "sec": "international",
-   "lang": "es",
-   "region": "global",
-   "title": "La Brigada Extremadura despide al contigente que participará en una misión de la OTAN en Letonia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZlZtSWEwS1lzd0szeEQ5bU91MEdMcG1DSkYyNEI4aF9VTnQxanBkcEptQ0VWcmJtYjBrUDBROVZMSkJqU1RWdjN4V0ppRHFXR3hNTUxTNUdGUEZkUmdMeFpiSXd2LVhFbTc0N3lwZll0dmU4SjNsaS14bjh0X2Nob0pqX3dZbE5wc0hYT0l4TkJvYnRjTHdFaTcwR0VxbkFpWjU2SXNxTnUtTlJFMzVvTXhLYk5BR1I5WUhheDhDLUtYS25LNFExalpkdDB3OHBLa0VqNzctbGw2RUZHdko5Rk9qeGd2UTNZRVB0RkFkVDF6OEZCamcxeGdn0gH6AUFVX3lxTFBtaXVBdnM1Zm85RG8tUHFjV3VYa0xJemhvOVlHNERpUmFJeTJkWTR3ZzI1MHNLaXpYRzdNMzZaQUYzQ3l2U1l3MUNBUzFfODQ1eU1tZzJLRWdGMmp1TGlvenA3d092WFp0d20wNm80NmtBcmt5M2lXRGNoeWtmVWpSMlo5NnV1bGszcjB0WGE5Q2ZtSi1YcUZGZVgyMkR3cVFPZ0x0bUpWTndBU0pfemZqTmx3QXYyNHpYQ0xWRXcwNFh1UXpQYS1BN1pPb0VkSXF1RndfbktkRHhQM0ZjM2NvWWlyeW1qUlUyamRyYUlxN3RLZ2gyb0dSUUE?oc=5",
-   "source": "Onda Cero",
-   "date": "2026-11-30T02:33:38+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "ONU",
-   "id": "s44"
+   "more": [],
+   "id": "s46",
+   "ai": {
+    "esencial": "Una selección de siete americanas de la firma insignia de Inditex encabeza las propuestas comerciales de fondo de armario para los meses de frío.",
+    "porque": "La versatilidad de estas prendas exteriores permite construir estilismos multicapa sin necesidad de acumular grandes volúmenes de ropa.",
+    "contexto": "",
+    "cafe": "Renovar los básicos de entretiempo con una sola pieza de corte estructurado ayuda a reutilizar jerséis básicos dándoles un aspecto más formal para asistir a clase o entrevistas de prácticas. Atenta a: la llegada de los primeros descuentos de temporada para adquirir prendas exteriores de calidad rebajadas.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
@@ -1120,7 +1299,14 @@
    "score": 2,
    "image": "",
    "more": [],
-   "id": "s45"
+   "id": "s47",
+   "ai": {
+    "esencial": "El diseñador Juan Avellaneda criticó la falta de diferenciación estilística entre los partidos políticos durante la noche electoral.",
+    "porque": "El estilismo de los políticos en citas clave busca proyectar mensajes no verbales de poder, cercanía o moderación que la uniformidad diluye.",
+    "contexto": "Durante la cobertura de los resultados electorales, los atuendos de figuras como Alberto Núñez Feijóo, Isabel Díaz Ayuso y Lidia Bedman acapararon miradas por su sobriedad y la elección de tonos azules y neutros. Expertos en moda y estilistas analizaron cómo la clase política tiende a un código de vestimenta homogéneo y previsible, alejándose de cualquier riesgo visual en momentos de máxima exposición pública.",
+    "cafe": "Refleja cómo en entornos formales se impone un código de vestimenta estricto donde destacar por originalidad está mal visto, algo similar a lo que ocurre en una entrevista de trabajo corporativa. Atenta a: que los gabinetes de imagen sigan apostando por la uniformidad cromática para evitar cualquier polémica estética en futuros comicios.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
@@ -1137,45 +1323,24 @@
    "more": [
     "The experts who treat gambling and substance misuse are increasingly seeing online shopping addicts, too. But fixing the problem isn’t as simple as just deleting the apps One Monday morning, eight days before I got married, I sat on my bathroom floor staring at my phone, convinced that the success of the wedding depended on whether I bought the Prada patent…"
    ],
-   "id": "s46"
+   "id": "s48",
+   "ai": {
+    "esencial": "Especialistas en adicciones al juego y sustancias tratan cada vez más a personas con dependencia a las compras online de segunda mano.",
+    "porque": "La accesibilidad nocturna y las alertas constantes de plataformas como Vinted o eBay dificultan el freno de hábitos compulsivos impulsados por la ansiedad económica.",
+    "contexto": "Plataformas digitales de ropa usada facilitan un consumo repetitivo y descontrolado camuflado bajo la justificación de la sostenibilidad o el ahorro. Quienes sufren este problema reconocen búsquedas de madrugada, acumulación de prendas sin estrenar y ocultación de paquetes al entorno cercano. Superar esta conducta requiere intervenciones psicológicas complejas que van mucho más allá de simplemente desinstalar la aplicación del móvil.",
+    "cafe": "Demuestra cómo el móvil convierte el escapismo nocturno en un gasto hormiga difícil de controlar cuando el estrés se mezcla con las rebajas digitales. Atenta a: que las aplicaciones implementen herramientas de bienestar digital más estrictas para frenar el consumo impulsivo.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "¿'Buscachollos', concienciado o hiperconsumista? Así compran ropa los valencianos, que gastan hasta 800 euros al año - Levante-EMV",
+   "title": "Los 21 vestidos más espectaculares de la historia de los Fashion Awards, los Oscar británicos de la moda: de Anne Hathaway a Penélope Cruz",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY0lfZkpiYmdBMDBhSm5JZE9xWElXLXZhNGhKX05rTE1MclRVTGF2WjNjeENFQks3U2R3SjQ4NWtKbWZ2SlFRbzhCMno2a2JKWE9lQ0Frak5RQ3F2RTBpQkQxRmp4VzJFN0ZjRkxWNjJnSmZOS2hiUWYwNllOZ0t0ajdLTU4tM2w3QllFSHhaaThoUkdIOEtOcGE3ekdZaFFxZDg0QUI1ZG82QmhVSlBUaWtBTGrSAboBQVVfeXFMTlNjOFBxUUFUNWlHQUtQUFRUdjhhcmNCNmdWbTlqcWJKZC1TUEtIM2wzTWtCWEp0c25EU3B5UHFMd2d3UjMyYUoyaDRoTVJKX1ZlQ2NhQzl4M2xWRlZZSDRfZGt4aVBjS2s1ZXRWUWNETnlFSUdJTGRJODhRQ0tZWjR3OGxLZk1GSW5FbVRIc1FHaldLY2taWndBaFVKRzFDbXdjVE5IbE0zVWVFUmtEdWt4dF9CTXIwb0Rn?oc=5",
-   "source": "Levante-EMV",
-   "date": "2026-11-30T05:00:26+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s47"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "Dime a dónde viajas este puente de diciembre y te diré cuál es tu look perfecto frente a la borrasca",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNVFZemF2V2s3Tlc5NzRPSm9ZLTY1XzNEUTg4cVNaNjVnV3VlS2xleTdMYVFvaWctVjVfWFBjQkpIM1pfd3I3VzN2RjNLX2hSaXhHUkw4TnY0a0VYdGNPSVdZN2dzM0RvR2Z5RjVzTGVVY1JneXFaRFRRbjVvRnpsUDBwRWZyaFotYWFPS1cxTDdZc2N1Q0VSQktNYWhPU1l6Ml9uLUxOcVZINDQzWTQycVVjc29Pd3FMUllsZmNEcTBtMHJiZk1sNjhrWjFfUUNxZ2IyMDdjTENyYVRaTmkzYjlqbkxnTl9uNVNz0gH_AUFVX3lxTE1Kb0w4WFBQaHdrMC1CVE1HelU3X0hvWDNJcm9PeHczYXpDazJlbTZrclRvRGpveGdldlRPQzl1cUEwbUhfZzdFNzVfWkxtV2hUa1J1QWxEWGU0SlRFV2xIVUxDUWVEOUZiMnRuQlRMWVVkQWlFR0RFam8wOTM3NV9PV3hvNWoxX3pIX0w5ajRXbHNQT0I4MmdsX2pZMXpCOWJSU3YtQS1ReWx0ZjZFTEkwNWc5R1E3MWxMTS1pVnl1X2pwZGlHcXdpQl8weUlLZjJDWmxOSi03MkhjaEtIdDM2NXVhMWhtamo4bGJ2NGRTdXBuaWJXcUNwcDNGVE1Saw?oc=5",
-   "source": "La Razón",
-   "date": "2026-11-30T05:00:25+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s48"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "La línea de moda que reivindica el estilo college de los campus americanos",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2FJOE5Qc1dDdXk4SjN1ZnBfQkZYZmV0V1cyekdIMUZ0bUV5ZVp5NHhLcHFaUnZad25Lb054ejMzdVZENExNZ29tMlpJQ0NrN0RKekp2RVliQVdfSU5mWG5QRVNHUHBnUTUzUi1QbnN3Vk53ekZvVllEYklkc1ctUFJya3dpUGdoY3NSRkZNc0J2OEJCYVJIOUt2dUJuMm5aeTJfRWhMbnVMbXJGQTlYVHk4LVY0QXFQdmZF0gHAAUFVX3lxTFBpTTVKSDhydUVQdTc3Zjhrc1FZR3AxTWZVYmZrSHdPYWRkN2hZYldnSm9QQTJ2Y2dWVXl3ZHlOdkQ2ZXlrUVRablprLWtFaTVQNWZYZlRuNGZueFlDQzlnR2cyMEZNbV9tTUFvX3AySmpNMFRnQTV4ZzU5Qm9zQ2p3V1QxbWplb2s3Unc1XzdhbWRvT1d0ZnltTHpYSFVNeHZzZExsQ0x5WVc5VnhTSTdmV0xpd050bkNqZV9QWmpDRA?oc=5",
-   "source": "La Vanguardia",
-   "date": "2026-11-30T04:55:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkxMNFFheDBMajk0eFFPa1hVR0xpT0c5cTVydUdqbXRZT0ZnZFE4X1JhNjlfRkh3T3Y5d19CWGZYZ0pXeUJPUGFUYW1OLVFWd0hjLWJxZ1MyV01xdTdRSWVrcjhVY1dkYmhWRVd3b05KSm5uX1RPdDZHR2IyRHV4b2RuN3V2cE0?oc=5",
+   "source": "HOLA",
+   "date": "2026-11-30T06:00:48+00:00",
    "others": [],
    "score": 1,
    "image": "",
@@ -1185,11 +1350,11 @@
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Newcop: el éxito de vender zapatillas a la Generación Z",
+   "title": "Vuelve el estampado hippie al mundo de la moda: 10 vestidos, blusas y abrigos de paisley tan cómodos como elegantes",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcFpON2cxX2c1ejJIVnlhU19FcFdJV3N1MWxUN0UzYkVrRzBJVkxtMDlXZmZKMHJCVEZoRjRCRFFXZjktbm9TSGlzTEZOZEtDWktsT0V4ZElDLWp0YXhYRGJ2N1V3MU5sM0FnSDRud3RNdUVkZ0RtUXUyMlkySlh1LW5VYWJmN1RPRFlXR0p4Ukx0Q3VreUdVX3MwRQ?oc=5",
-   "source": "Revista Emprendedores",
-   "date": "2026-11-30T04:03:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3FXMkFYSXAzUWQzU2NHQS1pUVE0SmE5LWl6LWFNTGVQZUN4Z1NCWmpVY2p6aHhCeHVEMW5VVkxGUWV1aEdEVHV2ci14X3RtT3pwUmNBdFZtbWtwX1ctMml6V25YdHk4dzFJeHkxYnJSa2RJaEZJLWR3dFpYRmJGQU5RZ25PejlHbmpsWW56SUJiM1hONnVOdVBvdTFnSnNkTVdlVlEybU5Ba3JlM1phMTFLNmtwTG8?oc=5",
+   "source": "Cosmopolitan",
+   "date": "2026-11-30T05:39:40+00:00",
    "others": [],
    "score": 1,
    "image": "",
@@ -1202,15 +1367,23 @@
    "size": "xl"
   },
   {
-   "id": "s21",
-   "size": "m"
-  },
-  {
    "id": "s33",
    "size": "m"
   },
   {
+   "id": "s21",
+   "size": "m"
+  },
+  {
+   "id": "s22",
+   "size": "s"
+  },
+  {
    "id": "s12",
+   "size": "s"
+  },
+  {
+   "id": "s23",
    "size": "s"
   },
   {
@@ -1218,15 +1391,7 @@
    "size": "s"
   },
   {
-   "id": "s22",
-   "size": "s"
-  },
-  {
-   "id": "s13",
-   "size": "s"
-  },
-  {
-   "id": "s23",
+   "id": "s45",
    "size": "s"
   }
  ],
@@ -1240,10 +1405,10 @@
    "sec": "international",
    "show": "Global News Podcast (BBC)",
    "spotify": "https://open.spotify.com/search/Global%20News%20Podcast",
-   "episode": "The Global Story: How to prove a genocide",
-   "link": "http://www.bbc.co.uk/programmes/p0pq7pk0",
-   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7nsz.mp3",
-   "date": "2026-11-29T20:00:00+00:00"
+   "episode": "Spain's right-wing parties claim election victory",
+   "link": "http://www.bbc.co.uk/programmes/p0pqks2q",
+   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqks0q.mp3",
+   "date": "2026-11-30T05:26:00+00:00"
   },
   {
    "sec": "international",
@@ -1254,10 +1419,10 @@
    "sec": "economia",
    "show": "La Primera de Expansión",
    "spotify": "https://open.spotify.com/search/La%20Primera%20de%20Expansi%C3%B3n",
-   "episode": "Seat, Indra, De Cos, Black Friday, China, inflación y Le Pen",
-   "link": "https://shows.acast.com/la-primera-de-expansion/episodes/seat-indra-de-cos-black-friday-china-inflacion-y-le-pen",
-   "audio": "https://sphinx.acast.com/p/open/s/6a2934a3ec7c103dcafc05f5/e/6b09211fbecb6df492ad2419/media.mp3",
-   "date": "2026-11-27T06:20:15+00:00"
+   "episode": "Victoria electoral del PP, la Bolsa, FCC, Dragados, Nvidia y aranceles",
+   "link": "https://shows.acast.com/la-primera-de-expansion/episodes/victoria-electoral-del-pp-la-bolsa-fcc-dragados-nvidia-y-ara",
+   "audio": "https://sphinx.acast.com/p/open/s/6a2934a3ec7c103dcafc05f5/e/6b0d1671c421126215794016/media.mp3",
+   "date": "2026-11-30T06:23:45+00:00"
   },
   {
    "sec": "politica",
@@ -1274,27 +1439,27 @@
   {
    "name": "Google Noticias · España",
    "ok": true,
-   "items": 35
+   "items": 32
   },
   {
    "name": "Google Noticias · Economía",
    "ok": true,
-   "items": 27
+   "items": 29
   },
   {
    "name": "Google News · World",
    "ok": true,
-   "items": 27
+   "items": 32
   },
   {
    "name": "Google Noticias · Moda",
    "ok": true,
-   "items": 20
+   "items": 18
   },
   {
    "name": "El País",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "name": "El País · Economía",
@@ -1309,7 +1474,7 @@
   {
    "name": "El Mundo · Economía",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "name": "elDiario.es",
@@ -1329,7 +1494,7 @@
   {
    "name": "20minutos",
    "ok": true,
-   "items": 28
+   "items": 33
   },
   {
    "name": "Expansión",
@@ -1339,7 +1504,7 @@
   {
    "name": "Cinco Días",
    "ok": true,
-   "items": 22
+   "items": 23
   },
   {
    "name": "BBC · Europe",
@@ -1354,7 +1519,7 @@
   {
    "name": "BBC · Asia",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "name": "BBC · Latin America",
@@ -1374,7 +1539,7 @@
   {
    "name": "The Guardian · World",
    "ok": true,
-   "items": 27
+   "items": 26
   },
   {
    "name": "Al Jazeera",
@@ -1394,12 +1559,12 @@
   {
    "name": "BBC · Business",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "name": "Vogue España",
    "ok": true,
-   "items": 14
+   "items": 16
   },
   {
    "name": "The Guardian · Fashion",
@@ -1434,7 +1599,7 @@
   {
    "name": "BBC · Technology",
    "ok": true,
-   "items": 0
+   "items": 1
   },
   {
    "name": "El País · Tecnología",
@@ -1444,12 +1609,12 @@
   {
    "name": "The Guardian · Spain",
    "ok": true,
-   "items": 10
+   "items": 11
   },
   {
    "name": "Politico Europe · Politics",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "name": "BBC · Politics",
@@ -1514,7 +1679,7 @@
   {
    "name": "Podcast · La Primera de Expansión",
    "ok": true,
-   "items": 1472
+   "items": 1473
   }
  ],
  "ai_engine": "generativelanguage.googleapis.com · gemini-4-hydrogen"
