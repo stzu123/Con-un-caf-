@@ -1,11 +1,44 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T05:22+00:00",
- "headline": "La Fiscalía pide al juez Pedraz que declaren Leire Díez, Cerdán y Dolset antes de decidir sobre la investigación a Pedro Sánchez",
+ "generated_at": "2026-12-04T06:42+00:00",
+ "headline": "El opositor Edmundo González vuelve a Venezuela tras dos años en España",
  "headline_sec": "politica",
  "sources_ok": 47,
  "sources_total": 49,
  "stories": [
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Así será la operación de remolque del Med Emre en Cartagena: una maniobra \"excepcional\", 2.500 metros de barreras de protección y un robot submarino",
+   "summary": "El buque llegará al fondeadero de Escombreras a las 06:00 horas del viernes y se espera que esté atracado y anclado antes de que oscurezca Leer",
+   "link": "https://www.elmundo.es/murcia/2026/12/03/6b1144f521efa07e648b456d.html",
+   "source": "El Mundo",
+   "date": "2026-12-04T06:28:31+01:00",
+   "others": [
+    {
+     "source": "20minutos",
+     "title": "Comienza la operación de entrada del buque Med Emre en el puerto de Cartagena",
+     "link": "https://www.20minutos.es/nacional/cartagena-se-prepara-para-recibir-med-emre-buque-volcado-cerca-ibiza-con-7-000-toneladas-gasoleo_7069555_0.html"
+    },
+    {
+     "source": "Cadena SER",
+     "title": "López Aragón: \"Cualquier catástrofe ambiental por la llegada del buque 'Med Emre' a Cartagena será responsabilidad del Gobierno de Sánchez",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQZFFhZ2xlVndmTjZmQTRKMi1WQnlrdER3NHBWVDI4TWttR0p5bm9QVVJxYWhHQW1LTXFKNmxxdl9WV0FMMzBaQXpoakZuTDQySllITmRVY0ZoMGhNNzFnTXJyeFFBdGk5aDJ3SWxNU3Itck9qcVNzWktuS2tVTFdHc1I2LWNxRkZMcll3NE9YMGdWNXdyenJFUnhWb0FRTExyTU9JeU1jbTVXZ0NxTWdQLUZjT1NGS093aklyTjcwVDd2OV93aWRqRUU0d2VDMzk3S0c3aVJMQWtsU3NpOE1EemloTjBlZkVPN2ZXR21FanJEN05LV0QyVnhtLXlDcGQtdm5DN0NYdEgtQ09GSkpETXF4RmZJNmvSAasCQVVfeXFMTnpCN2VPSFNBaEFwa01LQ0g4X0pCakdqY21YMDcyYnZCel9EdUJkaVZyZWt1cm9BTUNjejNuVnR2bVZnZkl3MVQ4cW92QlcxejBOUFFpZEI2dk8yOGM0bVNvTWQyOFpFaGVocjZfWHowdXZudERYMGxFdTI1WGRFc3dlblE4Nl8yUFhoNTZxbUYyTWVpcXBxRGIwMDM1cFNtb2xNUzNhUUxTdnBGdE5BMEp5TmR4clhMTzJVZGFNMVBqRzRYS1ZlOUdwWDJtTTNLNUJIOFktRlRoSE9IQUlnSlhVZVgxSmY4eURhVkJaS2VnTm9LemNaZWVNdTB0T1B5LUd1ZmFWYjZtR0w0WXFOTXNmYmh6a0xfUEd0WGpKYXdvaGJPMGlVZ2k3Mk0?oc=5"
+    }
+   ],
+   "score": 3,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963049865233.jpg",
+   "more": [],
+   "id": "s1",
+   "ai": {
+    "esencial": "El buque turco, que transporta 7.000 toneladas de gasóleo, llegará al fondeadero de Escombreras a las 06:00 del viernes para atracar antes del anochecer.",
+    "porque": "El traslado conlleva un elevado riesgo medioambiental por el combustible a bordo y ha desatado un choque político entre el Ejecutivo central y el Gobierno murciano sobre quién asumiría una posible catástrofe.",
+    "contexto": "La embarcación naufragó en la madrugada del 25 al 26 de noviembre cerca de Ibiza, dejando un marinero fallecido y seis tripulantes heridos. Desde entonces la arrastra el barco de Salvamento Marítimo Clara Campoamor. Antes de entrar al muelle suroeste, una inspección técnica de hasta cuatro horas comprobará su flotabilidad, posibles fugas y el calado real, tras lo cual cambiarán el tiro de proa a popa. Además, el Tribunal Superior de Justicia de Madrid acaba de avalar la operación al rechazar las medidas cautelares solicitadas para frenarla.",
+    "cafe": "Aunque suene arriesgado meter un barco averiado en una bahía, en mar abierto el oleaje puede partir el casco y provocar un vertido incontrolable, mientras que en aguas abrigadas resulta más seguro trasvasar el combustible. Es el mismo dilema que en su día rodeó al Prestige, aunque a menor escala, en plena costa mediterránea donde miles de jóvenes veranean cada año. La cautela de las autoridades locales refleja el miedo a asumir la factura ecológica y turística si algo falla. Atenta a: la inspección de madrugada y la confirmación de si existen daños en el casco.",
+    "v": 2
+   }
+  },
   {
    "sec": "espana",
    "lang": "es",
@@ -24,42 +57,12 @@
    ],
    "score": 2,
    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/18/6afd737a187761-77229899.jpeg",
-   "id": "s1",
+   "id": "s2",
    "ai": {
     "esencial": "El dispositivo arranca este viernes a las 15:00 y termina el martes a medianoche, estrenando las reglas de circulación en vigor desde octubre.",
     "porque": "Con el mayor volumen de tráfico de los últimos años, cumplir los nuevos protocolos busca evitar atascos mortales y garantizar el paso de ambulancias o quitanieves hacia zonas turísticas y de montaña.",
     "contexto": "Las salidas hacia segundas residencias se concentrarán el viernes de cuatro a diez de la noche y el sábado por la mañana, con un retorno dividido entre el domingo y el martes según el festivo autonómico del lunes. Las novedades obligan en atascos de autovía a abrir un pasillo de emergencia: hacia ambos bordes en vías de dos carriles, y dejando el hueco entre el izquierdo y el central en las de tres. Con nieve, se prohíbe adelantar y se circula solo por la derecha, siendo obligatorio llevar conectada la baliza luminosa V-16 ante cualquier incidente.",
     "cafe": "Si vuelves a tu ciudad o haces una escapada en coche, conviene planificar el trayecto fuera de la tarde del viernes para esquivar los peores colapsos, especialmente si viajas en autobús o coche compartido con horarios cerrados. Aunque conduzcas poco, saber cómo reacciona el resto del tráfico ante las nuevas obligaciones evita frenazos bruscos y posibles multas por circular mal en retenciones o episodios de mal tiempo. Atenta a: las incidencias meteorológicas en puertos de montaña y el balance de siniestralidad que publique Tráfico tras el martes.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "El barco Med Emre llega a Cartagena: así es el operativo para asegurar el casco y evitar cualquier fuga",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHAxeDJpZ2hHT2JBbWlmVmhsbVlDckVQdkR3ekh2QTRLSE8tWkw3OFNSd1ZxOE1TQjNKMGUzVjNMZmZhUjRyX051ZVVTOFE1QkZaU3VIUng1NWUwcFFJX01IMzVWaTFwdERua19mbENCbVdCaVZLUFV1LUdETEwwaXE2MXAwelpzX3ZVajdtM2swbjdaMENyTHdKbHZOWGk5dnBmdDdn?oc=5",
-   "source": "RTVE.es",
-   "date": "2026-12-04T04:00:05+00:00",
-   "others": [
-    {
-     "source": "El Mundo",
-     "title": "Así será la operación de remolque del Med Emre en Cartagena: una maniobra \"excepcional\", 2.500 metros de barreras de protección y un robot submarino",
-     "link": "https://www.elmundo.es/murcia/2026/12/03/6b1144f521efa07e648b456d.html"
-    }
-   ],
-   "score": 2,
-   "image": "",
-   "more": [
-    "El buque llegará al fondeadero de Escombreras a las 06:00 horas del viernes y se espera que esté atracado y anclado antes de que oscurezca Leer"
-   ],
-   "id": "s2",
-   "ai": {
-    "esencial": "El buque arriba al fondeadero de Escombreras a las 06:00 del viernes, con la previsión de quedar atracado y anclado antes de que oscurezca.",
-    "porque": "De la precisión del dispositivo depende evitar un episodio de contaminación marina y proteger la costa murciana y la actividad portuaria mientras se estabiliza la nave.",
-    "contexto": "La llegada a la dársena industrial de Escombreras forma parte de una operación de remolque calificada de excepcional. Para contener riesgos mientras la nave entra en puerto, el despliegue técnico incluye 2.500 metros de barreras de protección y un robot submarino destinado a asistir bajo el agua. Los datos difundidos hasta ahora no detallan qué incidente previo sufrió el casco ni qué tipo de mercancía transporta la embarcación.",
-    "cafe": "Aunque no vivas en Murcia, el tránsito de grandes buques frente al litoral muestra lo delicado que es equilibrar el transporte marítimo con el cuidado de unas costas de las que dependen la pesca y el turismo. Cuando una embarcación entra en puerto con riesgo de fuga, aislar el perímetro rápido evita daños ambientales duraderos que rara vez se ven si el protocolo funciona. Atenta a: si el atraque concluye sin incidentes antes de caer la tarde y a qué originó la alerta.",
     "v": 2
    }
   },
@@ -124,29 +127,27 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Netflix estrena la sustituta perfecta para 'Los Bridgerton': la nueva adaptación de una novela",
-   "summary": "Netflix estrena hoy 3 de diciembre una miniserie de 6 episodios que regresa a la obra más emblemática de Jane Austin.",
-   "link": "https://www.20minutos.es/cinemania/series/netflix-sustituta-perfecta-bridgerton-adaptacion-novela-romantica-eterna_7069381_0.html",
-   "source": "20minutos",
-   "date": "2026-12-03T18:20:00+01:00",
+   "title": "La FAAM de Almería reivindica una IA con \"enfoque social\" en el Día Internacional de las Personas con Discapacidad",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZThqV3RRV01TdEQ0b2xMZjEycXlIM1hkOWYxSE9fVHBROWk4d1hYaTBUZm9McXN1ZXVGVVJNZzVBVEdscjA0U1o3X0M3Umk4NnNYaDIxVTlYenR6U0FfdFJrVmY0VmhXU2NMMlVsVDN2cVhFSVRCZlZLX3ZwWjlxMU92a2xJYUJjR2w5UDgzQURpSnJBbmxfWFEtQzVOMXNuajdoc2ppRVU0TS1TclRjRlQ1ajFFYm4wMnBVZDMtTUZFdThVOWo5Vm9DVm9LQ2FCZmxaTlhaU2JQSzBJSlgyUmhOckZjQUhjVll3eFdXNDlUWENZY1FjM1U1bmxiai0w?oc=5",
+   "source": "Europa Press",
+   "date": "2026-12-03T16:59:39+00:00",
    "others": [
     {
-     "source": "Vogue España",
-     "title": "‘Orgullo y prejuicio’ (Netflix): una adaptación hecha con cariño, pero en la que, como fan irredenta, me cuesta mucho entrar",
-     "link": "https://www.vogue.es/articulos/orgullo-y-prejuicio-netflix-serie-critica"
+     "source": "Concello de Ourense",
+     "title": "La Plaza Mayor acogió la celebración del Día de las Personas con Discapacidad con la campaña “Bajo el mismo paraguas”",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSmk0QkFSSS1hLXZ5elF5TG91TzYzdDIxNERncUpBbHE3M0hUQXZJMzVuNVFYTlJWQjJ0Vkt1OWlPUmxUVnBKNGlERWRROG1lOFlZNUlpcm9yQlpmVVJ4TWxVeDhhcXdXN0k5MVRGNk5YeV9FSUtWS2YyWjV6NU1iQkZndEdjVWVrVUZhTWF1TGxEZFRZWkRXOG54SmNmc3RmTktYelUxQmoyQ1p0WV9xSUw5cmJOcVhyU2NJOXFjTm1YQjJSU0M3NlcxUEg4alo1N3NkZ3FXQW0tc3ZVbm1sMU1yTQ?oc=5"
     }
    ],
    "score": 2,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/03/6b1188b0de6398-44492607.jpeg",
-   "more": [
-    "La propuesta, capitaneada por la británica Dolly Alderton, tiene momentos cándidos y un elenco de actores excepcionales. Y, sin embargo, algo no acaba de funcionar"
-   ],
+   "image": "",
+   "more": [],
    "id": "s5",
    "ai": {
-    "esencial": "La plataforma lanza este 3 de diciembre seis episodios de «Orgullo y prejuicio», de Jane Austen, con guion de Dolly Alderton.",
-    "porque": "La apuesta busca alargar el fenómeno de los dramas de época tras el éxito de su serie estrella, aunque las primeras críticas dudan de que esta revisión logre convencer a los lectores más fieles.",
-    "contexto": "El estreno llega poco después de la llegada a los cines españoles de «Sentido y sensibilidad» el pasado 22 de octubre con Daisy Edgar-Jones, confirmando un nuevo auge audiovisual de la autora británica más de dos siglos después de publicar la novela en 1813. Dirigida por Euros Lyn, la producción reúne a un reparto británico de primer nivel: Emma Corrin encarna a Elizabeth Bennet, Jack Lowden da vida al señor Darcy, Olivia Colman interpreta a la señora Bennet y Rufus Sewell al patriarca familiar. Pese al cariño puesto en el proyecto y a sus momentos cándidos, las reseñas coinciden en que algo en el conjunto no termina de funcionar para atrapar al público fan.",
-    "cafe": "Si buscas plan de manta este fin de semana largo, su formato breve se ve rápido, aunque conviene ajustar expectativas si eres seguidora acérrima de la historia original. Encargar el guion a una voz británica contemporánea explica tanto sus momentos cercanos como el rechazo parcial de los lectores más exigentes. También mide si el público joven sigue conectando con el romance decimonónico sin giros estéticos modernos. Atenta a: si el boca a boca en redes compensa las reseñas tibias y la impulsa en el ranking de la plataforma.",
+    "esencial": "",
+    "porque": "El despliegue de algoritmos entrenados sin criterios de accesibilidad amenaza con ampliar la brecha de exclusión en gestiones bancarias, servicios públicos o entornos educativos por sesgos automatizados.",
+    "contexto": "La Federación Almeriense de Asociaciones de Personas con Discapacidad suma su reivindicación a los actos celebrados cada 3 de diciembre desde que Naciones Unidas instituyó esta jornada en 1992. La movilización coincide con iniciativas similares en otras ciudades españolas, como la campaña «Bajo el mismo paraguas» en la Plaza Mayor de Ourense, en un contexto en el que el sector reclama que la rápida expansión de la automatización no deje atrás las adaptaciones físicas ni la igualdad de oportunidades ya conquistadas.",
+    "cafe": "Para una universitaria, esto se traduce en algo muy cotidiano: desde el software que corrige exámenes orales y falla con ciertas voces hasta los filtros automáticos de recursos humanos que descartan currículums atípicos sin intervención humana. Exigir tecnología inclusiva implica obligar a las empresas desarrolladoras a testear sus sistemas con usuarios diversos antes de lanzarlos al mercado. Atenta a: cómo se aplican las obligaciones de transparencia y no discriminación del reglamento europeo sobre inteligencia artificial en los servicios administrativos.",
     "v": 2
    }
   },
@@ -154,71 +155,200 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "¿Por qué algunos gases huelen peor que otros? Lo que tu intestino puede estar intentando decirte",
-   "summary": "La alimentación, el estreñimiento o las alteraciones de la microbiota intestinal pueden estar detrás de las flatulencias más desagradables.",
-   "link": "https://www.20minutos.es/salud/por-que-algunos-gases-huelen-peor-que-otros-que-tu-intestino-puede-estar-intentando-decirte_7069134_0.html",
-   "source": "20minutos",
-   "date": "2026-12-04T06:00:00+01:00",
+   "title": "Paula (90 años), carnicera jubilada en Almonaster la Real: «Quedamos tres en el pueblo, vengo a tomar café al bar y está vacío»",
+   "summary": "Paula, vecina de Almonaster la Real, ya no tiene que bajar cada mañana a trabajar. Sin embargo, a sus 90 años, sigue acercándose cada día a la carnicería Casa Llanes , el negocio al que ha dedicado prácticamente toda su vida. Entre sus paredes permanecen las conversaciones con sus vecinas, los recuerdos de tantos años detrás del mostrador y la memoria de…",
+   "link": "https://www.abc.es/espana/andalucia/huelva/paula-anos-carnicera-jubilada-almonaster-real-quedamos-20261204073122-nts.html",
+   "source": "ABC",
+   "date": "2026-12-04T07:31:23+01:00",
    "others": [],
    "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/03/23/la-flatulencia-y-la-distension-abdominal-son-dos-sintomas-claros-del-sii.jpeg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/02/paula-carnicera-jubilada-R7m0V0aj8GAOfdcBWnPZ9PJ-1200x840@diario_abc.png",
    "id": "s6"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Pablo Motos, sobre su infancia en un pueblo de Valencia: «Me pasaba la vida intentando hacer algo malo. Incendié dos veces la casa de mis padres»",
-   "summary": "Mucho antes de ponerse delante de las cámaras y convertirse en una de las figuras más populares de la televisión, Pablo Motos también fue un niño. Nacido en Requena el 31 de agosto de 1965 en Requena, un pueblo de Valencia , el presentador de 'El Hormiguero' pasó allí buena parte de sus primeros años, en un contexto familiar alejado de la fama y sin…",
-   "link": "https://www.abc.es/espana/comunidad-valenciana/pablo-motos-sobre-infancia-pueblo-valencia-pasaba-20261204054500-nt.html",
+   "title": "La San Silvestre Toledana modifica su recorrido y no pasará este año por Santa Teresa",
+   "summary": "La San Silvestre Toledana presenta este año una novedad en su recorrido con la supresión del paso por la calle México, en el barrio de Santa Teresa, y su enlace con la avenida de la Reconquista. Al parecer, era frecuente que algunos espectadores de esta zona de copas arrojasen bebidas a los corredores, por lo que la organización ha decidido modificar el…",
+   "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/deportes/san-silvestre-toledana-modifica-recorrido-pasara-ano-20261203073005-nt.html",
    "source": "ABC",
-   "date": "2026-12-04T05:45:38+01:00",
+   "date": "2026-12-04T07:30:05+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/09/10/oimf-kXDE-U40701037355VZC-1200x840@diario_abc.jpg",
-   "id": "s7"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/03/1515408401-RaZejxopseDxoIQEwtp4mqN-1200x840@diario_abc.jpg",
+   "id": "s7",
+   "ai": {
+    "esencial": "La 44ª edición, prevista para el 31 de diciembre con más de 5.000 inscritos, suprime su paso por la calle México por incidentes.",
+    "porque": "Se busca proteger a los atletas de los espectadores que arrojaban bebidas en esa zona de copas durante la carrera de Toledo.",
+    "contexto": "La prueba de Castilla-La Mancha comenzará a las 16:00 para menores y a las 18:00 para la categoría absoluta, con un recorrido de ocho kilómetros que incluye la avenida de Europa y la Vega. Las inscripciones cuestan hasta 25 euros y los dorsales se recogen en la Escuela de Gimnasia. Entre los deportistas confirmados figuran Adrián Villa, Pedro Vega y David Rey.",
+    "cafe": "Si corres alguna San Silvestre estas Navidades, recuerda planificar la recogida de tu dorsal con antelación y revisar si tu circuito habitual ha cambiado por motivos de convivencia vecinal. Atenta a: posibles aglomeraciones en los nuevos tramos del itinerario toledano el día de Nochevieja.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Los vigilantes de seguridad de El Prat inician una huelga a las puertas del puente",
-   "summary": "Los representantes de los trabajadores exigen a I-SEC, la empresa que gestiona el servicio, que reorganice los turnos y deje de recurrir a las horas extra para cubrirlos.",
-   "link": "https://www.20minutos.es/cataluna/barcelona/los-vigilantes-seguridad-prat-inician-una-huelga-las-puertas-puente_7069553_0.html",
-   "source": "20minutos",
-   "date": "2026-12-04T05:22:56+01:00",
+   "title": "Una revolución industrial: cómo la química verde sustituye a los combustibles fósiles",
+   "summary": "En el polo industrial de Huelva, una transformación silenciosa pero de escala histórica está redefiniendo la manera en que fabricamos desde acero hasta el combustible que impulsa un avión. Durante décadas, la descarbonización se asoció casi en exclusiva con enchufar la economía a la red eléctrica. Sin embargo, para la industria pesada —como la siderurgia…",
+   "link": "https://www.abc.es/espana/andalucia/huelva/revolucion-industrial-quimica-verde-sustituye-combustibles-fosiles-20261204072402-nts.html",
+   "source": "ABC",
+   "date": "2026-12-04T07:24:02+01:00",
    "others": [],
    "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/09/14/6aa7580c93e851-13895445.jpeg",
-   "id": "s8"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/04/polo-huelva-Rhot4W2KeJUhNjiQhFRSAcN-1200x840@diario_abc.jpg",
+   "id": "s8",
+   "ai": {
+    "esencial": "El polo industrial de Huelva impulsa la química verde y el hidrógeno renovable para descarbonizar la siderurgia y el transporte.",
+    "porque": "La red eléctrica no basta para cubrir las altísimas exigencias térmicas de la industria pesada, obligando a transformar los procesos de fabricación.",
+    "contexto": "Más del 99 % del hidrógeno mundial es gris y se obtiene de gas natural liberando CO2, según la Agencia Internacional de la Energía. Frente a esto, el hidrógeno verde se produce mediante la electrólisis del agua alimentada exclusivamente con energía solar o eólica. Este proyecto se enmarca en la iniciativa Impulso Andalucía 2027 para definir el modelo energético de la región.",
+    "cafe": "Para entender hacia dónde van las grandes inversiones industriales y los perfiles técnicos más demandados en ingeniería y sostenibilidad, hay que mirar más allá de los paneles solares domésticos. Atenta a: cómo la transición energética redefina el empleo industrial en el sur peninsular en los próximos años.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Machado y González Urrutia se reencuentran en Venezuela tras más de dos años de exilio del excandidato en España",
-   "summary": "González Urrutia ha aterrizado en Maiquetía en un vuelo comercial hacia las 21.15 hora local (01.15 GMT), tras más de dos años de exilio en España.",
-   "link": "https://www.20minutos.es/internacional/machado-gonzalez-urrutia-se-reencuentran-venezuela-tras-mas-dos-anos-exilio-excandidato-espana_7069552_0.html",
-   "source": "20minutos",
-   "date": "2026-12-04T05:03:36+01:00",
+   "title": "Sebastian La Rosa, médico especialista en longevidad: «Ir al gimnasio solo sirve si cumples con las tres cosas más importantes para el desarrollo muscular»",
+   "summary": "Seguramente estemos más acostumbrados a que los profesionales médicos nos digan que tenemos que perder algo de grasa antes de que nos recomienden mejorar nuestra masa muscular. Sin embargo, la evidencia científica ha logrado que cada vez más especialistas recomienden el ejercicio de fuerza como el mejor antídoto contra el deterioro físico y cognitivo.Más…",
+   "link": "https://www.abc.es/espana/sebastian-rosa-medico-especialista-longevidad-gimnasio-solo-20261203103847-nt.html",
+   "source": "ABC",
+   "date": "2026-12-04T07:22:00+01:00",
    "others": [],
    "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/04/6b123792580f05-47701446.jpeg",
-   "id": "s9"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/03/rosa1-R7F1cq5F6vD6a9pi9sWJbVJ-1200x840@diario_abc.jpg",
+   "id": "s9",
+   "ai": {
+    "esencial": "El médico Sebastián La Rosa señala que el gimnasio solo funciona si se combinan sobrecarga progresiva, nutrición, descanso y constancia.",
+    "porque": "Entrenar sin una programación adecuada o no respetar la recuperación frena tanto la hipertrofia como la pérdida de grasa corporal.",
+    "contexto": "La evidencia científica respalda el ejercicio de fuerza como antídoto contra el deterioro físico y cognitivo, mejorando la autonomía personal. Para que el estímulo sea válido, el experto recomienda una intensidad superior al 70% del esfuerzo máximo, evaluándolo mediante la percepción del cansancio o las repeticiones que quedan en reserva al terminar.",
+    "cafe": "Si compaginas la universidad con ir a entrenar y notas que no avanzas a pesar de ser constante, quizá debas revisar tus horas de sueño y los gramos de proteína que consumes. Atenta a: la creciente tendencia médica que prioriza la masa muscular frente a la simple pérdida de peso.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "La niebla se extiende a más comunidades en el viernes previo al puente de la Constitución",
-   "summary": "La Aemet activa hoy el aviso amarillo en hasta ocho comunidades autónomas ¿Cómo será el invierno meteorológico? Más lluvioso en el noroeste y más cálido en toda España Las nieblas matinales se extenderán a más puntos del país, afectando a hasta ocho comunidades autónomas en el viernes previo al puente de la Constitución, de acuerdo con la previsión de la…",
-   "link": "https://www.eldiario.es/sociedad/el-tiempo/niebla-extiende-comunidades-viernes-previo-puente-constitucion-pm_1_13714692.html",
+   "title": "Dos cuadros de Goya, un sillón regalado y las fiestas nocturnas de la duquesa: los secretos del nuevo palacio del Capricho",
+   "summary": "Pocas mujeres del siglo XVIII, aún siendo nobles, podían presumir de eclipsar a sus maridos. Una de ellas era María Josefa Alonso Pimentel, duquesa de Benavente por nacimiento y de Osuna por matrimonio, creadora del palacio del Capricho y sus jardines, escenario de tertulias, conciertos y encuentros entre artistas e intelectuales de la Ilustración de la…",
+   "link": "https://www.abc.es/espana/madrid/dos-goyas-cedidos-sillon-regalado-fiestas-nocturnas-20261204011733-nt.html",
+   "source": "ABC",
+   "date": "2026-12-04T07:05:28+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/04/1521168209-RZgr0UBxN705MJBDQI5G0HN-1200x840@diario_abc.jpg",
+   "id": "s10",
+   "ai": {
+    "esencial": "El Palacio del Capricho abre como museo municipal en Barajas tras cuatro años de obras, exponiendo más de 300 piezas históricas.",
+    "porque": "Se recupera un espacio clave de la Ilustración madrileña para reivindicar el patrimonio histórico y el papel de las mujeres nobles en la época.",
+    "contexto": "La finca fue creada por María Josefa Alonso Pimentel, duquesa de Osuna, quien convirtió el lugar en punto de encuentro de intelectuales y mecenas de Francisco de Goya. Durante los próximos cuatro meses se podrán ver temporalmente dos cuadros del pintor aragonés, 'La caída' y 'El columpio', cedidos por colecciones particulares. El recorrido también detalla la labor social de la Junta de Damas.",
+    "cafe": "Si buscas planes culturales gratuitos o de bajo coste por Madrid que se salgan de los típicos museos del Paseo del Prado, este palacio en el distrito de Barajas es una opción a fichar. Atenta a: la apertura de nuevas salas temáticas sobre la vida ilustrada en la periferia madrileña.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "El opositor Edmundo González vuelve a Venezuela tras dos años en España",
+   "summary": "González vuelve a celebrar el asalto de EEUU en Caracas que acabó hace 11 meses con la detención de Nicolás Maduro: \"Hay una nueva etapa tras esa actuación decisiva\" María Corina Machado vuelve a Venezuela y reaparece en un santuario católico El excandidato presidencial Edmundo González Urrutia ya se encuentra de regreso en Venezuela, tras aterrizar este…",
+   "link": "https://www.eldiario.es/internacional/edmundo-gonzalez-vuelve-venezuela-anos-espana_1_13715932.html",
    "source": "elDiario.es",
-   "date": "2026-12-04T05:02:39+00:00",
-   "others": [],
-   "score": 1,
-   "image": "https://static.eldiario.es/clip/5616699c-1c7e-455e-9258-eb053bdc6279_16-9-discover-aspect-ratio_default_0.jpg",
-   "id": "s10"
+   "date": "2026-12-04T06:26:33+00:00",
+   "others": [
+    {
+     "source": "BBC",
+     "title": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DN3U2SkpPREVZWm9YNndSZHQ2YkRDV0xyNDV3WkE5cVhlZXVaUTkxWFZibFJobU1WTTlQWWRlUTdTd05EdFpiczdoTGxDU294VjFxR1dhWHNEdUJP0gFiQVVfeXFMT3pGc1psbHN5MFk1dUVSeWpCcnBJenRwMlJQZVBNWTJrUlhhR0pMZkhSVjhBU2V2eUdUR0EwbEpnX1JZZ1ZWN1VWZjJrNlFwMGpOczlHcDYtVHNxd20wVzZXMGc?oc=5"
+    },
+    {
+     "source": "20minutos",
+     "title": "Machado y González Urrutia se reencuentran en Venezuela tras más de dos años de exilio del excandidato en España",
+     "link": "https://www.20minutos.es/internacional/machado-gonzalez-urrutia-se-reencuentran-venezuela-tras-mas-dos-anos-exilio-excandidato-espana_7069552_0.html"
+    },
+    {
+     "source": "BBC · Latin America",
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss"
+    },
+    {
+     "source": "NPR · World",
+     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss"
+    }
+   ],
+   "score": 7,
+   "image": "https://static.eldiario.es/clip/23319c4c-c173-467d-a591-9bc15a23730d_16-9-discover-aspect-ratio_default_0.jpg",
+   "more": [
+    "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+    "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile."
+   ],
+   "id": "s11",
+   "ai": {
+    "esencial": "Aterrizó este jueves en Maiquetía en un vuelo comercial, recibido por María Corina Machado y simpatizantes pese a los accesos restringidos al aeropuerto.",
+    "porque": "Su retorno refuerza el reagrupamiento de la oposición tras la caída del chavismo en el poder y busca acelerar la recuperación de la institucionalidad democrática en el país.",
+    "contexto": "El excandidato abandonó su país tras los disputados comicios de 2024, en los que gran parte de la comunidad internacional y sus seguidores lo consideran el vencedor legítimo frente a la proclamación de Nicolás Maduro. El escenario cambió el pasado 3 de enero, cuando tropas estadounidenses asaltaron Caracas y detuvieron al mandatario y a su esposa, una intervención que González ha calificado de decisiva para abrir una nueva etapa. Desde entonces, figuras como Dinorah Figuera destacan que numerosos exiliados han regresado. El dirigente planea reunirse en los próximos días con la Plataforma Unitaria Democrática y viajar este fin de semana al santuario de la Virgen de Coromoto en Guanare.",
+    "cafe": "Es muy probable que hayas compartido clase, piso o café en España con alguno de los cientos de miles de venezolanos que emigraron durante la última década. La vuelta de quien fue su candidato sin miedo a ser detenido marca el termómetro real de seguridad tras el vacío dejado por el régimen anterior, aunque queda por ver cómo se reconstruye un Estado y una economía desde cero tras una intervención extranjera. Atenta a: las reuniones de la coalición opositora esta semana para definir si convocan nuevas elecciones.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "El Tribunal de Cuentas se niega a avalar la contabilidad de Vox: \"Se nos ha impedido obtener evidencia suficiente y adecuada\"",
+   "summary": "El organismo fiscalizador del Estado destaca al partido de Abascal en su último informe sobre las cuentas de las fuerzas políticas. Vox niega irregularidades Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/03/6b1172f5fdddffc64a8b45b2.html",
+   "source": "El Mundo",
+   "date": "2026-12-04T04:30:01+00:00",
+   "others": [
+    {
+     "source": "elDiario.es",
+     "title": "El Tribunal de Cuentas rechaza avalar la contabilidad de Vox por las \"limitaciones\" de la información que ha entregado",
+     "link": "https://www.eldiario.es/politica/tribunal-cuentas-rechaza-avalar-contabilidad-vox-limitaciones-informacion-entregado_1_13715677.html"
+    },
+    {
+     "source": "La Vanguardia",
+     "title": "El Tribunal de Cuentas no valida la contabilidad de Vox porque no facilita toda la información",
+     "link": "https://www.lavanguardia.com/politica/20261203/11700182/tribunal-cuentas-evalua-resultados-vox-falta-datos.html"
+    },
+    {
+     "source": "EL PAÍS",
+     "title": "El Tribunal de Cuentas constata que aplicar zonas de bajas emisiones mejora la calidad del aire",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOX3QxQWRjejh3Q2xyakppRVJLNWxOLWM0WGI2aHl5eDZMTzlZZERyZXdRSkRqdGFWVGhGTl9WVzExOU03R2pXZC1UNE9hTjE4d1JFZXJwX3VDMDlGTWlGc1dzYmlWZEZKQkRwVkxfTTZ3bEZ1MWtSMTFONFNGZTdrZDRXSE9PQWZacUZvV0Nra0hPb2VBMDUyVlNQelFLa1UwSFk4dlp0eGR5X1BwU0V1QjZYUHlxQTBDNWp1Ym9KLXlCUGNQOUtLeVRFaWdoRjZFTnpGVm5oTnVCaTdnMU54NWdnM3o5ZFJM0gH8AUFVX3lxTE10MWhGS1M5VFlOa2dXSEUzanVnLVJNRlJua3Q2azM2cmp6Q19LRklZOHJPZkJueVY0VnR5N2dmMlkyM2F0MDloaTdZV2htdXpVRS14UzI2VTg2Nk9SUFpOUVV6V3VIOUJYd25kaFZwWndqRzNwTENIQW1lLXUxMHVnMVFtdVJGVm9yeVFraHYwMHhBcUNnWlVqVk81d2JYM08zdHFPTG91V3poT1Q4QkpjaWFkZVRsWHhoNFMyaEVlSlFXVFNxNElSUGpzQ1I0RGVSTGV4TWUyV05TMGtjZEY4OGtzeW4wNUFJTG9ydzZ1ZFhCOVRSSjljeG9MWQ?oc=5"
+    },
+    {
+     "source": "El Mundo · Economía",
+     "title": "El Tribunal de Cuentas recomienda a las comunidades impulsar cambios para que la vivienda protegida no pase al mercado libre",
+     "link": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b118564e9cf4a01708b459a.html"
+    }
+   ],
+   "score": 5,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963059357456.jpg",
+   "more": [
+    "Solo Baleares, Navarra y País Vasco tienen la protección permanente a este tipo de viviendas. El organismo recomienda esta medida para asegurar que \"los fondos públicos destinados a la promoción de estas viviendas mantengan su finalidad en el tiempo\" Leer"
+   ],
+   "id": "s12",
+   "ai": {
+    "esencial": "El Tribunal de Cuentas se negó a avalar la contabilidad de Vox de 2021 y 2022 al considerar que las limitaciones impuestas impidieron obtener evidencia suficiente.",
+    "porque": "La falta de transparencia en la fiscalización impide certificar que las cuentas de la formación reflejen una imagen fiel de su realidad financiera.",
+    "contexto": "El organismo fiscalizador, presidido por Enriqueta Chicano, señaló también al PDeCAT por no conservar justificantes tras su extinción y advirtió de posibles sanciones por incumplir el deber de colaboración. En el caso de Vox, la entidad no pudo emitir una opinión favorable debido a las trabas encontradas durante el trabajo de revisión.",
+    "cafe": "La rendición de cuentas de los partidos es clave para garantizar la transparencia democrática en el uso del dinero público. Atenta a: la publicación del informe completo y las posibles sanciones económicas que se deriven para el partido de Santiago Abascal.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -228,7 +358,7 @@
    "summary": "Anticorrupción recuerda que para elevar una causa al Supremo es necesario agotar todas las diligencias y tener “base indiciaria suficiente, objetiva” y “motivada”",
    "link": "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html",
    "source": "El País",
-   "date": "2026-12-04T06:00:00+01:00",
+   "date": "2026-12-04T06:18:03+01:00",
    "others": [
     {
      "source": "El Mundo",
@@ -242,18 +372,13 @@
     },
     {
      "source": "La Vanguardia",
-     "title": "Catalunya, ¿y ahora qué?",
-     "link": "https://www.lavanguardia.com/politica/20261204/11700240/catalunya-que.html"
-    },
-    {
-     "source": "ABC",
-     "title": "Anticorrupción pide interrogar a Leire Díez, Dolset y Cerdán antes de decidir sobre la imputación de Sánchez",
-     "link": "https://www.abc.es/espana/anticorrupcion-pide-interrogar-leire-diez-dolset-cerdan-20261203134858-nt.html"
+     "title": "La Fiscalía pide escuchar a Cerdán antes de decidir sobre Sánchez",
+     "link": "https://www.lavanguardia.com/politica/20261204/11700410/fiscalia-pide-escuchar-cerdan-decidir-sobre-sanchez.html"
     }
    ],
-   "score": 5,
+   "score": 4,
    "image": "https://imagenes.elpais.com/resizer/v2/4QPXAQCQ5NDSBO3SZCIHSII3XE.jpg?auth=507b0b54ce7adc42d881670e0ab6de144e370381fd6f018754d63836544ff868",
-   "id": "s11",
+   "id": "s13",
    "ai": {
     "esencial": "Anticorrupción solicita que declaren Leire Díez, Santos Cerdán y Javier Pérez-Dolset ante el juez Santiago Pedraz antes de resolver si imputa a Pedro Sánchez.",
     "porque": "Se busca evitar una acusación prematura al presidente y garantizar que cualquier petición formal ante el Tribunal Supremo se sustente en indicios sólidos.",
@@ -293,52 +418,12 @@
    "more": [
     "La juez de la Audiencia Nacional que investiga la entrada masiva de migrantes en Ceuta desde Marruecos a finales de julio ha llamado a declarar como investigada el próximo 9 de diciembre a la secretaria de Estado de Seguridad, Aina Calvo. El Ministerio Fiscal realizó la petición de investigarla tras la declaración del exdelegado del Gobierno en Ceuta Miguel…"
    ],
-   "id": "s12",
+   "id": "s14",
    "ai": {
     "esencial": "La jueza María Tardón imputa a Aina Calvo, secretaria de Estado de Seguridad, por su participación en la crisis migratoria de Ceuta de julio.",
     "porque": "La medida judicial busca esclarecer la cadena de mando y la gestión de las decisiones adoptadas por el Ministerio del Interior durante la entrada masiva.",
     "contexto": "El exdelegado del Gobierno en la ciudad autónoma declaró que mantuvo comunicación constante con la 'número dos' de Fernando Grande-Marlaska en los días previos y que le pidió viajar a la zona. La Fiscalía solicitó su imputación para determinar qué información recibió, qué valoraciones hizo y qué medidas se descartaron o demoraron.",
     "cafe": "Comprender cómo se gestionan las emergencias humanitarias en las fronteras ayuda a evaluar la eficacia y la responsabilidad de los altos cargos ministeriales. Atenta a: la declaración judicial fijada para el próximo 9 de diciembre.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "El Tribunal de Cuentas se niega a avalar la contabilidad de Vox: \"Se nos ha impedido obtener evidencia suficiente y adecuada\"",
-   "summary": "El organismo fiscalizador del Estado destaca al partido de Abascal en su último informe sobre las cuentas de las fuerzas políticas. Vox niega irregularidades Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/03/6b1172f5fdddffc64a8b45b2.html",
-   "source": "El Mundo",
-   "date": "2026-12-04T00:02:57+01:00",
-   "others": [
-    {
-     "source": "elDiario.es",
-     "title": "El Tribunal de Cuentas rechaza avalar la contabilidad de Vox por las \"limitaciones\" de la información que ha entregado",
-     "link": "https://www.eldiario.es/politica/tribunal-cuentas-rechaza-avalar-contabilidad-vox-limitaciones-informacion-entregado_1_13715677.html"
-    },
-    {
-     "source": "La Vanguardia",
-     "title": "El Tribunal de Cuentas no valida la contabilidad de Vox porque no facilita toda la información",
-     "link": "https://www.lavanguardia.com/politica/20261203/11700182/tribunal-cuentas-evalua-resultados-vox-falta-datos.html"
-    },
-    {
-     "source": "El Mundo · Economía",
-     "title": "El Tribunal de Cuentas recomienda a las comunidades impulsar cambios para que la vivienda protegida no pase al mercado libre",
-     "link": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b118564e9cf4a01708b459a.html"
-    }
-   ],
-   "score": 4,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963059357456.jpg",
-   "more": [
-    "Solo Baleares, Navarra y País Vasco tienen la protección permanente a este tipo de viviendas. El organismo recomienda esta medida para asegurar que \"los fondos públicos destinados a la promoción de estas viviendas mantengan su finalidad en el tiempo\" Leer"
-   ],
-   "id": "s13",
-   "ai": {
-    "esencial": "El Tribunal de Cuentas se negó a avalar la contabilidad de Vox de 2021 y 2022 al considerar que las limitaciones impuestas impidieron obtener evidencia suficiente.",
-    "porque": "La falta de transparencia en la fiscalización impide certificar que las cuentas de la formación reflejen una imagen fiel de su realidad financiera.",
-    "contexto": "El organismo fiscalizador, presidido por Enriqueta Chicano, señaló también al PDeCAT por no conservar justificantes tras su extinción y advirtió de posibles sanciones por incumplir el deber de colaboración. En el caso de Vox, la entidad no pudo emitir una opinión favorable debido a las trabas encontradas durante el trabajo de revisión.",
-    "cafe": "La rendición de cuentas de los partidos es clave para garantizar la transparencia democrática en el uso del dinero público. Atenta a: la publicación del informe completo y las posibles sanciones económicas que se deriven para el partido de Santiago Abascal.",
     "v": 2
    }
   },
@@ -370,7 +455,7 @@
    ],
    "score": 4,
    "image": "https://imagenes.elpais.com/resizer/v2/5IWIVGADKBGD7KJBIJRIEW73P4.jpg?auth=9e92eb2599c66ce9c995cffda895c8bffcc9571a65519699975db01d9792dfb0",
-   "id": "s14",
+   "id": "s15",
    "ai": {
     "esencial": "Una jueza ha desestimado la denuncia de Begoña Gómez contra el Partido Popular por un vídeo electoral hecho con inteligencia artificial.",
     "porque": "El fallo judicial delimita qué tipo de contenidos y críticas satíricas están amparados bajo la libertad de expresión durante los periodos de campaña.",
@@ -383,36 +468,63 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "Feijóo y Abascal se reúnen para comenzar las negociaciones para formar gobierno",
-   "summary": "El encuentro tuvo lugar el miércoles en un hotel de Madrid. El PP quiere que Vox entre en el Gobierno",
-   "link": "https://elpais.com/espana/elecciones-generales/2026-12-03/feijoo-y-abascal-se-reunen-presencialmente-para-arrancar-las-negociaciones.html",
-   "source": "El País",
-   "date": "2026-12-03T11:32:18+01:00",
+   "title": "Juan Luis Cebrián e Inés Fernández-Ordóñez no logran mayoría en la batalla por dirigir la RAE y habrá segunda vuelta",
+   "summary": "Fernández-Ordóñez ha obtenido 15 votos y Cebrián, 10. La segunda votación será el próximo jueves 10 de diciembre Muñoz Machado retira su candidatura para dirigir la RAE: “No deseo que me voten” El periodista Juan Luis Cebrián y la filóloga Inés Fernández Ordóñez se disputarán la dirección de la RAE después de que ninguno de los académicos votados esta tarde…",
+   "link": "https://www.eldiario.es/cultura/juan-luis-cebrian-e-ines-fernandez-ordonez-no-logran-mayoria-pugna-dirigir-rae-habra-segunda-vuelta_1_13715597.html",
+   "source": "elDiario.es",
+   "date": "2026-12-03T20:33:35+01:00",
    "others": [
     {
-     "source": "La Vanguardia",
-     "title": "Feijóo y Abascal se reúnen para “darle a España un Gobierno estable lo más pronto posible”",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYjdhc3VIdTJOczdZRW1uVGM1Uk9FUDRPQlhCUVM4S1g4cUU0YVBSZGxfT0hXY2J5UmhSb00zUGdoRzNmak9PWXplT1ViN1pscWltVktJb0doMzVEeEZOVUlPbzlNRGV2N1RCQVFCZ2dDMnNZTDBVMXJBTGZVN1NPUmFGZ2dLeC1ZQUVqblFDU3VOOWsyNDlfTGhmdkl3QkRhVFMwQl9wd1g1MmFPZEVYQXVNQncwR3Rtaml5Z2VSNkJwYU9R0gHKAUFVX3lxTE1rUFNKaE81ZUVOZ3UzZS1wQzlTaEtSNFpPTEhfcTY3blNnY2lCTURCLXlDS2NYeEVkRFpoc2F3MGNlblpWRndNRWFXR3ZCYnVKMmhkbE9pVHVWa2ZnUzdGbWpSRk9YSHQ2c3hyems4THFOSTY2NV9CdkxmQmFLY2hnOEdjUFB6ekd2OW1OaC1vc3Y5VWtUNFBHNzZRem5FcUUybllwQnNieVRCUTVqX3pQdk9Hd1JoMnR5eVhUSlpENnh5Rlp0ZU1Ocmc?oc=5"
+     "source": "ABC",
+     "title": "Fumata negra en la RAE: Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVEhpX0doOG9VUXhMamxMSWJKdlFZdDM4cGk4UFFlblhGUXNTTko2dURwNkJxQlB0aG9hWkpNdWFmbnNMeDdmOUlPNm5iNzFmVS1PZV9SUHpyNmtWaXlVdXZtN18xaVloYzNhSFU2V0V5R1JuZmt5VW5zbzhaaDZ6c1B5VjBSTmtLanN2ek85Q3pSQkRSMUhvNHZjTnfSAaIBQVVfeXFMTS1QM1dlaGtHenN5OEItYnNDUXFRdl9iVG5jd2w4UEZHMlFsS0RwUE1yNlh4YVlUYTF2dktCRmYwbkwtVERsai1XQ3NoS0xwcGFjUVBCSFFsRmpvbVFfY3pYYzgyZU9ldmM2WU5GQ1BydURoZTNYOVFTbTdwYWxOZmRSQ2NHYXpBWGx5Q3ZieGJzaW1SZ2VtTHRlT1JsVFVTcHZR?oc=5"
     },
     {
-     "source": "El Mundo",
-     "title": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo Gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto",
-     "link": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html"
-    },
+     "source": "20minutos",
+     "title": "Inés Fernández-Ordóñez y Juan Luis Cebrián, los dos candidatos a dirigir la RAE: se disputarán la presidencia",
+     "link": "https://www.20minutos.es/libros/ines-fernandez-ordonez-podria-ser-primera-mujer-que-dirige-rae-si-supera-pugna-con-juan-luis-cebrian_7069428_0.html"
+    }
+   ],
+   "score": 3,
+   "image": "https://static.eldiario.es/clip/6d1891a6-01d1-40d4-9ce3-e8498154b482_16-9-discover-aspect-ratio_default_0.jpg",
+   "id": "s16",
+   "ai": {
+    "esencial": "La filóloga sumó 15 votos frente a los 10 del periodista, con numerosos sufragios en blanco, por lo que volverán a votar el 10 de diciembre.",
+    "porque": "La elección marcará si la institución apuesta por primera vez en más de 300 años por una mujer y un perfil lingüístico técnico frente a una dirección de corte gestor.",
+    "contexto": "El director saliente, Santiago Muñoz Machado, renunció a la reelección tras ocho años de mandato centrado en los lazos con las academias hispanoamericanas. De las 46 sillas del pleno solo pudieron votar 39 miembros por vacantes, ausencias e ingresos recientes, y el tercer aspirante más votado decidió retirarse ante la distancia en el recuento. La catedrática de la Autónoma de Madrid compite contra un exdirectivo de prensa que ya perdió las elecciones de 2018. Si la próxima cita tampoco arroja mayoría absoluta, habrá una tercera ronda presencial por mayoría simple.",
+    "cafe": "Cada vez que consultas una duda ortográfica para un trabajo universitario o debates sobre el uso de anglicismos y nuevas normas gramaticales, el criterio parte de esta casa. Sus decisiones también marcan el estándar del español que hoy aprenden los modelos de inteligencia artificial en todo el ámbito hispanohablante. La división de las papeletas revela un pulso interno profundo entre mantener un perfil empresarial y mediático o volver al estudio puro del idioma. Atenta a: si los académicos indecisos se decantan la próxima semana para evitar otra votación.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo Gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto",
+   "summary": "La reunión entre los líderes de PP y Vox se produjo el miércoles en un hotel madrileño. Supone el pistoletazo de salida oficial a las negociaciones, aunque ya antes hubo contactos informales Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html",
+   "source": "El Mundo",
+   "date": "2026-12-03T11:32:18+01:00",
+   "others": [
     {
      "source": "elDiario.es",
      "title": "Feijóo y Abascal pactan mantener en secreto sus equipos negociadores y las conversaciones para un Gobierno conjunto",
      "link": "https://www.eldiario.es/politica/feijoo-abascal-pactan-mantener-secreto-equipos-negociadores-conversaciones-gobierno-conjunto_1_13713368.html"
+    },
+    {
+     "source": "La Vanguardia",
+     "title": "Feijóo y Abascal se reúnen para “darle a España un Gobierno estable lo más pronto posible”",
+     "link": "https://www.lavanguardia.com/politica/20261203/11699781/feijoo-abascal-mantienen-reunion-presencial-iniciar-negociaciones.html"
     }
    ],
-   "score": 4,
-   "image": "https://imagenes.elpais.com/resizer/v2/WIEQDC7R7JFMDFDXAOTZKZVJPI.jpg?auth=7c4e306e475fa502d6bea1af6c65afe98a88e0e85c8f78209b8188f4755460ca",
-   "id": "s15",
+   "score": 3,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962925394979.jpg",
+   "id": "s17",
    "ai": {
-    "esencial": "Alberto Núñez Feijóo y Santiago Abascal se han reunido en Madrid para iniciar las negociaciones de un Gobierno conjunto.",
-    "porque": "El éxito de estas conversaciones determinará la estabilidad de la próxima legislatura y el peso institucional que asumirá la extrema derecha.",
-    "contexto": "Ambos dirigentes mantuvieron un encuentro en total discreción y pactaron crear equipos negociadores reducidos para abordar el programa político de cara a una investidura prevista para enero. Por su parte, los populares defienden abiertamente que Vox debe entrar directamente en el Consejo de Ministros.",
-    "cafe": "Afecta de lleno al mapa político nacional y a la composición del próximo Ejecutivo que gestionará los presupuestos y las leyes estatales. Atenta a: la filtración de los primeros acuerdos programáticos o la asignación de carteras ministeriales.",
+    "esencial": "Los líderes de PP y Vox se reunieron el miércoles en un hotel de Madrid y diseñaron un equipo negociador reducido y discreto.",
+    "porque": "El pacto entre ambas formaciones de derecha determinará la gobernabilidad de España y las prioridades legislativas de la legislatura, con la vista puesta en cerrar el acuerdo este mismo mes.",
+    "contexto": "La cita da carácter oficial a meses de contactos informales y sintonía previa entre ambos dirigentes, según informaron las sedes de Génova y Bambú en un comunicado conjunto. El blindaje informativo de las mesas de diálogo responde a una exigencia habitual de la formación más a la derecha para rebajar la presión mediática durante el regateo. Pese a la opacidad actual del proceso, ambos partidos se han comprometido a hacer públicos los pactos definitivos sin cláusulas ocultas ni medias verdades, ya que en esta primera toma de contacto todavía no entraron en el contenido programático.",
+    "cafe": "Negociar lejos de los micrófonos permite a los partidos ceder en líneas rojas o repartirse ministerios sin que sus propios votantes se rebelen antes de tiempo por las filtraciones. Para ti, lo que salga de esa mesa cerrada marcará el rumbo de las becas universitarias, las ayudas al alquiler joven, el salario mínimo y la política fiscal de los próximos años. Cuando anuncien el pacto definitivo será el momento de leer la letra pequeña de cada concesión. Atenta a: si logran cerrar el acuerdo antes de Navidad o si las diferencias programáticas alargan los plazos.",
     "v": 2
    }
   },
@@ -439,7 +551,7 @@
    ],
    "score": 3,
    "image": "https://imagenes.elpais.com/resizer/v2/6EAG4PL4YRPWLDPCXQRXPIW5L4.jpg?auth=941bedeb692c7716f45b2399d677fcc56102449a768eb2bd659f26a8cd03e1e1",
-   "id": "s16",
+   "id": "s18",
    "ai": {
     "esencial": "Con el apoyo de las federaciones socialistas, presidirá la gestora del partido tras la dimisión de Pedro Sánchez y la negativa de Patxi López.",
     "porque": "Dirigir la transición interna de forma equilibrada es clave para evitar otra guerra fratricida en un partido tocado tras las elecciones del domingo y sin liderazgo definido.",
@@ -452,80 +564,26 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "El PP da por hecho que Vox entrará en el Gobierno",
-   "summary": "Feijóo y Abascal se reúnen para dar a España un ejecutivo “lo antes posible”",
-   "link": "https://www.lavanguardia.com/politica/20261204/11700321/pp-da-hecho-vox-entrara-gobierno.html",
-   "source": "La Vanguardia",
+   "title": "El plan de 'remigración' que Vox quiere aplicar en el Gobierno contempla la deportación de españoles nacionalizados",
+   "summary": "El Institute for Remigration ha elaborado una detallada hoja de ruta supremacista para el nuevo Gobierno, que incluye un ministerio específico, facilitar la revocación de permisos y la expulsión de personas de origen extranjero a terceros países, incluidos los nacidos en España que no tengan una “identificación duradera con la comunidad nacional” Vox repite…",
+   "link": "https://www.eldiario.es/desalambre/plan-remigracion-vox-quiere-aplicar-gobierno-contempla-deportacion-espanoles-nacionalizados_1_13714278.html",
+   "source": "elDiario.es",
    "date": "2026-12-04T06:00:00+01:00",
    "others": [
     {
-     "source": "Europa Press",
-     "title": "Gobierno Vasco defenderá el euskera \"con todos los medios jurídicos y políticos\" frente a eventuales ataques de PP y Vox",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdDBHU3Z4bVhsY2VSMy1teno2Tk9CdEhzLURSUVpHRnZ2akxHNnl1RTkxM1hQU0VTVzAtZjdDX0NOR21uR2M3RmRTeEFfaWtKbFF4RVBhc3BsTUN3N0IyVzl6UTI1WDl2YmhoRzJtM3BZSnphMzR0Ykc1eFpONFhjWGxUY3BnSzJfc2RmcHRsYTdCdGtqYS00cDZCTGlxWktlUXFTNkFoMlBRY3FobUppQzRGdEx3S2Vrc3JEMmFIdUdjcTYtOVA2b1FYVVhGLUgtdUE3TTk0ZmZQOVQxemt2b1pzOFFTaG4xNnNmNlRUM2NUOFE?oc=5"
+     "source": "La Vanguardia",
+     "title": "El PP da por hecho que Vox entrará en el Gobierno",
+     "link": "https://www.lavanguardia.com/politica/20261204/11700321/pp-da-hecho-vox-entrara-gobierno.html"
     }
    ],
    "score": 2,
-   "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/03/6b11c305e393c.jpeg",
-   "id": "s17",
-   "ai": {
-    "esencial": "Tras sumar 186 escaños el domingo, ambos partidos acordaron el miércoles negociar primero las medidas de legislatura antes de repartirse carteras.",
-    "porque": "Con casi 14 millones de votos entre ambos, la sintonía despeja el camino hacia el primer Ejecutivo nacional conjunto y pone en alerta a gobiernos autonómicos como el vasco por sus competencias lingüísticas.",
-    "contexto": "En las elecciones del domingo, el PP alcanzó 134 diputados y 9,3 millones de votos —un millón más que en 2023—, mientras Vox subió a 52 escaños con 4,5 millones. El deshielo actual contrasta con la desconfianza abierta tras la ruptura de los pactos autonómicos en 2024. Portavoces populares como Miguel Tellado y Ester Muñoz destacan ahora la sintonía en política migratoria y el buen funcionamiento de las coaliciones regionales. Para evitar filtraciones que descarrilen el diálogo, ambas formaciones negociarán con discreción —aún sin sede fijada— los ejes que exige Santiago Abascal: desregulación, remigración y prioridad nacional, prometiendo publicar el pacto completo al cerrarlo.",
-    "cafe": "Una mayoría parlamentaria tan holgada cambia el ritmo político: el próximo Consejo de Ministros podrá aprobar reformas rápidas sin negociar cada voto con fuerzas territoriales. Que las conversaciones empiecen por el contenido y no por los sillones anticipa un programa con impacto directo en áreas cotidianas como el acceso a becas, las ayudas públicas, la normativa laboral o los trámites para extranjeros. Además, el pulso con gobiernos regionales marcará la agenda territorial. Atenta a: dónde y cuándo arrancan oficialmente las mesas de diálogo y qué ministerios acaba asumiendo Vox.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "El Tribunal de Justicia de la UE avala la amnistía de Jové y Salvadó",
-   "summary": "El tribunal europeo rechaza las prejudiciales planteadas por el Tribunal Superior de Justicia de Catalunya que habían impedido la aplicación del olvido penal de estos dos militantes de ERC",
-   "link": "https://www.lavanguardia.com/politica/20261203/11700324/tribunal-justicia-ue-abre-puerta-amnistia-jove-salvado.html",
-   "source": "La Vanguardia",
-   "date": "2026-12-03T21:31:53+01:00",
-   "others": [
-    {
-     "source": "ABC",
-     "title": "El Tribunal Superior de Justicia de la Unión Europea da luz verde a la amnistía de Jové y Salvadó",
-     "link": "https://www.abc.es/espana/cataluna/tribunal-superior-justicia-union-europea-luz-verde-20261203212707-nt.html"
-    }
-   ],
-   "score": 2,
-   "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2024/07/02/66846459971ff.r_d.2999-1327-0.jpeg",
-   "id": "s18",
-   "ai": {
-    "esencial": "Los magistrados europeos tumban las cuestiones del TSJC y descartan que los 754.920,89 euros investigados por el 1-O comprometieran fondos de la Unión.",
-    "porque": "Eran los dos últimos ex altos cargos del Ejecutivo de 2017 pendientes del perdón penal; el dictamen despeja el archivo de su proceso por presunta malversación.",
-    "contexto": "La sala que los investiga mantenía frenado el caso pese a que el Tribunal Supremo ya rehabilitó a Oriol Junqueras y anuló las medidas contra Carles Puigdemont. Ambos acusados de ERC trabajaban bajo órdenes de Junqueras en la Conselleria d'Economia, y la ley excluye conductas dañinas para el patrimonio europeo. Pese a la petición de sus defensas la semana pasada, los jueces catalanes alegaron la «comunicabilidad» entre cuentas estatales y comunitarias para esperar criterio propio. Ahora se aplica el precedente del 16 de julio sobre el Tribunal de Cuentas: una caída de renta por secesión no lesiona esas arcas.",
-    "cafe": "Cuando un juzgado español duda de si una norma nacional choca con los tratados europeos, puede congelar el juicio y elevar una cuestión prejudicial. Ese mecanismo convierte a los magistrados de Luxemburgo en el filtro último sobre leyes aprobadas en Madrid y explica por qué un expediente judicial pasa meses en el limbo pese a existir decisiones previas en otros casos parecidos. Atenta a: el auto definitivo que dicten los jueces en Barcelona para archivar el sumario o explorar otro recurso.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "Vox se querella contra Sánchez y Bolaños tras el informe de la UCO sobre el 'caso cloacas'",
-   "summary": "Acude al Supremo para que se investigue al presidente y al ministro por participación en organización criminal y tráfico de influencias Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/03/6b11500621efa074378b4580.html",
-   "source": "El Mundo",
-   "date": "2026-12-03T20:58:07+00:00",
-   "others": [
-    {
-     "source": "elDiario.es",
-     "title": "🎙 PODCAST | La UCO y Pedro Sánchez: el informe, la cloacas y el conflicto de intereses",
-     "link": "https://www.eldiario.es/un-tema-al-dia/podcast-uco-pedro-sanchez-informe-cloacas-conflicto-intereses_132_13715247.html"
-    }
-   ],
-   "score": 2,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962982493069.jpg",
+   "image": "https://static.eldiario.es/clip/1f452fb3-2e0e-4670-b240-6949716c9df2_16-9-discover-aspect-ratio_default_0.jpg",
    "id": "s19",
    "ai": {
-    "esencial": "El partido reclama al Supremo abrir una causa especial y registrar La Moncloa tras reunir la Guardia Civil 22 indicios contra el presidente en funciones.",
-    "porque": "La maniobra pretende esquivar los plazos de la Audiencia Nacional y Anticorrupción para acelerar la posible imputación de ambos dirigentes por supuestas injerencias judiciales en favor del entorno socialista.",
-    "contexto": "La causa investiga supuestas gestiones desde la sede de Ferraz para obstaculizar procesos abiertos. El juez instructor Santiago Pedraz recibió el atestado policial, que atribuye al jefe del Gobierno «un papel relevante y de responsabilidad», y consultó al Ministerio Público sobre su imputación; este reclamó interrogar antes a los ya encausados. La formación de Santiago Abascal, que ya ejercía como acusación popular, optó por no esperar ese trámite y denunciar delitos de organización criminal y tráfico de influencias. Su escrito también señala a la presunta fontanera Leire Díez, al exdirigente Santos Cerdán y al empresario Javier Pérez Dolset.",
-    "cafe": "Dos figuras legales explican este movimiento: el aforamiento y la acusación popular. Mientras el primero impide que un juez ordinario investigue a altos cargos y reserva esa tarea al Alto Tribunal, el segundo permite a un partido querellarse sin ser víctima directa del supuesto delito. Esa combinación suele convertir los juzgados en un tablero paralelo cuando una formación rechaza esperar el ritmo de los instructores iniciales. Atenta a: si los magistrados admiten la denuncia de inmediato o aguardan al resultado de las declaraciones previas.",
+    "esencial": "El Institute for Remigration plantea en un documento de más de 70 páginas crear un ministerio propio y expulsar incluso a nacidos en España.",
+    "porque": "La hoja de ruta cobra peso político mientras el PP asume la entrada de la formación en el Ejecutivo, poniendo en jaque el arraigo legal, la concesión de permisos y derechos básicos de ciudadanía.",
+    "contexto": "El giro arrancó en julio de 2025, cuando la diputada Rocío de Meer cifró en ocho millones los potenciales afectados; tras un rechazo inicial, los populares acabaron asumiendo echar a quien delinca sin importar su situación legal. Un año después, De Meer participó en Oporto en la cumbre ultraderechista Resum26 reivindicando el «alma cristiana» del país. El texto recién publicado, que cita al Instituto Juan de Mariana y a la Fundación Disenso, propone un observatorio para evaluar la asimilación lingüística e identitaria, enviar residentes a terceros países y sustituir mano de obra extranjera por fábricas y campos robotizados.",
+    "cafe": "Para tu entorno cotidiano, esto supondría someter a compañeros de clase o trabajo con raíces migrantes a exámenes de lealtad cultural para mantener su residencia. Jurídicamente, sin embargo, la propuesta choca con la Constitución española, que impide retirar la nacionalidad a los españoles de origen, y con las normas comunitarias sobre asilo y libertades individuales. Que figure en un programa no implica que sea legalmente aplicable sin reformas profundas. Atenta a: qué peso real tienen estas medidas en las conversaciones de Gobierno y qué líneas rojas fijan sus socios de coalición.",
     "v": 2
    }
   },
@@ -533,26 +591,26 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "Un país que da miedo",
-   "summary": "Hoy el foco apunta a un presidente en funciones que niega tajantemente cualquier reunión o conocimiento de los hechos, pero mañana puede ocurrir que cualquier ciudadano, periodista o representante público quede a merced de las obsesiones de unos agentes policiales, de las inquinas de un togado o de las fullerías de un periodismo manipulador, bulero y…",
-   "link": "https://www.eldiario.es/opinion/zona-critica/pais-da-miedo_129_13714378.html",
-   "source": "elDiario.es",
-   "date": "2026-12-03T20:58:06+00:00",
+   "title": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
+   "summary": "Feijóo y Abascal acuerdan un mando único comunicativo y ocultar la identidad de los negociadores. No se informará de las reuniones, solo del contenido pactado. El proceso durará de cuatro a seis semanas",
+   "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
+   "source": "El País",
+   "date": "2026-12-04T04:30:01+00:00",
    "others": [
     {
-     "source": "La Vanguardia",
-     "title": "Junqueras advierte que apelar únicamente al miedo “solo reforzará” al PP y Vox",
-     "link": "https://www.lavanguardia.com/politica/20261203/11700278/junqueras-advierte-apelar-unicamente-miedo-reforzara-pp-vox.html"
+     "source": "EL PAÍS",
+     "title": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaVZoQjNlS0pkQ05Ld1Q0eUJ5VlZKYnFFWVZ6MlByNU5RSE9MaWZEX3ZLUGZJWjh0eHZyNFV6bDZnRWItYnMyZFgwOFdndE9lNG5kajVqWVduVWhxdVU1dXppMm5GTTY0VjR5QldIaGlOa2d0ektTeFpHanlnWGVDOTRYVUFQR1Vqckk0UHIzaDN0enZDQTR3cV9hbW5DLWNZZFVjU0xlSmxnNHB5WGRmM3NORmJXc1pQbVhqdWFzRG51YjkxRU4xRTR3TExqVU9ONXotdXRGYlNjdmJlTnkxUUVPclhKNkVMbzUxQ0c3eGJBRFRQdGxhcUlXUVgyZWR1RjVBaHZR0gGaAkFVX3lxTE4yQ2tiSzVPR1FNRHdPLTE3SVZGUjlPQi1BNzU4cm8zWHZ2b2FibXdTVk80N3dhWnpIOXBodkZuVTgwT1RPVXBTb2hJdzF3WjV4Ykg0ejNHU3dSN0d0V3JEN1hmTUdINkdSUXdFY2staFdYYmpzaVdhYUFUTFk0LVUxaTE5amFDVGRqYWg5R0kzdFNrSXdud0NlVjlJZDNKTk1XNjJKeFJvdGhIM0FwNm4xSjBQT0ZVLVdac1VEQ3A5WFBBTDU2OEFKMXAyaTRsaWdRU2w4b0NabGJYWEVpUGY2WkhsTUxPWEJuaDJBTnhlcGtCMTQ1UWtaRFo4cWFSNWRZa3dFRUFnR2xjTGpZejRlMEUwd0pqMmFIdw?oc=5"
     }
    ],
    "score": 2,
-   "image": "https://static.eldiario.es/clip/a80acacc-1e1e-458c-9e1c-26ef2d5f2966_16-9-discover-aspect-ratio_default_0.jpg",
+   "image": "https://imagenes.elpais.com/resizer/v2/WIEQDC7R7JFMDFDXAOTZKZVJPI.jpg?auth=7c4e306e475fa502d6bea1af6c65afe98a88e0e85c8f78209b8188f4755460ca",
    "id": "s20",
    "ai": {
-    "esencial": "El texto alerta de un deterioro de las garantías democráticas tras el atestado policial contra el presidente en funciones y el señalamiento a periodistas.",
-    "porque": "Sostiene que permitir investigaciones policiales por iniciativa propia y sin orden judicial previa vulnera los contrapesos del Estado de derecho y deja expuestos a ciudadanos y representantes públicos ante actuaciones discrecionales.",
-    "contexto": "La columna reacciona a la difusión del dosier de la UCO sobre el caso Leire, que incluye números de teléfono y DNI de informadores y apoya sospechas en conversaciones de terceros. También critica que mandos del cuerpo instruyan pesquisas donde figuran como presuntos perjudicados, mientras el líder socialista niega cualquier reunión o conocimiento. El autor vincula esta situación con una deriva iniciada en 2023, citando la condena a un fiscal general sin pruebas directas, y recuerda que se produce semanas antes de la previsible entrada de la ultraderecha en el Ejecutivo junto al PP de Feijóo tras la querella contra Félix Bolaños.",
-    "cafe": "En democracia, la policía judicial funciona como brazo técnico subordinado: no elige objetivos ni abre pesquisas autónomas, sino que ejecuta órdenes concretas de jueces o fiscales. Cuando se cuestiona ese límite y aparecen datos privados de terceros en un sumario, lo que se discute afecta a derechos básicos como la intimidad o el secreto profesional frente al poder punitivo. Atenta a: si el magistrado da validez jurídica a esas diligencias o si las defensas reclaman anular parte de la investigación por defectos de forma.",
+    "esencial": "Feijóo y Abascal pactan ocultar los nombres de sus negociadores, centralizar la comunicación y cerrar el acuerdo en un plazo de cuatro a seis semanas.",
+    "porque": "Al comunicar solo los acuerdos ya cerrados y evitar filtraciones de cada reunión, ambos partidos buscan impedir presiones externas o choques internos que descarrilen la formación del Ejecutivo.",
+    "contexto": "La fórmula responde a los roces que marcaron pactos autonómicos anteriores entre ambas formaciones. Tras las elecciones municipales y regionales de 2023, las negociaciones en comunidades como Extremadura, Aragón o la Comunidad Valenciana se alargaron entre reproches públicos, cesiones visibles de consejerías y desacuerdos retransmitidos en directo. Aquella etapa terminó de fracturarse en julio de 2024, cuando la dirección nacional de la formación de extrema derecha rompió los ejecutivos territoriales por el reparto de menores migrantes. Frente a aquel desgaste, las cúpulas nacionales intentan ahora blindar el proceso bajo estricto control de sus aparatos.",
+    "cafe": "Que una coalición de gobierno se negocie sin actas ni portavoces conocidos significa que la ciudadanía conocerá las cesiones en educación, vivienda o derechos sociales cuando ya estén firmadas, sin margen para el debate público previo. Para quien sigue la política como votante joven, esa opacidad dificulta saber qué línea roja cedió cada partido a cambio de qué ministerio. Atenta a: si el calendario de mes y medio se cumple sin fisuras o si algún dirigente territorial rompe el silencio pactado.",
     "v": 2
    }
   },
@@ -615,9 +673,9 @@
      "link": "https://cincodias.elpais.com/opinion/2026-12-04/vox-y-la-migracion.html"
     },
     {
-     "source": "Cadena SER",
-     "title": "Garamendi (CEOE) replica a Vox \"dejar de ser populistas\" y afirma que \"siempre\" ha defendido la inmigración legal",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdkgxNUMwS09vSjJWaDc0blJoQnlrYzNkZ2ZJVGNMeHowbE54S1dBa3ZJbGpFb0x6SXdadm5DOG0xQWtFc3VJOTNhRzV1ZnlPTGNQcWtCVEg0NGIxSWc0Q2VzdjZXRTZVak5qT3FoN1FUX1pkMVA5endHQkpmMkI2em0tWWltNEFRR0FqdVFVdDRfTGZTQ2VudUlfWEFZQXh5X0FQRU1oVWZLNzZJcjY1Ym1PdktGRWxzQ1FmNm95bV94aE9sOE1Sb0ZtdmZQNjRhOTVHbFdDVkhjbkg4aGt0c2tWZ1Z5Sk9hYkNzVHpYZEl6dUXSAYcCQVVfeXFMTURya0EtRkpxVkNGRzk5cnpiMkIxblpJSlRfSXVRT0E1emt2TGF4RGtkdjVqdjlJb29FSGh1S2lsNUtOR29wU211cHRRaHFXRlR4SDQ0YTgzSWI5a0FvSmIwa0h1UjZSa0VjYVN3YmRubDJ2dTFoUUdrQ0pOdWtCRHJ2LW04LVkxWGZmM2F3ZlRSWFNQSVd1Z01JRDBscXVpNkxtdEFtRWpmVHVVcHRwVHkwd0pfT1JDTmQ3UGFxR0NwdVBiWkxFZW1pNVZhUkFkalJjMkMzbXIzQUVtYWJKLWFNcGhNc3B3cF9tU3lObTdWcG1US0FCQ1NZVWVOeUFWV09yUU1kZm8?oc=5"
+     "source": "Onda Cero",
+     "title": "Choque entre la CEOE y Vox: Garamendi dice que una inmigración legal es \"buena\" y Vox responde que \"sí, pero para que los salarios no suban jamás\"",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPMlJiY0F0MjkwN1czM0ZMWWwxYS1fc1AteHJQRlRFalhQNGFqM2pDbmZ6OTEzeTJ6VW9EbmpYS09tVXdCNXFWZXV5aWN1VUwxMnlIN2pWUFdLQkdkMTRLbzZDUUh2WVo5SmFVT0VLTmNpNWdIYU9PdVZOSkNZcVg0WUxrRFpScmdHbDFaM0ZKYWtkSzEtODVpM2MteVVENU1oQzdjSWx5dlNaekFqT1k0OGlnaC1Lenl2VjRGRmdwVC1xY2o4aHNmajZEdHNNYmI3dERKN3lTQ2RGS1V4bXpnN1lac1hLekktQjJWekFsLWVrSEc4ZHQ4Ykw5Z3hob2pMTE9aeDBrNHg4aFlSSG11MEF2MNIBkwJBVV95cUxOdTV2Q3NRNmxyV3IxU0U1UHJGU3JFSHFFQW01RGVPWU1JODRQV0xJb3oza3R6MWtpYi1ieGRHaGRIOHR6TlFBLXBsRnRLWnJDMXZOQ3pCSFFRUWV3ejJXekZOUVJqWXIwMHJhODZWWEphMS1KeXdQdGczR3FFM0VXeEVKa3dJMkFIdDNVTGJENG9YT19ldENEdXFCX1hFMWl2SjM0dkNkd3NFemg4ZXh3Yk51a1JzVDgzMHI1dnBva0RzenF3U0ZjcVJ1MVktUlBLV3M5YlNJZ3VBRGdYOEFJU25qTHdHeFVVWUp0ZHY1eDE1TFhIT1Nxek80bkhGanZJZnJxeEhDa1dzVEs5NkxBd3ZNUQ?oc=5"
     },
     {
      "source": "El Mundo · Economía",
@@ -644,16 +702,16 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "EEUU no invita a los jefes del FMI y el Banco Mundial al G20",
+   "title": "Trump excluye por primera vez en la historia de la Cumbre del G20 a los directores del FMI y el Banco Mundial",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0o2Wk5WU2ZjSUtsZUNEdS04RWpBNk1yci11N3pwaEpqaW1wM1ZBSjhpUjFPcVBFcldib3dPNmdPVGNnLS15bEN5NWdoMGFKZXUxRW53a1dqalc3WklDZ0UzSHcyaHEyYjEzUmtTQXRNUldlVnY4aDhyenBDT2lvTGFRbXpPNDk2X1hBMTZzUk7SAZYBQVVfeXFMTWlBWUZKTjgyV21OREZialhKMkxJYXhpZUFkTnIwVWlYRF90S3I0YVFZTzh2WDMzalJKUmF1VDFBMWlqc2hlVjEtbGVaOUk4U2NHbDhoTlI2d0pFU0hPQ21TMDhsQk94VFQ1YlBUWFhOZlRaZVFKUkwwS3Z2THlqSktYZkx0NTZfS2pGM3NLVGw5R3NfWk13?oc=5",
-   "source": "el boletin",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbUFQVGZsdk9YWWEtdFZSWnFITVRQWnRDV0Z5dHJrOEtlSG5SUk01RHRPaWkwUFQ0TUFiVFZJX3FaNVl3eGtuODlPa3cwdWU0M21wRjdidnNRaTF4RnJVWVl1X01PeFhYY2xZZkFKRnN3TDcwdDl5cE5vdkFPS3FaRF9oazVsQjhYeU03ZTA3c0FnT2VpRVNlUVJjaVc5NEhhRHI3SV9XdmRqeTdORVc0Y0U5Ulk5WXdERVBDMlVB0gHDAUFVX3lxTE9meVBTdHBobFlDb3RwM0M4Y3p2T1ZBMDdWYlBiN3dxM0tsRnNjT2RCQkgzQm12bm1wdmJ6d2hIbjA4MDlSSDByMmtFck1Sb0JLcF9MWUxEanZMdG81YTBuWDM1QUpaZ3ZzWVZfbmdKYU5ES0JpWU1aTVczMURNRFYxdTE3OFp0ek9xcmk1WlZWSmFReFlTTG92TEMyUTNULU1TeWtld1R2a0JqWWhKTjNSWUtfMVRBQlNuSTlnM0d0Sk5pZw?oc=5",
+   "source": "OkDiario",
    "date": "2026-12-03T16:13:49+00:00",
    "others": [
     {
-     "source": "OkDiario",
-     "title": "Trump excluye por primera vez en la historia de la Cumbre del G20 a los directores del FMI y el Banco Mundial",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbUFQVGZsdk9YWWEtdFZSWnFITVRQWnRDV0Z5dHJrOEtlSG5SUk01RHRPaWkwUFQ0TUFiVFZJX3FaNVl3eGtuODlPa3cwdWU0M21wRjdidnNRaTF4RnJVWVl1X01PeFhYY2xZZkFKRnN3TDcwdDl5cE5vdkFPS3FaRF9oazVsQjhYeU03ZTA3c0FnT2VpRVNlUVJjaVc5NEhhRHI3SV9XdmRqeTdORVc0Y0U5Ulk5WXdERVBDMlVB0gHDAUFVX3lxTE9meVBTdHBobFlDb3RwM0M4Y3p2T1ZBMDdWYlBiN3dxM0tsRnNjT2RCQkgzQm12bm1wdmJ6d2hIbjA4MDlSSDByMmtFck1Sb0JLcF9MWUxEanZMdG81YTBuWDM1QUpaZ3ZzWVZfbmdKYU5ES0JpWU1aTVczMURNRFYxdTE3OFp0ek9xcmk1WlZWSmFReFlTTG92TEMyUTNULU1TeWtld1R2a0JqWWhKTjNSWUtfMVRBQlNuSTlnM0d0Sk5pZw?oc=5"
+     "source": "el boletin",
+     "title": "EEUU no invita a los jefes del FMI y el Banco Mundial al G20",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0o2Wk5WU2ZjSUtsZUNEdS04RWpBNk1yci11N3pwaEpqaW1wM1ZBSjhpUjFPcVBFcldib3dPNmdPVGNnLS15bEN5NWdoMGFKZXUxRW53a1dqalc3WklDZ0UzSHcyaHEyYjEzUmtTQXRNUldlVnY4aDhyenBDT2lvTGFRbXpPNDk2X1hBMTZzUk7SAZYBQVVfeXFMTWlBWUZKTjgyV21OREZialhKMkxJYXhpZUFkTnIwVWlYRF90S3I0YVFZTzh2WDMzalJKUmF1VDFBMWlqc2hlVjEtbGVaOUk4U2NHbDhoTlI2d0pFU0hPQ21TMDhsQk94VFQ1YlBUWFhOZlRaZVFKUkwwS3Z2THlqSktYZkx0NTZfS2pGM3NLVGw5R3NfWk13?oc=5"
     },
     {
      "source": "Atalayar",
@@ -667,10 +725,10 @@
    "sub": "mundo",
    "id": "s23",
    "ai": {
-    "esencial": "Estados Unidos excluyó por primera vez a los directores del FMI y del Banco Mundial de la cumbre del G20 celebrada en Miami.",
-    "porque": "La decisión altera la representación institucional de los organismos financieros internacionales en los debates económicos globales organizados por Washington.",
-    "contexto": "El movimiento se enmarca dentro de los cambios en la política exterior y de eventos impulsados por la administración estadounidense, apartando a figuras clave de la arquitectura financiera multilateral de un foro de esta magnitud.",
-    "cafe": "Los equilibrios en el G20 marcan las directrices macroeconómicas mundiales que acaban repercutiendo en los tipos de interés y la estabilidad financiera global. Atenta a: la reacción de los socios internacionales y de las propias instituciones excluidas ante este precedente.",
+    "esencial": "La cita tendrá lugar en Miami y rompe la tradición diplomática al dejar sin invitación a ambas instituciones financieras internacionales.",
+    "porque": "El veto debilita el multilateralismo económico y cuestiona el papel de los organismos que supervisan las crisis de deuda y la estabilidad financiera global.",
+    "contexto": "El foro nació para coordinar respuestas globales ante crisis financieras y cuenta habitualmente con el asesoramiento técnico de las entidades nacidas en Bretton Woods en 1944. Al ostentar la presidencia rotatoria de turno, el país anfitrión tiene la potestad de elaborar la lista de invitados. Por el momento no han trascendido los argumentos oficiales de Washington ni la respuesta formal de los directivos afectados.",
+    "cafe": "Aunque parezca una pelea de despachos lejana, estas instituciones funcionan como los bomberos financieros del planeta cuando un país entra en quiebra, algo que afecta directamente a la estabilidad de los precios, el empleo y los tipos de interés en Europa. Si la mayor potencia mundial deja de contar con los árbitros económicos tradicionales, cada gobierno tiende a proteger solo lo suyo. Atenta a: si los socios europeos del grupo exigen rectificar la lista de invitados o acuden sin protestar.",
     "v": 2
    }
   },
@@ -747,43 +805,6 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "Bitcoin se desploma mientras avances de la IA intensifican temores sobre la seguridad de las criptomonedas",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnZ6bTg4S1ZiRjBfU3ZvZFVhdnA3X1haV1dWRHNDLS12TXpIT2hWVkZSbElPTXVWVFdLUDc1Y29RQ1YzX1pGWTZTQnY4UUJpY3NqM3ZHczB5NHhtcWlBR0xFcHZFcVZQZVJFSXRDOFBKZld3Y05uZkstSU5GUkYxcFBkWWh4eXRub3Jiako4eUJfUlRIMjZ0Ql9qaE5HcmE0TlZrTTNlUUtZVWNNY3JzS093?oc=5",
-   "source": "CNN en Español",
-   "date": "2026-12-04T01:24:04+01:00",
-   "others": [
-    {
-     "source": "El Mundo · Economía",
-     "title": "Los avances en criptografía impulsados por la IA despiertan el temor a un \"día del Juicio Final\" para el Bitcoin",
-     "link": "https://www.elmundo.es/economia/dinero-inversion/2026/12/04/6b119c6ce4d4d8ea588b4586.html"
-    },
-    {
-     "source": "20minutos",
-     "title": "El Bitcoin se desploma a mínimo de dos años ante las alertas de seguridad de la IA en el encriptado",
-     "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bitcoin-desploma-riesgo-criptografia_7069490_0.html"
-    }
-   ],
-   "score": 3,
-   "image": "",
-   "sub": "empresas",
-   "more": [
-    "Personalidades del mundo de las criptomonedas y la ciberseguridad temen que los avances impulsados por la inteligencia artificial puedan socavar las herramientas de cifrado que utilizan las monedas digitales Leer",
-    "La caída se produce después de que Anthropic haya revelado que sus modelos de inteligencia artificial Claude habían identificado vulnerabilidades."
-   ],
-   "id": "s26",
-   "ai": {
-    "esencial": "La mayor criptomoneda cae a su nivel más bajo en dos años después de que Anthropic revelara que Claude ha detectado vulnerabilidades criptográficas.",
-    "porque": "Si los algoritmos rompen las barreras que resguardan los monederos digitales, la confianza en los ahorros virtuales se vendría abajo.",
-    "contexto": "El pánico vendedor lo han alimentado voces del propio sector cripto y especialistas en ciberseguridad, que temen que la nueva generación de modelos alcance un punto de no retorno —bautizado como el «día del Juicio Final»— capaz de dejar obsoleta la protección actual de las cadenas de bloques. Aunque estas redes presumen de ser inviolables gracias a su arquitectura matemática, el anuncio reciente ha demostrado que las herramientas avanzadas ya encuentran grietas reales en sistemas complejos, acelerando la huida de los inversores.",
-    "cafe": "Incluso si no inviertes en monedas digitales, este episodio muestra cómo la inteligencia artificial está cambiando las reglas de la ciberseguridad: la misma capacidad que sirve para proteger bancos o cuentas personales detectando fallos antes que los hackers también puede usarse para atacar sistemas que parecían invulnerables. Por eso el mercado reacciona con ventas masivas ante cualquier duda sobre la robustez técnica. Atenta a: si los desarrolladores lanzan actualizaciones urgentes de cifrado o si el pánico contagia a otras divisas digitales.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
    "title": "Trump dice que el presidente de la Fed, Warsh, le llamó antes de la decisión sobre los tipos de interés",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM0NvVUR3VUtKVl9GU2pnM2MzRkZ1SHZsOXJOcnliQ1U2OUdSWmZyU0tvcTFWTF9jMWRFRHFvYTU1Y1dLQk5talpkLWYtT25oRXVYNUU3SVRuUjV3QmxScEVPX2U4ckdzWGo1aUZDbkJtcDc0c1FDZk4xdVVVZkNqZC1pVUdsMGdWWmFMYTdDQlRWX2pDbjFDbjVWWmVxZGtoWFN2Z2hmZDZEUGU2YXdsTjA5SW1zSEY4cW1MV3VUa0RyOGRhY0drUnkxbVdIdzBocXdCSTZDMWthRTJyajNnNG93cGp5V3M?oc=5",
@@ -800,7 +821,7 @@
    "image": "",
    "inst": "Fed",
    "sub": "mundo",
-   "id": "s27",
+   "id": "s26",
    "ai": {
     "esencial": "El presidente estadounidense aprovechó esa supuesta conversación previa al cónclave monetario para reclamar un recorte de las tasas oficiales.",
     "porque": "Que la Casa Blanca airee contactos directos con el banco central antes de una votación pone en entredicho la independencia de la política monetaria frente a presiones políticas.",
@@ -829,7 +850,7 @@
    "image": "https://imagenes.elpais.com/resizer/v2/FVYIVCWWDBHJPLDXY4ALMAOVXA.jpg?auth=9b7a6911bab8c8b8c60047a51066c8483dde910732fe6fb8dbea260f05061e71",
    "inst": "Datos oficiales",
    "sub": "empresas",
-   "id": "s28",
+   "id": "s27",
    "ai": {
     "esencial": "El supervisor certifica que las entidades bancarias resistirían shocks geopolíticos y un posible desplome del sector de la inteligencia artificial.",
     "porque": "Sin disciplina en las cuentas públicas, el próximo Ejecutivo tendría menos margen para amortiguar crisis externas sin que la desconfianza acabe golpeando la financiación bancaria.",
@@ -858,7 +879,7 @@
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2024/03/27/17115406098414.jpg",
    "inst": "Datos oficiales",
    "sub": "bolsillo",
-   "id": "s29",
+   "id": "s28",
    "ai": {
     "esencial": "El encarecimiento alcanza a localidades de más de 25.000 habitantes, con una subida media del 12,2% nominal en el segundo trimestre.",
     "porque": "Los sueldos avanzan por debajo de ese ritmo, dificultando aún más emanciparse o comprar casa, aunque el organismo descarta de momento una burbuja inmobiliaria.",
@@ -869,37 +890,29 @@
   },
   {
    "sec": "economia",
-   "lang": "es",
+   "lang": "en",
    "region": null,
-   "title": "La herencia de Warren Buffett: ¿quién recibirá su fortuna de 160.000 millones de dólares?",
-   "summary": "El 99,5% de la fortuna del legendario inversor irá a parar a las fundaciones gestionadas por sus tres hijos, que deberán destinar todo el dinero a obras benéficas antes de 2034 Leer",
-   "link": "https://www.elmundo.es/economia/2026/12/03/6b111de7fdddffc6058b4592.html",
-   "source": "El Mundo · Economía",
-   "date": "2026-12-03T12:18:55+00:00",
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Business",
+   "date": "2026-12-04T05:45:05+00:00",
    "others": [
     {
-     "source": "BBC",
-     "title": "Dónde irá a parar la herencia de más de US$150.000 millones que dejó Warren Buffett",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaVTlXci0xeUpJeEJxRmhlcXFnU3dzMFRta2NJWHJXcGNEeURGc29XMFg0M1RaSm80dUpVck5oaG5VWjBJNnNiRkdrUW1taV90VWgtRjFXNHV0RUlM0gFiQVVfeXFMUDJ2WVM5dEJCYUZ4RHg4Y3ppWWo3YjNKNWxZWGZEM2t6QVRHMEJDZ3VNZmNKdXBOZTdMY2h3V0RRNjJSQllXWGxjQlVnQXJ3MFdHQmtGWmw3amRQWjBNWll3a2c?oc=5"
-    },
-    {
-     "source": "El Mundo · Economía",
-     "title": "La reflexión de Warren Buffett sobre la felicidad: \"Si no eres feliz teniendo 100.000 dólares, tampoco vas a ser feliz teniendo 100 millones\"",
-     "link": "https://www.elmundo.es/economia/2026/12/02/6b10056ee85ece8d2e8b459e.html"
+     "source": "BBC · Technology",
+     "title": "Bitcoin hits two-year low over AI encryption fears",
+     "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "score": 3,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17962846253974.jpg",
-   "sub": "mundo",
-   "more": [
-    "El multimillonario filántropo estadounidense ha muerto a los 96 años Leer"
-   ],
-   "id": "s30",
+   "score": 2,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+   "sub": "empresas",
+   "id": "s29",
    "ai": {
-    "esencial": "Tras fallecer a los 96 años, sus tres hijos heredarán personalmente el 0,5% —unos 800 millones de dólares— y gestionarán el reparto filantrópico.",
-    "porque": "La decisión concentra en solo ocho años el despliegue de uno de los mayores patrimonios privados de la historia hacia proyectos sociales y educativos, sin crear una dinastía familiar ociosa.",
-    "contexto": "Conocido como el Oráculo de Omaha, el inversor levantó su imperio apostando a largo plazo por gigantes como Coca-Cola, Apple, Bank of America o BYD. Coherente con su filosofía de no legar fortunas que permitan vivir sin trabajar, ha canalizado casi todo su capital hacia cuatro entidades: la Susan Thompson Buffett Foundation y la Sherwood Foundation, centradas en educación y justicia social en Nebraska bajo dirección de Susan (73 años), junto a la Howard G. Buffett Foundation y la NoVo Foundation, dirigidas por Howard (71) y Peter (68). El plazo límite de 2034 responde precisamente a que, para entonces, la primogénita cumplirá 81 años.",
-    "cafe": "Más allá del gesto benéfico, esta fórmula responde a una práctica habitual entre grandes fortunas estadounidenses: evitar que las fundaciones se eternicen gastando solo los intereses del capital y obligarlas a liquidar el patrimonio entero en vida de los herederos. De ese modo, el donante controla que el dinero cumpla su objetivo antes de perderse en burocracia futura, mientras deja un colchón millonario pero acotado a su familia. Atenta a: qué causas globales reciben las primeras grandes partidas y cómo reaccionan las empresas ligadas a su legado bursátil.",
+    "esencial": "El bitcoin cayó más de un 10% en 24 horas hasta situarse en los 51.575 dólares.",
+    "porque": "La alerta de OpenAI, Microsoft, Google y Anthropic sobre vulnerabilidades ante la inteligencia artificial y los ordenadores cuánticos amenaza la seguridad de las carteras digitales.",
+    "contexto": "La Administración de EE. UU. pactó con seis gigantes tecnológicas un calendario para implantar estándares de seguridad voluntarios antes de finalizar 2026. La medida responde a un aviso previo de la Agencia de Seguridad Nacional (NSA) sobre descubrimientos recientes en IA que suponen una amenaza significativa para el cifrado de datos sensibles.",
+    "cafe": "Aunque uses contraseñas robustas o autenticación de doble factor, la seguridad global de las aplicaciones bancarias o de mensajería depende de unos sistemas criptográficos que ahora mismo se están cuestionando a nivel industrial. Atenta a: si los ciberataques basados en IA se aceleran, los bancos y plataformas exigen cambios de claves urgentes a los usuarios.",
     "v": 2
    }
   },
@@ -922,7 +935,7 @@
    "score": 2,
    "image": "https://imagenes.elpais.com/resizer/v2/GQYQHIDJYRF3VDTQT5JYNLQA34.jpeg?auth=554472afd3b3db76535a47bc26fcd665e2077145faf58850a85be458f7264c78",
    "sub": "mundo",
-   "id": "s31",
+   "id": "s30",
    "ai": {
     "esencial": "El partido estudia fichar un perfil técnico sin carnet para liderar la cartera económica, aunque la crispación política actual reduce la lista de aspirantes.",
     "porque": "De este nombramiento depende la interlocución con el Eurogrupo, la confianza de los mercados en las cuentas públicas y la gestión de las reglas fiscales tras una etapa de fuerte enfrentamiento político.",
@@ -950,7 +963,7 @@
    "score": 2,
    "image": "https://imagenes.elpais.com/resizer/v2/CPZMEE7DJNJPHLHCKOLYKDGKLE.jpg?auth=9c7c1c8388c76e7a63883fdb77b9fc6c3ae7441af4cf9340ca85b0b7decb98a2",
    "sub": "mundo",
-   "id": "s32",
+   "id": "s31",
    "ai": {
     "esencial": "La parálisis en Lavacolla afecta a 1.600 viajeros hasta el 17 de diciembre y deja sin empleo a 17 tripulantes al fallar sus aerolíneas proveedoras.",
     "porque": "Quedan en el aire 15.000 reservas hasta octubre de 2027, un revés para la conectividad del principal aeropuerto gallego tras la marcha de Ryanair que ha forzado la intervención de Consumo de la Xunta.",
@@ -958,6 +971,22 @@
     "cafe": "Si te cancelan un billete de golpe, guarda cada correo, recibo y comunicación con la empresa antes de reclamar. La vía oficial obliga a exigir primero el reembolso por escrito a la operadora y, si no contesta o no satisface la petición, acudir a la Agencia Estatal de Seguridad Aérea o a consumo. Muchas firmas recientes venden plazas sin tener aviones propios, lo que multiplica el riesgo de parones. Atenta a: si logran sustituto antes de Navidad o los viajeros acaban reclamando en masa.",
     "v": 2
    }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "El Banco de España teme la imputación de Escrivá por su reunión con Zapatero y la denuncia del ‘caso Plus U...",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQazNiWFZfOVkwMERyQzJIY1FGNmw1dVptZ3poeHl2Nk4zQ04zZU9KV3ltLXhpdWF0RUlFVHg2bWQtMDZjUnJwTm9ZaFd6b1J5VVpvdUJTQl9KMzNTRWpmMFh5VW9DTTE3SE93N2hfOWZ2M0dHZXhubnN4bDlpVV80YUlCN0NGZHR4MERWUmRWQTFQdHRUSXRTbVMzek5CbE1hM1hObC0tY0d0LXVJWllJZVpUUThuSS1KVDBOZ0pSenhOUUNEeUVzSURQR0dWQjhEV1pPVNIB2gFBVV95cUxOWk5KRHBQY05FN0VITW4xVmh5MDJIX0c0T1R0TTBnd3F6YmkxSWtnSFZuWXJvd2wwNWNHTVo5RkpvaVhzR1lZUjdMb2FkQlRUbWVaSjFuUkVWMGVIZGlSaENrOThvLXFMOG5mMFJqaU9yWHAxS05GdlZPeVhQdVVHUHAwVV9TX3RBMTJQTVJKRjhGTXhHUnZsZVdONXM5V1RyVzlRdnJmclprcG5FMlJIUHJDN3R6THY2d0ZNSDdLamI4WXJiWXkwV2VoZmRqdlN2eEtFekdULVppUQ?oc=5",
+   "source": "OkDiario",
+   "date": "2026-12-04T04:42:25+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "Datos oficiales",
+   "sub": "mundo",
+   "id": "s32"
   },
   {
    "sec": "international",
@@ -997,6 +1026,74 @@
   },
   {
    "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "Carney abandons 2030 climate target as his major projects bill advances",
+   "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+   "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · US & Canada",
+   "date": "2026-12-04T05:24:32+00:00",
+   "others": [
+    {
+     "source": "The Guardian · World",
+     "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+     "link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Canada’s controversial bill to fast-track projects clears House of Commons",
+     "link": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons?traffic_source=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+   "id": "s34",
+   "ai": {
+    "esencial": "La Cámara de los Comunes canadiense aprobó por estrecho margen el proyecto de ley C-39, que acelera a un año los permisos para grandes infraestructuras.",
+    "porque": "El giro del primer ministro prioriza el crecimiento económico y la construcción de oleoductos frente a los compromisos ambientales, desatando protestas de ecologistas, sindicatos y comunidades indígenas.",
+    "contexto": "El mandatario justificó en un mensaje en vídeo que prohibir los coches de gasolina o encarecer la vida a familias y empresas no resuelve los retos actuales de Canadá. La norma, que ahora pasa al Senado, incluye además una cláusula para intervenir en conflictos laborales y salió adelante tras imponer la disciplina de voto ante las críticas internas en su propio partido. Aunque la patronal celebra la reducción de burocracia, los conservadores votaron en contra por el exceso de poder federal. El dirigente ya había desmantelado previamente medidas de Justin Trudeau como el impuesto al carbono.",
+    "cafe": "Este volantazo refleja un dilema que también atraviesa el debate europeo: cómo frenar el cambio climático sin encarecer la luz, la gasolina o la compra a las familias. Que un líder con el perfil financiero del exgobernador bancario considere inviables las metas de final de década muestra que el coste de la vida pesa hoy más en las urnas que la agenda verde, aunque la factura ambiental recaerá sobre tu generación. Atenta a: si el Senado aprueba la ley sin enmiendas y si otros países rebajan sus compromisos.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "europe",
+   "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+   "summary": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
+   "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-04T05:24:06+00:00",
+   "others": [
+    {
+     "source": "BBC · Business",
+     "title": "Decision on Rosebank oil field likely to be pushed into next year",
+     "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "BBC · Politics",
+     "title": "Burnham says government 'not dragging our feet' over Rosebank decision",
+     "link": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b11628772-1796301447.jpg?resize=1920%2C1440",
+   "more": [
+    "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+    "There are splits in the Labour ranks over whether to give the green light to the project."
+   ],
+   "id": "s35",
+   "ai": {
+    "esencial": "La ministra británica Miatta Fahnbulleh descarta resolver antes del 25 de diciembre el futuro de una reserva de hasta 500 millones de barriles.",
+    "porque": "Se disputan 6.600 millones de libras en inversión empresarial, el empleo industrial, el suministro energético del país y el cumplimiento de los compromisos de descarbonización.",
+    "contexto": "El campo, situado a 130 kilómetros al noroeste de las islas Shetland y operado por Ithaca Energy junto a la alianza de Shell y Equinor, obtuvo luz verde conservadora en 2023. Sin embargo, un tribunal escocés anuló el permiso en enero de 2025 por deficiencias en su evaluación ambiental. Aunque el Ejecutivo autorizó el proyecto gasístico Jackdaw en octubre, este expediente acumuló seis veces más alegaciones en un proceso cuasijudicial. Mientras cerca de cien diputados laboristas exigen frenarlo, otros compañeros de bancada y los sindicatos reclaman aprobarlo; figuras como Andy Burnham rechazan que el retraso sea intencionado.",
+    "cafe": "La clave para entender este freno judicial está en las llamadas «emisiones de alcance 3». No miden lo que contamina extraer el crudo de la plataforma marina, sino todo el dióxido de carbono que expulsarán los coches, aviones o calderas cuando ese combustible se queme finalmente. Al obligar los jueces a contabilizar ese impacto futuro, cualquier nuevo macroproyecto fósil en Europa queda expuesto a ser tumbado en los tribunales. Atenta a: si la resolución final logra blindarse legalmente o si reabre nuevas demandas ecologistas y una rebelión parlamentaria.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
    "lang": "es",
    "region": "europe",
    "title": "Meloni hace de \"embajadora\" de Abascal ante Von der Leyen en Roma",
@@ -1017,103 +1114,44 @@
    "more": [
     "Gathering in Rome allows Italian PM to position herself as a unifying figure of various political factions ahead of series of key elections All roads lead to Rome for European far-right leaders – including France’s Marine Le Pen and Spain’s Santiago Abascal – as they gather in the Italian capital from Friday for Atreju, the annual political festival…"
    ],
-   "id": "s34"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "latam",
-   "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-   "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-   "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · Latin America",
-   "date": "2026-12-04T04:22:31+00:00",
-   "others": [
-    {
-     "source": "Al Jazeera",
-     "title": "Rapturous scenes as Venezuela opposition leader returns from exile",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/rapturous-scenes-as-venezuela-opposition-leader-returns-from-exile?traffic_source=rss"
-    },
-    {
-     "source": "BBC",
-     "title": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DN3U2SkpPREVZWm9YNndSZHQ2YkRDV0xyNDV3WkE5cVhlZXVaUTkxWFZibFJobU1WTTlQWWRlUTdTd05EdFpiczdoTGxDU294VjFxR1dhWHNEdUJP0gFiQVVfeXFMT3pGc1psbHN5MFk1dUVSeWpCcnBJenRwMlJQZVBNWTJrUlhhR0pMZkhSVjhBU2V2eUdUR0EwbEpnX1JZZ1ZWN1VWZjJrNlFwMGpOczlHcDYtVHNxd20wVzZXMGc?oc=5"
-    }
-   ],
-   "score": 3,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
-   "more": [],
-   "id": "s35",
-   "ai": {
-    "esencial": "El excandidato presidencial de 77 años aterriza desde Madrid tras dos años fuera, recibido por multitudes que exigen «elecciones ya».",
-    "porque": "Su vuelta eleva la presión ciudadana para convocar votaciones el próximo año y poner fin a un Ejecutivo interino que no ha salido de las urnas.",
-    "contexto": "En 2024, tras quedar apartada María Corina Machado, el diplomático asumió la candidatura frente a Nicolás Maduro; Washington y la Eurocámara avalaron su triunfo, pero una orden de arresto por conspiración forzó su huida. El tablero cambió este enero, cuando fuerzas estadounidenses capturaron al mandatario chavista, hoy preso en Nueva York junto a Cilia Flores por narcoterrorismo. Desde entonces, la exvicepresidenta Delcy Rodríguez dirige el país y el Parlamento prometió hace semanas levantar los vetos políticos, tras volver la propia Machado en octubre.",
-    "cafe": "Un cambio de régimen no equivale automáticamente a tener democracia: primero hace falta reconstruir censos, tribunales independientes y garantías para que votar sirva de algo. Para la diáspora latinoamericana en las universidades europeas, este momento decide si sus familias recuperan derechos básicos o si la incertidumbre económica se prolonga, además de influir en los precios del petróleo que afectan a la energía global. Atenta a: si quienes mandan hoy en Caracas ponen fecha al calendario electoral y aceptan observadores extranjeros.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "us",
-   "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-   "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-   "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · US & Canada",
-   "date": "2026-12-03T22:51:20+00:00",
-   "others": [
-    {
-     "source": "BBC",
-     "title": "Jensen Huang says alleged spy he had affair with asked for job at Nvidia",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVVXdCcjNSd0NnbGQzVnF6c1piSWFKYTVUNWFVWVNrOTd3MGlxTUh0dnVQZFREb3B1TmhCZFY5czYzM01Kdkd2V25UQThLRG53TDdLejViMHRxcVZOdWI0?oc=5"
-    }
-   ],
-   "score": 3,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
-   "more": [
-    "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang."
-   ],
    "id": "s36",
    "ai": {
-    "esencial": "El director jurídico Tim Teter desveló a puerta cerrada que recomendó rechazarla para relaciones gubernamentales porque su empresa en Singapur ya levantaba sospechas.",
-    "porque": "Que el consejero delegado ocultara ese dato en su propia comparecencia agrava las dudas sobre un desvío ilegal de procesadores en plena batalla por la supremacía tecnológica.",
-    "contexto": "El congresista demócrata Gregory Meeks detalló que la compañía cuestionada se llama Megaspeed y estaba bajo vigilancia por presuntas irregularidades. Tras escuchar esa versión, el republicano Brian Mast acusó al fundador de la tecnológica de «ceguera deliberada» y de contradecir a su equipo legal. El escándalo arrancó el mes pasado, cuando la revelación de sus aventuras extramatrimoniales llevó al empresario a dimitir, aunque fue restituido días después. Mientras el Gobierno chino niega que la mujer sea una agente suya, Washington prepara la primera audiencia pública para el jueves.",
-    "cafe": "Los chips avanzados funcionan hoy como el petróleo del siglo XXI: quien los fabrica controla qué universidades, empresas y ejércitos pueden entrenar los modelos de inteligencia artificial más potentes, motivo por el cual las autoridades estadounidenses prohíben venderlos a ciertos países. Si una empresa intermediaria logra saltarse esos controles usando contactos personales dentro de los gigantes de Silicon Valley, las sanciones pierden efecto y la tecnología cae en manos rivales. Atenta a: si la comparecencia en abierto demuestra negligencia y desencadena multas o nuevas restricciones comerciales.",
+    "esencial": "La cita reúne desde el viernes en el festival político Atreju a dirigentes de la ultraderecha europea, incluida la líder francesa Marine Le Pen.",
+    "porque": "El encuentro busca alinear estrategias entre facciones hasta ahora divididas y ganar influencia sobre el rumbo político europeo antes de varias citas electorales decisivas.",
+    "contexto": "Atreju es el encuentro político anual que organiza el partido Hermanos de Italia y que tradicionalmente sirve de escaparate para la derecha europea. Aunque en el Parlamento Europeo las fuerzas participantes se reparten entre los Conservadores y Reformistas y el grupo Patriotas por Europa —donde coinciden las formaciones española y francesa—, comparten agenda sobre control fronterizo y soberanía nacional. Desde su llegada al poder en 2022, la dirigente italiana ha cultivado una relación pragmática con la presidencia de la Comisión Europea, ganando peso como interlocutora dentro de las instituciones comunitarias.",
+    "cafe": "Aunque parezca una foto protocolaria en Italia, lo que se negocia en estos foros acaba influyendo en las normas que aprueba Bruselas sobre transición verde o derechos laborales y que luego se aplican en España. Si los partidos conservadores más escorados logran coordinarse más allá de sus siglas nacionales, ganan fuerza para condicionar leyes comunitarias o frenar iniciativas sociales. Atenta a: los mensajes conjuntos que salgan este fin de semana y a cómo reacciona el Partido Popular Europeo ante ese acercamiento.",
     "v": 2
    }
   },
   {
    "sec": "international",
    "lang": "en",
-   "region": "latam",
-   "title": "Record-breaking El Niño pushes global temperatures to new heights",
-   "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-   "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · Latin America",
-   "date": "2026-12-03T18:02:08+00:00",
+   "region": "europe",
+   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Europe",
+   "date": "2026-12-03T22:21:29+00:00",
    "others": [
     {
      "source": "BBC",
-     "title": "Record-breaking El Niño pushes global temperatures to new heights",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5abkFWdTh1RVFYZGV0TUlyWXBycTFFR0U5Nnl0THVqUUxfeHF4QjZxekltTEg5N3YxRVN1cnZ2NGpfdThwTGZmVEJPdVRFdUNyQTBDU0J4U0lXUE0?oc=5"
+     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVkdZRlo1UEg0bktOLWFxVU1HRnR6NlNGTUdXQ0dOdE83TVJvQkgwWkNXTXlzRnZSZXNpZ2YwRlRLRFZSWFRIZHdkWDBmV1FmUjlyT1JPYjlzZ28?oc=5"
     },
     {
-     "source": "BBC · US & Canada",
-     "title": "How is El Niño impacting global weather?",
-     "link": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss"
+     "source": "The Guardian · World",
+     "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+     "link": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
     }
    ],
    "score": 3,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
-   "more": [
-    "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body."
-   ],
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
    "id": "s37",
    "ai": {
-    "esencial": "Noviembre superó por primera vez los dos grados sobre la era preindustrial, según datos provisionales, con el fenómeno todavía lejos de su pico máximo.",
-    "porque": "Esta anomalía agrava los desastres climáticos al menos hasta bien entrado 2027, poniendo en jaque la seguridad alimentaria y las infraestructuras globales.",
-    "contexto": "El episodio actual es el más intenso desde 1950, cuando comenzaron las mediciones, superando a los de 1982, 1997 y 2015, según la Organización Meteorológica Mundial. En el océano Pacífico central y oriental, el agua ya rebasa en más de tres grados su media histórica y podría rozar los cuatro entre diciembre y enero. Aunque este ciclo natural surge cada dos a siete años al cambiar los vientos, su calor se suma hoy al cambio climático humano: el récord mensual anterior estaba en 1,78 grados según el servicio europeo Copernicus. Ya castiga con lluvias a Perú y con sequía a Centroamérica.",
-    "cafe": "Aunque ocurra en el otro lado del planeta, altera las corrientes de aire que deciden si en Europa tendremos un invierno más frío y seco de lo habitual o cosechas más caras. Cuando se dispara el calor oceánico en América, suben los precios de alimentos básicos que importamos —como el café, el cacao o la soja— y se tensionan los objetivos del Acuerdo de París, que buscaba no rebasar el grado y medio anual. Atenta a: si la confirmación oficial de la próxima semana ratifica el umbral histórico y qué ocurre cuando la oscilación alcance su punto álgido.",
+    "esencial": "Al menos cinco personas murieron este jueves en el distrito de Obolon y 31 resultaron heridas en distintos puntos de la ciudad.",
+    "porque": "El volumen de proyectiles satura las defensas antiaéreas, obliga a la población a refugiarse en el metro y rompe cualquier tregua en la rutina diaria.",
+    "contexto": "El impacto en el tejado se produjo pocos minutos después de levantarse una alerta aérea sobre una zona atacada tres jornadas seguidas, llevando al alcalde Vitali Klitschko a decretar el viernes día de luto. La víspera fallecieron otras 25 personas en el país, incluido un músico frente a la Ópera Nacional, donde la onda expansiva dañó la embajada alemana y llevó a Berlín a convocar al embajador ruso. En paralelo, ataques ucranianos causaron tres muertos en Belgorod y Lugansk, mientras Vladímir Putin mantiene su rechazo a un alto el fuego desde 2022.",
+    "cafe": "El empleo de drones propulsados a reacción, mucho más veloces y difíciles de interceptar, busca castigar la vida civil a plena luz del día en lugar de limitarse a infraestructuras nocturnas. Que la metralla roce representaciones extranjeras recuerda además la cercanía física del conflicto para los socios europeos y eleva la presión política sobre las capitales occidentales. Atenta a: si los socios aliados refuerzan de urgencia el escudo aéreo sobre el país ante esta nueva capacidad ofensiva.",
     "v": 2
    }
   },
@@ -1195,22 +1233,52 @@
    "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
    "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
    "source": "BBC · Asia",
-   "date": "2026-12-04T05:10:30+00:00",
+   "date": "2026-12-04T05:42:14+00:00",
    "others": [
     {
      "source": "The Guardian · World",
-     "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-     "link": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding"
+     "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks"
     }
    ],
    "score": 2,
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
+   "more": [
+    "The supermarket chains have been formally found to have acted unlawfully, but there are troubling tactics still playing out in the aisles Get our breaking news email , free app or daily news podcast Australia’s dominant supermarkets, Coles and Woolworths, have spent years playing pricing games with something as important as the food on your table – pushing…"
+   ],
    "id": "s40",
    "ai": {
     "esencial": "Un tribunal federal concluye que la cadena australiana disfrazó subidas de precio como ofertas en 260 productos cotidianos, cobrando más que un mes antes.",
     "porque": "La compañía afronta sanciones cuantiosas aún por fijar, igual que su competidora Coles tras perder un pleito similar en mayo, lo que refuerza el cerco legal sobre un duopolio con dos tercios del sector.",
     "contexto": "El organismo regulador demandó la campaña «Prices Dropped» en artículos como galletas o detergente tras detectar alzas previas efímeras. El juez Michael O'Bryan dictaminó que, si un producto no mantiene su tarifa de referencia al menos cerca de doce semanas, la rebaja resulta engañosa para el comprador. Aunque admitió que el encarecimiento de proveedores tras la pandemia justificaba subir costes, declaró ilegal presentarlos como descuentos. La empresa analiza si recurre la sentencia, mientras el ministro adjunto de Competencia, Andrew Leigh, la celebró como un triunfo ciudadano.",
     "cafe": "Esta práctica te sonará de campañas como el Black Friday o de los carteles amarillos del súper: inflar el precio unas semanas antes para que el importe tachado parezca una ganga. En España y la Unión Europea, la ley exige precisamente indicar el precio más bajo de los últimos treinta días en cada oferta para frenar este truco, aunque los fallos de vigilancia siguen siendo frecuentes cuando sube la cesta de la compra. Atenta a: la cuantía de la multa que fije el juzgado y si la compañía presenta recurso o cambia su política de promociones.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "asia",
+   "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+   "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+   "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Asia",
+   "date": "2026-12-04T05:24:48+00:00",
+   "others": [
+    {
+     "source": "The Guardian · World",
+     "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+     "link": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois"
+    }
+   ],
+   "score": 2,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+   "id": "s41",
+   "ai": {
+    "esencial": "El exmarido de Abby Choi, Alex Kwong, y sus exsuegros fueron declarados culpables del asesinato de la influencer en Hong Kong.",
+    "porque": "El carácter truculento del crimen y la alta notoriedad de la víctima en las redes sociales conmocionaron a la opinión pública de la ex colonia británica.",
+    "contexto": "Los hechos ocurrieron en 2023, cuando la policía halló los restos descuartizados de la víctima en un piso alquilado. Durante el juicio se reveló que el móvil del crimen fue un conflicto económico por la propiedad de un piso de lujo en Kadoorie Hill que Choi había comprado a nombre de su exsuegro para evidar impuestos y que pretendía vender.",
+    "cafe": "Refleja los riesgos extremos que a veces rodean los conflictos patrimoniales familiares cruzados con la gestión de grandes patrimonios de creadores de contenido digital. Atenta a: la lectura de condena a cadena perpetua que emitirá próximamente el tribunal.",
     "v": 2
    }
   },
@@ -1227,42 +1295,12 @@
    "score": 2,
    "image": "",
    "inst": "UE",
-   "id": "s41",
+   "id": "s42",
    "ai": {
     "esencial": "",
     "porque": "La formación morada y el espacio a la izquierda del PSOE pierden en Bruselas a su principal referente mediático en pleno ciclo de recomposición interna.",
     "contexto": "Exministra de Igualdad y dirigente de Podemos, encabezó la candidatura de su partido en las elecciones comunitarias de junio de 2024, donde obtuvo dos escaños frente a la caída respecto a comicios anteriores. Desde Estrasburgo ejerció como una de las caras visibles de la formación tras su ruptura con Sumar y su paso a la oposición en España, participando en debates sobre feminismo, derechos sociales y política exterior. Queda por concretarse quién ocupará su vacante en la lista y cuál será su siguiente paso político en el ámbito nacional.",
     "cafe": "Las decisiones de la Eurocámara afectan directamente a normativas que luego llegan a casa, como las directivas sobre violencia machista, permisos laborales o regulación de alquileres turísticos. Cuando una representante con alto perfil público abandona su escaño, cambia la capacidad de su grupo parlamentario para fijar agenda y visibilizar ciertos debates en las comisiones. Para las votantes jóvenes que siguieron la fragmentación progresista, su salida reabre la pregunta sobre qué liderazgo articulará esas demandas. Atenta a: quién asume su acta comunitaria y si regresa a la primera línea de una futura candidatura estatal.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "asia",
-   "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
-   "summary": "Birdsville temperature over 43C as parts of coastal NSW register eight to 12 degrees above December average Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email , free app or daily news podcast The temperature has climbed higher than 41C in Sydney and above 43C in Birdsville as nearly all mainland states swelter through a…",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
-   "source": "The Guardian · World",
-   "date": "2026-12-04T03:50:26+00:00",
-   "others": [
-    {
-     "source": "Al Jazeera",
-     "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-     "link": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss"
-    }
-   ],
-   "score": 2,
-   "image": "https://i.guim.co.uk/img/media/b6c40aeb1cdb98ed7e5dcb8432ad40874a1503f2/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=372c63ff237b305a395ae9766497fc82",
-   "more": [
-    "Heatwave comes as Australia braces for a severe El Nino this summer, raising fears of a challenging bushfire season."
-   ],
-   "id": "s42",
-   "ai": {
-    "esencial": "En Sídney se superan los 41 grados y en Birdsville los 43, con casi todos los estados continentales bajo temperaturas extremas.",
-    "porque": "El episodio coincide con las previsiones de un fenómeno de El Niño severo este verano austral, lo que eleva el riesgo de una temporada de incendios forestales especialmente difícil.",
-    "contexto": "En la costa de Nueva Gales del Sur los termómetros marcan entre ocho y doce grados por encima de la media habitual de diciembre. Se trata del primer gran episodio térmico al comienzo de la estación cálida, cuando este mes suele registrar valores mucho más moderados en el litoral este. Ante la intensidad del calor en la mayor parte del territorio, distintos estados activaron protocolos de emergencia urbana y avisos sanitarios. Queda por ver cuánto se prolongará esta situación y si las lluvias tardías logran frenar la sequedad del terreno antes del pico estival.",
-    "cafe": "Aunque ocurra en el hemisferio sur, estos episodios anticipan cómo las grandes ciudades adaptan sus infraestructuras y servicios públicos cuando el termómetro rompe récords. En España, donde las jornadas tórridas ya obligan a reajustar horarios universitarios, trabajos al aire libre o refugios climáticos municipales, mirar la respuesta antípoda muestra el coste cotidiano en movilidad y salud pública. Si planeas viajar o hacer prácticas fuera en época estival, el seguro y las alertas oficiales pesan más. Atenta a: si las autoridades amplían las restricciones de agua o energía ante la persistencia del calor.",
     "v": 2
    }
   },
@@ -1445,21 +1483,35 @@
    "more": [
     "La tournée promotionnelle du dernier opus de la trilogie de Denis Villeneuve a commencé."
    ],
-   "id": "s49"
+   "id": "s49",
+   "ai": {
+    "esencial": "Zendaya estrenó el corte de pelo 'pixie mullet' durante la presentación mundial de 'Dune 3'.",
+    "porque": "La aparición consolida esta mezcla híbrida entre el estilo corto y desfilado y la melena trasera como una de las principales tendencias capilares de la temporada.",
+    "contexto": "El estilismo se enmarca dentro de las estrategias de 'method dressing' que la actriz utiliza en sus giras promocionales, acompañada de diseños de alta costura. Estilistas profesionales avalan el corte por su versatilidad en diferentes texturas de cabello y su capacidad para aportar un aire rebelde.",
+    "cafe": "Si estás pensando en un cambio radical de imagen para este invierno, este hibridismo entre el garçon y el mullet se presenta como una alternativa arriesgada pero adaptable a distintos tipos de rostro. Atenta a: cómo se expande la tendencia en las calles y salones de belleza en las próximas semanas.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
-   "lang": "es",
+   "lang": "en",
    "region": null,
-   "title": "La falda de lentejuelas se lleva con jersey esta Navidad, la reina Letizia e Isabelle Junot lo confirman",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRHYyVFkwMHhjSWpZS0ZFZ2lVT3lGX0R0NDNYY1U3OTE5ajZLUEdpbVNVZzlQeFkwckhMcVJpaHFJVmxkZjFCYXM4WENqMVJJR1AxdVpwQjFyZmlZQkdHckctblBPcnNUaWxIYmhQLW52dU1hdFpRMmIwQVFLNFpEbl84cGNrNHg1SVdEalRRRVFMMmZ0SDJGaEJxOVNXZlpRS1R5Z2xMTkVBWDRa?oc=5",
-   "source": "HOLA",
-   "date": "2026-12-04T05:01:00+00:00",
+   "title": "Desk to dancefloor: what to wear to the work Christmas party",
+   "summary": "It’s time to log off and dig out your favourite party shoes Continue reading...",
+   "link": "https://www.theguardian.com/fashion/gallery/2026/dec/04/what-to-wear-work-christmas-party",
+   "source": "The Guardian · Fashion",
+   "date": "2026-12-04T06:00:36+00:00",
    "others": [],
    "score": 1,
-   "image": "",
-   "id": "s50"
+   "image": "https://i.guim.co.uk/img/media/0f81a802824683bbc0507367176b97f8b13fc5af/300_5_1487_1189/master/1487.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3c357220e65b2ba71854ca71aecdd26b",
+   "id": "s50",
+   "ai": {
+    "esencial": "",
+    "porque": "",
+    "contexto": "",
+    "cafe": "Atenta a:",
+    "v": 2
+   }
   }
  ],
  "top": [
@@ -1468,23 +1520,23 @@
    "size": "xl"
   },
   {
+   "id": "s12",
+   "size": "m"
+  },
+  {
    "id": "s21",
    "size": "m"
   },
   {
+   "id": "s13",
+   "size": "s"
+  },
+  {
    "id": "s22",
-   "size": "m"
+   "size": "s"
   },
   {
    "id": "s33",
-   "size": "s"
-  },
-  {
-   "id": "s12",
-   "size": "s"
-  },
-  {
-   "id": "s13",
    "size": "s"
   },
   {
@@ -1492,7 +1544,7 @@
    "size": "s"
   },
   {
-   "id": "s34",
+   "id": "s1",
    "size": "s"
   }
  ],
@@ -1506,10 +1558,10 @@
    "sec": "international",
    "show": "Global News Podcast (BBC)",
    "spotify": "https://open.spotify.com/search/Global%20News%20Podcast",
-   "episode": "This year's El Niño weather pattern strongest ever",
-   "link": "http://www.bbc.co.uk/programmes/p0pr95bg",
-   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr9461.mp3",
-   "date": "2026-12-03T16:32:00+00:00"
+   "episode": "Jensen Huang gets fierce public grilling in Congress",
+   "link": "http://www.bbc.co.uk/programmes/p0prdwhz",
+   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prdw9n.mp3",
+   "date": "2026-12-04T05:15:00+00:00"
   },
   {
    "sec": "international",
@@ -1520,10 +1572,10 @@
    "sec": "economia",
    "show": "La Primera de Expansión",
    "spotify": "https://open.spotify.com/search/La%20Primera%20de%20Expansi%C3%B3n",
-   "episode": "Vivienda, Dan Jorgensen, Santander, BBVA, Nvidia, Arm y el Nóbel de la Paz",
-   "link": "https://shows.acast.com/la-primera-de-expansion/episodes/vivienda-dan-jorgensen-santander-bbva-nvidia-arm-y-el-nobel",
-   "audio": "https://sphinx.acast.com/p/open/s/6a2934a3ec7c103dcafc05f5/e/6b110b82887354fcc3cf8432/media.mp3",
-   "date": "2026-12-03T06:26:10+00:00"
+   "episode": "Aena, Redeia, Sabadell, MiniMac, Tesla, Space X y las criptomonedas",
+   "link": "https://shows.acast.com/la-primera-de-expansion/episodes/aena-redeia-sabadell-minimac-tesla-space-x-y-las-criptomoned",
+   "audio": "https://sphinx.acast.com/p/open/s/6a2934a3ec7c103dcafc05f5/e/6b125b874444241db10e5b13/media.mp3",
+   "date": "2026-12-04T06:19:51+00:00"
   },
   {
    "sec": "politica",
@@ -1545,17 +1597,17 @@
   {
    "name": "Google Noticias · Economía",
    "ok": true,
-   "items": 30
+   "items": 31
   },
   {
    "name": "Google News · World",
    "ok": true,
-   "items": 33
+   "items": 31
   },
   {
    "name": "Google Noticias · Moda",
    "ok": true,
-   "items": 17
+   "items": 19
   },
   {
    "name": "El País",
@@ -1565,27 +1617,27 @@
   {
    "name": "El País · Economía",
    "ok": true,
-   "items": 23
+   "items": 24
   },
   {
    "name": "El Mundo",
    "ok": true,
-   "items": 37
+   "items": 36
   },
   {
    "name": "El Mundo · Economía",
    "ok": true,
-   "items": 35
+   "items": 34
   },
   {
    "name": "elDiario.es",
    "ok": true,
-   "items": 36
+   "items": 37
   },
   {
    "name": "La Vanguardia",
    "ok": true,
-   "items": 34
+   "items": 35
   },
   {
    "name": "ABC",
@@ -1595,7 +1647,7 @@
   {
    "name": "20minutos",
    "ok": true,
-   "items": 32
+   "items": 33
   },
   {
    "name": "Expansión",
@@ -1605,7 +1657,7 @@
   {
    "name": "Cinco Días",
    "ok": true,
-   "items": 27
+   "items": 28
   },
   {
    "name": "BBC · Europe",
@@ -1640,17 +1692,17 @@
   {
    "name": "The Guardian · World",
    "ok": true,
-   "items": 30
+   "items": 32
   },
   {
    "name": "Al Jazeera",
    "ok": true,
-   "items": 24
+   "items": 25
   },
   {
    "name": "NPR · World",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "name": "Politico Europe",
@@ -1670,7 +1722,7 @@
   {
    "name": "The Guardian · Fashion",
    "ok": true,
-   "items": 2
+   "items": 3
   },
   {
    "name": "El País · Internacional",
@@ -1700,7 +1752,7 @@
   {
    "name": "BBC · Technology",
    "ok": true,
-   "items": 11
+   "items": 10
   },
   {
    "name": "El País · Tecnología",
@@ -1710,7 +1762,7 @@
   {
    "name": "The Guardian · Spain",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "name": "Politico Europe · Politics",
@@ -1775,13 +1827,13 @@
   {
    "name": "Podcast · Global News Podcast (BBC)",
    "ok": true,
-   "items": 293
+   "items": 294
   },
   {
    "name": "Podcast · La Primera de Expansión",
    "ok": true,
-   "items": 1476
+   "items": 1477
   }
  ],
- "ai_engine": "generativelanguage.googleapis.com · gemini-4-hydrogen"
+ "ai_engine": "generativelanguage.googleapis.com · gemini-flash-lite-latest"
 }
