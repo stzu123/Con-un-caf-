@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T05:13+00:00",
+ "generated_at": "2026-12-05T06:38+00:00",
  "headline": "El PSOE le arrebata al BNG el último diputado por A Coruña con el recuento del voto CERA",
  "headline_sec": "politica",
  "sources_ok": 47,
@@ -10,11 +10,79 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
+   "title": "¿Qué tiempo hará en el puente de diciembre? Nieblas, heladas y lluvias provocadas por una dana marcarán los festivos en España",
+   "summary": "La Comunitat Valenciana y Baleares serán las zonas con mayor probabilidad de chubascos intensos y tormentas, aunque no se descartan lluvias en otros puntos del este peninsular El Gobierno de Ayuso se abre ahora a negociar con los sindicatos de profesores aunque no menciona al Comité de Huelga El puente de diciembre estará marcado en España por el frío, las…",
+   "link": "https://www.eldiario.es/sociedad/el-tiempo/tiempo-hara-puente-diciembre-nieblas-heladas-lluvias-provocadas-dana-marcaran-festivos-espana-pm_1_13717867.html",
+   "source": "elDiario.es",
+   "date": "2026-12-05T05:40:40+00:00",
+   "others": [
+    {
+     "source": "ManzaEnergía",
+     "title": "Agenda fin de semana del 4 al 6 de diciembre",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wUHIydmxmM3MybmZRTGgzcy1peW1JUVVxa0ljRngzWnNTNVhJOFI4MkxIWi0wMjY3blhNQnFSV3p2RGpkNWhxTzY2UGxTNHNxaHpTVndVQnktdW9SU3d1a1RSV1BWekVIOTNTZks0Sl9qWk5kc0NHQVR6RkRIUQ?oc=5"
+    },
+    {
+     "source": "RTVE.es",
+     "title": "El tiempo del fin de semana del 5 de diciembre en España",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVQzWVczUmJMZndhcWlPZUV6dzljejh3NEt6Wjc2elF3aWF3ZWFoeTVPNTdtMDM3QnpjZDduVzlEeHFJTkdZbmFyS2xGZmJORzFYeTJTdjQ1eXhhMTI1S0FKdS1HUlU0eWEtX0lpSWlFRTA3N0hjb2NodTJLUkxwSVZMUVI3YjVnTFJGTWxNUmtuaUU?oc=5"
+    }
+   ],
+   "score": 3,
+   "image": "https://static.eldiario.es/clip/f3ef3f1f-b28c-4c9b-8eb7-eae5b02a236e_16-9-discover-aspect-ratio_default_0.jpg",
+   "id": "s1",
+   "ai": {
+    "esencial": "Nieblas espesas con visibilidad de 100 metros y mínimas bajo cero en el interior darán paso a tormentas fuertes el domingo en el este.",
+    "porque": "Complica los desplazamientos por carretera del fin de semana largo y puede deslucir los planes turísticos por el brusco cambio térmico y las precipitaciones.",
+    "contexto": "El puente comienza bajo el dominio anticiclónico en la península, con registros máximos por debajo de los 10 grados en urbes como Madrid, Burgos o Valladolid, y calima intensa en Canarias. A partir del sábado, el ingreso de una perturbación en altura provocará nevadas a partir de 1.800 metros en la cordillera cantábrica y los Pirineos. El domingo concentrará la inestabilidad en el litoral mediterráneo, aunque la previsión mantiene margen de duda sobre si los aguaceros avanzarán hacia el interior peninsular.",
+    "cafe": "Si viajas en coche o planeas una escapada rural, las placas de hielo a primera hora y la niebla cerrada exigirán conducir con mucha más calma y antelación. En las islas o en la costa mediterránea, el paraguas y un plan de interior serán imprescindibles desde el fin de semana. Atenta a: las alertas de la AEMET sobre la evolución de la bolsa de aire frío el domingo por si corta carreteras secundarias.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "El barco Med Emre amarra en la dársena de Escombreras del puerto de Cartagena",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHAxeDJpZ2hHT2JBbWlmVmhsbVlDckVQdkR3ekh2QTRLSE8tWkw3OFNSd1ZxOE1TQjNKMGUzVjNMZmZhUjRyX051ZVVTOFE1QkZaU3VIUng1NWUwcFFJX01IMzVWaTFwdERua19mbENCbVdCaVZLUFV1LUdETEwwaXE2MXAwelpzX3ZVajdtM2swbjdaMENyTHdKbHZOWGk5dnBmdDdn?oc=5",
+   "source": "RTVE.es",
+   "date": "2026-12-04T21:55:35+01:00",
+   "others": [
+    {
+     "source": "El Mundo",
+     "title": "El buque Med Emre llega a Cartagena: así será la maniobra \"excepcional\" para salvar su cargamento contaminante de 8 millones de euros",
+     "link": "https://www.elmundo.es/espana/2026/12/04/6b11c43cfdddff6c2f8b45d3.html"
+    },
+    {
+     "source": "20minutos",
+     "title": "El Gobierno muestra su agradecimiento por la \"llegada segura\" del Med Emre a Cartagena",
+     "link": "https://www.20minutos.es/nacional/gobierno-muestra-su-agradecimiento-por-llegada-segura-med-emre-cartagena_7070075_0.html"
+    }
+   ],
+   "score": 3,
+   "image": "",
+   "more": [
+    "El buque turco que zozobró con 7.000 toneladas de gasóleo a bordo ha llegado de madrugada al puerto murciano Leer",
+    "El buque, que transportaba 7.000 toneladas de gasóleo, ha sido remolcado 160 millas sin sufrir daños estructurales ni fugas de combustible."
+   ],
+   "id": "s2",
+   "ai": {
+    "esencial": "El buque turco completó un remolque de 160 millas marítimas sin registrar vertidos ni roturas en su estructura.",
+    "porque": "Evita una catástrofe ambiental en la costa mediterránea y permite asegurar un cargamento valorado en unos ocho millones de euros.",
+    "contexto": "La nave había sufrido problemas de estabilidad en alta mar con 7.000 toneladas de combustible en sus bodegas, lo que activó un operativo de emergencia para conducirla a aguas seguras. Las autoridades marítimas coordinaron la maniobra de traslado hacia los muelles industriales de la dársena murciana tras descartarse escapes contaminantes durante la navegación asistida.",
+    "cafe": "En un país con miles de kilómetros de costa y un tráfico marítimo incesante, cualquier incidente con hidrocarburos despierta el fantasma de mareas negras que arruinan ecosistemas y playas turísticas. La llegada a puerto da tranquilidad, pero ahora queda descargar el gasóleo sin contratiempos. Atenta a: el peritaje técnico en el muelle de Escombreras para autorizar el trasvase seguro del combustible.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
    "title": "Droga impregnada en folios, 28 intoxicados en celdas y un móvil en la cárcel: así operaba la red del ‘hacker’ Alcasec",
    "summary": "El colaborador de ‘El hormiguero’ Anas Andaloussi no participaba en la organización criminal, pero ayudó a Alcasec a falsificar un documento para hacerse pareja de hecho con una chica y lograr una comunicación íntima en la prisión",
    "link": "https://elpais.com/espana/2026-12-04/droga-impregnada-en-folios-28-intoxicados-en-celdas-y-un-movil-en-la-carcel-asi-operaba-la-red-del-hacker-alcasec.html",
    "source": "El País",
-   "date": "2026-12-04T23:25:41+01:00",
+   "date": "2026-12-04T19:12:32+01:00",
    "others": [
     {
      "source": "20minutos",
@@ -24,20 +92,48 @@
     {
      "source": "ABC",
      "title": "El material incautado por la Policía en la operación contra el hacker Alcasec y a un colaborador de 'El Hormiguero'",
-     "link": "https://www.abc.es/espana/material-incautado-policia-hacker-alcasec-colaborador-hormiguero-20261204174515-nt.html"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQTY5OF9TbzRvYzVfZUlOQk9BZXVUODNQMzJJV0kxNkFkbi1UNHVhSzNGc3NnS1BhV1VMQnNtcWk1SlZhX3daYUlLZHd3YjBXZF80ZmRLdnhlS3dUYnI4RF96VWNTX0tRWXBxR0UtQUdBQzVRdHpadlRnekNoNGJkbHZFZmxCQ19zczJ6Y1d1MGI4UGl4RGJMdktmMWwxSTJzeWJDdFNNZ2l1SWEyXzNoM2Z2ONIBuAFBVV95cUxOWXdkV3ZjUUVYQV9oY2d3ZGpvaUYzOE9nWEZrT1pNX2lGajdLbXFBQzhVYWtBQzBYWG5uM2RzXzdBRlZ1X2N6OWNHYV9IMXdJRGZ0U2lkeDZxaGxHNWdkOFk2a3doVy1NdHpWZklxRklrYzhDZFZVRkZsaFp3Zk1yY2M3TENuREp5Q0h3REhIemR5bzZsZ2gwMWhkMGhDa010NF9jbnhFbzlhS2hSdURPQktKQ2hXT0st?oc=5"
     }
    ],
    "score": 3,
    "image": "https://imagenes.elpais.com/resizer/v2/FP44AUTGXREXPJQBJTR3BGCWOQ.jpg?auth=46c63cabf9f0eb8230cbae0b3ee778ba931ae3c6a65f9827b2fb7b5507a2a275",
-   "more": [
-    "En los módulos de Estremera, donde el día se mide por recuentos y el silencio pesa más que las puertas blindadas, una pantalla diminuta puede abrir un boquete hacia el exterior. Desde una celda de Madrid VII, el hacker Alcasec, el cabecilla de la Operación WAYRA , movía hilos que no se veían a simple vista: accesos a la intranet de un puerto español con…"
-   ],
-   "id": "s1",
+   "more": [],
+   "id": "s3",
    "ai": {
     "esencial": "La Audiencia Nacional desarticula una trama penitenciaria de tráfico de cannabinoides sintéticos en papel y blanqueo con criptomonedas liderada por José Luis Huertas.",
     "porque": "El caso evidencia vulnerabilidades críticas en la vigilancia carcelaria frente a narcóticos indetectables por escáneres comunes coordinados de forma remota por ciberdelincuentes.",
     "contexto": "La investigación arrancó tras detectarse 28 intoxicaciones agudas con cuadros epilépticos y problemas cardíacos en la prisión madrileña de Estremera entre febrero y marzo. Huertas, que con dieciséis años ya había vulnerado bases de datos judiciales y policiales, operaba desde su celda mediante terminales móviles y pedidos en la red oscura. En la redada fue detenido y posteriormente liberado Anas Andaloussi, colaborador televisivo y emprendedor de inteligencia artificial, implicado únicamente en falsificar un registro de pareja de hecho para visitas íntimas.",
     "cafe": "Demuestra que la ciberdelincuencia no se queda en pantallas ajenas: conocimientos informáticos combinados con activos digitales permiten introducir drogas químicas complejas en recintos de máxima seguridad. Atenta a: los nuevos protocolos de inspección del correo postal y bloqueo de señales móviles que Instituciones Penitenciarias desplegará en las cárceles.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Qué hacer este sabado y domingo, puente de diciembre, en Valencia: circos, mercadillos y belenes",
+   "summary": "El puente de diciembre llega a Valencia cargado de propuestas para disfrutar del ambiente navideño sin salir de la ciudad. La iluminación, los mercadillos, los belenes tradicionales, los circos y las actividades programadas para todos los públicos convierten las calles y plazas en un escenario festivo durante estos días. Mercadillos navideñosDe este modo…",
+   "link": "https://www.abc.es/espana/comunidad-valenciana/puente-diciembre-valencia-circos-mercadillos-belenes-20261205070000-nt.html",
+   "source": "ABC",
+   "date": "2026-12-05T07:00:20+01:00",
+   "others": [
+    {
+     "source": "ABC",
+     "title": "Espectáculo pirotécnico en Valencia hoy, sábado 5 de diciembre: ubicación y horario",
+     "link": "https://www.abc.es/espana/comunidad-valenciana/espectaculo-pirotecnico-valencia-hoy-diciembre-ubicacion-horario-20261205053000-nt.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/pista-hielo-valencia-RLklvmnWYayhvYS7a9JFdoN-1200x840@diario_abc.JPG",
+   "more": [
+    "Un año más, la Navidad de Valencia cuenta con la pirotecnia como elemento central propio de las tradiciones locales. De este modo, este sábado 5 de diciembre comienza el programa de disparos pirotécnicos, bajo el título genérico 'Espurnes de Nadal', que correrán a cargo de la empresa Pirotecnia Valenciana SL de Llanera de Ranes. En concreto, la plaza del…"
+   ],
+   "id": "s4",
+   "ai": {
+    "esencial": "La programación arranca el sábado con los disparos pirotécnicos de 'Espurnes de Nadal' y una pista de hielo en la plaza municipal.",
+    "porque": "Las actividades al aire libre buscan dinamizar el comercio de proximidad, el turismo urbano y la hostelería local durante las primeras jornadas festivas de la temporada invernal.",
+    "contexto": "La Feria de Artesanía de la Plaza de la Reina celebra su vigésimo quinto aniversario reuniendo a 35 especialistas, mientras la Plaza de los Pinazo acoge puestos comerciales abiertos hasta las diez de la noche. En el apartado escénico, cuatro compañías presentan montajes simultáneos: Bonaire estrena carpa climatizada con acróbatas de Cuba y Kenia, Wonderland actúa junto a Bioparc con orquesta en vivo, Alaska adapta la historia de Dumbo en Bulevar Sur y el Circo Monumental exhibe una propuesta inspirada en la animación japonesa.",
+    "cafe": "Un plan asequible para desconectar antes de los exámenes finales sin gastar demasiado dinero consiste en recorrer estas ferias céntricas o acudir a espectáculos callejeros. Las propuestas combinan ocio tradicional con alternativas de entretenimiento accesibles en transporte público dentro de la propia capital, evitando desplazamientos largos o gastos en billetes de tren y hoteles durante el fin de semana largo. Atenta a: los horarios de corte de tráfico y los refuerzos de metro o autobús para acceder al centro urbano durante los espectáculos nocturnos.",
     "v": 2
    }
   },
@@ -59,7 +155,7 @@
    ],
    "score": 2,
    "image": "https://imagenes.elpais.com/resizer/v2/FFLP65S6PVJXBLS5JSLOJU32GM.jpg?auth=1433a5451cc623d082c32cfca725246b01dc632570820e279b58c1b269cc9669",
-   "id": "s2",
+   "id": "s5",
    "ai": {
     "esencial": "La Audiencia Nacional condena a sus hijos Jordi y Josep por delitos fiscales —16 años para el primogénito—, tras excluir al expresident por enfermedad.",
     "porque": "Queda judicialmente descartado que el histórico líder de Convergència usara sus 23 años en la Generalitat para enriquecerse mediante comisiones ilegales a cambio de adjudicaciones públicas.",
@@ -72,57 +168,27 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "El buque naufragado con 7.000 toneladas de gasóleo llega a Cartagena sin fugas",
+   "title": "LA CONSEJERA DE EDUCACIÓN ASISTE EN SEGOVIA AL ACTO EN HONOR DE SANTA BÁRBARA DE LA ACADEMIA DE ARTILLERÍA | Comunicación | Junta de Castilla y León",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGJpbU5WQWZKVnp4MlZOcXhCdlltSnE5QmttUUY3UUxCZ2xyUUdCSDFSNC1qX2RvcXZETXl6UUVtbGU0R0Jsd1doMUxpbjNMT01PVGlwMnk2YWNzQUxnMHlyU0hEUzVZb1o5dTRiRzlxUmtONzhqelpTdGxOem5UUmRlNFlxR3ZwUEMwWmx0ZzFrQUFZcUs1Q2ZGSmo2OV9keGQ1VHFxMVNlLS1XU2lrOUUtMWVLLWlNNTVB0gHAAUFVX3lxTE5OdjVUSGhnT2Z1aDBNc1psMjNveE9ROVdHekQ3YmwydHhLT3JJQ2cxS2hMUVRUM1I0ZGQ3cmdlSEM4bWxWY1FpME9faUdVLXVmdVlZRm96R2dTZV9qemNJNDRQNkh0UzFJMEtJdkU1cjZaMU16SGhIZ2N3R19GMmUxbUVyRXNGWUxPTlY1ekd3Ri1LM3FJQTg0V2twRk1hSXpKazhZdEZpdTNtSjF1bDAxOVQtX0x3VUlFTnVOM2loSA?oc=5",
-   "source": "La Vanguardia",
-   "date": "2026-12-04T23:05:00+00:00",
-   "others": [
-    {
-     "source": "El Mundo",
-     "title": "El buque Med Emre llega a Cartagena: así será la maniobra \"excepcional\" para salvar su cargamento contaminante de 8 millones de euros",
-     "link": "https://www.elmundo.es/espana/2026/12/04/6b11c43cfdddff6c2f8b45d3.html"
-    }
-   ],
-   "score": 2,
-   "image": "",
-   "more": [
-    "El buque turco que zozobró con 7.000 toneladas de gasóleo a bordo ha llegado de madrugada al puerto murciano Leer"
-   ],
-   "id": "s3",
-   "ai": {
-    "esencial": "El mercante turco Med Emre atracó de madrugada en la dársena murciana, donde afrontará una maniobra excepcional para asegurar su carga.",
-    "porque": "Evitar un derrame de este hidrocarburo contaminante es prioritario tanto por el impacto ecológico en el litoral como por salvar un cargamento valorado en ocho millones de euros.",
-    "contexto": "",
-    "cafe": "En el transporte marítimo, cuando un barco sufre un accidente con miles de toneladas de combustible en sus tanques, remolcarlo hasta aguas abrigadas de un puerto reduce el riesgo de que el oleaje parta el casco y provoque una marea negra en la costa. Una vez atracado, los equipos especializados pueden extraer el producto de forma controlada mediante bombas y barreras de contención para evitar daños en playas y pesca local. Atenta a: la ejecución segura de ese trasvase y al balance oficial sobre las causas del siniestro.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "La Fundación Santa Bárbara contará con 3,3 millones en 2027, un 28 % más, para impulsar la formación en el sector de las industrias extractivas | Comunicación | Junta de Castilla y León",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOFpNdi1Ja3EwZl93VnFqWFU0YXBIRVFrTDJ0Vlo3eXlINVlPYnRnNURjNnNJUlpMbXRhUnMtd2pndEN2ZEVsN2gtVDE3TUkxaFNGTEJTc3oxZlgyZU5VMmJzM3dyT2ViTkpfdExlM2dZRG1zSFBQSkpmRFdabmdiUFI1OGJySTNsSFQybFFhVlhxZGt4NDlWSUp0cU5fd0FUemQ0WklmZldhM045NGFwTm5zdTV0dEMwWDRGeUVGbFllaGc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXpBalVzTzlDSEszNHo3ZEtqeERNYVlFUTU3cmdkbWlNR2JUaklhUUlOZlc4QzhmcTJvZDVVVnZEV0s0UXhBUnNrclp1YlRnMjZDa0szelNjNmd4UG5QUUx0TGVTbkE3bzNLS0o4V0VJb0RzLXFlVVM1WXoydDFFWm1NSFVkSEd6RGVUSDNvMFhqVUdRZUtSYUJqNEtrREhPNkZveGZ4MXhOSG1OT3lfNkkwellYVGs?oc=5",
    "source": "Junta de Castilla y León",
    "date": "2026-12-04T19:36:32+00:00",
    "others": [
     {
      "source": "Junta de Castilla y León",
-     "title": "LA CONSEJERA DE EDUCACIÓN ASISTE EN SEGOVIA AL ACTO EN HONOR DE SANTA BÁRBARA DE LA ACADEMIA DE ARTILLERÍA | Comunicación | Junta de Castilla y León",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXpBalVzTzlDSEszNHo3ZEtqeERNYVlFUTU3cmdkbWlNR2JUaklhUUlOZlc4QzhmcTJvZDVVVnZEV0s0UXhBUnNrclp1YlRnMjZDa0szelNjNmd4UG5QUUx0TGVTbkE3bzNLS0o4V0VJb0RzLXFlVVM1WXoydDFFWm1NSFVkSEd6RGVUSDNvMFhqVUdRZUtSYUJqNEtrREhPNkZveGZ4MXhOSG1OT3lfNkkwellYVGs?oc=5"
+     "title": "La Fundación Santa Bárbara contará con 3,3 millones en 2027, un 28 % más, para impulsar la formación en el sector de las industrias extractivas | Comunicación | Junta de Castilla y León",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOFpNdi1Ja3EwZl93VnFqWFU0YXBIRVFrTDJ0Vlo3eXlINVlPYnRnNURjNnNJUlpMbXRhUnMtd2pndEN2ZEVsN2gtVDE3TUkxaFNGTEJTc3oxZlgyZU5VMmJzM3dyT2ViTkpfdExlM2dZRG1zSFBQSkpmRFdabmdiUFI1OGJySTNsSFQybFFhVlhxZGt4NDlWSUp0cU5fd0FUemQ0WklmZldhM045NGFwTm5zdTV0dEMwWDRGeUVGbFllaGc?oc=5"
     }
    ],
    "score": 2,
    "image": "",
    "more": [],
-   "id": "s4",
+   "id": "s6",
    "ai": {
-    "esencial": "",
-    "porque": "Reforzar la capacitación técnica en minería, canteras y obra subterránea busca cubrir el relevo generacional y garantizar mano de obra cualificada en un sector clave para el suministro de materias primas.",
-    "contexto": "",
-    "cafe": "Aunque el nombre remita a la minería tradicional del carbón, hoy las industrias extractivas abarcan desde la extracción de áridos para construcción hasta minerales estratégicos para la transición energética y la excavación de túneles. Esta inversión pública apunta a programas de formación práctica con alta inserción laboral, una alternativa real a la universidad en comarcas rurales con despoblación. Atenta a: el detalle de los cursos, plazas y posibles ayudas al alumnado cuando se aprueben las cuentas autonómicas de ese año.",
+    "esencial": "La Fundación Santa Bárbara dispondrá de 3,3 millones de euros en 2027, lo que supone un incremento presupuestario del 28 por ciento.",
+    "porque": "El aumento de fondos busca capacitar a especialistas técnicos para cubrir la demanda de mano de obra cualificada en las industrias extractivas y mineras.",
+    "contexto": "El respaldo financiero coincide con la asistencia institucional a la festividad de la patrona de los artilleros en la Academia militar segoviana. La entidad formativa enfoca sus recursos hacia la modernización de los centros de aprendizaje profesional vinculados a la minería y obras subterráneas. Esta inyección de capital pretende actualizar maquinaria, simuladores de trabajo y programas lectivos para alinear los perfiles profesionales con las exigencias medioambientales y operativas que marca la reconversión tecnológica del sector industrial en la comunidad autónoma.",
+    "cafe": "La formación técnica especializada en perforación subterránea o geotecnia representa una vía de inserción laboral con alta empleabilidad y sueldos superiores a la media juvenil. Apostar por sectores industriales estratégicos permite acceder a puestos demandados que escasean en los grados universitarios convencionales, abriendo oportunidades de carrera técnica fuera de las grandes capitales. Atenta a: la apertura de convocatorias de becas y plazas para los nuevos cursos técnicos especializados que se impartirán en los centros de la fundación.",
     "v": 2
    }
   },
@@ -147,12 +213,42 @@
    "more": [
     "La Organización Mundial de la Salud (OMS) ha informado que está monitoreando esta variante, que pertenece a la familia de la cepa JN.1 de Ómicron."
    ],
-   "id": "s5",
+   "id": "s7",
    "ai": {
     "esencial": "Denominada científicamente PJ.2.1, esta mutación de ómicron detectada en mayo ya circula por 18 países y provoca desde fiebre hasta conjuntivitis o erupciones cutáneas.",
     "porque": "Su alta velocidad de propagación preocupa a las autoridades sanitarias porque podría desplazar a otras variantes, aunque todavía no hay evidencias de que cause cuadros clínicos más graves.",
     "contexto": "La nueva subvariante pertenece al linaje JN.1 y recibió su apodo tras identificarse por primera vez en la provincia de Ontario. Además de los signos habituales del coronavirus —como tos persistente o pérdida del gusto y del olfato—, la agencia sanitaria de la ONU detalla manifestaciones menos típicas, entre ellas diarrea, dolor muscular, cefalea o decoloración en dedos de manos y pies. Entre las señales de alarma poco frecuentes pero severas figuran la falta de aire, la presión en el pecho y la pérdida del habla o de movilidad.",
     "cafe": "El seguimiento genético de una mutación no implica el regreso de restricciones ni confinamientos, sino analizar si sortea mejor la inmunidad previa de vacunas e infecciones pasadas. En la vida diaria, la mayoría de molestias descritas se confunden con un resfriado común o una gripe, por lo que solo requieren acudir a urgencias si surgen complicaciones respiratorias o neurológicas. Atenta a: los próximos informes epidemiológicos sobre su llegada a Europa y las recomendaciones de vacunación otoñal.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Llegan ocho cayucos con cerca de 700 migrantes a las costas de El Hierro y Tenerife este viernes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnpaNHRFS0t2eFRHdHZPcFlBUjIxejdEZlpfYWJJQzd6UkpmZ3RZSVhaYkl3UmdKbEhlUkJ2QzNpU1ZWQTFlaHpiajVGanNOQW1KTEx5dmdRWER4RjRBMGRxekx4LVlXbDh1b0dWb1o0LUx5UktvNGR1N0VGOGVoeGRKVXFTX3duSGlzQkhoM3FGb2tXMmlaeHM5a2J1NVowMEFKUlFJeHd1d3ROQTEzQQ?oc=5",
+   "source": "RTVE.es",
+   "date": "2026-12-04T13:18:00+00:00",
+   "others": [
+    {
+     "source": "El Mundo",
+     "title": "Llegan a El Hierro dos cayucos procedentes de Gambia con 284 inmigrantes, entre ellos 12 menores",
+     "link": "https://www.elmundo.es/espana/2026/12/04/6b1277c0fdddff92538b45c1.html"
+    }
+   ],
+   "score": 2,
+   "image": "",
+   "more": [
+    "Los equipos médicos han asistido en el muelle a media docena de ellos Leer"
+   ],
+   "id": "s8",
+   "ai": {
+    "esencial": "Dos de las embarcaciones arribaron desde Gambia con 284 personas a bordo, entre ellas doce menores de edad, requiriendo atención médica seis ocupantes.",
+    "porque": "El constante flujo de llegadas somete a una intensa presión asistencial y logística a los servicios de rescate y a los centros de acogida del archipiélago.",
+    "contexto": "La ruta canaria se consolida como uno de los trayectos marítimos más peligrosos del mundo hacia Europa, con travesías en precarias barcazas de madera desde las costas de África occidental que pueden prolongarse más de una semana en mar abierto. Las islas más occidentales, especialmente El Hierro, continúan asumiendo una proporción desproporcionada de los desembarcos debido a las corrientes atlánticas, lo que obliga a traslados frecuentes hacia Tenerife para aliviar la saturación de las pequeñas infraestructuras municipales de acogida primaria.",
+    "cafe": "La gestión migratoria impacta directamente en el debate sobre derechos humanos, cooperación internacional y dotación de servicios de urgencia que financia el Estado con recursos públicos. Para una estudiante de Trabajo Social, Derecho o Medicina, estas emergencias muestran sobre el terreno los desafíos de la protección a la infancia y el protocolo ante crisis humanitarias en fronteras comunitarias. Atenta a: la activación de traslados coordinados hacia centros de acogida de la península para descongestionar las instalaciones insulares en los próximos días.",
     "v": 2
    }
   },
@@ -174,7 +270,7 @@
    ],
    "score": 2,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/03/17963267595205.jpg",
-   "id": "s6",
+   "id": "s9",
    "ai": {
     "esencial": "Una columna de análisis cuestiona la integridad de Pedro Sánchez tomando como eje su cambio de postura sobre la ley de Amnistía.",
     "porque": "El texto sostiene que los virajes discursivos del presidente socialista para retener apoyos parlamentarios acabaron normalizándose dentro de su partido y debilitando la coherencia exigida al Estado de derecho.",
@@ -187,57 +283,22 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "El nuevo restaurante que lleva l'Albufera y el arroz de anguila hasta el centro de Valencia",
-   "summary": "Para comer un buen arroz de anguila en Valencia se suele mirar hacia l'Albufera, pero ahora también es posible en el centro de la ciudad, concretamente en las inmediaciones del Mercado Central. Allí, en la calle Palafox 3, acaba de instalarse Ravatxol , el nuevo bar de los hermanos Álex y David Alcantud. Según lo definen sus dueños, es un bar «en el sentido…",
-   "link": "https://www.abc.es/espana/comunidad-valenciana/nuevo-restaurante-lleva-lalbufera-arroz-anguila-centro-20261205053000-nt.html",
+   "title": "Moreno rescata la vía andaluza de la moderación el simbólico 4 de diciembre",
+   "summary": "«En estos tiempos de insultos , Andalucía es un mensaje». El simbólico acto del 4-D, Día de la Bandera, ha reproducido no sólo uno, sino varios mensajes. El presidente de la Junta, Juanma Moreno, ha rescatado esa 'vía andaluza' de la moderación y la centralidad después de una época tremendamente convulsa por las elecciones autonómicas, el pacto con Vox para…",
+   "link": "https://www.abc.es/espana/andalucia/moreno-rescata-via-andaluza-moderacion-simbolico-diciembre-20261205070842-nts.html",
    "source": "ABC",
-   "date": "2026-12-05T05:30:09+01:00",
+   "date": "2026-12-05T07:08:43+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/ravatxol-valencia-RSHQ0we0joMrNAf4UKbqGxJ-1200x840@diario_abc.jpg",
-   "id": "s7"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Espectáculo pirotécnico en Valencia hoy, sábado 5 de diciembre: ubicación y horario",
-   "summary": "Un año más, la Navidad de Valencia cuenta con la pirotecnia como elemento central propio de las tradiciones locales. De este modo, este sábado 5 de diciembre comienza el programa de disparos pirotécnicos, bajo el título genérico 'Espurnes de Nadal', que correrán a cargo de la empresa Pirotecnia Valenciana SL de Llanera de Ranes. En concreto, la plaza del…",
-   "link": "https://www.abc.es/espana/comunidad-valenciana/espectaculo-pirotecnico-valencia-hoy-diciembre-ubicacion-horario-20261205053000-nt.html",
-   "source": "ABC",
-   "date": "2026-12-05T05:30:01+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/castillo-valencia-RHlLEaO3FyDd0jKDxTu6PuM-1200x840@diario_abc.JPG",
-   "id": "s8"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Armengol espanta los fantasmas de la gestora de 2017",
-   "summary": "En solo cinco días, el PSOE ha “apuntalado la casa para que no se derrumbe” con un objetivo compartido: no repetir los errores de las últimas primarias fratricidas",
-   "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/armengol-espanta-los-fantasmas-de-la-gestora-de-2017.html",
-   "source": "El País",
-   "date": "2026-12-05T04:30:01+00:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.elpais.com/resizer/v2/2I75XG4GSFD7BHOWZPNGSFYKAU.jpg?auth=6e5f292e69bfe4e750f5c4fcc00ec28dee703c7a84c2c4b447fd78ebb8062532",
-   "id": "s9"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Los informes policiales: entre la hipótesis y la elucubración",
-   "summary": "La misión de la policía es encontrar las piezas del puzle, mientras que jueces y fiscales deben armar ese puzle",
-   "link": "https://elpais.com/espana/2026-12-05/los-informes-policiales-entre-la-hipotesis-y-la-elucubracion.html",
-   "source": "El País",
-   "date": "2026-12-05T04:30:01+00:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.elpais.com/resizer/v2/WZPJJ4H7JFBBPERPA7UQEZTLMQ.JPG?auth=e0c916b26695e222e60da28a09085e91ddaf93f65becdbaa2dcb7d8d12a56108",
-   "id": "s10"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/05/diabandera-cronica%20(1)-Rbg8PNyUKmEQnx7UgUidstM-1200x840@diario_abc.jpg",
+   "id": "s10",
+   "ai": {
+    "esencial": "El actor Fernando Tejero participó en el izado de la bandera andaluza con un mensaje expreso contra la polarización política.",
+    "porque": "Refuerza una estrategia de liderazgo institucional transversal frente a los discursos más duros de la oposición y de sus antiguos socios parlamentarios.",
+    "contexto": "Moreno busca consolidar una imagen de moderación institucional alejada de las tensiones con las que fraguó su primer mandato en coalición con Vox. Al invitar a Tejero —quien se define públicamente de izquierdas y crítico con la derecha—, el presidente autonómico escenifica un punto de encuentro cívico sin renunciar a su mayoría absoluta.",
+    "cafe": "En un ambiente político dominado por insultos cruzados en redes, ver a dos figuras con visiones opuestas compartir un acto institucional demuestra que el diálogo sigue rindiendo réditos electorales. Atenta a: cómo responden los partidos de la oposición a esta maniobra de centro en los debates presupuestarios.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -247,7 +308,7 @@
    "summary": "Los socialistas sumaron 4.635 papeletas en esta circunscripción, frente a las 1.580 del Bloque, que el domingo logró ese escaño por 1.619 votos El recuento del voto de los residentes en el extranjero ha dado el octavo diputado para el PSOE en la provincia de A Coruña, que le arrebata al BNG el acta que logró el domingo por una diferencia de 1.619 votos…",
    "link": "https://www.eldiario.es/galicia/psoe-arrebata-bng-ultimo-diputado-coruna-recuento-voto-cera_1_13718572.html",
    "source": "elDiario.es",
-   "date": "2026-12-05T00:26:36+00:00",
+   "date": "2026-12-05T01:29:31+01:00",
    "others": [
     {
      "source": "La Voz de Galicia",
@@ -270,14 +331,20 @@
      "link": "https://www.20minutos.es/nacional/directo-recuento-voto-cera-exterior-ultima-hora-junta-electoral_7069023_6.html"
     },
     {
+     "source": "ABC",
+     "title": "Los primeros escrutinios del voto CERA confirman que el PSOE gana al PP en varias provincias",
+     "link": "https://www.abc.es/espana/primeros-escrutinios-voto-cera-confirman-psoe-gana-20261205012844-nt.html"
+    },
+    {
      "source": "20minutos",
      "title": "El PSOE denuncia el envío \"por error\" de 350 votos CERA de A Coruña a Ourense",
      "link": "https://www.20minutos.es/galicia/psoe-denuncia-envio-por-error-mas-350-votos-cera-coruna-ourense-pide-medidas-para-su-custodia_7069927_0.html"
     }
    ],
-   "score": 6,
+   "score": 7,
    "image": "https://static.eldiario.es/clip/e032276e-4ba6-4e82-afe8-de6c3e1d3e3b_16-9-discover-aspect-ratio_default_0.jpg",
    "more": [
+    "El voto exterior no cambia, de momento, el reparto de escaños del 29N. Este viernes, las juntas electorales provinciales han comenzado el recuento del voto CERA y, aunque son pocos territorios los que han contado ya todas las papeletas, dejan una conclusión provisional en Cuenca, Almería, Segovia y Melilla: el PSOE triunfa más fuera de España que dentro. En…",
     "El partido reclama que los votos sean incorporados al escrutinio de A Coruña, donde se quedaron a 1.600 votos de un escaño que ahora ocupa BNG."
    ],
    "id": "s11",
@@ -316,7 +383,7 @@
     }
    ],
    "score": 4,
-   "image": "https://imagenes.elpais.com/resizer/v2/KYYNXH46AFOU7PRQ3LYGEVHM2M.jpg?auth=58ce5d8e4d50ee6af24e39037ecd534af51e63501997f501826f7d5c5ddb380b",
+   "image": "https://imagenes.elpais.com/resizer/v2/LRORWVOBTVBMTPDZWRKFJOCJ6E.jpg?auth=b2a18af5288bad68c0b9d76450cdce2cecbb35b17623e31dc8dd0d1fb1bfdf0f",
    "more": [
     "Belarra ha convocado una asamblea ciudadana extraordinaria para marzo, en la que la militancia elegirá una nueva dirección del partido."
    ],
@@ -326,46 +393,6 @@
     "porque": "Se cierra una etapa política caracterizada por el choque frontal institucional y el repliegue identitario frente a sus antiguos socios de coalición.",
     "contexto": "Pablo Iglesias respaldó públicamente la trayectoria de la líder calificándola como la mejor secretaria general de la historia de la organización. Durante su mandato conjunto con Montero, la formación experimentó sucesivas escisiones territoriales y la ruptura parlamentaria con otras fuerzas a su izquierda, consolidando una estrategia de oposición dura desde el Grupo Mixto. El balance de esta etapa desembocó en una pérdida continuada de influencia gubernamental y representación en los parlamentos autonómicos, dejando al proyecto sin la hegemonía electoral que construyó hace una década.",
     "cafe": "En política, como en los grupos de proyectos universitarios o en cualquier equipo de trabajo, cerrarse en una cúpula muy pequeña y leal puede reforzar el mensaje interno, pero aislarte por completo del resto del entorno. Cuando un liderazgo no conecta con los votantes jóvenes ni amplía alianzas, el desgaste termina pasando factura a todo el colectivo. Atenta a: cómo se posicionan los sectores críticos y la militancia de base en los debates internos previos a la renovación.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "Belarra convoca para marzo un congreso de Podemos: dejará el liderazgo y no será candidata a la Comunidad de Madrid",
-   "summary": "El nuevo liderazgo y la renovada dirección nacional tendrán que decidir cómo enfoca el partido su futuro Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/04/6b12b1abe4d4d8b53f8b45bf.html",
-   "source": "El Mundo",
-   "date": "2026-12-04T20:43:37+01:00",
-   "others": [
-    {
-     "source": "La Vanguardia",
-     "title": "Belarra deja la dirección de Podemos y convoca un congreso para el mes de marzo",
-     "link": "https://www.lavanguardia.com/politica/20261204/11700994/belarra-deja-direccion-convoca-congreso-mes-marzo.html"
-    },
-    {
-     "source": "RTVE.es",
-     "title": "La Comunidad de Madrid negociará con los docentes tras las elecciones sindicales y después de dos meses de huelga",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSDItdzhEYnFfXy1mTFlrdERqLUVFanVDTmQ4ZXVpY05aVm5iT25tYlhvbmdWMzVZSlRKLWdfdnN3TzBYbkZSWlhQaFNHa0gzUEl3Rlc3cjZUa1R0R3Rkd3pDMlZsQ1Y5ak1zZ29ySFpXTWhBUGVNcDFiMmZtLWhYTGdTcGRfWmk4WE5lUHJNR04xYXZwYnQtQ01Xa3JTRS05VkV3V0V4YksxSFJZYW80OERTTEF0azhPZ08zOGhJSDRhX3ZUZ1M5Mw?oc=5"
-    },
-    {
-     "source": "El País",
-     "title": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
-     "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html"
-    }
-   ],
-   "score": 4,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963871930339.jpg",
-   "more": [
-    "La secretaria general no se presentará como candidata a la Comunidad de Madrid. La debacle del 29-N y la renuncia de Irene Montero fuerzan al partido a un proceso de “reflexión y reorganización”"
-   ],
-   "id": "s13",
-   "ai": {
-    "esencial": "La ejecutiva morada se renovará en un cónclave en marzo tras cosechar apenas el 0,3% y 91.000 sufragios en las generales.",
-    "porque": "El partido encara una refundación obligada para evitar su desaparición parlamentaria tras renunciar a presentar a su principal figura en la capital en mayo.",
-    "contexto": "Los comicios del 29 de noviembre precipitaron la salida de Montero, quien dejará su escaño en la Eurocámara hasta 2029 tras no obtener asiento en el Congreso. La presencia parlamentaria del espacio queda reducida a dos actas integradas en listas de formaciones territoriales de Cataluña y la Comunidad Valenciana. Belarra renuncia formalmente a concurrir a la presidencia autonómica madrileña, abriendo paso a una tercera generación de cargos. Desde el entorno fundacional se propone virar hacia la movilización social extrainstitucional.",
-    "cafe": "Cuando una formación política pierde el respaldo en las urnas y se queda sin representación directa, pierde también la financiación pública y el foco mediático para influir en leyes sobre alquiler o empleo juvenil. Esta asamblea decidirá si el proyecto sobrevive buscando alianzas con la izquierda o si se convierte en un movimiento centrado en protestas de calle. Atenta a: los nombres de la nueva ejecutiva que se postulen antes de la asamblea de marzo para pilotar la transición.",
     "v": 2
    }
   },
@@ -397,7 +424,7 @@
    ],
    "score": 4,
    "image": "https://imagenes.elpais.com/resizer/v2/VK5TDQWPQRHRXASYJUSN32GCWE.jpg?auth=60318bd8e01b7930208dab8c293333b73c4cb68604f411efd513d6640068e525",
-   "id": "s14",
+   "id": "s13",
    "ai": {
     "esencial": "El ministerio público abre diligencias preprocesales contra el PP y la editora Dos Mil Palabras por delitos como cohecho, tráfico de influencias y obstrucción judicial.",
     "porque": "Las pesquisas buscan determinar si se cometió delito al financiar gastos de defensa legal a cambio de declaraciones judiciales dirigidas a desgastar al Gobierno.",
@@ -417,22 +444,19 @@
    "date": "2026-12-05T06:00:00+01:00",
    "others": [
     {
+     "source": "RTVE.es",
+     "title": "Perfil Francina Armengol: la líder de la gestora que pilotará el PSOE",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdko4VHNWdGxFYkNSWmZIbjk2WDdMbTBBVWY2Xzhzd21qQk8wcC15SEtVelRTMVJDdk9JU2tKa2RsYTF3T3dHVXU0Mm5oUENYQ1pTNzJReFF3RHd6ZVU0RjlWd29DQmk0MHQtUHJwcklCMHR4U1VaUjJEUy04NndrUmhndFhZNXh1TDE5Uk1DNkY?oc=5"
+    },
+    {
      "source": "La Vanguardia",
      "title": "El PSOE activa hoy una gestora plural que pilotará la transición tras Sánchez",
      "link": "https://www.lavanguardia.com/politica/20261205/11701286/psoe-activa-hoy-gestora-plural-pilotara-transicion-sanchez.html"
-    },
-    {
-     "source": "ABC",
-     "title": "El PSOE mete en la Gestora a la dirigente de Melilla que indujo el voto de los musulmanes a su hermano",
-     "link": "https://www.abc.es/espana/psoe-mete-gestora-dirigente-melilla-indujo-voto-20261204113824-nt.html"
     }
    ],
    "score": 3,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963783412147.jpg",
-   "more": [
-    "La Comisión Ejecutiva Federal en funciones del PSOE ha elevado este viernes su propuesta para la Gestora que dirigirá el partido tras la dimisión de Pedro Sánchez, conformada por 12 mujeres y 10 hombres de distintas comunidades autónomas. Uno de los nombres más destacados es la delegada del Gobierno en Melilla, Sabrina Moh Abdelkader, que durante durante la…"
-   ],
-   "id": "s15",
+   "id": "s14",
    "ai": {
     "esencial": "Francina Armengol presidirá y Rebeca Torró coordinará el órgano transitorio de 22 miembros que el Comité Federal vota este sábado.",
     "porque": "Este equipo provisional fijará la fecha del congreso extraordinario y las primarias, divididas entre celebrarse antes o después de los comicios autonómicos y municipales.",
@@ -445,26 +469,69 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "El PSOE busca una tregua en la era del ‘postsanchismo’",
-   "summary": "Los socialistas afrontan la primera cita decisiva sin Sánchez en un comité federal que elegirá a la gestora que presidirá Armengol. El compromiso de los líderes territoriales es aplazar el debate sobre la fecha del congreso que elegirá al futuro líder antes o después de las elecciones de mayo",
-   "link": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html",
-   "source": "El País",
-   "date": "2026-12-05T04:30:01+00:00",
+   "title": "Belarra convoca para marzo un congreso de Podemos: dejará el liderazgo y no será candidata a la Comunidad de Madrid",
+   "summary": "El nuevo liderazgo y la renovada dirección nacional tendrán que decidir cómo enfoca el partido su futuro Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/04/6b12b1abe4d4d8b53f8b45bf.html",
+   "source": "El Mundo",
+   "date": "2026-12-04T20:43:37+01:00",
    "others": [
     {
-     "source": "EL PAÍS",
-     "title": "El PSOE busca una tregua en la era del ‘postsanchismo’",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmR2azlrS3Z3ckNEUjFaenVBU21EOExhNkVrdHpCbzAtMkhJS0VfTGVSVUQzc3lKNVhEZl83a2FPQVNLRFFBdzhWdmtBbFdrTkhaeHVqQUQ2bFdDSkxIWjM5bWVGRVVfbUJyUXhhbGR1OGNtS09rR0Q4RWtFNjNRU3BxOEN6VGxiZkFCRnhxUEhHTzU1Rzh2MkFpXzZMZnVOai1hWUJldlZ4aC1Wd1dzQkhjQXdvQdIBygFBVV95cUxQVmNjSUZBejA0cDdtUnlLeHBCNHBmLUZtSjNSbS1iN3UwWTVtQjVuLWlybFlpOVA4SzEtS3dXQTZzWVUyUUpoZERjak9RbWxfUXBJRWZWUFNmbXV6aUphVDdBc1paRzk3N3JlRlJ5RnpMN3I4c1RWSTZBNTdOYkFVb0RMR0hGTlhya1VtRy01VXY4cEN4ajZlRGYyMkMtYjctYUk1c21GX19qdDJrRXItb2pseHFUV3I3X05TTTlLTS1ybFNOeGkyN0x3?oc=5"
+     "source": "La Vanguardia",
+     "title": "Belarra deja la dirección de Podemos y convoca un congreso para el mes de marzo",
+     "link": "https://www.lavanguardia.com/politica/20261204/11700994/belarra-deja-direccion-convoca-congreso-mes-marzo.html"
+    },
+    {
+     "source": "El País",
+     "title": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
+     "link": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html"
     }
    ],
-   "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/CQWLPW53BBCSDFZQ5EMSP443JI.jpg?auth=aabbf28ddef749999aff681288a13044630253e852f3bc37296a6ecfc3a09c1b",
+   "score": 3,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963871930339.jpg",
+   "more": [
+    "La secretaria general no se presentará como candidata a la Comunidad de Madrid. La debacle del 29-N y la renuncia de Irene Montero fuerzan al partido a un proceso de “reflexión y reorganización”"
+   ],
+   "id": "s15",
+   "ai": {
+    "esencial": "La ejecutiva morada se renovará en un cónclave en marzo tras cosechar apenas el 0,3% y 91.000 sufragios en las generales.",
+    "porque": "El partido encara una refundación obligada para evitar su desaparición parlamentaria tras renunciar a presentar a su principal figura en la capital en mayo.",
+    "contexto": "Los comicios del 29 de noviembre precipitaron la salida de Montero, quien dejará su escaño en la Eurocámara hasta 2029 tras no obtener asiento en el Congreso. La presencia parlamentaria del espacio queda reducida a dos actas integradas en listas de formaciones territoriales de Cataluña y la Comunidad Valenciana. Belarra renuncia formalmente a concurrir a la presidencia autonómica madrileña, abriendo paso a una tercera generación de cargos. Desde el entorno fundacional se propone virar hacia la movilización social extrainstitucional.",
+    "cafe": "Cuando una formación política pierde el respaldo en las urnas y se queda sin representación directa, pierde también la financiación pública y el foco mediático para influir en leyes sobre alquiler o empleo juvenil. Esta asamblea decidirá si el proyecto sobrevive buscando alianzas con la izquierda o si se convierte en un movimiento centrado en protestas de calle. Atenta a: los nombres de la nueva ejecutiva que se postulen antes de la asamblea de marzo para pilotar la transición.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "La Audiencia Nacional considera \"incomprensible\" la versión de Zapatero sobre las joyas y rechaza el recurso que pedía consultar a Arabia Saudí",
+   "summary": "El tribunal que revisa las decisiones del juez del 'caso Plus Ultra' afirma que el ex presidente no ha presentado \"una base fáctica mínima\" que justifique esa diligencia Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/04/6b12df55fdddff0a198b457d.html",
+   "source": "El Mundo",
+   "date": "2026-12-04T16:51:42+01:00",
+   "others": [
+    {
+     "source": "elDiario.es",
+     "title": "La Audiencia Nacional cierra la puerta a preguntar a Arabia Saudí por las joyas de Zapatero",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSDQ3cHJOaWRZbzgwR1FMWlZmU1Z4SDRSMEREUFgzZ04wSkdpSXRJOVBIMm1mTFJrbjBBWDBDb1hFQXN0NVNnb2dpMDVzaS1iWjNjSmZiVklHNE9XSWVDZkdMSmJVQXRycUt1dG53R21QRVJ3Y0JjRFdXSnF1N0E3bHlaV2xfVFh6THc2Snp1NVFTMHRTTF9RX1RVSzZhTXhURlB3Zk5XbGRhR1JPN2Y4dzhVWmpDa2gzZUVR?oc=5"
+    },
+    {
+     "source": "20minutos",
+     "title": "La Audiencia Nacional no pedirá información a Arabia de las joyas de Zapatero y ve \"extraño\" que no consten en el acta de patrimonio",
+     "link": "https://www.20minutos.es/nacional/audiencia-nacional-no-pedira-informacion-arabia-las-joyas-zapatero-ve-extrano-que-no-consten-acta-patrimonio_7069962_0.html"
+    }
+   ],
+   "score": 3,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/06/17912812178342.jpg",
+   "more": [
+    "El tribunal no entiende cómo en la citada documentación de Patrimonio figuran regalos y obsequios que Zapatero obtuvo en sus años de mandato, y sin embargo, no figure el objeto de controversia."
+   ],
    "id": "s16",
    "ai": {
-    "esencial": "El comité federal ratificará hoy un órgano provisional encabezado por Francina Armengol y coordinado por Rebeca Torró tras la derrota del 29-N.",
-    "porque": "De vuelta a la oposición y sin apenas poder autonómico, el partido necesita contener tensiones internas mientras decide cómo y cuándo elegir a su próximo referente.",
-    "contexto": "La dimisión de Pedro Sánchez tras casi una década al frente del Ejecutivo abrió un vacío que llevó a algunos cuadros a cuestionar si la ejecutiva saliente conservaba legitimidad para diseñar el relevo. Para despejar esas dudas estatutarias, la dirección saliente recurrió a sus servicios jurídicos. Entretanto, los líderes territoriales han acordado aplazar durante la cita de hoy el debate sobre si la renovación definitiva debe celebrarse antes o después de los comicios de mayo.",
-    "cafe": "Cuando un partido pierde el poder y su máximo dirigente renuncia de golpe, se activa una «gestora»: un equipo técnico transitorio que mantiene abierta la sede y organiza el proceso hasta que la militancia vota en primarias. Su calendario resulta decisivo, pues nombrar al nuevo candidato antes de unas citas electorales ofrece un proyecto claro, pero hacerlo después evita llegar divididos a las urnas. Atenta a: la reunión inicial de este miércoles, cuando empezará el verdadero pulso por las fechas.",
+    "esencial": "La Audiencia Nacional rechazó pedir datos a Riad sobre las joyas halladas en el despacho del expresidente Rodríguez Zapatero.",
+    "porque": "Cierra la vía con la que el exdirigente socialista intentaba desvincular esas piezas de la investigación penal sobre Plus Ultra.",
+    "contexto": "El magistrado José Luis Calama y la Sección Tercera consideran injustificado enviar una comisión rogatoria para certificar un supuesto obsequio recibido en 2007 por parte de un monarca ya fallecido. A los jueces les resulta llamativo que las alhajas de gran valor no figuren en los registros oficiales de Patrimonio del Estado junto al resto de regalos institucionales de sus dos mandatos. Además, el tribunal subraya que las pesquisas apuntan a que los objetos podrían proceder de otro país.",
+    "cafe": "Los cargos públicos deben registrar cualquier regalo formal para demostrar que no aceptaron prebendas indebidas a cambio de favores políticos. Cuando aparecen piezas valiosas sin declarar en una oficina privada, la justicia exige pruebas documentales sólidas antes de activar costosos trámites diplomáticos. Atenta a: las nuevas diligencias del juez Calama para rastrear la procedencia real de las piezas incautadas.",
     "v": 2
    }
   },
@@ -489,7 +556,14 @@
    "more": [
     "El exsecretario de Organización del PSOE Santos Cerdán trató de recabar información directamente de mandos policiales sobre el presunto uso de un sistema de vigilancia ambiental que fue utilizado en los locales que regentó el padre de Begoña Gómez, Sabiniano Gómez. Así lo refleja el último informe de la Unidad Central Operativa (UCO) de la Guardia Civil…"
    ],
-   "id": "s17"
+   "id": "s17",
+   "ai": {
+    "esencial": "Anticorrupción ha solicitado al juez Santiago Pedraz que tome declaración en enero a Leire Díez y al empresario Javier Pérez Dolset.",
+    "porque": "El Ministerio Público frena el paso de la causa al Supremo al considerar que no bastan testimonios indirectos de terceros para investigar a un presidente.",
+    "contexto": "El Alto Tribunal exige agotar todas las averiguaciones posibles antes de imputar a un aforado. Los informes policiales se basan en anotaciones de citas con iniciales o comentarios de Dolset sobre encuentros con el Ejecutivo, además de supuestas gestiones de Cerdán con mandos policiales para indagar sobre escuchas en negocios del suegro del presidente. Paralelamente, Sánchez ha manifestado que no asumirá su acta de diputado tras abandonar el Gobierno, lo que extinguiría su inmunidad parlamentaria ordinaria salvo que acceda al Consejo de Estado.",
+    "cafe": "El aforamiento determina qué tribunal juzga a un alto cargo, evitando que jueces de instrucción actúen sin indicios sólidos, pero suele generar rechazo si se percibe como un privilegio procesal frente a cualquier ciudadano común. Entender esta figura es clave para calibrar cómo los tiempos judiciales colisionan con las estrategias políticas de los partidos durante una investigación por corrupción. Atenta a: la decisión del juez Pedraz sobre la citación formal de los encausados y si la causa permanece en la Audiencia Nacional.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -512,7 +586,14 @@
    "more": [
     "Solo Baleares, Navarra y País Vasco tienen la protección permanente a este tipo de viviendas. El organismo recomienda esta medida para asegurar que \"los fondos públicos destinados a la promoción de estas viviendas mantengan su finalidad en el tiempo\" Leer"
    ],
-   "id": "s18"
+   "id": "s18",
+   "ai": {
+    "esencial": "El informe de 2021 y 2022 detectó facturas de comidas por 13.238 euros sin justificar y anticipos contables anotados antes de entregar el efectivo.",
+    "porque": "Las irregularidades en la justificación de gastos agravan los riesgos procesales de la organización ante posibles acusaciones de financiación opaca en los tribunales.",
+    "contexto": "El dictamen del órgano fiscalizador analiza una muestra del periodo en que José Luis Ábalos y su sucesor lideraban el aparato del partido en el poder. La institución certifica que la formación carecía entonces de un modelo completo de prevención de delitos y resalta que los recibos carecían de la identificación de los directivos que ordenaban los pagos. Aunque la entidad no indaga delitos penales, sus conclusiones técnicas aportan material probatorio sobre desorden administrativo en el manejo de fondos públicos y cuotas internas.",
+    "cafe": "Cualquier empresa o asociación universitaria exige facturas detalladas a nombre de la entidad para reembolsar un billete de transporte o una comida de trabajo. Cuando una organización que recibe millones de euros en subvenciones públicas maneja efectivo sin registrar quién gasta el dinero, incumple los estándares básicos de transparencia contable que se le exigen a cualquier autónomo o pequeña sociedad. Atenta a: posibles alegaciones formales de los responsables de finanzas de la formación para subsanar los fallos detectados por los auditores públicos.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -532,30 +613,41 @@
    ],
    "score": 2,
    "image": "https://static.eldiario.es/clip/12ebe04a-bc30-40f1-b4ef-f494edf31528_16-9-discover-aspect-ratio_default_1157204.jpg",
-   "id": "s19"
+   "id": "s19",
+   "ai": {
+    "esencial": "El director Jordan Firstman compite en Cannes con 'Club Kid', una comedia queer sobre la paternidad inesperada protagonizada por él mismo.",
+    "porque": "",
+    "contexto": "La película triunfó en la sección 'Una cierta mirada' del festival, atrayendo el interés global de compradores. La obra adapta el esquema clásico de comedias familiares de los noventa, como la protagonizada por Adam Sandler, pero trasladándolo al ambiente nocturno y de drogas de la comunidad queer neoyorquina. Críticos y redes sociales han destacado el paralelismo con creadores españoles recientes que llevan referentes populares y LGTBI a grandes festivales.",
+    "cafe": "Muestra cómo la industria audiovisual actual abraza referentes cotidianos y digitales de una generación criada en redes sociales. Atenta a: los estrenos comerciales de estas propuestas para comprobar si la taquilla respalda su éxito en los festivales.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "La Audiencia Nacional considera \"incomprensible\" la versión de Zapatero sobre las joyas y rechaza el recurso que pedía consultar a Arabia Saudí",
-   "summary": "El tribunal que revisa las decisiones del juez del 'caso Plus Ultra' afirma que el ex presidente no ha presentado \"una base fáctica mínima\" que justifique esa diligencia Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/04/6b12df55fdddff0a198b457d.html",
+   "title": "El Supremo rechaza tramitar la querella de Vox contra Sánchez y Bolaños por el informe de la UCO en el 'caso Cloacas'",
+   "summary": "La Sala de lo Penal indica que no basta con que el partido presente un extracto de ese documento de la Guardis Civil y que el mismo asunto ya se está tramitando en la Audiencia Nacional Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/04/6b12bfd7e85ecefe4f8b459b.html",
    "source": "El Mundo",
-   "date": "2026-12-04T16:51:42+01:00",
+   "date": "2026-12-04T15:42:15+01:00",
    "others": [
     {
-     "source": "20minutos",
-     "title": "La Audiencia Nacional no pedirá información a Arabia de las joyas de Zapatero y ve \"extraño\" que no consten en el acta de patrimonio",
-     "link": "https://www.20minutos.es/nacional/audiencia-nacional-no-pedira-informacion-arabia-las-joyas-zapatero-ve-extrano-que-no-consten-acta-patrimonio_7069962_0.html"
+     "source": "elDiario.es",
+     "title": "El Supremo rechaza de plano la petición de Vox de imputar a Sánchez y Bolaños por el informe de la UCO",
+     "link": "https://www.eldiario.es/politica/supremo-rechaza-plano-peticion-vox-imputar-sanchez-bolanos-informe-uco_1_13717204.html"
     }
    ],
    "score": 2,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/06/17912812178342.jpg",
-   "more": [
-    "El tribunal no entiende cómo en la citada documentación de Patrimonio figuran regalos y obsequios que Zapatero obtuvo en sus años de mandato, y sin embargo, no figure el objeto de controversia."
-   ],
-   "id": "s20"
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963909972683.jpg",
+   "id": "s20",
+   "ai": {
+    "esencial": "El Tribunal Supremo ha rechazado tramitar la querella presentada por Vox contra Pedro Sánchez y Félix Bolaños.",
+    "porque": "",
+    "contexto": "La Sala de lo Penal argumentó que el escrito del partido no contenía una relación circunstanciada de los hechos ni detalles delictivos, limitándose a transcribir un informe de la Guardia Civil remitido a otro órgano. Dicho documento vincula al presidente en funciones con una trama enmarcada en el llamado 'caso Cloacas'. El tribunal dictaminó que la pretensión debe canalizarse a través del magistrado Santiago Pedraz y no mediante una nueva causa en el Alto Tribunal.",
+    "cafe": "Ilustra cómo los partidos políticos utilizan los tribunales como altavoz estratégico, colisionando a menudo con los cauces procesales ordinarios. Atenta a: la decisión del juez de la Audiencia Nacional sobre si eleva o no la causa al Supremo.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -568,14 +660,9 @@
    "date": "2026-12-05T04:45:01+00:00",
    "others": [
     {
-     "source": "EL PAÍS",
-     "title": "Wall Street se prepara para trasnochar",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU3pSQ1ljNkpwSUNPZGdSME14UlgyUW1iNjVCazk4TjNmQ1BYWDJfMzhQSmlpMVRheUZtU1U2SFF4dFRkQjZWWDE2dml4dVdUU013S3UzbFVVM1ZONWg5NHowMGFKOVhodWw4MU1zMW9DTkdLZ09pWVc5a3FDQ3pmVTAwV0F5SkZzU1HSAZ4BQVVfeXFMUGVRQ3Jmb2dUQ2h1QW9QZFdzeFQ3WDNFVmxNUmo4WmJRMlNuaFVIVEZ6YVFNQ01idEtnRTVQS0p6M0I4OWpkUTNoamhrOTIwYnJpMWI1QWk4TGlEWGwzcHpQVGpmTW5LSEhjTmVYcVIwRzJOamVUVGNVU3l2T3NJdlo2ZlQySEdTajRfcVhEN3dFS2VFQ2tkcURqQU5nMWc?oc=5"
-    },
-    {
      "source": "Bloomberg Línea",
-     "title": "OpenAI y Nvidia agudizan pérdidas de Wall Street, mientras el bitcoin cae debajo de US$50.000",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOVIxWWlWNGJvNEhCYXVld3dxWkkxU1V1NG5RSG0tM2NJcmtYWFE2VkRER05ObldEX1ZqWG9DSGV0dlJlVHpqMWdXUklyX0R0Qkh4T01zenoxNmkydEw3Q2lsYUY5dWx5THdoODRTY2lsU2RGSWVSVUI1c0lPU21rYnZsX0s1MEVEZWNQTk9UZlRoaE0wZmgwVmphbkZIYzVPSmcyNFVIZGRPanRaQUs5WmNROUZ3U3hRaGwwNHZyNURDb0xjY2hIMDd4bnlScllM?oc=5"
+     "title": "Wall Street se prepara para operar 23 horas al día, pero los grandes bancos no están convencidos: las razones",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN3hmdzRCeVphY0tnbHE3ZjRkY2FhSlpQYWpuWXQtbTNMWDVPaDJtOWQ4RHdlTzJtODNQdUlnalFtYW5yeW5iaWV2MXFDRGNQNjJ6V2xTSGxIbUhYam9wc3h2YklzUklxOWM1SW5xaDN2djZNaWFTLXJkMjl2blFPbmJIOTlMc1hSNmVEVmpVcHdIMEFhX0loVzFCM0dlbWRIWVFlSEt6UkFiYWVPdzNsSDNVeFl3Sy1hZ2MxM3RsdnpQT2R0QnJmcW9pMFVIekxITXFhUTFaVFFwOVZMcGFxMkln0gH2AUFVX3lxTE10SEpKU2ZDLWpNMkIzeldnMDFnLTd0ZmFUelM4N0NFOU5nTWhFM2ViUDQ3RDk2RFMwU0J0c0lsVnFCOHBJWGVWUzB2MEcwNTFTamJOLTFWNG5OeENVT3g5aWl6Y0c5T21kaHV6VFM5Zm5tN2ZEZXg3WnBDUjNtNy1PVk1peXhWbEthWTZtTmVTWG5jZjVIQ2VPUnYyZHc2bnFFMnlna2VqNktXYXNMLUlSNlo3ZldYZHAtaEJEajRJZXVENERLeWVzYzltT2FnR09uZmxsSmx1QmZSOF8tVno3amVWX3R3YVFuRFFqR3FYci10eDd6QQ?oc=5"
     },
     {
      "source": "Cinco Días",
@@ -588,7 +675,7 @@
      "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "score": 5,
+   "score": 4,
    "image": "https://imagenes.elpais.com/resizer/v2/BCVY5RTPKRP2LDOR7YTICJQ4KI.jpg?auth=159a29d02022580daf172e393f70e5680f07923abd0268b1b4661f2a2727e030",
    "sub": "mundo",
    "more": [
@@ -748,6 +835,39 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
+   "title": "Nvidia retrasa la presentación de su informe trimestral al regulador por las relaciones de su CEO y amplía el escándalo",
+   "summary": "La acción prolonga el desplome en Bolsa. La empresa admite que necesitará tiempo adicional para completar la preparación de su información para el regulador de Estados Unidos",
+   "link": "https://elpais.com/economia/2026-12-05/nvidia-retrasa-la-presentacion-de-su-informe-trimestral-a-la-sec-por-las-relaciones-extramatrimoniales-de-su-ceo.html",
+   "source": "Cinco Días",
+   "date": "2026-12-05T05:32:36+00:00",
+   "others": [
+    {
+     "source": "CNN en Español",
+     "title": "Nvidia retrasa la presentación de un informe financiero clave mientras investiga a su CEO, Jensen Huang",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTY1LTVTdHh1WU5RR1YzODVFbHNhUFdPN01WV0YtTWFfVGxJTjdQd3FqNnRjeExrd2NlcVlJc0g2S281Y1ZOUkRqdkE0dEN6b3lUVU1iVDBiM3ZGbENiOS1nQ0JWbklrZGFNbjAwWXlFcFVkT21UVWNkRkdNdHRiRE1vYmp2WVBrTjg0TTNONkZyTlhfT2Zz?oc=5"
+    },
+    {
+     "source": "NPR · Business",
+     "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+     "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+    }
+   ],
+   "score": 3,
+   "image": "https://imagenes.elpais.com/resizer/v2/ZBPTTF472VOXPDL27NPC32P6UI.jpg?auth=7e97b031b2cc0821fbd52cc71c1ae6609e44b2a0564eff516f389c02285c0992",
+   "sub": "empresas",
+   "id": "s26",
+   "ai": {
+    "esencial": "La tecnológica solicitó una prórroga para remitir su modelo 10-Q tras detectar deficiencias en sus controles internos sobre información financiera.",
+    "porque": "Eleva las dudas de los inversores sobre el rigor contable del gigante tecnológico y acelera la pérdida de valor de su cotización bursátil.",
+    "contexto": "El retraso responde al incumplimiento del código de conducta y las normas de conflicto de intereses por parte de la cúpula, tras salir a la luz relaciones no declaradas del consejero delegado y de otro exdirectivo. Aunque la firma señala que los balances previos no sufrieron alteraciones, admite ante el regulador bursátil estadounidense el riesgo de errores materiales no detectados. La compañía analiza la situación junto a la auditora externa PricewaterhouseCoopers mientras sus títulos se desplomaban más de un 11% acumulado.",
+    "cafe": "Nvidia no es solo una empresa tecnológica: es el motor que sostiene la fiebre por la inteligencia artificial y buena parte de los fondos de inversión globales donde cotizan planes de pensiones y ahorros. Un fallo de gobernanza en su directiva puede frenar en seco las valoraciones de todo el sector. Atenta a: la fecha límite en la que Nvidia entregue el documento definitivo a la SEC sin salvedades de los auditores.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
    "title": "No rompan el crecimiento económico",
    "summary": "Si el PIB español no continúa aumentando por encima del 2%, como lo ha hecho en la última legislatura, no será posible mejorar el poder adquisivo ni el Estado de bienestar",
    "link": "https://elpais.com/economia/2026-12-05/no-rompan-el-crecimiento-economico.html",
@@ -764,7 +884,7 @@
    "image": "https://imagenes.elpais.com/resizer/v2/M2Z3KHY33BCH3CQLCRG4XZQ2UQ.jpg?auth=f7c984bee499271ac55f0432b755d2b2122043ef17b802858933f069cbd32612",
    "inst": "FMI",
    "sub": "empresas",
-   "id": "s26",
+   "id": "s27",
    "ai": {
     "esencial": "Mantener el avance del PIB por encima del 2,1% proyectado por Bruselas para 2027 requiere sostener el gasto público y la mano de obra.",
     "porque": "Perder ese ritmo impediría elevar salarios reales, reduciría la recaudación fiscal y limitaría las inversiones en servicios sociales básicos y Estado del bienestar.",
@@ -794,9 +914,9 @@
    "inst": "FMI",
    "sub": "mundo",
    "more": [
-    "US president says he invited as many as 15 world leaders from ‘very important countries’ Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner to his Palm Beach resort. On Friday morning local time, the US president told reporters world leaders would converge at his Palm Beach home…"
+    "US president says he invited as many as 15 world leaders from ‘very important countries’ Get our daily political email , free app or daily news podcast Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner to his Palm Beach resort. On Friday morning local time, the US president told…"
    ],
-   "id": "s27",
+   "id": "s28",
    "ai": {
     "esencial": "Donald Trump excluyó a los organismos financieros multilaterales del encuentro y trasladó la cena de mandatarios a su residencia de Mar-a-Lago.",
     "porque": "Relega a las instituciones multilaterales en la toma de decisiones globales, priorizando citas informales y relaciones bilaterales directas con mandatarios seleccionados.",
@@ -809,28 +929,59 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "Foro Económico Mundial ofrece a Lagarde la presidencia tras su salida del Banco Central Europeo en 2027",
+   "title": "Lagarde, elegida por unanimidad para presidir el Foro de Davos",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLWc2M011aU5hVEVoOHo3b3R3RnE0enE2QVVGSGp5akkyQnQyWGY0eWd0XzJQcm1GejhIUk8waWd1ZTdFU0pWS3Y2ZWRzMkJ0aUFseWpLOHNHWjVsdENCSXlGZUw1MlNIT0NaQ3pHRDRyckw2RFdHSnVSUVhlMV90SUllcWtDSTkxNVBSSmtNVUsxVS1FWnVTVVM0VHF3UTJDWWdNb2ZaUdIBpwFBVV95cUxPLWc2M011aU5hVEVoOHo3b3R3RnE0enE2QVVGSGp5akkyQnQyWGY0eWd0XzJQcm1GejhIUk8waWd1ZTdFU0pWS3Y2ZWRzMkJ0aUFseWpLOHNHWjVsdENCSXlGZUw1MlNIT0NaQ3pHRDRyckw2RFdHSnVSUVhlMV90SUllcWtDSTkxNVBSSmtNVUsxVS1FWnVTVVM0VHF3UTJDWWdNb2ZaUQ?oc=5",
-   "source": "DW.com",
-   "date": "2026-12-04T23:23:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX0ZvS3NqN0xhRlpKak9xNTJjV2ZZVGZSZm1uVFAxaVY3cHFoMHZqaV92WWF1WnpLVTRLV0MxU19hY0I1U1ltaUhPTWNrdVlvUzVqU2FBeS1SQjFha2NKZC1VWEZIV2duWXEyclJQZkh5bWlsNFlrbWVzTkU0cEVxLUF2b1hQa2Jza0U1U2JrWEV6d214bWl1blphNWlWd9IBngFBVV95cUxPSTQtV0VoQmJhbmhBc2xGSlJ0MVJVZ0VTWWkwczhjZ0xocHk4UnJyMVhBb2ZEckFNcXhfMUpsbVktUUhjMVZxMjJxWTR2eXhhV1ZIcktlVXdJQmZmcXFfY3lWbm5iY25hd2V6Wm1RdUIyNHVseXRnck5UaFBsY1JaS1g2MGpxSFhZeEVYUmdOMllLWS1JN19ISVhET0ZmUQ?oc=5",
+   "source": "Expansión",
+   "date": "2026-12-04T19:46:01+00:00",
    "others": [
     {
-     "source": "EFE - Agencia de noticias",
-     "title": "El Foro Económico Mundial ofrece la presidencia a Christine Lagarde - EFE",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdUMtZ25ucU9NTkxXMzZKQ19QWllaQXVnaDU5dG1ycV9qdGhJRXd3c3E5aHJzRVVRdmRRQWFXdVNUdlVDMUdPbzBMVlN2Yzh1NjJIeEktZ1Jfa29sRGZLbjRUelNNT1JVbUN6UzYzOUlZRW9LSWFvcDcwZ3NHaFlxeURZaUR6bnduZHNMRXRseWY1SEFrQXRXT0NlbVU?oc=5"
+     "source": "El Correo",
+     "title": "Lagarde, elegida por unanimidad para presidir el Foro de Económico Mundial",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGs1OVRIc1ZPbWk4ckdlQUl3c09vUUpmZnBwUkkwVkUyX2RDam9ac0Z0NE5tdUs1T1RZalVaTTZUbjMyUTJmM0RodnBQR09VUXh2c1QxRC0wT0JOc1A2aHZXZ25KLWVud1lNM0ZMNDFGY2s1LUFHdkZmYnVENktRVGNGZ081RlZCNXdjN3pZM3RsbHlhdmtKWmptaTgwUkhuU2lidHNWODFKY2QySUwzandVeGx0dHFW0gG-AUFVX3lxTFA1c3VMSDV3UmVlRTZGTTVVcFItMmlSa2VPdWdkRDdHQXM2WXpVX3hCUTFReHZDTElNbmFGT3J1VlVlRUNqcWhCcW56X3hza3ZSTklMTXBOWlB1NzZBSGxkeWE3YUtyUWI5RzFDOThHMFZpTEpPMFg4ZUVTeTl3T1Iya1B6YTM1aTZfVXl2OGFNMDZYMXZUZVFERkdlRmFtc2ZWSUpYMmFZOUdYVWIwM0RFQmlsNGFqdFpJc3ZNUnc?oc=5"
     }
    ],
    "score": 3,
    "image": "",
    "inst": "BCE",
    "sub": "mundo",
-   "id": "s28",
+   "id": "s29",
    "ai": {
-    "esencial": "La entidad organizadora del foro de Davos propuso a Christine Lagarde asumir su jefatura una vez culmine su mandato bancario en 2027.",
-    "porque": "Garantizaría la continuidad de la dirigente francesa en la primera línea de la diplomacia económica internacional tras liderar la política monetaria comunitaria.",
-    "contexto": "Christine Lagarde completará en 2027 su mandato no renovable de ocho años al frente de la institución monetaria europea, tras haber dirigido previamente el Fondo Monetario Internacional y ejercido como ministra de Finanzas en Francia. El Foro Económico Mundial busca con este ofrecimiento incorporar un perfil de amplia trayectoria internacional y capacidad de consenso global para liderar sus debates estratégicos, en una etapa marcada por tensiones geopolíticas, fragmentación comercial y descarbonización.",
-    "cafe": "El paso de reguladores públicos a foros privados globales suele abrir discusiones sobre las puertas giratorias y la concentración de influencias en la élite financiera. Además, el relevo en la entidad que fija los tipos de interés en Europa definirá qué rumbo tomarán los préstamos y las hipotecas en los próximos años. Atenta a: la confirmación oficial de Lagarde y las quinielas sobre quién ocupará la presidencia monetaria europea en 2027.",
+    "esencial": "El patronato del Foro Económico Mundial designó a la actual presidenta del Banco Central Europeo para liderar la institución internacional.",
+    "porque": "Sitúa a una figura clave de la política monetaria europea al frente del principal punto de encuentro entre líderes políticos y grandes corporaciones globales.",
+    "contexto": "El Foro de Davos reúne cada invierno en los Alpes suizos a jefes de Estado, presidentes ejecutivos y representantes de la sociedad civil para debatir sobre comercio, energía y gobernanza. El nombramiento se produce tras una decisión por consenso unánime de sus miembros, consolidando el perfil de la mandataria francesa tras su paso previo por el Ministerio de Finanzas galo y el Fondo Monetario Internacional.",
+    "cafe": "Las decisiones que se fraguan en Davos acaban marcando la agenda de regulación laboral, transición ecológica e impuestos corporativos que afectan a cómo trabajas o a qué precio consumes. Que Lagarde asuma este timón refuerza el peso europeo en debates sobre empleo joven y digitalización económica. Atenta a: los anuncios sobre si compatibilizará temporalmente el cargo o acelerará su relevo en Fráncfort.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "en",
+   "region": null,
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Business",
+   "date": "2026-12-04T12:41:08+00:00",
+   "others": [
+    {
+     "source": "BBC · Technology",
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+   "sub": "empresas",
+   "more": [
+    "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+   ],
+   "id": "s30",
+   "ai": {
+    "esencial": "Jensen Huang reconoció en el Senado estadounidense que ordenadores con sus microprocesadores de inteligencia artificial entran ilegalmente en China.",
+    "porque": "Sitúa a la compañía bajo sospecha de vulnerar las restricciones estratégicas de seguridad nacional impuestas por Washington contra Pekín.",
+    "contexto": "Durante una comparecencia de tres horas, los legisladores cuestionaron al directivo por la venta encubierta de componentes de alta gama y por su vínculo íntimo con Alice Huang, señalada por presuntos nexos con el espionaje chino. Aunque el ejecutivo negó desvío de secretos de Estado, admitió sospechas sobre Megaspeed, su principal comprador en el sudeste asiático, después de que impidieran inspeccionar paquetes en Malasia en 2025. El interrogatorio ocurre días después de que la junta lo readmitiera tras presiones de Donald Trump.",
+    "cafe": "La batalla por la hegemonía tecnológica entre superpotencias depende de quién controle los chips más avanzados, esenciales para entrenar herramientas como ChatGPT o diseñar armamento. Si Estados Unidos endurece el bloqueo comercial, el coste del hardware y el desarrollo de software se encarecerá en todo el mundo. Atenta a: si el Departamento de Justicia o los senadores abren una investigación criminal contra clientes intermediarios de la compañía.",
     "v": 2
    }
   },
@@ -854,7 +1005,14 @@
    "image": "",
    "inst": "Datos oficiales",
    "sub": "mundo",
-   "id": "s29"
+   "id": "s31",
+   "ai": {
+    "esencial": "Eva Valle se ha reunido para analizar la implantación de cursos y recursos formativos sobre finanzas promovidos por el organismo regulador.",
+    "porque": "La falta de competencias en esta materia eleva el riesgo de asumir deudas inasumibles o contratar productos bancarios con cláusulas perjudiciales.",
+    "contexto": "",
+    "cafe": "Saber revisar la letra pequeña de un contrato de alquiler, comparar comisiones de cuentas corrientes o gestionar el dinero de una beca requiere conocimientos que rara vez se adquieren durante la etapa escolar o universitaria. Aprender a calcular los intereses de un préstamo o planificar un presupuesto evita cometer errores costosos al entrar en el mercado laboral y cobrar las primeras nóminas. Atenta a: posibles convenios entre universidades y entidades públicas para ofrecer talleres gratuitos sobre finanzas personales.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -883,7 +1041,7 @@
    "more": [
     "Mango Teen evoluciona hacia Rilly by Mango, la nueva marca que conquistará a los más jóvenes"
    ],
-   "id": "s30",
+   "id": "s32",
    "ai": {
     "esencial": "La cadena textil rebautiza y transforma Mango Teen en una firma independiente orientada a captar al público de la Generación Z.",
     "porque": "Busca competir frontalmente contra gigantes del segmento juvenil rápido como Zara Teens, Stradivarius o Bershka dentro del negocio de la moda asequible.",
@@ -891,48 +1049,6 @@
     "cafe": "La moda dirigida a jóvenes de 15 a 25 años suele marcar las tendencias que se ven a diario en el campus universitario y en plataformas como TikTok. Este cambio de catálogo suele traer colecciones más pegadas a la estética urbana actual y ajustes de precios para competir con firmas ya consolidadas. Atenta a: la apertura de locales dedicados en exclusiva a esta nueva línea en las principales zonas comerciales.",
     "v": 2
    }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "No es la economía, estúpido. Es un país de propietarios.",
-   "summary": "El que tiene una escritura en su cajón ha ido a votar en masa, un mensaje a navegantes políticos de izquierda",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-05/no-es-la-economia-estupido-es-un-pais-de-propietarios.html",
-   "source": "El País · Economía",
-   "date": "2026-12-05T04:45:01+00:00",
-   "others": [
-    {
-     "source": "Cinco Días",
-     "title": "No es la economía, estúpido. Es un país de propietarios.",
-     "link": "https://cincodias.elpais.com/opinion/2026-12-05/no-es-la-economia-estupido-es-un-pais-de-propietarios.html"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/GWFKMXSOLZJM5GKNQS2WJZOFRA.jpg?auth=8d87b06e23018dfc925cdcca98c64abf902d4ac5de8aff51c67125fe2232e12d",
-   "sub": "mundo",
-   "id": "s31"
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "Carlos Zúñiga (Spika Tech): “Con nuestra tecnología en los centros de atención primaria se evitarían miles de muertes”",
-   "summary": "El chaleco y software VR Cardio desarrollado por la empresa permite hacer un mapeo del corazón sin necesidad de acudir a un quirófano. El sistema supone un ahorro de tiempo y dinero en el diagnóstico cardiaco",
-   "link": "https://cincodias.elpais.com/fortunas/2026-12-05/carlos-zuniga-spika-tech-con-nuestra-tecnologia-en-los-centros-de-atencion-primaria-se-evitarian-miles-de-muertes.html",
-   "source": "Cinco Días",
-   "date": "2026-12-05T04:45:00+00:00",
-   "others": [
-    {
-     "source": "BBC · Technology",
-     "title": "Tech Now",
-     "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/PKH7DRA43RCFJPODNXRQKJ4QQM.jpg?auth=1da8efa89fbe236a9df17c412bc187f6c1e61b2d228a7fe909308f4e8df9b7f1",
-   "sub": "bolsillo",
-   "id": "s32"
   },
   {
    "sec": "international",
@@ -1136,38 +1252,6 @@
   {
    "sec": "international",
    "lang": "en",
-   "region": "asia",
-   "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-   "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
-   "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · Asia",
-   "date": "2026-12-04T09:18:00+00:00",
-   "others": [
-    {
-     "source": "The Independent",
-     "title": "Ex-husband and in-laws of Hong Kong model Abby Choi found guilty of her gruesome murder",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0g5cXZfZkZkLWxYR2dJbTZXUGVWcUpWVExnYUpwdE9zazZoWWNQaXpYRnNuWEJUX1Qxal9Hc3BhY3NjTXl2SnBhWUZNWmN2NVI0SnBBcnYxMlFCTlhjdVptM2hfUno3RG1ZOHR6ZnFxLXY3WlJEUkhSQzVGZ2MydEljYTBOYmVDQ0NTc0Nzcmt6TGdLLThuZnpCMjBDdw?oc=5"
-    },
-    {
-     "source": "The Guardian · World",
-     "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-     "link": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois"
-    }
-   ],
-   "score": 3,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
-   "id": "s39",
-   "ai": {
-    "esencial": "Un jurado de ocho miembros declaró culpables a Alex Kwong, a su hermano Anthony y a su padre, Kwong Kau, quienes afrontan cadena perpetua.",
-    "porque": "El veredicto cierra uno de los crímenes más mediáticos de la ciudad por su extrema violencia familiar y abre paso a la imposición de la pena máxima tras más de tres años de proceso.",
-    "contexto": "La joven de 28 años desapareció en 2023 y sus restos desmembrados aparecieron en un piso alquilado. Aunque se divorció en 2015, mantuvo económicamente a su antigua familia política y les cedió un apartamento de 7,6 millones de dólares en el exclusivo distrito de Kadoorie Hill, escriturado a nombre del patriarca para ahorrar impuestos. Cuando en 2022 quiso venderlo y reubicarlos cerca del colegio de sus hijos, el hombre la amenazó de muerte. Los acusados se declararon inocentes, pero el tribunal condenó por unanimidad al primogénito y a su progenitor, y con un voto en contra al excónyuge; su pareja desde 2016, Chris Tam, criará a los cuatro menores.",
-    "cafe": "Detrás del horror hay una práctica inmobiliaria frecuente en ciudades caras: registrar una vivienda bajo la titularidad de un allegado para esquivar recargos fiscales por segunda compra. Sin contratos claros que acrediten quién pagó realmente, esa confianza puede generar graves disputas patrimoniales si las relaciones se rompen. El proceso muestra también cómo la antigua colonia británica mantiene el sistema de deliberación ciudadana del derecho anglosajón, donde una mayoría cualificada basta para resolver una causa grave. Atenta a: la lectura formal de la sentencia por el magistrado y si las defensas presentan recurso.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
    "region": "europe",
    "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
    "summary": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine party The mayor of Hull and East Yorkshire, Luke Campbell, has quit Reform UK due to “relentless press intrusion” and “constant attacks” aimed at “undermining” the party. In a statement posted by the X account for Hull and East…",
@@ -1186,7 +1270,65 @@
    "more": [
     "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do."
    ],
-   "id": "s40"
+   "id": "s39",
+   "ai": {
+    "esencial": "Luke Campbell, alcalde de Hull y East Yorkshire, ha abandonado Reform UK para gobernar como independiente alegando acoso mediático.",
+    "porque": "",
+    "contexto": "El exboxeador olímpico, elegido en mayo de 2025 como el primer regidor de la zona bajo las siglas de dicho partido, justificó su salida por ataques constantes dirigidos a socavar a su formación y a su entorno familiar. La decisión se produce mientras afronta una investigación policial tras ser acusado de mostrar imágenes explícitas suyas a una subordinada, hechos que niega firmemente y que provocaron que la empleada abandonara su puesto.",
+    "cafe": "Plantea el dilema de los líderes locales que saltan a la arena pública desde trayectorias ajenas a la política convencional y chocan con las crisis de partido. Atenta a: el avance de la investigación policial para esclarecer las acusaciones laborales.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "Trump mocks California county, renames forest after John Wayne",
+   "summary": "US President Donald Trump signed executive orders to rename California landmarks after John Wayne.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-05T05:03:35+00:00",
+   "others": [
+    {
+     "source": "The Telegraph",
+     "title": "Donald Trump names forest for John Wayne after airport row",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVBheHVPX0tzcld1Q3BJdlZoOEFXaWNfSkd6X0g3V256Y19uX2E5cnpHOUExSlNLRlI4S2F1aXMzN24yajI3UVFKNU96Z1pMdzdxWnVESG9wMGhhcDlFVEZtSnBmYUdSY2ZSVURCRnp0Vm5tWGdzLUZXdE1Ud1dqaE5lRjBfbk90N004d1RFTkpXa3doSnNMTA?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/john-wayne-HD-thumb-1796446631.jpg?resize=1920%2C1080&quality=80",
+   "id": "s40",
+   "ai": {
+    "esencial": "Donald Trump ha firmado órdenes ejecutivas para rebautizar bosques de California en honor al actor John Wayne.",
+    "porque": "",
+    "contexto": "La medida presidencial llega pocos días después de que las autoridades del condado de Orange votaran unánimemente eliminar la denominación de su aeropuerto principal, inspiradas por una entrevista concedida por el actor en 1971. El mandatario estadounidense utilizó esta decisión para frictionar públicamente con la administración local del estado demócrata, reavivando debates culturales sobre figuras históricas y su legado ideológico.",
+    "cafe": "Ejemplifica el uso del callejero y la toponimia como un campo de batalla ideológico permanente en la política estadounidense. Atenta a: la reacción de los gobiernos locales afectados ante imposiciones de la administración federal.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "europe",
+   "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
+   "summary": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” – cemented his party’s extraordinary rise from protest camps to parliament by…",
+   "link": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
+   "source": "The Guardian · World",
+   "date": "2026-12-05T05:00:16+00:00",
+   "others": [],
+   "score": 2,
+   "image": "https://i.guim.co.uk/img/media/eeaea936c7a65aa490f9fb29abed64f6f189b0d3/162_0_4109_3289/master/4109.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e81ca905706ad3a953c42f58f544715e",
+   "more": [
+    "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” – cemented his party’s extraordinary rise from protest camps to parliament by…"
+   ],
+   "id": "s41",
+   "ai": {
+    "esencial": "Podemos se ha quedado sin representación en las recientes elecciones y su cúpula ha anunciado su dimisión en cadena.",
+    "porque": "",
+    "contexto": "El partido que surgió del movimiento de los 'indignados' en 2014 y rompió el bipartidismo español cosechó apenas el 0,32% de los votos en los comicios del domingo. Tras este revés, Ione Belarra comunicó su marcha de la secretaría general de cara a una renovación en marzo, pocos días después de que Irene Montero anunciara su retirada de la política. Pablo Iglesias, fundador del espacio, admitió públicamente la desaparición de la fuerza electoral.",
+    "cafe": "Muestra la velocidad con la que los proyectos políticos nacidos de la protesta social pueden desinflarse si no logran gestionar la fidelidad de sus votantes. Atenta a: el cónclave de marzo para ver si el espacio político logra refundarse bajo nuevas caras.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
@@ -1201,7 +1343,14 @@
    "score": 2,
    "image": "",
    "inst": "ONU",
-   "id": "s41"
+   "id": "s42",
+   "ai": {
+    "esencial": "Francesca Albanese, relatora de la ONU, ha concedido una entrevista en México tras denegársele la entrada a Costa Rica.",
+    "porque": "",
+    "contexto": "La representante especial para los territorios palestinos ocupados ha mantenido su agenda en suelo mexicano mientras recaba apoyos y analiza las restricciones impuestas a sus desplazamientos oficiales en el continente americano. Las fricciones en torno a su figura se enmarcan en el escrutinio global sobre el conflicto en Oriente Medio y la postura de diversos Ejecutivos respecto a las investigaciones de Naciones Unidas.",
+    "cafe": "Refleja los obstáculos geopolíticos a los que se enfrentan los organismos internacionales cuando investigan sobre el terreno. Atenta a: posibles pronunciamientos de la ONU sobre la libertad de movimiento de sus relatores.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
@@ -1216,7 +1365,14 @@
    "score": 2,
    "image": "",
    "inst": "ONU",
-   "id": "s42"
+   "id": "s43",
+   "ai": {
+    "esencial": "El congresista y ex boina verde asumirá la portavocía oficial tras haber sido perfilado previamente para la representación diplomática multilateral.",
+    "porque": "Modifica la estrategia de comunicación pública del futuro gabinete presidencial, situando a un perfil marcadamente alineado en la primera línea de choque diario.",
+    "contexto": "La formación del nuevo equipo gubernamental en Washington avanza con designaciones que buscan blindar el mensaje de la administración. La combinación de tareas diplomáticas y de relación con los corresponsales suele exigir equilibrios complejos frente a una sala de prensa polarizada y una agenda internacional marcada por tensiones abiertas.",
+    "cafe": "La portavocía de la Casa Blanca marca los debates que inundarán tus redes y fijará el tono sobre visados, tecnología o comercio exterior. Atenta a: los primeros intercambios en la sala de prensa y cómo gestionará las filtraciones.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
@@ -1231,30 +1387,14 @@
    "score": 2,
    "image": "",
    "inst": "UE",
-   "id": "s43"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "latam",
-   "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-   "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and rechargeable fans ⁠after a container ship sank 3 miles (4.8km) off Cuba’s…",
-   "link": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-   "source": "The Guardian · World",
-   "date": "2026-12-05T03:04:37+00:00",
-   "others": [
-    {
-     "source": "Al Jazeera",
-     "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss"
-    }
-   ],
-   "score": 2,
-   "image": "https://i.guim.co.uk/img/media/ebebc565ec82a1c289e6608173daf90e18ebd4cf/884_0_6688_5350/master/6688.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c3249f6f47df4ab4ad3822b9480eaade",
-   "more": [
-    "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana."
-   ],
-   "id": "s44"
+   "id": "s44",
+   "ai": {
+    "esencial": "La bancada conservadora pacta votaciones con fuerzas situadas a su derecha, orillando el histórico entendimiento con socialdemócratas y liberales comunitarios.",
+    "porque": "Facilita mayorías alternativas para frenar o modificar normativas de transición verde, control presupuestario y directivas de derechos sociales en la Unión Europea.",
+    "contexto": "Tradicionalmente, las instituciones comunitarias han funcionado bajo una gran coalición central que aseguraba estabilidad legislativa. El crecimiento de los grupos soberanistas y euroescépticos tras los últimos comicios ha presionado al centroderecha a buscar apoyos puntuales hacia ese flanco para bloquear exigencias medioambientales y regulatorias.",
+    "cafe": "Las normas que aprueba este Parlamento determinan desde el dinero para becas Erasmus hasta las leyes que regulan la inteligencia artificial o el plástico de los envases. Atenta a: si esta alianza se consolida en la votación del próximo presupuesto comunitario plurianual.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
@@ -1310,62 +1450,83 @@
    ],
    "score": 2,
    "image": "",
-   "id": "s46"
+   "id": "s46",
+   "ai": {
+    "esencial": "La creadora balear se impone en la categoría de moda, mientras Vicenç Gomila vence en la modalidad de diseño de producto.",
+    "porque": "Proporciona visibilidad profesional, respaldo económico y proyección en circuitos comerciales a creadores emergentes de las Islas Baleares.",
+    "contexto": "El certamen Art Jove es una plataforma pública orientada a impulsar el talento joven en diversas disciplinas artísticas antes de dar el salto al mercado nacional. Las categorías de producto y vestimenta concentran propuestas enfocadas en la viabilidad técnica y nuevos lenguajes estéticos.",
+    "cafe": "Abrirse paso en una industria creativa dominada por grandes marcas exige ganar concursos como este para financiar el primer muestrario o montar taller. Atenta a: las convocatorias autonómicas de ayudas y residencias si buscas financiar proyectos de diseño propios.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Paula Echevarría y la fórmula para vestir boho en invierno: vestido camisero largo y botas de ante",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUxRSE5PWU1iWDlUYU1GSmhwaTVJMXhXamVoSi1PLTVpckdmenR5aFlfNlNEZ2dnOGswQ0tUZXpDQ0ROc085QWRmSWozVzFZU1FQR2gzUHJLQ1ZLUnpjdGhwWHByaUR0TExjWFBEQUROaWJ6OGQtSEJCbi1YTU9wNWFtUlo1NE5tamJtMTFJRmgzeWRHeFZna012anhJZmx1T3I4SHhnaUJWYWJKRlE?oc=5",
-   "source": "ELLE",
-   "date": "2026-12-04T23:17:21+00:00",
+   "title": "Guía de Berlín: una escapada a la capital europea más ecléctica",
+   "summary": "La capital de Alemania recibe al viajero entre un sinfín de estímulos dispuestos a demostrar que estamos ante una de las ciudades más vibrantes y con más vida de todo el continente europeo. Aquí al aburrimiento… ¡ni se le conoce, ni se le espera!",
+   "link": "https://www.vogue.es/articulos/guia-berlin-hotel-restaurantes-que-ver",
+   "source": "Vogue España",
+   "date": "2026-12-05T06:30:52+00:00",
    "others": [],
    "score": 1,
-   "image": "",
-   "id": "s47"
+   "image": "https://media.vogue.es/photos/6b129f3822ebe9681ebf18e1/master/pass/GettyImages-925669312.jpg",
+   "id": "s47",
+   "ai": {
+    "esencial": "La capital alemana potencia sus 2.500 parques, 170 centros expositivos y proyecciones al aire libre como alternativa al turismo de discotecas.",
+    "porque": "Permite planificar viajes con opciones de bajo coste centradas en el patrimonio cultural, lagos urbanos y memoria histórica comunitaria.",
+    "contexto": "Aunque la cultura tecno berlinesa fue reconocida en 2024 como Patrimonio Cultural Inmaterial en Alemania, la metrópoli, fundada en 1237, diversifica su reclamo. La oferta incluye cines de verano en barrios entre mayo y septiembre, y espacios naturales que aprovechan ríos para el baño durante la época estival.",
+    "cafe": "Para un viaje con presupuesto universitario, saber que hay casi doscientos museos y miles de jardines abiertos alivia el gasto frente a las entradas de los clubes tradicionales. Atenta a: la programación de los 'freiluftkinos' de cara a los meses de buen tiempo para buscar vuelos económicos.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Marco Rambaldi, diseñador: \"Estamos comprometidos con la diversidad corporal, ésa que todo el mundo defendía en la pandemia y luego olvidó\"",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSG5SVGk3bFdwY2ZXdXlidC0zeVhUNTNlenl2RkFhb3RscTE4N3dsekdHWjJqMWtKaGdsUlJKTmhvcnBJenJ4eDZyYWJWWjZ3aFgtTDA2eFFnb1pwUmpVLUlwemdMSmV2MkUwSmFsRTQyTEhwdlZRZ0lncHlRbkF3cw?oc=5",
-   "source": "El Mundo",
-   "date": "2026-12-04T23:02:00+00:00",
+   "title": "Qué leer, ver y escuchar según las colecciones de primavera-verano 2027",
+   "summary": "Los diseñadores nos han contado sus fuentes de inspiración, los hemos escuchado y hemos recopilado sus referencias culturales de la temporada para disfrutar aprendiendo (con mucho estilo) en nuestros próximos ratos libres",
+   "link": "https://www.vogue.es/articulos/que-leer-ver-y-escuchar-colecciones-primavera-verano-2027",
+   "source": "Vogue España",
+   "date": "2026-12-05T06:29:45+00:00",
    "others": [],
    "score": 1,
-   "image": "",
-   "id": "s48"
+   "image": "https://media.vogue.es/photos/6aec53c01b36c5bc57efc6c4/master/pass/Artboard%202.jpg",
+   "id": "s48",
+   "ai": {
+    "esencial": "Obras de Foucault, Forster y Virginia Woolf inspiran directamente las colecciones presentadas por las principales firmas internacionales para 2027.",
+    "porque": "Conecta el consumo textil con el análisis literario y cinematográfico, marcando la pauta estética e intelectual de la próxima temporada.",
+    "contexto": "Entre el desfile y la distribución en tiendas median seis meses de espera. Valentino situó su puesta en escena en una biblioteca con tops translúcidos que emulan sobrecubiertas basados en el concepto de 'El cisne negro', mientras Simone Rocha recurrió a la estética del filme de 1985 'Una habitación con vistas'.",
+    "cafe": "Mucho de lo que llegará a las cadenas de moda rápida sale de referencias visuales que puedes leer o ver en plataformas ahora mismo por ocio o para la universidad. Atenta a: cómo el cine clásico de Baz Luhrmann o la literatura de principios del siglo XX reaparecen en los escaparates de primavera.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Adiós a complicarse: 10 camisetas de manga larga de Zara y Stradivarius, ideales para combinar con vaqueros",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR1VlZU9SUXN2eEdBTTlkb1dZdm5TYTU5al91RWQzRW9sRnJZeVZfa3JkMC02TEx3X2h0WjIzMk14Zy1LWnFYRzN6SGRKSVFUdlpFNW1aMzByeWdSRWNfN2xaOEVSNWFLU2VCcVdtT0hCem01MXp0UmRnQW5hODdJZg?oc=5",
-   "source": "El Mundo",
-   "date": "2026-12-04T23:02:00+00:00",
+   "title": "La boda en Madrid de Alejandra y Ricardo: dos vestidos de novia de Arribas Garamendi y una celebración de otoño en una finca de naturaleza exuberante",
+   "summary": "A continuación, todos los detalles de la boda en Madrid de esta pareja:",
+   "link": "https://www.vogue.es/galerias/boda-madrid-otono-finca-jaral-mira-escorial-vestidos-novia-arribas-garamendi-tocado",
+   "source": "Vogue España",
+   "date": "2026-12-05T06:29:42+00:00",
    "others": [],
    "score": 1,
-   "image": "",
+   "image": "https://media.vogue.es/photos/6b1002be38ff8f6b78e19aef/master/pass/ALEJANDRA&RICARDO_FILM-214.jpg",
    "id": "s49"
   },
   {
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Granada reúne 27 diseños de moda andaluza en una exposición en el Museo Casa de los Tiros",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQano5MzZJS1d2b0NwbGltQVg4RWxUWlpkMkhDRTJ5VkQyV3FvN3hFSWJDRUVJalBSUk5nNzhqQ3ctV1M1QVJCM1J3RU9JX3p1NlVSRG5LVmZhbnU3SXhDT3lsS1VzVHRpSmNhM1Nnd2xjVHNzRkJiaHJjUXEtN2p3Z2tZQkxGY2VzZVJEb0dieDd2b3VpMm5MVXVmVWdOVXV5S0k1dFlVMGk2dm5BeThfNm93cXhyVURUc2hv?oc=5",
-   "source": "La Gaceta de Granada",
-   "date": "2026-12-04T19:14:13+00:00",
+   "title": "Alba Muñoz, escritora: “Cuando el trabajo desciende, la vida florece. Idealizamos mucho las vacaciones, pero la vida ideal es una con tiempo para ti y para los demás, sin trabajar tanto y todo el rato”",
+   "summary": "La autora acaba de publicar un ensayo, La puerta de fuego, en el que reflexiona sobre la maternidad y el acceso a la vivienda desde una perspectiva liberadora",
+   "link": "https://www.vogue.es/articulos/alba-munoz-escritora-la-puerta-de-fuego-libro",
+   "source": "Vogue España",
+   "date": "2026-12-05T06:29:37+00:00",
    "others": [],
    "score": 1,
-   "image": "",
+   "image": "https://media.vogue.es/photos/6b114ecf311bd880d976c52e/master/pass/albamun%CC%83oz_copyju%CC%81liaventura.jpg",
    "id": "s50"
   }
  ],
@@ -1395,11 +1556,11 @@
    "size": "s"
   },
   {
-   "id": "s13",
+   "id": "s33",
    "size": "s"
   },
   {
-   "id": "s33",
+   "id": "s13",
    "size": "s"
   }
  ],
@@ -1452,7 +1613,7 @@
   {
    "name": "Google Noticias · Economía",
    "ok": true,
-   "items": 27
+   "items": 26
   },
   {
    "name": "Google News · World",
@@ -1462,7 +1623,7 @@
   {
    "name": "Google Noticias · Moda",
    "ok": true,
-   "items": 14
+   "items": 16
   },
   {
    "name": "El País",
@@ -1477,12 +1638,12 @@
   {
    "name": "El Mundo",
    "ok": true,
-   "items": 33
+   "items": 32
   },
   {
    "name": "El Mundo · Economía",
    "ok": true,
-   "items": 22
+   "items": 20
   },
   {
    "name": "elDiario.es",
@@ -1492,12 +1653,12 @@
   {
    "name": "La Vanguardia",
    "ok": true,
-   "items": 27
+   "items": 25
   },
   {
    "name": "ABC",
    "ok": true,
-   "items": 23
+   "items": 22
   },
   {
    "name": "20minutos",
@@ -1522,7 +1683,7 @@
   {
    "name": "BBC · US & Canada",
    "ok": true,
-   "items": 18
+   "items": 16
   },
   {
    "name": "BBC · Asia",
@@ -1557,7 +1718,7 @@
   {
    "name": "NPR · World",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "name": "Politico Europe",
@@ -1567,12 +1728,12 @@
   {
    "name": "BBC · Business",
    "ok": true,
-   "items": 18
+   "items": 17
   },
   {
    "name": "Vogue España",
    "ok": true,
-   "items": 11
+   "items": 16
   },
   {
    "name": "The Guardian · Fashion",
@@ -1617,7 +1778,7 @@
   {
    "name": "The Guardian · Spain",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "name": "Politico Europe · Politics",
@@ -1627,7 +1788,7 @@
   {
    "name": "BBC · Politics",
    "ok": true,
-   "items": 24
+   "items": 21
   },
   {
    "name": "El País · Política",
@@ -1690,5 +1851,5 @@
    "items": 1477
   }
  ],
- "ai_engine": "generativelanguage.googleapis.com · gemini-4-hydrogen"
+ "ai_engine": "generativelanguage.googleapis.com · gemini-flash-latest"
 }
