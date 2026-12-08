@@ -1,47 +1,11 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T05:16+00:00",
+ "generated_at": "2026-12-08T06:42+00:00",
  "headline": "Illa reivindica en la ONU el legado pacifista de Pau Casals: “Ante cualquier guerra, derecho internacional”",
  "headline_sec": "international",
  "sources_ok": 47,
  "sources_total": 49,
  "stories": [
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "'La bola negra' hace historia en los Globos de Oro 2027 con siete nominaciones: Bardem y Penélope Cruz también optan a premios",
-   "summary": "La película de los Javis obtiene un total de siete nominaciones en los premios de la prensa extranjera de Hollywood, que se entregarán el próximo 10 de enero.",
-   "link": "https://www.20minutos.es/cinemania/noticias/globos-oro-2027-directo-nominaciones-premios-cine-series_7070487_6.html",
-   "source": "20minutos",
-   "date": "2026-12-08T05:11:27+01:00",
-   "others": [
-    {
-     "source": "20minutos",
-     "title": "Guitarricadelafuente celebra su primera nominación como actor a los Globos de Oro con 'La bola negra': \"Estoy agradecido y feliz\"",
-     "link": "https://www.20minutos.es/cinemania/noticias/guitarricadelafuente-celebra-su-primera-nominacion-como-actor-los-globos-oro-con-bola-negra-estoy-agradecido-feliz_7070683_0.html"
-    },
-    {
-     "source": "Vogue España",
-     "title": "Globos de Oro 2027: lista completa de nominaciones",
-     "link": "https://www.vogue.es/articulos/globos-de-oro-2027-lista-completa-nominaciones"
-    }
-   ],
-   "score": 3,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/07/6b16cfe131fd82-15149229.jpeg",
-   "more": [
-    "El músico ha celebrado sus primeras nominaciones a los Globos de Oro y se ha declarado \"agradecido y feliz\" de que una película en español sobre vidas queer bajo la represión pueda llegar a personas de todo el mundo.",
-    "Los grandes premios del cine y la televisión ya han anunciado sus favoritos para esta 84.ª edición. Entre ellos destaca la amplia presencia española, con ‘La bola negra’ compitiendo en siete categorías y Penélope Cruz y Javier Bardem también entre los aspirantes"
-   ],
-   "id": "s1",
-   "ai": {
-    "esencial": "La película de los Javis 'La bola negra' logra siete nominaciones a los Globos de Oro 2027, igualada con 'La invitación'.",
-    "porque": "El éxito internacional consolida la visibilidad del cine español y impulsa las opciones de los creadores y actores patrios en la carrera hacia los Oscar.",
-    "contexto": "La candidatura incluye mejor película dramática, película internacional, dirección y guion para Javier Ambrossi y Javier Calvo, actor de reparto y canción para Guitarricadelafuente, y música para Raül Refree. Solo 'La Odisea', de Christopher Nolan, supera a la cinta española con nueve menciones. Además, Penélope Cruz opta al galardón de actriz de reparto por 'La invitación' y Javier Bardem al de mejor actor por la miniserie 'Cape Fear'. Las nominaciones fueron anunciadas en directo por Cara Delevingne y Mike Colter en la cadena CBS.",
-    "cafe": "Ves cómo el cine en español compite de tú a tú en Hollywood con las superproducciones estadounidenses. Atenta a: la gala del próximo 10 de enero para comprobar si convierten las nominaciones en premios históricos.",
-    "v": 2
-   }
-  },
   {
    "sec": "espana",
    "lang": "es",
@@ -69,7 +33,7 @@
     "El Córdoba CF ha dejado de llamar a las puertas del play off para derribarlas. En la tarde en la que El Arcángel registró la mejor entrada de la temporada, el conjunto blanquiverde ofreció toda una declaración de intenciones ante Las Palmas (4-1). Los pupilos de Iván Ania supieron madurar un encuentro de máxima exigencia durante la primera mitad para…",
     "El Córdoba CF sigue inmerso en un cuento de hadas. El conjunto blanquiverde tuvo el oficio suficiente para sostener a Las Palmas y dinamitar el encuentro en la segunda mitad gracias al doblete de Percan y los tantos de Kevin Medina y Carracedo. Tras este resultado, los pupilos de de Iván Ania volverán de nuevo a El Arcángel el próximo domingo 13 de…"
    ],
-   "id": "s2",
+   "id": "s1",
    "ai": {
     "esencial": "El Córdoba CF golea a Las Palmas por 4-1 en El Arcángel y se mete en puestos de play-off de ascenso.",
     "porque": "El equipo blanquiverde refrenda su buen momento de forma ante la mejor entrada de espectadores registrada esta temporada.",
@@ -82,29 +46,26 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMjFZOExyc1liM1EteWxoXzExX0x3MnZOdEFsa3FPWDJaalh6WlZhdWhjaTdKZ3QwWG9haUMtOFVwSTJYVV80dW5Xc0l0SThmb21NenFiOUp3MzJmUjBIT1BEdnVxb3FGWHpaYjRHYlJ2anY0NE9ZUkdfU2cwMWdGSWtiRDRyU3oxbnY5Z2sydGxXS0llQ3huNWwzOFhCLXFjeFl4ZjlMSzdOdzdHcXFkZWJocEtfUdIBygFBVV95cUxPV0VnaEtIQzUzaHZFTldQTHYwODNGY1lwYmpaX25vLW92SzNnMTBhTlhjTzg4dTNhOFJQUkhSTDFpbzVTNVkxX2lSMUFObTMtNURCUE90NTF4eDlNZktyUzRIRXF0ZHNjSXUydlZkS0diazhwS0FfUDJQWVdubUtnTkZuNjlNejJVNjRNd1Y1RGdzZTJCdWFyb0pvWUU4TjdFSjhnRHp3NFVSVjJpYldaVGh0MHJoSDAzZU5Nd1dmeXNxaHNyVkNSZWhn?oc=5",
-   "source": "EL PAÍS",
+   "title": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”",
+   "summary": "El expresidente de la Junta de Andalucía cree que el PSOE debe “adaptarse lo más rápidamente posible” a ser un partido de oposición en lugar de un partido de gobierno",
+   "link": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
+   "source": "El País",
    "date": "2026-12-08T04:30:01+00:00",
    "others": [
     {
-     "source": "El País · Economía",
-     "title": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
-     "link": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html"
+     "source": "EL PAÍS",
+     "title": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTkpzUC03c2hiQl9zeUkxbEFFY29fQWVFcktvbjc5ckVLcEJKSnlYRXhneDhlV2o5SHp1UlY3MHJIWTVkc3VfcnkxY1hrOENIX1hKV1gtYW1OZ3dPQ0ZvUmdJaGc0ckNqMnAzU3NkRXF3dElGNElQVmJ3SlJnclVKV1M0SU11VUZnV0g3ZHlSTEJGTUNwdmpfME9ZTHRRMDFueTlNZjFUemJsczJIb3NFUDJQV2tZdHNmWXpnQWhjWmtoaU4tUVg4RU41NnlSSWJjMzR4c3hRSFhaWHVU0gHwAUFVX3lxTE1BQlZocWRWX3NiZl9aY2FudmRoYVlOeDRIcWVVVjdDQlpVaGMyUU11MWRWdzU2S2VZNTQ4ZkJhYnhKU0FGQ04xRVc3X1J2WGxmY3JGazhZSHV4eWdZTTVwU2drTk9oNDU3QWZhTFZWOWNHY2syTW15VmswN2VPZU5aZjIwR2dmSElsam56d2dHWUM1Y1J0TjR6SmdjUkEzZGJXOThQWGlEb1ZJUnk0MlVzdFhjVldBbFMySkhkX0RRaHdFczAzUnB3S2ZUMFZzNVdodDQyLVk4a21aNlRxaGFNVDFJSllHUS1qMndfU0JjMg?oc=5"
     }
    ],
    "score": 2,
-   "image": "",
-   "more": [
-    "Todos los grupos políticos del Parlamento Europeo usaron guante blanco en la comparecencia de Hernández de Cos para convertirse en presidente del BCE"
-   ],
-   "id": "s3",
+   "image": "https://imagenes.elpais.com/resizer/v2/7UPS2M4CERAKNG6K423FXVCQNA.jpg?auth=fa43a933d0f47749ad66a36b33a02660c0472d11f5b99caf4e7806e91426cab0",
+   "id": "s2",
    "ai": {
-    "esencial": "Luis de Guindos superó su primer trámite parlamentario en la Eurocámara con un inusual respaldo unánime de los grupos políticos.",
-    "porque": "El examen marca el inicio del proceso para designar al próximo máximo responsable de la política monetaria de la zona euro.",
-    "contexto": "Los eurodiputados de distintas bancadas optaron por un tono conciliador durante la comparecencia, evitando confrontaciones políticas directas en un trámite clave para la gobernanza económica comunitaria.",
-    "cafe": "Es como pasar la primera entrevista para un puesto directivo muy cotizado en una multinacional con un comité que te hace preguntas fáciles y amables. Atenta a: los siguientes pasos en la Eurocámara para oficializar el nombramiento.",
+    "esencial": "El exdirigente socialista andaluz insta al PSOE a asumir cuanto antes su papel de oposición y dejar atrás la dinámica de partido de gobierno.",
+    "porque": "El aviso refleja el debate interno tras el cambio de ciclo político sobre cómo debe reorganizarse el socialismo y el peso que mantienen sus figuras históricas ante las bases.",
+    "contexto": "Manuel Chaves presidió la Junta de Andalucía entre 1990 y 2009 y fue vicepresidente del Gobierno central, formando parte de la generación que consolidó el poder territorial socialista. Por su parte, el expresidente del Gobierno Felipe González encarna el ala histórica del partido y sus posicionamientos críticos han generado fricciones recurrentes con la dirección y los afiliados. El texto no aporta más detalles de la entrevista sobre a qué episodio concreto de González alude Chaves ni qué medidas organizativas propone para esta nueva etapa fuera del Ejecutivo.",
+    "cafe": "En España, cuando una formación pasa muchos años gobernando, toda su estructura, sus cuadros técnicos y su discurso se acostumbran a gestionar presupuestos e instituciones. Pasar a la oposición obliga a cambiar el chip: sin poder ejecutivo, el liderazgo depende de fiscalizar al rival, reconstruir alianzas y mantener unida a la militancia pese al desgaste de la derrota. Además, las declaraciones de antiguos referentes políticos suelen marcar el tono de las luchas internas por el control del partido. Atenta a: si otros históricos del socialismo responden a estas palabras y qué estrategia diseña la dirección para liderar la alternativa parlamentaria.",
     "v": 2
    }
   },
@@ -112,99 +73,187 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Esta Navidad, regala Comercio Justo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ocmtQSmVOWXJLQTVnYmVFQXpITzNZRmtHMmNaX0VjSmlHeC1yUmFHbE9UZTNWNkRsUE5XZDQyaGhZTU0tUVhSN0IwVlEtc181Tjd2em5aRFdWRjF0OXBaakRGYndYdEhnbEhtbWg5cDB1Uk0?oc=5",
-   "source": "Diócesis de Bilbao",
-   "date": "2026-12-08T05:02:11+00:00",
+   "title": "A la Constitución no se le puede dejar sin pensión",
+   "summary": "Uno se pregunta si en estos 30 años se ha consumado en España una relación tóxica en la que el poder económico, disfrazado de cordero y lobo políticos, está utilizando la Constitución como señuelo para eliminar su propia esencia Especial - Lee todos los reportajes y análisis del especial 'La España que viene' sobre las medidas que preparan PP y Vox Hace…",
+   "link": "https://www.eldiario.es/opinion/constitucion-no-le-pension_129_13721644.html",
+   "source": "elDiario.es",
+   "date": "2026-12-07T21:10:03+00:00",
+   "others": [
+    {
+     "source": "elDiario.es",
+     "title": "Desprotección de inquilinos, desahuciados y migrantes: la derecha amenaza el artículo 47 de la Constitución",
+     "link": "https://www.eldiario.es/economia/desproteccion-inquilinos-desahuciados-migrantes-derecha-amenaza-articulo-47-constitucion_1_13716768.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://static.eldiario.es/clip/bd1ae766-301c-479b-a72f-33acd9679c9f_16-9-discover-aspect-ratio_default_0.jpg",
+   "more": [
+    "Las propuestas de PP y Vox en vivienda no solo son discriminatorias y no ofrecen solución a los asfixiantes precios, sino que además devuelven a los inquilinos a la precariedad más absoluta Cómo afectaría la derogación del decreto de vivienda por PP y Vox: sin prórrogas de alquiler ni escudo antidesahucios Especial - Lee todos los reportajes y análisis del…"
+   ],
+   "id": "s3",
+   "ai": {
+    "esencial": "El especial evalúa la agenda que preparan PP y Vox para derogar el decreto de vivienda, eliminando prórrogas automáticas y el escudo antidesahucios.",
+    "porque": "El choque entre el modelo de bienestar y estas propuestas pone en duda el cumplimiento práctico del artículo 47, clave para proteger a arrendatarios vulnerables y personas migrantes ante un mercado tensionado.",
+    "contexto": "El pasado 6 de diciembre la Carta Magna de 1978 cumplió 48 años. El texto recuerda que sus siete padres y veintisiete madres constituyentes descartaron un Estado meramente liberal para construir uno social y democrático que frenase las desigualdades. Desde esa premisa, el artículo usa la metáfora de una relación tóxica para cuestionar si el poder económico vacía el sentido de la norma, mientras las piezas paralelas examinan el impacto de anular las actuales medidas habitacionales. Según estos análisis, las alternativas planteadas por la derecha no abaratarían los precios asfixiantes y devolverían a los inquilinos a la precariedad.",
+    "cafe": "Si estás buscando piso o te planteas emanciparte, el debate normativo te toca de lleno porque define qué margen legal tienen los caseros al acabar un contrato y qué frenos existen ante un impago. Para entender por qué todo cambia según quién gobierne, conviene recordar un detalle técnico: la norma fundamental recoge el acceso a una casa digna como un principio orientador, no como un derecho blindado directamente ante un juez, así que la protección real depende de leyes ordinarias. Atenta a: si los partidos detallan con qué normas sustituirán la regulación vigente.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "España domina los Globos de Oro 2027: 'La bola negra' se medirá contra 'La Odisea', Penélope Cruz y Bardem también nominados",
+   "summary": "La película de los Javis obtiene un total de siete nominaciones en los premios de la prensa extranjera de Hollywood, que se entregarán el próximo 10 de enero.",
+   "link": "https://www.20minutos.es/cinemania/noticias/globos-oro-2027-directo-nominaciones-premios-cine-series_7070487_6.html",
+   "source": "20minutos",
+   "date": "2026-12-07T13:57:13+00:00",
+   "others": [
+    {
+     "source": "Vogue España",
+     "title": "Globos de Oro 2027: lista completa de nominaciones",
+     "link": "https://www.vogue.es/articulos/globos-de-oro-2027-lista-completa-nominaciones"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/07/6b16cfe131fd82-15149229.jpeg",
+   "more": [
+    "Los grandes premios del cine y la televisión ya han anunciado sus favoritos para esta 84.ª edición. Entre ellos destaca la amplia presencia española, con ‘La bola negra’ compitiendo en siete categorías y Penélope Cruz y Javier Bardem también entre los aspirantes"
+   ],
+   "id": "s4",
+   "ai": {
+    "esencial": "La cinta de Javier Ambrossi y Javier Calvo suma siete candidaturas en la 84.ª edición de unos galardones que se entregarán el 10 de enero.",
+    "porque": "Este respaldo consolida al cine español en el circuito internacional y posiciona a sus creadores como serios aspirantes en la carrera hacia los próximos Oscar.",
+    "contexto": "El largometraje competirá en drama, cinta internacional, dirección y guion, además de sumar doble presencia para Guitarricadelafuente —actor secundario y canción original por «La Nieve»— y música para Raül Refree. Solo lo supera la superproducción de Christopher Nolan, favorita con nueve opciones. En el apartado interpretativo, la actriz aspira al galardón de reparto por «La invitación» y el actor compite en miniserie por «Cape Fear». En televisión destaca la segunda temporada de «Bronca», de Netflix, mientras otras cintas como «El debut» logran seis menciones tras una lectura presentada por Cara Delevingne y Mike Colter.",
+    "cafe": "Más allá de la alfombra roja, estos galardones actúan como el gran escaparate comercial de Hollywood justo en la recta clave de la temporada de premios. Que una historia en español de sello muy personal y con música pop y experimental nacional consiga tanta visibilidad en Estados Unidos impulsa su taquilla internacional, mejora su posicionamiento en plataformas globales y atrae financiación para futuros rodajes en el país. También confirma que el sector local compite ya frente a grandes estudios sin renunciar a su idioma. Atenta a: si los vencedores de la gala revalidan este tirón en el resto del circuito estadounidense.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "De la consulta a las librerías como autor de distopías: qué fue de Omar Epps, Eric Foreman en 'House'",
+   "summary": "Tras el final de la serie, en 2012, Epps ha producido un documental sobre paternidad precaria y ha publicado una bilogía apocalíptica en colaboración con Clarence A. Haynes.",
+   "link": "https://www.20minutos.es/gente/consulta-las-librerias-como-autor-distopias-que-fue-omar-epps-eric-foreman-house_7061636_0.html",
+   "source": "20minutos",
+   "date": "2026-12-08T07:26:47+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/16/6afae37cbaec39-21539374.jpeg",
+   "id": "s5",
+   "ai": {
+    "esencial": "El actor Omar Epps ha publicado dos novelas juveniles apocalípticas ambientadas en Nueva York junto al escritor Clarence A. Haynes.",
+    "porque": "Diversificar la trayectoria artística tras un éxito televisivo mundial permite controlar proyectos creativos propios alejados de los grandes estudios.",
+    "contexto": "Epps se formó en la escuela neoyorquina LaGuardia y alcanzó la fama global encarnando al neurólogo Eric Foreman durante las ocho temporadas de la serie hospitalaria House, finalizada en 2012. Posteriormente produjo un documental sobre la paternidad precaria motivado por su propia infancia en Brooklyn sin la figura paterna. En 2022 y 2023 lanzó la bilogía afrofuturista Nubia, centrada en jóvenes afectados por la crisis climática.",
+    "cafe": "Seguro que recuerdas las maratones de series médicas en las que este actor interpretaba al implacable doctor Foreman. Demuestra que encasillarse en un papel icónico de televisión no frena el salto a otros ámbitos culturales, como la literatura juvenil de ciencia ficción. Atenta a: si alguna de estas novelas juveniles de ambientación climática da el salto a la gran pantalla adaptada por plataformas de streaming.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "El vacile de Kylian Mbappé a Álvaro Carreras en San Mamés: \"¿Qué te pones en el pelo? Eres muy feo, hermano\"",
+   "summary": "El francés bromeó con su compañero de equipo en el banquillo del feudo del Athletic Club.",
+   "link": "https://www.20minutos.es/deportes/futbol/vacile-kylian-mbappe-alvaro-carreras-san-mames-que-te-pones-pelo-eres-muy-feo-hermano_7070682_0.html",
+   "source": "20minutos",
+   "date": "2026-12-08T07:24:55+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/07/6b1729ad55ef30-81743158.png",
+   "id": "s6",
+   "ai": {
+    "esencial": "El delantero Kylian Madridista Kylian Mbappé bromeó con su compañero Álvaro Carreras en el banquillo de San Mamés.",
+    "porque": "Gestionar la convivencia en el vestuario con naturalidad resulta clave mientras el equipo busca recortar distancias en la competición liguera.",
+    "contexto": "El Real Madrid empató a uno frente al Athletic Club, ampliando la desventaja con el líder a ocho puntos. Durante el encuentro, captado por las cámaras de televisión, el atacante francés comentó de forma distendida el peinado de su compañero. El galo saltó al terreno de juego en la segunda mitad disputando apenas veinte minutos debido a unas molestias físicas que le impidieron ejercitarse con normalidad.",
+    "cafe": "Entre entrenamientos de élite y partidos decisivos de la Champions League contra rivales como el Arsenal, los futbolistas también protagonizan momentos virales en los banquillos entre bromas sobre laca y peinados. Atenta a: si las molestias físicas del delantero francés le impiden finalmente estar disponible en el trascendental encuentro europeo.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Sancho, el robot de la UMA que reconoce caras, recuerda conversaciones y sabe identificar emociones",
+   "summary": "Un robot nacido en 2005, casi tan veterano como el estudiante que le ha dado una segunda vida, es ahora capaz de reconocer a una persona por su cara, mantener una conversación con una expresión facial natural y acordarse de lo que le contaron hace bastante tiempo. Detrás de esta invención está Eulogio Quemada Torres , estudiante de la Escuela Técnica…",
+   "link": "https://www.abc.es/espana/andalucia/malaga/sancho-robot-uma-reconoce-caras-recuerda-conversaciones-20261208124815-nts.html",
+   "source": "ABC",
+   "date": "2026-12-08T06:57:18+01:00",
    "others": [],
    "score": 1,
    "image": "",
-   "id": "s4"
+   "id": "s7",
+   "ai": {
+    "esencial": "Eulogio Quemada, estudiante de la Universidad de Málaga, ha modernizado un robot creado en 2005 dotándolo de inteligencia artificial.",
+    "porque": "Integrar capacidades humanas complejas en plataformas robóticas preexistentes amplía su utilidad práctica en la asistencia y la educación.",
+    "contexto": "El proyecto galardonado por Sopra Steria desarrolla un sistema multimodal desarrollado en el grupo MAPIR de la UMA. La tecnología permite que el robot reconozca rostros, mantenga expresiones faciales naturales y recupere información de diálogos previos. Esta plataforma reutilizable abre vías para su implantación en atención al público y entornos sociosanitarios.",
+    "cafe": "Los trabajos de fin de grado universitarios a veces trascienden el ámbito académico para materializar innovaciones tecnológicas reales aplicadas a la robótica cotidiana. Atenta a: cómo la integración de memoria conversacional y reconocimiento facial en robots asequibles cambie la atención al cliente en espacios públicos.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Condenan a un policía que agredió a un hombre por no llevar mascarilla durante la pandemia",
-   "summary": "La Sección Segunda de la Audiencia Provincial de Valencia a condenado a un agente de la Policía Local de Manises a seis meses y quince días de cárcel por dos delitos contra la integridad moral y lesiones, al considerar probado que tiró al suelo a un vecino que iba a desayunar sin llevar puesta la mascarilla . De acuerdo con los hechos probados que recoge la…",
-   "link": "https://www.abc.es/espana/comunidad-valenciana/condenan-policia-agredio-hombre-llevar-mascarilla-pandemia-20261208050000-nt.html",
+   "title": "El TSJA rechaza ordenar un plan de recuperación del lobo porque ya está extinto en Andalucía al menos desde 2015",
+   "summary": "El Tribunal Superior de Justicia de Andalucía, el TSJA , ha rechazado ordenar a la Junta que implemente un plan de recuperación del lobo ibérico en la comunidad autónoma. Y lo ha hecho porque no se trata de una especie en peligro de extinción, sino que ﻿ya en 2015 fue constatado que el lobo estaba completamente extinguido en estado silvestre en la región…",
+   "link": "https://www.abc.es/espana/andalucia/tsja-rechaza-ordenar-plan-recuperacion-lobo-extinto-20261208065706-nts.html",
    "source": "ABC",
-   "date": "2026-12-08T05:00:12+01:00",
+   "date": "2026-12-08T06:57:07+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/08/policia-manises_20261207121220-RMJ7T2AkbvajIteKlRpuO0H-1200x840@diario_abc.jpg",
-   "id": "s5"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/08/1449581454%20(1)-R5rPwCnKT2ONbBeEZu8KAIP-1200x840@diario_abc.jpg",
+   "id": "s8",
+   "ai": {
+    "esencial": "El Tribunal Superior de Justicia de Andalucía ha desestimado la petición de obligar a la Junta a crear un plan de recuperación del lobo.",
+    "porque": "Determinar la situación administrativa correcta de una especie extinta condiciona las obligaciones legales de las administraciones públicas.",
+    "contexto": "El recurso judicial fue interpuesto por colectivos conservacionistas como la Asociación Lobo Marley frente a la inacción oficial ante la desaparición del lobo ibérico en montes de Sierra Morena. La justicia avala que, al estar certificada su extinción silvestre en la región desde 2015, el marco jurídico adecuado no exige un plan de rescate urgente, sino estudiar una futura reintroducción supervisada por el Gobierno autonómico.",
+    "cafe": "Los debates sobre conservación ecológica a menudo chocan con los tecnicismos legales de los tribunales sobre si una especie protegida se considera ausente o directamente extinguida en una comunidad. Atenta a: los próximos pasos de la administración andaluza para debatir la viabilidad real de soltar ejemplares de lobo ibérico en Sierra Morena.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "De Renfe a Aena: los recursos contra Transportes copan la 'vía Hacienda'",
-   "summary": "El Tribunal Administrativo Central de Recursos Contractuales resuelve denuncias de participantes en licitaciones de más de tres millones de euros de todo tipo, entre las que este año han destacado tres importantes procesos de contratación pública bajo el mandato de Óscar Puente.",
-   "link": "https://www.20minutos.es/nacional/compra-trenes-buses-para-renfe-contratos-carreteras-aena-los-recursos-contra-transportes-copan-via-hacienda_7069712_0.html",
-   "source": "20minutos",
-   "date": "2026-12-08T05:00:00+01:00",
+   "title": "Casi 27.000 millones de euros, el impacto de los 38 millones de turistas que visitan Andalucía",
+   "summary": "El turismo continúa siendo uno de los principales motores económicos de Andalucía. Pese a las dificultades que atraviesa el sector en las últimas semanas , marcadas por las interrupciones de la conexión ferroviaria tras el trágico accidente de Adamuz, los datos reflejan la fortaleza de la actividad turística y su peso en la economía andaluza.El ejercicio…",
+   "link": "https://www.abc.es/espana/andalucia/27000-millones-euros-impacto-millones-turistas-visitan-20261208065658-nts.html",
+   "source": "ABC",
+   "date": "2026-12-08T06:56:58+01:00",
    "others": [],
    "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/08/07/6a75f00ca599a1-27210959.png",
-   "id": "s6"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/08/turistas-plaza-espa-RXwdxvye2TUioI15Dp1pfDM-1200x840@diario_abc.jpg",
+   "id": "s9",
+   "ai": {
+    "esencial": "El sector turístico andaluz alcanzó los 37,9 millones de visitantes y generó casi 27.000 millones de euros de ingresos durante 2025.",
+    "porque": "Sostener récords históricos de facturación y empleo refuerza la dependencia económica de la región respecto al sector de los servicios.",
+    "contexto": "Pese a incidencias puntuales como los cortes ferroviarios derivados del accidente de Adamuz, la actividad turística creció un 5,2% en volumen de viajeros y un 8,4% en ingresos nominales. El gasto medio diario subió hasta los 87 euros y el empleo superó por primera vez los 480.000 trabajadores medios, impulsado también por el incremento del turismo internacional y la expansión hacia setecientos municipios de interior.",
+    "cafe": "Trabajar en verano o durante los picos vacacionales en la hostelería andaluza sigue siendo uno de los principales empleos para los jóvenes de la zona, batiendo récords de contratación pero tensionando el mercado de la vivienda. Atenta a: si el incremento de visitantes hacia zonas rurales logra frenar la despoblación de los municipios de interior andaluces.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "'Social runners', correr para conocer gente: \"Te quitas la vergüenza\"",
-   "summary": "Los clubes de running y las quedadas para correr ganan adeptos como espacios para hacer amigos y ampliar el círculo social. Una tendencia que convierte el entrenamiento en un plan compartido, dentro y fuera de las pistas.",
-   "link": "https://www.20minutos.es/nacional/social-runners-cuando-correr-es-un-plan-para-conocer-gente-te-quitas-vergueenza-porque-vas-corriendo-charlando_7066434_0.html",
-   "source": "20minutos",
-   "date": "2026-12-08T05:00:00+01:00",
+   "title": "Andalucía encara la Navidad con 700.000 plazas de Alta Velocidad aún en el aire",
+   "summary": "Las Navidades son, probablemente, una de las épocas del año en las que más se viaja. Como en el conocido anuncio del turrón, son muchos los que regresan a casa por estas fechas para pasar unos días con los suyos. En Andalucía, miles de personas se encuentran en esa situación: algunas tienen que desplazarse para volver a sus hogares después de pasar el resto…",
+   "link": "https://www.abc.es/espana/andalucia/andalucia-llega-puertas-navidad-700000-plazas-alta-20261208065651-nts.html",
+   "source": "ABC",
+   "date": "2026-12-08T06:56:51+01:00",
    "others": [],
    "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/26/6b088ccc63a2b1-74997793.jpeg",
-   "id": "s7"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Le Pen y Hernández de Cos o cómo demostrar que hay dos Europas y están en disputa",
-   "summary": "La francesa demostró con su discurso del fin de semana que quiere romper con la actual UE; el futuro presidente del BCE, en cambio, quiere erigirse como ejemplo de conciliación y transversalidad.",
-   "link": "https://www.20minutos.es/internacional/le-pen-hernandez-cos-como-demostrar-que-hay-dos-europas-estan-disputa_7070571_0.html",
-   "source": "20minutos",
-   "date": "2026-12-08T05:00:00+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/10/25/6ade62374da0b5-44829764.jpeg",
-   "id": "s8"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Los mejores depósitos a un año para ganar dinero en diciembre sin invertir un dineral",
-   "summary": "Los ahorradores pueden asegurarse el 100% de la rentabilidad ofrecida durante todo el tiempo del contrato con este producto conservador.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/los-mejores-depositos-un-ano-para-ganar-dinero-diciembre-sin-invertir-un-dineral_7066174_0.html",
-   "source": "20minutos",
-   "date": "2026-12-08T05:00:00+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/26/6b082197e858c7-79894470.jpeg",
-   "id": "s9"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "La niebla densa pone hoy en aviso a tres comunidades en una jornada marcada por la estabilidad",
-   "summary": "La bruma reducirá la visibilidad a 200 metros, según la Aemet.",
-   "link": "https://www.20minutos.es/nacional/niebla-densa-pone-este-martes-aviso-tres-comunidades-una-jornada-marcada-por-estabilidad_7070604_0.html",
-   "source": "20minutos",
-   "date": "2026-12-08T05:00:00+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/07/6b16e40a0cfff3-14765751.r_d.1927-1512.jpeg",
-   "id": "s10"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/08/estacion-santa-justa-R4U9w2d0eZNf1hQZmTuTYeI-1200x840@diario_abc.jpg",
+   "id": "s10",
+   "ai": {
+    "esencial": "El Administrador de Infraestructuras Ferroviarias (Adif) mantiene bloqueadas unas 700.000 plazas de alta velocidad en Andalucía para el periodo navideño.",
+    "porque": "La falta de un calendario oficial de reapertura tras el siniestro del pasado 28 de octubre genera incertidumbre en los desplazamientos.",
+    "contexto": "El tribunal de Orgaz autorizó el 19 de noviembre la reconstrucción de las vías. Aunque el Ministerio de Transportes baraja abrir antes de Navidad y se realizan pruebas geométricas y de ultrasonidos con trenes exploradores, no hay fechas fijas pese a las exigencias de la Junta.",
+    "cafe": "Si tenías pensado volver a casa en AVE o viajar en vacaciones, el billete sigue en el aire y la alternativa del coche o el autobús empieza a complicarse. Atenta a: los próximos comunicados de Transportes para saber si la línea se habilita a tiempo.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -216,11 +265,6 @@
    "source": "El Mundo",
    "date": "2026-12-07T15:49:14+01:00",
    "others": [
-    {
-     "source": "Cadena SER",
-     "title": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo durante dos años",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQek5HOFp3ZnF0UDJJOURhWDFfUjhMeGQ3bHkyTE0zanYwNG9LZkdoR2JhNTBOLUVvOFNObHR5aHYyNTNqNm9aSkZULUkzRE00cHV0RnBpSl9KMmZuNGZOcjVqajNxUVV5dWI3MXV5OVhKNm5wRjYwZF9NYzBqZ3ZZeWhTdjAyM3RPN0ZabWhqeE9pWlp5WkJLQldaZnVNNmZxVDB0dWR6dzNubW9GZzlWOUtqUHZfNXNhQUNhZHJfM19ZMDVhQ0hRTGtWd9IB3wFBVV95cUxPT0RVeGprcm9rWXN3V2ZmM2RpNks0T1R4OFFjMDZmTUVvNmZtekxBWnMxeVRaN2gzdTFyYWNDU1FnSEN2V2kxUXhDdXZhVGcxemxUa0tUdkhUZk9KVVA4QThfX3N6TzIxZmRxUW9kY2FFWS1ka29sek9IMElKeE1hd0dpZ0dfM1RmZVozb3hNQkh5MlU1UWVMTnNFSWJPRm1CaV9RakozQXlEXzJ0bWI4S3pZdFBVLWt0eEdkLVpDV0M4Y2ktY040RDk3TUpUQ3UyREhwTUlwWFBDUW9lQ0hF?oc=5"
-    },
     {
      "source": "elDiario.es",
      "title": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
@@ -235,6 +279,11 @@
      "source": "El País",
      "title": "Marlaska renuncia a recoger el acta de diputado y volverá a la carrera judicial",
      "link": "https://elpais.com/espana/2026-12-07/marlaska-renuncia-a-recoger-el-acta-de-diputado-y-volvera-a-la-carrera-judicial.html"
+    },
+    {
+     "source": "EL PAÍS",
+     "title": "Marlaska renuncia a recoger el acta de diputado y volverá a la carrera judicial",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON2JZSDVXVjN0bmtmekZSVjhTZzJxQk9aMllQVGptbWlveU1fMFY4TTRyTnhvd1dMVjlvb3Fta204OFlIUEhPaDJQYXlUNnAxcFFtajVFZVI2cFZFVkRmN2p4X3p2M3AzYlNiamlJX09WbXhSMGtrdm1mUlEwaGEyR2FMUDlBNkxFX2txX0hMYWZZb0t2d0p2aXBUaTE0SUNEX3dHR3B5cTdyRkVHTHRjWlg5aHBkQ3NIWWhyWkZB?oc=5"
     }
    ],
    "score": 5,
@@ -255,31 +304,58 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
+   "title": "La Audiencia Nacional denegó la petición de la Fiscalía de encarcelar a Miñanco tras su última condena a 17 años de cárcel",
+   "summary": "El tribunal consideró que no existían las circunstancias para enviarle a prisión provisional, entre ellas la reiteración delictiva. La condena todavía no es firme",
+   "link": "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html",
+   "source": "El País",
+   "date": "2026-12-08T04:30:01+00:00",
+   "others": [
+    {
+     "source": "EL PAÍS",
+     "title": "La Audiencia Nacional denegó la petición de la Fiscalía de encarcelar a Miñanco tras su última condena a 17 años de cárcel",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUm9BX29RTTRSZTdpLW9TNkRSUzQ1ektwdG8yYlFTV0JWcGluRE9oNHN6Ukk2cVlYbGsyNUZNS19HLUh4RVFuWjRVYzNrYkY4dGJJek9wT0x4Y0dGdWRDUGpaTndzeTlPTU96Sm9ic0RGaXNlS1BQS3d3ODNJNEtWRUdHTnJySm01eXZWdUZJRDc1UUl6UzA2b20zMlpyamhnRXU0NHJQa2JwS2h4NkNTVFZZcXdTTTNoN2wzNWp3NWg0dWRkV1M2bHFfTDVfYmRVb25vY01zeWktcEt3SFE5WVZtXzhGRzdPd2pIVk93R2QyNUgzSWZJ0gGLAkFVX3lxTE1XeTkxZDJZaXpjU0ZINEZ0MUtlaEVTY0lBTFlLdjRJdFRLYlJTVFhDQXMtejRWd3pnekVCbVYtQkV3d2lkZlJCQVNfYUowazZmWlVZUnhCc19hbW1NbF9TMmI5WXFCNEZkajFKWE9hNGxJOUE0OUxESTdWbXpIX1RIc3pLbXNlQ2NOcjBZYkREQzUzV2UzdVdIY2RQR204YnRHa0lYSzFmSGNMUVg0V0F3M09nbUwxV0NUaWdxVzFpVmlfQUtjdk5uc2FBNDEtU0xyZS1GdmdQUWZ4SW1MWU5MZFQyanhVZHVDdk15VURIb1ZyNWRXU0J4bldmLWZIQjdIRU5wcXdoMi1Ddw?oc=5"
+    },
+    {
+     "source": "La Vanguardia",
+     "title": "La última ronda",
+     "link": "https://www.lavanguardia.com/politica/20261207/11702263/ultima-ronda.html"
+    }
+   ],
+   "score": 3,
+   "image": "https://imagenes.elpais.com/resizer/v2/HYLPOV2WCT2WDZ5ULLVNEWNFFM.jpg?auth=02f0dfa4172394e20c8af0ef1347cf1fd61ef4b47d2826f01ccacb480c876d94",
+   "id": "s12",
+   "ai": {
+    "esencial": "La Audiencia Nacional rechazó encarcelar preventivamente a Sito Miñanco tras su condena a 17 años por narcotráfico y blanqueo.",
+    "porque": "La decisión judicial precede a una nueva detención del histórico cabecilla en una macrooperación antidroga en Galicia.",
+    "contexto": "El tribunal consideró que no existían motivos para la prisión provisional al no apreciar riesgo de reiteración delictiva inminente y por su historial de comparecencias. La Fiscalía criticó duramente la lentitud del sistema, dado que la sentencia tardó años en dictarse y aún no es firme.",
+    "cafe": "Es el equivalente a que un alumno reincidente en hacer trampas en los exámenes siga libre por el campus a la espera de que el comité disciplinario revise su caso, dándole margen para reincidir. Atenta a: cómo afectará este nuevo arresto con cinco toneladas de cocaína al futuro judicial del histórico narcotraficante.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
    "title": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
    "summary": "Ambos partidos pactan que “impulsarán de manera coordinada” la impugnación ante la Junta Electoral Central del “resultado electoral de Melilla”",
    "link": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
    "source": "El País",
-   "date": "2026-12-08T00:05:00+01:00",
+   "date": "2026-12-07T23:05:00+00:00",
    "others": [
     {
-     "source": "RTVE.es",
-     "title": "PP y Vox impulsarán una comisión de investigación sobre las garantías del sistema electoral",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGJpMTdRSTJ6TUxlbmVzQmlXbk1yQVh0ellXNUlsN21zVkpJWDQwV2JSVWk2UFUtVU03VzZ2M3M4alBRc1RpQXZtdXlrdFBQMGZJRVdkYVNzc0FXdlEtWVF2U1dWZ2Z5eXRoRXhJMW50cjZRc25Zdk5IaUtQVmZXc3pFRDlLbENGSU5XeGcxOVYzdlZCMFlYUG14clY4akMxVUNHVWs1MGppNlR1d1FZ?oc=5"
+     "source": "La Vanguardia",
+     "title": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY0YxQVJFU05uc2JQQzEwMkdDRXhGM0JLZGVrR0E3RFdLY2xjQS10Sk9wZUdGTlAtdEZuaTRLVHpXZERGNktxMERrYnJHWFBkU01WWm44bm1DYUZ5ZGZJckhnR2EyRkUtVEUycnpxbWU1cTVnOWxxZDNRZHhCMW9Jd0dvaFk2LVVadkZmTWN2NWNtM1AzbjEyTFJ6SFFzcExubDY3WERNUEJWTmVXUkxEWTRHZUNTQUhJLXo1anB30gHDAUFVX3lxTE8zVi1LTElXek5WWXBFcWxfRXdITXpUdGFmMFg0S1hnME82Z0E0dEk4SXdBTjJ0ZXA3Rmt5QXdSckF0bmNGR2tnRzAzTVJCdTN6TElaWDhvUi1hbjktZUdqUDVFcHJjaktIbU9jOGxXcUFCYWN3RnowSkRaSUJrS2JmQVdRaV9BbGNUeWRyT01HX0h3WUtRNTYtY0hHdWlNZTIwU1hRZ1Z0ZllZdnFlZGpXZ0J3MmFZa1VKb3ZOLVdJUjU4VQ?oc=5"
     },
     {
      "source": "El Mundo",
      "title": "PP y Vox impulsarán una Comisión de Investigación sobre las garantías del sistema electoral ante las \"irregularidades\" de la victoria del PSOE en Melilla",
      "link": "https://www.elmundo.es/espana/2026/12/07/6b167b6de4d4d895318b457b.html"
-    },
-    {
-     "source": "La Vanguardia",
-     "title": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
-     "link": "https://www.lavanguardia.com/politica/20261208/11702963/pp-vox-dudan-sistema-electoral-crearan-comision-investigarlo.html"
     }
    ],
-   "score": 4,
+   "score": 3,
    "image": "https://imagenes.elpais.com/resizer/v2/EON3SCOOOFIAZPS5HXFRXSZGGQ.jpg?auth=9722b3d689a843131cde7cefe79212fb80adef2d621db54cfa47aa4bad4927fb",
-   "id": "s12",
+   "id": "s13",
    "ai": {
     "esencial": "PP y Vox han pactado la creación de una comisión de investigación en el Congreso para examinar las garantías del sistema electoral.",
     "porque": "Ambos partidos cuestionan la regularidad de los comicios del 29-N pese a haber sumado una amplia mayoría en las urnas, centrando sus dudas en Melilla.",
@@ -311,7 +387,7 @@
    ],
    "score": 3,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/07/17966427870199.jpg",
-   "id": "s13",
+   "id": "s14",
    "ai": {
     "esencial": "El Gobierno en funciones rechaza las 93 exigencias del PP para el traspaso de poderes por considerarlas ilegales e insidiosas.",
     "porque": "El enfrentamiento político enturbia el periodo transitorio y los límites competenciales entre el Ejecutivo saliente y el entrante.",
@@ -341,7 +417,7 @@
    "more": [
     "La lista de 93 peticiones enviada por los populares a Moncloa ha contado con críticas del Gobierno en funciones. PP y Vox han acordado además impulsar una comisión de investigación en el Congreso sobre el sistema electoral."
    ],
-   "id": "s14",
+   "id": "s15",
    "ai": {
     "esencial": "El Gobierno en funciones ordenó a sus 22 ministerios redactar informes de traspaso de poderes para el futuro Ejecutivo de populares y Vox.",
     "porque": "Busca una transición ordenada tras el cruce de exigencias sobre neutralidad institucional y líneas rojas políticas.",
@@ -354,26 +430,26 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "La Audiencia Nacional denegó la petición de la Fiscalía de encarcelar a Miñanco tras su última condena a 17 años de cárcel",
-   "summary": "El tribunal consideró que no existían las circunstancias para enviarle a prisión provisional, entre ellas la reiteración delictiva. La condena todavía no es firme",
-   "link": "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html",
+   "title": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox",
+   "summary": "La experiencia española —Sumar, Frente Amplio, Cs, el propio Vox— y la europea enseñan que los socios júnior suelen perder voto. La gestión ministerial dificultaría el discurso antisistema de Abascal, que intenta no aparecer como muleta del PP",
+   "link": "https://elpais.com/espana/elecciones-generales/2026-12-08/el-pez-grande-se-come-al-chico-la-regla-de-los-gobiernos-de-coalicion-que-ahora-amenaza-a-vox.html",
    "source": "El País",
    "date": "2026-12-08T04:30:01+00:00",
    "others": [
     {
-     "source": "La Vanguardia",
-     "title": "La última ronda",
-     "link": "https://www.lavanguardia.com/politica/20261207/11702263/ultima-ronda.html"
+     "source": "EL PAÍS",
+     "title": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR1V4NldNNlFTekVzOEgyVTlKNTBTcGthbVNzWE55VS1qZXRNVGtnNXJuMVRwcHpQaVFWLV85MTlZdDBNN0ZjeTZuc0JJQzRHZFVzN1U3akxDUVRWMk9FVjhsbVlkbUJjMHZMcGxrOVc4c3MwY1hfOFlPOGkyOTdmR0NDNHBtUl9MZFpLUXpGLXVUNDlQYm9jR1hXdjRDdnc3ZVdUbGNEWms5VWU1MFRBM1RnYmI0Qm9zSFo4eHZFYTJNeEFoQnVLMDZiTk1TTVo1NUhMNWRNb1l5TUNaakI2UW1LYmdOQlZIZ2kwVdIBgAJBVV95cUxQT1NOZjVScWNmaWpoNlZsSFphaHRPdTNWbHRkS3M0Vll6dTBaNFMzYmFsZ3pzandmSkRYamZsZG5kVXhDa2R4RGdPam1WTXB2dmpDaFU1eC1wWG1VM2VDQU5KZ2pQdTBlV0tWMzdlZl9pNGxMV3pfcThuMjA0cnBrRlM0bEY3UmJhX0lJZy1KZkd3MkJsMXdTMDM4dUJVRF9CdWJjVjFwZUZhU2N2QWxpLXZWR0pmeTBLRklOZF92NWl2TWR0cUtRLXJ1Q3JOWkFSSVExemg1ekc5Q2s3NTktT0JSc1dLWGpiNkM4VGdDUUUyVXctaGk2WS1Cems5aW52?oc=5"
     }
    ],
    "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/HYLPOV2WCT2WDZ5ULLVNEWNFFM.jpg?auth=02f0dfa4172394e20c8af0ef1347cf1fd61ef4b47d2826f01ccacb480c876d94",
-   "id": "s15",
+   "image": "https://imagenes.elpais.com/resizer/v2/WIEQDC7R7JFMDFDXAOTZKZVJPI.jpg?auth=7c4e306e475fa502d6bea1af6c65afe98a88e0e85c8f78209b8188f4755460ca",
+   "id": "s16",
    "ai": {
-    "esencial": "La Audiencia Nacional rechazó encarcelar preventivamente a Sito Miñanco tras su condena a 17 años por narcotráfico y blanqueo.",
-    "porque": "La decisión judicial precede a una nueva detención del histórico cabecilla en una macrooperación antidroga en Galicia.",
-    "contexto": "El tribunal consideró que no existían motivos para la prisión provisional al no apreciar riesgo de reiteración delictiva inminente y por su historial de comparecencias. La Fiscalía criticó duramente la lentitud del sistema, dado que la sentencia tardó años en dictarse y aún no es firme.",
-    "cafe": "Es el equivalente a que un alumno reincidente en hacer trampas en los exámenes siga libre por el campus a la espera de que el comité disciplinario revise su caso, dándole margen para reincidir. Atenta a: cómo afectará este nuevo arresto con cinco toneladas de cocaína al futuro judicial del histórico narcotraficante.",
+    "esencial": "El partido de Santiago Abascal se enfrenta al desgaste electoral que sufren tradicionalmente los socios menores en coaliciones, como ha ocurrido con Sumar o Ciudadanos.",
+    "porque": "La entrada en carteras ministeriales diluye el perfil combativo y de oposición frontal, complicando mantener un relato político diferenciado frente al Partido Popular.",
+    "contexto": "Los precedentes en el panorama político español y europeo demuestran que las formaciones minoritarias suelen asumir el coste de las decisiones gubernamentales. Esta dinámica erosiona sus expectativas de voto al ser percibidas como subordinadas o de menor peso en la gestión institucional.",
+    "cafe": "Cuando un partido pequeño entra a gobernar, cede su autonomía a cambio de sillones, perdiendo la pureza ideológica con la que captó a sus votantes. Atenta a: cómo resuelva Vox su estrategia de pactos autonómicos para evitar esa fuga de apoyos.",
     "v": 2
    }
   },
@@ -398,7 +474,7 @@
    "more": [
     "Melilla se ha convertido en el territorio con mayor porcentaje de población perceptora del Ingreso Mínimo Vital (IMV) de España. A día de hoy, 14.892 personas sobre una población aproximada de 86.000 habitantes, un 17,2% de los censados en la ciudad autónoma, reciben esta ayuda. El 95% son de los perceptores son de origen marroquí. Detrás de esa elevada…"
    ],
-   "id": "s16",
+   "id": "s17",
    "ai": {
     "esencial": "El partido en Melilla triplicó sus votos el 29N mientras se registraban colas de votantes residentes en Marruecos cruzando la frontera.",
     "porque": "La coincidencia entre la llegada masiva y el vuelco electoral inédito alimenta sospechas sobre manipulación externa en un territorio con alta dependencia de ayudas públicas.",
@@ -425,7 +501,7 @@
    ],
    "score": 2,
    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b15953d230e9.r_d.2586-1116-0.jpeg",
-   "id": "s17",
+   "id": "s18",
    "ai": {
     "esencial": "La participación electoral del 29N superó el 70% y dio la victoria al PP con una mayoría absoluta de 186 escaños junto a Vox.",
     "porque": "Rompe la regla histórica de que una alta movilización favorecía a la izquierda y sitúa al bloque conservador por encima de los 14 millones de votos.",
@@ -433,26 +509,6 @@
     "cafe": "Mucha gente salió a votar pensando que el resultado estaba cantado y las encuestas fallaron por completo en el margen. Atenta a: cómo se reconfigura la oposición socialista en el Congreso ante un bloque de derechas tan cohesionado.",
     "v": 2
    }
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "El PSOE se queda con el legado legislativo de Sánchez",
-   "summary": "Los socialistas deben pasar el duelo de perder el poder y apoyarse en los más de nueve millones de votantes",
-   "link": "https://elpais.com/espana/2026-12-07/el-psoe-se-queda-con-el-legado-legislativo-de-sanchez.html",
-   "source": "El País",
-   "date": "2026-12-07T04:30:01+00:00",
-   "others": [
-    {
-     "source": "EL PAÍS",
-     "title": "El PSOE se queda con el legado legislativo de Sánchez",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ1QzazZmbTBzLWpNbThiY3NGdnBqMlNLWFc1Zi1TN0ozNkp5MWVnei0xZW90VkQweEJCbTNNRlJWNEQ5MHJ1bjZvVEJTendoSE9aYlBpS3NJcnRBRW5ZVGxrXzhrMTJmSlBWeHFaaHBEWWxnaHJyUmRrQlhpYk0tejBtQXJWNjZydXNHOXJHMlAxc0tHanFXTkY5a9IBrwFBVV95cUxORmJLVjFIa2U2RDRROUxmb0R0WlBkZXI4b0Rka2tnd0VaakRWZlZTa1d0c0ZRc2ZlZXZCVTJuWi1tZnNOX2pucldaLThxUkxKano2VFR2aDdOV0NxeEJPcGlZcWhISGNMYWNZd3dkcjdZcm40UVA3blNqSHctY3hMV3ZGalRvdXEtVnJGNXg4MFlfV1RTTzVOM3lWYjdZa2s2Y0E2dE1qZVc1YTBFMHBj?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/ZKGQ5QQ5UBEO7GPCVKD4EM2MZM.jpg?auth=02ee2f9f4edcebfd98e2ff7be89b44169d1195a9379027d29487491df606ff61",
-   "id": "s18"
   },
   {
    "sec": "politica",
@@ -510,45 +566,6 @@
   },
   {
    "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
-   "summary": "El exgobernador del Banco de España ha recibido un voto mayoritario en la Comisión de Economía de la Eurocámara",
-   "link": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
-   "source": "El País · Economía",
-   "date": "2026-12-07T18:48:52+00:00",
-   "others": [
-    {
-     "source": "Cinco Días",
-     "title": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
-     "link": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html"
-    },
-    {
-     "source": "LaSexta",
-     "title": "La Eurocámara respalda a Hernández de Cos como presidente del Banco Central Europeo",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNC1STHFpdHg4ck1SbmtHcWlaem5PQWVFS05NcVJQOUd3RXF6SVNRbWtSTVlOV3I0V3FKU1RESjFCSzFuS2NUWFFJbTltblpxNEhBTU5VVkNKV2RWaW9BYmQ2ci1FTVpGNVdlb0lJSFc3bnhxY1M2RnBnY0oySHBiOGQ4OXlDemxOdU42XzBzNW9VRlBSLVNBeXM2d21rZktjWVZlQjJBWDE1bm9ObmN0MzNFU2tlWFRXYzVob0g1Z3hLQ2xvc01pQkY3UTFUSVlNdXdGdlFGclpKTFVsR2lNY0czdlY4QdIB5gFBVV95cUxNNVFPY1JHZ2pMU0paMXRsSmZxLUNUbzFfdDZmRXgtbVBWcklUd29JNEluQVN4WGpqUmZUOEdNMXdJWmRQZkluR1czcUo3TmFocm5WR0N5VmlHM2t5NkltTnJhbEFxYlNDc1hsRllCX0xWSml4Qm1JajU1RTJ3ZC1QY1pYcndSNG44MGNNdlpudU9JRTdLSDVxS1ZzcWc0TE5rc3FqOENPaUFEYThKZDdQbWhnLUs4d1JzN2VyUFV5NjVRcENFZ2ZaSUsySGZsekNwR3NKQXVXLWZTQTdrNm9jTGVtVGRiZw?oc=5"
-    },
-    {
-     "source": "El Economista",
-     "title": "El Parlamento Europeo respalda a Hernández de Cos para presidir el BCE",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLUZYRW9vRlBXNGhuNjRhdWxnV1BPVHVpSk9RV0RnaDRQZlNFTDM5YWRub1VFczEtTEdYZnFlMnNZajJIWUtsYkZJUngzdHM4NDdBLTU3WlMxX21iV0x2WkJNdVJkQXFHSkV6aTNndnpTa09ZSGhOZ1pWLW1HeThjbmVhVi0zYTBOTGJzU3dEalZNRC15NE9MdHg5QVF5c3NUZDM0T1FWVXhBYlYtOGNZTzNTNEdGb2N5VmxlajkyQldTNXNYM21obHJ5ZW1KcVVUVkE?oc=5"
-    }
-   ],
-   "score": 5,
-   "image": "https://imagenes.elpais.com/resizer/v2/LHT33PIMTREIREFOWE5T6675XI.jpg?auth=06def1b08163d9828e801ed280c3c4cb92c131087ab0ed4701d364f292cef5cc",
-   "inst": "BCE",
-   "sub": "mundo",
-   "id": "s21",
-   "ai": {
-    "esencial": "La Comisión de Economía de la Eurocámara ha respaldado por amplia mayoría la candidatura del exgobernador del Banco de España como presidente del BCE.",
-    "porque": "El dictamen de los eurodiputados es un trámite preceptivo previo antes de que los líderes de la UE ratifiquen formalmente el nombramiento en el próximo Consejo Europeo.",
-    "contexto": "La votación se ha saldado con 41 apoyos, un voto en contra y cuatro abstenciones. En su comparecencia, el candidato español ha defendido priorizar el control de los precios ante un entorno económico global más volátil. Su inminente llegada al cargo, prevista para febrero, se produce para sustituir a Christine Lagarde en la cúpula del regulador monetario europeo.",
-    "cafe": "Una bajada de tipos de interés o una subida en el precio del dinero impacta directamente en las hipotecas a tipo variable, los préstamos para estudios y el coste de vida. Atenta a: la ratificación definitiva de los líderes europeos la próxima semana para confirmar su desembarco en Fráncfort.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
    "lang": "en",
    "region": null,
    "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
@@ -579,7 +596,7 @@
    "more": [
     "A combination of the two companies would have marked one of the largest mergers in history."
    ],
-   "id": "s22",
+   "id": "s21",
    "ai": {
     "esencial": "Tesla y SpaceX han cancelado de forma oficial las negociaciones para llevar a cabo una fusión multimillonaria entre ambas compañías.",
     "porque": "El desacuerdo insalvable en torno a la valoración económica de ambas firmas ha frustrado lo que apuntaba a ser una de las mayores operaciones corporativas de la historia.",
@@ -613,7 +630,48 @@
    "image": "",
    "inst": "BCE",
    "sub": "mundo",
-   "id": "s23"
+   "id": "s22",
+   "ai": {
+    "esencial": "La Eurocámara ha respaldado formalmente el nombramiento de Pablo Hernández de Cos para asumir la presidencia del Banco Central Europeo.",
+    "porque": "Su liderazgo marcará las decisiones monetarias de la eurozona en un contexto de elevada deuda pública y tensiones inflacionistas.",
+    "contexto": "El exgobernador del Banco de España se ha sometido a su primer examen oficial ante los eurodiputados, donde ha defendido la necesidad de mantener firmeza en las actuaciones de la institución. Su llegada a la cúpula del BCE se produce en un momento clave para coordinar la política de tipos de interés frente a los desequilibrios fiscales de los Estados miembros.",
+    "cafe": "Las decisiones que tome a partir de ahora afectarán directamente a los tipos de interés de las hipotecas variables y al coste de los préstamos en Europa. Atenta a: las primeras medidas oficiales que anuncie respecto a la evolución del precio del dinero.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
+   "summary": "Varios gobernadores apuestan por más aumentos de tasas el próximo año. La Fed se enfrenta a un mercado laboral que muestra señales contradictorias y a una inflación persistente",
+   "link": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
+   "source": "El País · Economía",
+   "date": "2026-12-08T04:30:01+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
+     "link": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html"
+    },
+    {
+     "source": "EL PAÍS",
+     "title": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNTFZc0RZY1dLUU1renVmZkwxN1RIQUlpV1RvMGdtTTN1QnViZXZsTl90WE5fdVlDMlZCVV9qYlU3UF96UC1jcE43bjVqY0c3SGFoTkhQWW9UU1FaV2FQUnhURUpnWWdqSEl6LWl4bzQwVlUtbTA4alRqeUVNSFVEbU9ubG5iM0tnM3VWdTRnaVFuZ0JkMjhtRUI2eVozckpBcnU2Q2VwOE9hTk5ybU1xdmxLMG9UZU1Ka0M3RjRzcnhyemkzejBvMUUxT2xTUWRxQzBEWUFpUFFuUdIB7gFBVV95cUxQM1pENzZBYkkyN252Nnp4Z2pCdl9qci1CRnNGZldGTjRDblB5MURPQ296aS1VSU15MFhQNWpMOWpiN1lIWUpfYk1TdmpzanBoZ25qYk0xdFR2OTJFcjkwV0R5d2lHbnNlR0pFNDk3aF93SVZ3U2F3eGVyRHlWbVZLWlZsSkdUaXd4bW5UZU5NSTduZEF2bmR5QUpYdGlpUmwxSk5xMnBCcVRjWUdsUVhvdm5WQnM4RFExSkc5VktzQ2hBR05ORUx5dTc1YmNwVUxfRFJsb01IZjFYejl0eGc1YTFma2NWWFp0c0hBZkFn?oc=5"
+    }
+   ],
+   "score": 4,
+   "image": "https://imagenes.elpais.com/resizer/v2/HCQ7YIJL2RNLNMJC5P6HJS3WHA.jpg?auth=5153385692dd634b127a4cf9861903f37b67f17d61828753c60e9bde9f8d866d",
+   "inst": "Fed",
+   "sub": "bolsillo",
+   "id": "s23",
+   "ai": {
+    "esencial": "La Reserva Federal prepara este miércoles una subida de tipos de un cuarto de punto, situándolos entre el 4% y el 4,25%.",
+    "porque": "El incremento busca frenar la inflación y contrarrestar un mercado laboral inestable, desafiando las exigencias públicas del presidente estadounidense de aplicar recortes drásticos.",
+    "contexto": "El presidente de la institución, Kevin Warsh, afronta tensiones con la Casa Blanca tras los malos resultados republicanos en las elecciones de medio mandato. Donald Trump, quien propuso a Warsh con la expectativa de relajar la política monetaria para abaratar la deuda pública e impulsar la inteligencia artificial, presiona ahora con dureza en redes sociales para obtener bajadas masivas. Esta será la segunda subida del precio del dinero desde septiembre, tras una pausa en octubre.",
+    "cafe": "Los tipos de interés altos encarecen las hipotecas, los préstamos para estudios y la financiación de cualquier compra a plazos, haciendo que ahorrar o pedir dinero cueste mucho más que hace unos años. Atenta a: cómo reaccionen los mercados financieros este miércoles ante la decisión de la Fed y si la Casa Blanca intensifica sus críticas contra la independencia del organismo.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -657,6 +715,69 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
+   "title": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
+   "summary": "El exgobernador del Banco de España ha recibido un voto mayoritario en la Comisión de Economía de la Eurocámara",
+   "link": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
+   "source": "El País · Economía",
+   "date": "2026-12-07T18:48:52+00:00",
+   "others": [
+    {
+     "source": "LaSexta",
+     "title": "La Eurocámara respalda a Hernández de Cos como presidente del Banco Central Europeo",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNC1STHFpdHg4ck1SbmtHcWlaem5PQWVFS05NcVJQOUd3RXF6SVNRbWtSTVlOV3I0V3FKU1RESjFCSzFuS2NUWFFJbTltblpxNEhBTU5VVkNKV2RWaW9BYmQ2ci1FTVpGNVdlb0lJSFc3bnhxY1M2RnBnY0oySHBiOGQ4OXlDemxOdU42XzBzNW9VRlBSLVNBeXM2d21rZktjWVZlQjJBWDE1bm9ObmN0MzNFU2tlWFRXYzVob0g1Z3hLQ2xvc01pQkY3UTFUSVlNdXdGdlFGclpKTFVsR2lNY0czdlY4QdIB5gFBVV95cUxNNVFPY1JHZ2pMU0paMXRsSmZxLUNUbzFfdDZmRXgtbVBWcklUd29JNEluQVN4WGpqUmZUOEdNMXdJWmRQZkluR1czcUo3TmFocm5WR0N5VmlHM2t5NkltTnJhbEFxYlNDc1hsRllCX0xWSml4Qm1JajU1RTJ3ZC1QY1pYcndSNG44MGNNdlpudU9JRTdLSDVxS1ZzcWc0TE5rc3FqOENPaUFEYThKZDdQbWhnLUs4d1JzN2VyUFV5NjVRcENFZ2ZaSUsySGZsekNwR3NKQXVXLWZTQTdrNm9jTGVtVGRiZw?oc=5"
+    },
+    {
+     "source": "El Economista",
+     "title": "El Parlamento Europeo respalda a Hernández de Cos para presidir el BCE",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLUZYRW9vRlBXNGhuNjRhdWxnV1BPVHVpSk9RV0RnaDRQZlNFTDM5YWRub1VFczEtTEdYZnFlMnNZajJIWUtsYkZJUngzdHM4NDdBLTU3WlMxX21iV0x2WkJNdVJkQXFHSkV6aTNndnpTa09ZSGhOZ1pWLW1HeThjbmVhVi0zYTBOTGJzU3dEalZNRC15NE9MdHg5QVF5c3NUZDM0T1FWVXhBYlYtOGNZTzNTNEdGb2N5VmxlajkyQldTNXNYM21obHJ5ZW1KcVVUVkE?oc=5"
+    }
+   ],
+   "score": 4,
+   "image": "https://imagenes.elpais.com/resizer/v2/LHT33PIMTREIREFOWE5T6675XI.jpg?auth=06def1b08163d9828e801ed280c3c4cb92c131087ab0ed4701d364f292cef5cc",
+   "inst": "BCE",
+   "sub": "mundo",
+   "id": "s25",
+   "ai": {
+    "esencial": "La Comisión de Economía de la Eurocámara ha respaldado por amplia mayoría la candidatura del exgobernador del Banco de España como presidente del BCE.",
+    "porque": "El dictamen de los eurodiputados es un trámite preceptivo previo antes de que los líderes de la UE ratifiquen formalmente el nombramiento en el próximo Consejo Europeo.",
+    "contexto": "La votación se ha saldado con 41 apoyos, un voto en contra y cuatro abstenciones. En su comparecencia, el candidato español ha defendido priorizar el control de los precios ante un entorno económico global más volátil. Su inminente llegada al cargo, prevista para febrero, se produce para sustituir a Christine Lagarde en la cúpula del regulador monetario europeo.",
+    "cafe": "Una bajada de tipos de interés o una subida en el precio del dinero impacta directamente en las hipotecas a tipo variable, los préstamos para estudios y el coste de vida. Atenta a: la ratificación definitiva de los líderes europeos la próxima semana para confirmar su desembarco en Fráncfort.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Presidente de EE.UU., Donald Trump: Si la Fed sube las tasas, respondería con descontento",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU0puaWw1WnF2eVlhX1VPX3VwUHA3VmRnQnptdVNTcFozMTl0eWZ2TW43LXFYWDhIQno4eVJ3dDExSEVuLVJrdXJJQmk3dnU2U213di1lZWUzWkkxV3hSOTZGY0ZIYUlwZUhNaHpQTUtYcjhTNVUybWh3dG9DM0lnM1FJdEpmdUxKZkdTWmlTRjFnX2xKazFQWUNFZDE4NllSWkFIUXBWUUJZYnRfZVZhVktVOEY3RlVmbENLdHgyNWhPQUY2?oc=5",
+   "source": "FXStreet",
+   "date": "2026-12-08T05:40:26+00:00",
+   "others": [
+    {
+     "source": "MarketScreener España",
+     "title": "La Fed tras el 'pico de Trump'",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTA3b0R0ZS1RdGZpY3NTenlKMVVZWEdjdEVSTHg5X2FZeERTMmxueEdIM2M4WjR4dUNYOE56a2xuYkRlWTJsdTB0RjIxVjk1VENoRzJRNXdoMXNqX3BxbG9zSHhPN0ZnYVlXaEllWmhuWFkyZ2JkNDEyS2RwQ1ZmdHAxeEV1QktNSi12Vg?oc=5"
+    }
+   ],
+   "score": 3,
+   "image": "",
+   "inst": "Fed",
+   "sub": "mundo",
+   "id": "s26",
+   "ai": {
+    "esencial": "Donald Trump ha advertido públicamente que responderá con descontento si la Reserva Federal decide incrementar los tipos de interés.",
+    "porque": "La presión política sobre el banco central estadounidense amenaza la independencia de la institución encargada de fijar la política monetaria.",
+    "contexto": "Las declaraciones se producen en un escenario donde los mercados analizan de cerca la evolución económica del país y la posibilidad de nuevos ajustes en el precio del dinero. La relación entre la Casa Blanca y la Reserva Federal suele tensarse cada vez que el organismo baraja endurecer las condiciones de financiación para enfriar la economía o frenar las presiones sobre los precios.",
+    "cafe": "Cualquier encontronazo entre el gobierno y la autoridad monetaria estadounidense suele provocar volatilidad inmediata en las bolsas globales. Atenta a: la reacción oficial de la Reserva Federal ante las advertencias del mandatario.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
    "title": "Precio del aceite de oliva virgen extra desde hoy, lunes, 7 de diciembre de 2026, en los supermercados: cuánto cuesta en Mercadona, Carrefour o Alcampo",
    "summary": "Estos son los precios de venta al público actualizados de todas las marcas de aceite de oliva en los lineales de los supermercados de España Leer",
    "link": "https://www.elmundo.es/economia/2026/12/07/6b167ca3fdddff70498b457f.html",
@@ -680,41 +801,12 @@
    "more": [
     "Mercadona cierra el puente de diciembre con cambios importantes en sus horarios para este martes 8, festivo nacional por la conmemoración de la Inmaculada Concepción. La cadena de distribución presidida por Juan Roig no abrirá la mayoría de las tiendas que tiene repartidas por el territorio nacional, salvo en dos comunidades autónomas.Mercadona ha informado…"
    ],
-   "id": "s25",
+   "id": "s27",
    "ai": {
     "esencial": "Los lineales de los supermercados españoles actualizan los precios del aceite de oliva en pleno puente de diciembre.",
     "porque": "España encabeza con holgura el consumo europeo de este producto básico, marcando diferencias abismales frente a los socios comunitarios.",
     "contexto": "El ciudadano español consume una media de 11,4 litros al año, muy por encima de los 7,1 litros de Italia, los 5,8 de Portugal o los 2,1 de Francia, según los datos del Consejo Oleícola Internacional que también reflejan cifras testimoniales en países como Alemania o Bélgica. Esta elevada y constante demanda nacional fomenta una competencia feroz en las grandes cadenas de distribución entre marcas blancas y de fabricante, obligando a los consumidores a comparar precios y formatos constantemente.",
     "cafe": "Te afecta directamente al hacer la compra semanal para llenar la despensa del piso de estudiantes o casa. Atenta a: las posibles variaciones de coste en las estanterías de Mercadona, Carrefour o Alcampo.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
-   "summary": "Varios gobernadores apuestan por más aumentos de tasas el próximo año. La Fed se enfrenta a un mercado laboral que muestra señales contradictorias y a una inflación persistente",
-   "link": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
-   "source": "El País · Economía",
-   "date": "2026-12-08T04:30:01+00:00",
-   "others": [
-    {
-     "source": "EL PAÍS",
-     "title": "La Reserva Federal se dispone a subir los tipos mientras Trump vuelve a la carga para que los baje",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNTFZc0RZY1dLUU1renVmZkwxN1RIQUlpV1RvMGdtTTN1QnViZXZsTl90WE5fdVlDMlZCVV9qYlU3UF96UC1jcE43bjVqY0c3SGFoTkhQWW9UU1FaV2FQUnhURUpnWWdqSEl6LWl4bzQwVlUtbTA4alRqeUVNSFVEbU9ubG5iM0tnM3VWdTRnaVFuZ0JkMjhtRUI2eVozckpBcnU2Q2VwOE9hTk5ybU1xdmxLMG9UZU1Ka0M3RjRzcnhyemkzejBvMUUxT2xTUWRxQzBEWUFpUFFuUdIB7gFBVV95cUxQM1pENzZBYkkyN252Nnp4Z2pCdl9qci1CRnNGZldGTjRDblB5MURPQ296aS1VSU15MFhQNWpMOWpiN1lIWUpfYk1TdmpzanBoZ25qYk0xdFR2OTJFcjkwV0R5d2lHbnNlR0pFNDk3aF93SVZ3U2F3eGVyRHlWbVZLWlZsSkdUaXd4bW5UZU5NSTduZEF2bmR5QUpYdGlpUmwxSk5xMnBCcVRjWUdsUVhvdm5WQnM4RFExSkc5VktzQ2hBR05ORUx5dTc1YmNwVUxfRFJsb01IZjFYejl0eGc1YTFma2NWWFp0c0hBZkFn?oc=5"
-    }
-   ],
-   "score": 3,
-   "image": "https://imagenes.elpais.com/resizer/v2/HCQ7YIJL2RNLNMJC5P6HJS3WHA.jpg?auth=5153385692dd634b127a4cf9861903f37b67f17d61828753c60e9bde9f8d866d",
-   "inst": "Fed",
-   "sub": "bolsillo",
-   "id": "s26",
-   "ai": {
-    "esencial": "La Reserva Federal prepara este miércoles una subida de tipos de un cuarto de punto, situándolos entre el 4% y el 4,25%.",
-    "porque": "El incremento busca frenar la inflación y contrarrestar un mercado laboral inestable, desafiando las exigencias públicas del presidente estadounidense de aplicar recortes drásticos.",
-    "contexto": "El presidente de la institución, Kevin Warsh, afronta tensiones con la Casa Blanca tras los malos resultados republicanos en las elecciones de medio mandato. Donald Trump, quien propuso a Warsh con la expectativa de relajar la política monetaria para abaratar la deuda pública e impulsar la inteligencia artificial, presiona ahora con dureza en redes sociales para obtener bajadas masivas. Esta será la segunda subida del precio del dinero desde septiembre, tras una pausa en octubre.",
-    "cafe": "Los tipos de interés altos encarecen las hipotecas, los préstamos para estudios y la financiación de cualquier compra a plazos, haciendo que ahorrar o pedir dinero cueste mucho más que hace unos años. Atenta a: cómo reaccionen los mercados financieros este miércoles ante la decisión de la Fed y si la Casa Blanca intensifica sus críticas contra la independencia del organismo.",
     "v": 2
    }
   },
@@ -738,36 +830,12 @@
    "image": "",
    "inst": "Fed",
    "sub": "mundo",
-   "id": "s27"
-  },
-  {
-   "sec": "economia",
-   "lang": "en",
-   "region": null,
-   "title": "UK social media ban for under-16s to start on 26 May",
-   "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · Business",
-   "date": "2026-12-07T22:30:14+00:00",
-   "others": [
-    {
-     "source": "BBC · Technology",
-     "title": "Seven key questions about the UK's social media ban for under-16s",
-     "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "score": 3,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
-   "sub": "mundo",
-   "more": [
-    "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok."
-   ],
    "id": "s28",
    "ai": {
-    "esencial": "El Reino Unido prohibirá el acceso a las redes sociales a los menores de 16 años a partir del próximo 26 de miércoles de mayo.",
-    "porque": "La medida busca proteger a la infancia frente a los riesgos digitales, obligando a las tecnológicas a revisar sus sistemas de control y verificación de edad bajo amenaza legal.",
-    "contexto": "El gobierno británico estima que unas 200 plataformas se verán afectadas, incluyendo YouTube, TikTok, Instagram, Snapchat o X. Quedan exentas las plataformas de videojuegos como Roblox, los servicios de música y los medios de comunicación. Las empresas tecnológicas deberán identificar por sí mismas si cumplen los criterios —como superar el millón de usuarios mensuales o usar desplazamiento infinito— antes de finales de abril, y afrontan la obligación de vigilar el uso de redes privadas virtuales (VPN) para saltarse el bloqueo.",
-    "cafe": "Si usaras estas aplicaciones desde una cuenta británica, tendrías que demostrar tu mayoría de edad mediante algún sistema de verificación obligatorio, un modelo que los gobiernos europeos miran con lupa para replicar. Atenta a: los detalles que publiquen las tecnológicas sobre qué herramientas usarán exactamente para comprobar la edad de sus usuarios.",
+    "esencial": "Los inversores de Wall Street debaten cuántas subidas consecutivas de tipos de interés por parte de la Reserva Federal puede absorber el mercado.",
+    "porque": "Un encarecimiento excesivo del crédito frena la inversión bursátil y eleva el riesgo de correcciones en las valoraciones de las grandes empresas.",
+    "contexto": "Las previsiones sobre el rumbo de la política monetaria en Estados Unidos condicionan las estrategias de las carteras de inversión internacionales. Los analistas valoran la resistencia de los índices bursátiles ante un entorno macroeconómico marcado por la incertidumbre sobre la inflación y las decisiones de los bancos centrales.",
+    "cafe": "Si inviertes en fondos o acciones, los movimientos de la Reserva Federal determinan si la bolsa mantiene su tendencia alcista o sufre correcciones bruscas. Atenta a: los datos de empleo e inflación que marcarán la próxima reunión del organismo.",
     "v": 2
    }
   },
@@ -806,42 +874,6 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "‘The New York Times’ compra la red social de cine Letterboxd por 330 millones de dólares",
-   "summary": "El acuerdo permite al rotativo estadounidense acceder a los 35 millones de nuevos usuarios en su estrategia de ampliar el negocio de publicidad digital",
-   "link": "https://elpais.com/us/2026-12-07/the-new-york-times-compra-la-red-social-de-cine-letterboxd-por-330-millones-de-dolares.html",
-   "source": "Cinco Días",
-   "date": "2026-12-07T20:03:19+00:00",
-   "others": [
-    {
-     "source": "The New York Times",
-     "title": "The New York Times Co. comprará Letterboxd por 330 millones de dólares",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU2FCb1hnMTNhSUpkbjFhMDNyc0F6NzZLeTZTejMxSUEwbEt4OUpkT213X2l4T0drZk5ySXpMUzgweWx3VFc0b2F0amJ3S3pLT090bFZiRHdCTmlxVmV2Sko0Q25wWGRXajhKOENiaGJ4NmxnS0RaYnhBdldIOFFod2xhVWVHV1dVN21BTFBPekdoMGQzM1Jv?oc=5"
-    },
-    {
-     "source": "The Guardian · Business",
-     "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
-     "link": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition"
-    }
-   ],
-   "score": 3,
-   "image": "https://imagenes.elpais.com/resizer/v2/TCNXUV3VKWMQUXE3ECH7FDXJ7A.jpg?auth=45ed674f487f3fdfda5c35f5943976d58c8e9a76cc3d8f4875cc5f72c5bd8118",
-   "sub": "empresas",
-   "more": [
-    "Times Company says platform to log and review films will remain free to access with paid subscription models The New York Times company has entered into an agreement to acquire Letterboxd, the popular social network for film enthusiasts, for $330m, the companies announced on Monday. Founded in 2011, Letterboxd, which allows users to “log, rate, review and…"
-   ],
-   "id": "s30",
-   "ai": {
-    "esencial": "El grupo editor de The New York Times ha acordado la compra de la red social de cine Letterboxd por 330 millones de dólares.",
-    "porque": "Esta adquisición aporta a la cabecera estadounidense acceso directo a millones de cinéfilos para potenciar su estrategia de publicidad digital.",
-    "contexto": "Fundada en 2011, la plataforma se ha consolidado globalmente como el espacio de referencia para registrar, calificar y reseñar películas. La compañía compradora ha confirmado que el sitio web mantendrá su acceso gratuito para los usuarios, integrando modelos de suscripción de pago en su ecosistema digital.",
-    "cafe": "Es el movimiento clásico de un medio tradicional que busca diversificar sus ingresos comprando comunidades digitales consolidadas donde la gente joven ya pasa su tiempo libre opinando sobre cultura. Atenta a: si el diario introduce muros de pago o cambios drásticos en la interfaz que alteren la experiencia de la comunidad.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
    "title": "Audi planea eliminar otros 12.500 puestos de trabajo en Alemania",
    "summary": "El fabricante automovilístico ya había anunciado la supresión de 7.500 empleos en un plan de ajustes que implicará también rebajas salariales",
    "link": "https://elpais.com/economia/2026-12-07/audi-planea-eliminar-otros-12500-puestos-de-trabajo-en-alemania.html",
@@ -862,7 +894,7 @@
    "score": 3,
    "image": "https://imagenes.elpais.com/resizer/v2/P2THBETVLNGW3NRNO7FETIKCG4.jpg?auth=205f3307dcfa90a1877c959f0aa029306b90a2e82470087fa33650cd2bd302ad",
    "sub": "bolsillo",
-   "id": "s31",
+   "id": "s30",
    "ai": {
     "esencial": "Audi planea destruir otros 12.500 empleos en Alemania hasta 2030, sumando un total de 20.000 puestos suprimidos en sus planes de ajuste.",
     "porque": "El fabricante busca reducir costes estructurales severos en un entorno de contracción económica, planteando además recortes del salario base para la plantilla restante.",
@@ -873,29 +905,60 @@
   },
   {
    "sec": "economia",
+   "lang": "en",
+   "region": null,
+   "title": "India wants to be a chip powerhouse. What's standing in its way?",
+   "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Business",
+   "date": "2026-12-07T00:28:13+00:00",
+   "others": [
+    {
+     "source": "BBC · Technology",
+     "title": "India wants to be a chip powerhouse. What's standing in its way?",
+     "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e351/live/c86a5390-f221-11f1-99a1-253766e7ad8b.jpg",
+   "sub": "empresas",
+   "more": [
+    "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
+   ],
+   "id": "s31",
+   "ai": {
+    "esencial": "India ha lanzado la segunda fase de su plan de semiconductores con una inyección adicional de 13.000 millones de dólares para potenciar su industria tecnológica.",
+    "porque": "El país busca reducir su dependencia de las importaciones y competir con potencias asiáticas consolidadas en un sector clave para la inteligencia artificial.",
+    "contexto": "Tras décadas de estancamiento, el gobierno impulsó en 2021 una misión inicial de 10.000 millones. Con más de 20.000 millones invertidos en una docena de plantas, el grupo Tata ya colabora con la taiwanesa PSMC para fabricar chips maduros hacia 2028, mientras empresas como Micron operan unidades de ensamblaje. Sin embargo, alcanzar el nivel tecnológico de Taiwán o Corea del Sur requiere tiempo.",
+    "cafe": "La carrera por fabricar microchips condiciona el suministro mundial de móviles, ordenadores y coches, encareciendo o abaratando los dispositivos que usas a diario. Atenta a: los avances de las nuevas plantas indias para comprobar si logran recortar distancia con los gigantes asiáticos.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "El coste extra de fabricar los chips que sostienen la IA y qué hacer con sus residuos peligrosos",
-   "summary": "Veolia trabaja con los gigantes de la microtecnología y la farmacia en el continente asiático en un negocio que gana enteros en su facturación global",
-   "link": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html",
+   "title": "Trade Republic lanza una cuenta conjunta que paga el 2,53% TAE sin límite de saldo",
+   "summary": "El banco alemán refuerza su ofensiva comercial con un producto sin comisiones y permite invertir de forma compartida desde un euro",
+   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/trade-republic-lanza-una-cuenta-conjunta-que-paga-el-253-tae-sin-limite-de-saldo.html",
    "source": "El País · Economía",
-   "date": "2026-12-08T04:45:00+00:00",
+   "date": "2026-12-08T06:00:00+00:00",
    "others": [
     {
      "source": "Cinco Días",
-     "title": "El coste extra de fabricar los chips que sostienen la IA y qué hacer con sus residuos peligrosos",
-     "link": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html"
+     "title": "Trade Republic lanza una cuenta conjunta que paga el 2,53% TAE sin límite de saldo",
+     "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-08/trade-republic-lanza-una-cuenta-conjunta-que-paga-el-253-tae-sin-limite-de-saldo.html"
     }
    ],
    "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/MORTHUUBJJEXLGRYYKKZ46SE2E.jpeg?auth=b9a9210a9a1250efff77db5ac9b36016124b9079611813718b2b0e076cd736d1",
-   "sub": "bolsillo",
+   "image": "https://imagenes.elpais.com/resizer/v2/QBE2U5IHVFHMNNEBJH4SGTZ7J4.jpg?auth=38b50f09e6595d55e7ab2e2c2bef3919b6f4a0123eb5babfbf6c2c26268988c6",
+   "sub": "mundo",
    "id": "s32",
    "ai": {
-    "esencial": "La fabricación masiva de nanochips para inteligencia artificial consume millones de litros de agua ultrapura y genera miles de toneladas de residuos químicos peligrosos en Asia.",
-    "porque": "Eleva drásticamente el coste ecológico del sector tecnológico más boyante del planeta, centrado mayoritariamente en Taiwán.",
-    "contexto": "Gigantes industriales gestionan el tratamiento de estos desechos en plantas donde una sola fábrica procesa obleas de silicio consumiendo recursos equivalentes a ciudades medianas. El 90% de los semiconductores más avanzados proceden de esta isla asiática, un monopolio productivo que impulsa su economía con previsiones de crecimiento del PIB per cápita cercanas al 20% anual, superando ampliamente a economías europeas.",
-    "cafe": "Cada vez que usas herramientas de inteligencia artificial en el móvil, detrás hay una industria colosal en Taiwán que gasta agua como una ciudad entera y contamina mucho. Atenta a: si las grandes tecnológicas europeas imponen multas o restricciones ambientales a estos proveedores.",
+    "esencial": "La entidad alemana ofrece una rentabilidad del 2,53% TAE en depósitos compartidos sin tope de cantidad y exentos de comisiones.",
+    "porque": "La medida intensifica la competencia directa en el sector financiero por captar capital en un entorno de tipos a la baja.",
+    "contexto": "El producto permite además operativa bursátil fraccionada desde un euro. Esta estrategia busca ampliar su base de usuarios particulares mediante la simplificación del ahorro y la inversión en pareja o grupo.",
+    "cafe": "Ideal para organizar los ahorros de las vacaciones con amigas o los gastos del piso compartido sin que el dinero pierda valor en una cuenta corriente tradicional. Atenta a: si el resto de neobancos replica este movimiento bajando o subiendo los tipos de interés.",
     "v": 2
    }
   },
@@ -938,12 +1001,12 @@
   {
    "sec": "international",
    "lang": "en",
-   "region": "asia",
-   "title": "What do Australian teenagers think of the social media ban one year on?",
-   "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
-   "link": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · Asia",
-   "date": "2026-12-08T04:06:58+00:00",
+   "region": "europe",
+   "title": "UK to enforce under-16 social media ban from May 2027",
+   "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
+   "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-08T03:26:32+00:00",
    "others": [
     {
      "source": "Politico Europe",
@@ -951,22 +1014,167 @@
      "link": "https://www.politico.eu/article/the-uk-social-media-ban-kicks-in-on-may-26-heres-what-to-expect/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
     },
     {
-     "source": "The Guardian · World",
-     "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
+     "source": "BBC · Business",
+     "title": "Social media to be banned for under-16s from May",
+     "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "BBC · Technology",
+     "title": "Seven key questions about the UK's social media ban for under-16s",
+     "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "score": 3,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cbe3/live/39db7d00-f205-11f1-99b6-a35a62fa4264.jpg",
+   "score": 5,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ad9b938-1792653624.jpg?resize=1920%2C1440",
    "more": [
-    "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s ministry of state security by compiling information on Australian leaders and hiring a private investigator, the Australian…"
+    "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+    "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok."
    ],
    "id": "s34",
    "ai": {
-    "esencial": "Australia cumple un año desde que prohibió el acceso a diez plataformas de redes sociales a los menores de 16 años.",
-    "porque": "La medida transfiere la responsabilidad y las sanciones a las grandes tecnológicas, abriendo un debate global sobre la privacidad y el control digital.",
-    "contexto": "La legislación entró en vigor el 10 de diciembre de 2025 para proteger a la infancia, obligando a las empresas a aplicar filtros estrictos bajo la amenaza de multas de hasta 99 millones de dólares australianos por incumplimientos graves. Pese al castigo económico previsto, se reconoce de forma generalizada que muchos adolescentes siguen encontrando vías para acceder a las aplicaciones.",
-    "cafe": "Te recuerda a los debates sobre el uso del móvil en las aulas o las restricciones de edad que se debaten en Europa. Atenta a: los datos oficiales que evalúen si el veto realmente reduce el consumo digital juvenil.",
+    "esencial": "El veto afectará desde el 26 de mayo de 2027 a menores de 16 años en plataformas con algoritmos de recomendación, como YouTube, TikTok o Instagram.",
+    "porque": "Las tecnológicas deberán aplicar sistemas estrictos de verificación de identidad, como selfies o confirmaciones bancarias, bajo riesgo de multas millonarias.",
+    "contexto": "La medida sigue el modelo iniciado por Australia en diciembre de 2025. El regulador británico Ofcom publicará la lista definitiva de plataformas afectadas antes del 7 de mayo. Quedan excluidos los servicios de mensajería, llamadas, correo, videojuegos online, plataformas educativas y de streaming de audio. Varios países como Canadá, Grecia o Dinamarca estudian restricciones similares.",
+    "cafe": "Si usas redes sociales, la forma en que accedes a ellas cambiará radicalmente con controles de edad obligatorios, aunque las apps de mensajería y música seguirán libres de restricciones. Atenta a: cómo adaptarán las plataformas sus algoritmos para ofrecer feeds estáticos y evitar las penalizaciones.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "How the fatal NYC subway attack on Liang Jie Cai unfolded",
+   "summary": "The BBC's Nada Tawfik looks at what we know about the Chinese immigrant and the charges against three young people.",
+   "link": "https://www.bbc.co.uk/news/videos/cwy7r14edlv7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · US & Canada",
+   "date": "2026-12-08T06:02:31+00:00",
+   "others": [
+    {
+     "source": "Al Jazeera",
+     "title": "Trump demands ‘retribution’ over fatal subway attack",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss"
+    },
+    {
+     "source": "BBC · US & Canada",
+     "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+     "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "BBC · US & Canada",
+     "title": "What we know about New York subway killing of chef Liang Jie Cai",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 4,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2798/live/b7948330-f28d-11f1-a094-5fdc692f3e33.jpg",
+   "more": [
+    "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+    "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform."
+   ],
+   "id": "s35",
+   "ai": {
+    "esencial": "Un adolescente de 17 años ha sido acusado formalmente de asesinato tras el ataque mortal contra el chef Liang Jie Cai en Nueva York.",
+    "porque": "El suceso ha reabierto el debate sobre la seguridad ciudadana en el transporte subterráneo y la implicación de menores en delitos violentos.",
+    "contexto": "Liang Jie Cai, un inmigrante chino de 42 años, fue agredido por tres jóvenes en un andén y un tren del metro de la ciudad el pasado 25 de noviembre cuando regresaba a casa de trabajar. La víctima falleció en el hospital nueve días después. Además del principal acusado, una menor de 15 años y un niño de 12 enfrentan cargos menores relacionados con los hechos.",
+    "cafe": "Los trayectos cotidianos en transporte público vuelven a estar bajo lupa en grandes metrópolis tras un episodio de violencia juvenil extrema. Atenta a: las decisiones judiciales que se adopten en el juicio contra los tres menores implicados.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "asia",
+   "title": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
+   "summary": "It comes days after the firm said a database with the information of 14 million customers was breached.",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Asia",
+   "date": "2026-12-08T06:17:23+00:00",
+   "others": [
+    {
+     "source": "The Guardian · World",
+     "title": "Woolworths online shopping shut down after second cyber-attack",
+     "link": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c7d9/live/5b901920-f2c7-11f1-a190-a516dc9616d3.jpg",
+   "more": [
+    "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company…",
+    "It comes days after the firm said a database with the information of 14 million customers was breached."
+   ],
+   "id": "s36",
+   "ai": {
+    "esencial": "La compañía desconectó su aplicación de compras, su programa Everyday Rewards y la filial Big W en Oceanía, aunque sus tiendas físicas siguen operando normalmente.",
+    "porque": "El incidente frena el consumo digital en plena campaña prenavideña y evidencia la vulnerabilidad de las grandes cadenas frente a delincuentes que ya emplean herramientas de inteligencia artificial más sofisticadas.",
+    "contexto": "Este bloqueo llega días después de una brecha previa que comprometió los datos de 14 millones de personas, incluidos nombres, fechas de nacimiento, direcciones y teléfonos, parte de los cuales apareció en internet el lunes. El parón alcanza también a Nueva Zelanda, mientras la firma colabora con agencias de ciberseguridad como el Australian Signals Directorate. La ofensiva coincide con una semana crítica para grandes empresas: el lunes, el fabricante surcoreano de baterías LG Energy Solution paralizó sus plantas globales —clave para Tesla, Hyundai o General Motors—, y la firma japonesa de recursos humanos WHI frenó su salida a bolsa tras sufrir sendos ataques.",
+    "cafe": "Cuando acumulas compras habituales en plataformas comerciales digitales, concentras en un solo perfil pistas valiosas para que terceros diseñen estafas muy creíbles, como mensajes falsos que simulan ser de tu banco o de empresas de paquetería. El mayor riesgo de estas filtraciones masivas no es quedarte sin pedir a domicilio durante unas horas, sino que los delincuentes aprovechen esa exposición para suplantarte o probar tus claves en otros servicios. Atenta a: si los investigadores aclaran el alcance real de esta segunda intrusión y si aparecen nuevos lotes de información privada circulando por la red.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "mea",
+   "title": "Two years after Assad, optimism gives way to realism in Syria",
+   "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Middle East",
+   "date": "2026-12-08T05:53:15+00:00",
+   "others": [
+    {
+     "source": "BBC",
+     "title": "Two years after Assad, optimism gives way to realism in Syria",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ka3YzcGQ1bk83TGlHcnZHYUpramJJWU1yRXlUX0pMZWFObzg1eXAzbjJ3Z0M0d1pmX2M4NUVtTF9KY2pwdWY5cVBfZFhyUjRKdXJnMXdkeEpHME92YUE?oc=5"
+    },
+    {
+     "source": "NPR · World",
+     "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+     "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8206/live/784a94b0-f25d-11f1-96a0-edd3735fea89.jpg",
+   "more": [
+    "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria."
+   ],
+   "id": "s37",
+   "ai": {
+    "esencial": "El presidente interino Ahmed al-Sharaa encabeza una transición marcada por el fin de los combates, pero lastrada por la escasez de empleo y dinero.",
+    "porque": "Si el nuevo poder no logra reactivar los servicios básicos ni ofrecer garantías de convivencia a todos los sectores sociales, la fractura interna podría frustrar la frágil calma actual.",
+    "contexto": "El dictador Bashar al-Assad cayó tras una ofensiva relámpago que cerró trece años de guerra civil, iniciada en 2011 al reprimir unas protestas pacíficas por la democracia. El conflicto dejó medio millón de muertos, desplazó a más de la mitad de la población y generó millones de refugiados. Aunque hace un año las plazas de Damasco celebraban con entusiasmo el fin de décadas de censura y vigilancia, barrios enteros como Jobar siguen destruidos. Mientras el antiguo comandante rebelde que hoy dirige el país suma apoyos internacionales, en el interior persisten las sospechas políticas y las minorías de la costa mediterránea lloran a seres queridos perdidos en episodios de violencia, dudando de su encaje.",
+    "cafe": "Solemos asociar la caída de un régimen autoritario con un cambio rápido hacia el bienestar, pero reconstruir un país arrasado tarda décadas. Sin infraestructuras operativas, inversión extranjera ni tejido productivo, la seguridad básica no basta para llenar la nevera o acceder a suministros básicos, lo que explica que mucha población sienta que su día a día empeora. Además, esta estabilización influye directamente en Europa sobre el futuro de millones de exiliados sirios y la gestión de las fronteras exteriores. Atenta a: si los países occidentales levantan sanciones para facilitar ayudas económicas y si el Gobierno logra frenar nuevos choques sectarios.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · US & Canada",
+   "date": "2026-12-08T03:23:34+00:00",
+   "others": [
+    {
+     "source": "Financial Times",
+     "title": "Donald Trump threatens to cut military aid to Ukraine if US government shuts down",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZHBBS191dC1CY3JrUjNDN0JTaXNpZml2cmtvcVViUUs3X19vTXgzUm5aT2l3VUM1VnZiMTVFS1NxTWUtR2dnN0UwMm1vZS1MY0c5aFJYTVpvT3FxV3Z1Vmg3QllPN2FDRVM1c3RFUDAyU0x5akRET3htc09YME1hOG1iNmc?oc=5"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+     "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+   "id": "s38",
+   "ai": {
+    "esencial": "Pete Hegseth redactó la directiva de contingencia que se activaría si demócratas y republicanos no aprueban las cuentas federales antes del 11 de diciembre.",
+    "porque": "La Casa Blanca usa la presión defensiva como palanca contra la oposición, cuestionando la seguridad aliada y exponiendo a trabajadores públicos a quedarse sin sueldo.",
+    "contexto": "Estados Unidos mantiene entre 80.000 y 100.000 militares desplegados desde la Segunda Guerra Mundial bajo un mando regional que abarca medio centenar de países y territorios. El borrador justifica el recorte por la posible falta de fondos para prioridades de defensa, pero no especifica qué bases, cuántos efectivos ni si rompería tratados bilaterales vigentes. La iniciativa encaja con la visión OTAN 3.0 presentada a comienzos de año por la Administración de Donald Trump para que Europa financie más su protección, tras meses de amenazas en redes sociales.",
+    "cafe": "En Estados Unidos, cuando el Congreso no pacta las cuentas anuales, la ley prohíbe gastar fondos en servicios no esenciales, lo que se conoce como cierre administrativo. Aunque parezca un lío político lejano, que Washington use su paraguas militar como ficha de negociación afecta directamente a la Unión Europea y a España, al presionar para subir el gasto en defensa frente a otras partidas públicas. Además, un bloqueo paralizaría a controladores y personal federal en pleno pico de viajes navideños. Atenta a: si aprueban una prórroga temporal este viernes o si el departamento precisa qué países perderían presencia militar.",
     "v": 2
    }
   },
@@ -997,7 +1205,7 @@
     "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
     "If Ulrich Siegmund wins a majority in Saxony-Anhalt on Tuesday, it will be the first time the far right has controlled a regional government since World War II."
    ],
-   "id": "s35",
+   "id": "s39",
    "ai": {
     "esencial": "Los partidos tradicionales de Sajonia-Anhalt pactaron un candidato de consenso para frenar a la ultraderechista AfD en las urnas regionales.",
     "porque": "Una victoria ultra rompería el cordón sanitario vigente desde la posguerra, poniendo en riesgo la estabilidad institucional del estado federado alemán.",
@@ -1009,52 +1217,17 @@
   {
    "sec": "international",
    "lang": "en",
-   "region": "us",
-   "title": "Trump administration diverts $300m TikTok settlement to DC projects",
-   "summary": "US legislators and watchdog groups say the move to earmark settlement funds for construction projects is illegal.",
-   "link": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-07T20:37:28+00:00",
-   "others": [
-    {
-     "source": "The Guardian",
-     "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcTBweUx2MlNXeWdxTFNSYzQ2cVlUVGE0akpWSXA0MjhxU1BCYW9rR3kxTHZDNVdOTlNsRHp3eEZBY1kxcmlqVTVFMlJuOWJUekJ1cFFteEMzbTZRVC04dnNlQWV5aW1UUWhrVnJjSGs4aFlEUEFDWDI0Q3lYUzE1a09Vc08yM0JRQ3ZEamxrbkVueDRMdHdOYTBB?oc=5"
-    },
-    {
-     "source": "20minutos",
-     "title": "Trump utiliza fondos de un acuerdo judicial con TikTok para financiar obras en Washington sin la luz verde del Congreso",
-     "link": "https://www.20minutos.es/internacional/trump-utiliza-fondos-un-acuerdo-judicial-con-tiktok-para-financiar-sus-obras-washington-sin-permiso-congreso_7070588_0.html"
-    }
-   ],
-   "score": 3,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16f74d-1796667213.jpg?resize=1920%2C1440",
-   "more": [
-    "El Departamento de Justicia defiende la legalidad de la operación y los demócratas cuestionan el uso de este dinero."
-   ],
-   "id": "s36",
-   "ai": {
-    "esencial": "La administración estadounidense destinó 300 millones de dólares procedentes de un acuerdo judicial con TikTok a financiar obras en la capital.",
-    "porque": "La medida genera tensiones institucionales al eludir el control presupuestario que el Congreso ejerce legalmente sobre el gasto público federal.",
-    "contexto": "El litigio inicial contra ByteDance se zanjó por supuestas infracciones en la privacidad de menores. El dinero acabó en una cuenta del Servicio de Parques Nacionales, defendiendo el Ejecutivo que el Departamento de Justicia avaló la operación para adecentar Washington.",
-    "cafe": "Es como si una multa millonaria a una gran red social por saltarse las normas de protección de datos se usara para remodelar plazas públicas sin pedir permiso previo al Consejo de Estudiantes ni pasar por caja común. Atenta a: los legisladores y grupos de vigilancia prometen dar batalla jurídica contra esta asignación de fondos.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
    "region": "europe",
    "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
    "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
    "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC · Europe",
-   "date": "2026-12-07T17:33:27+00:00",
+   "date": "2026-12-07T20:41:00+00:00",
    "others": [
     {
-     "source": "France 24",
-     "title": "The stained-glass standoff: How Notre-Dame's windows became the restoration's longest feud",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnN3YXoyQ3pibVY5MHVOZmUxRUlyU2lHRnJmSzlIb2VvYkFENXo2TGIxWHdaa2lkS0p6bVAyZkNObE1lWmxrcUhabzVDY0ktSWVjdGRQTlBnbnBiTFJ6ZUt3amNYcTV3VGhPdEEyVU9HVFFpVm9fWUdlSzg2TWtJekdKX002LUxfLTlxeVFwNF81Q1doQ1JFOC1YcmVaVExIZ191amlTbFZOZWlHNkt0NjZkTzZHeHpCTzBZcg?oc=5"
+     "source": "The Guardian",
+     "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaURYUDQ3Y1RIdUdkNnFHcUhUYnc5TzlmenY0eWVtdGc1QXVXYUpPRUlveVlKd3VSQkJPb3otQXdfYU5BU2RYcXhYOGE5cm5Eakh1aXpCM2NjWm4wSkpaUXdIaS1KV1JjY3Y4Vjc5bjFERTVTZ2s5Sm1sSHVYSjhZS1ZYcVZmYzlqVW5lYXg0elJBR0hlcW5rbmtxa08wclRwd0lxbjJRU2VfeV9POHJGSVlxMA?oc=5"
     },
     {
      "source": "The Guardian · World",
@@ -1064,12 +1237,64 @@
    ],
    "score": 3,
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2fcd/live/b184ff50-f243-11f1-9dd6-fbf6818d6ef3.jpg",
-   "id": "s37",
+   "id": "s40",
    "ai": {
     "esencial": "Instalaron seis vidrieras contemporáneas en la catedral de Notre-Dame en sustitución de las piezas originales de la década de 1860.",
     "porque": "La intervención estética culmina la profunda transformación del templo tras el devastador incendio que sufrió hace unos años.",
     "contexto": "Las estructuras sustituidas no sufrieron daños estructurales por las llamas, lo que ha avivado el debate sobre la idoneidad de introducir elementos modernos frente al criterio estrictamente conservacionista en los monumentos históricos de París.",
     "cafe": "Equivale a cambiar las vidrieras originales de una iglesia histórica por diseños modernos de arte abstracto en plena restauración. Atenta a: cómo reciba el público y los expertos esta mezcla entre patrimonio clásico y diseño actual.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "es",
+   "region": "global",
+   "title": "La Asamblea General de la ONU prorroga el mandato de la UNRWA hasta junio de 2029",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0ZGt6T1c0WHBsQnNDandJMmJQVmRBaVc1ajhnN3dDbGVIeXRPNzIzbUI3NUxmNjBzRWp4aUtBSWJfa0ZvLWF4ZGx3WjdjY1ot?oc=5",
+   "source": "سانا",
+   "date": "2026-12-08T06:09:50+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "ONU",
+   "id": "s41",
+   "ai": {
+    "esencial": "La Asamblea General de las Naciones Unidas amplía las operaciones de la agencia para los refugiados palestinos hasta mediados de 2029.",
+    "porque": "Gantiene el soporte humanitario y la asistencia básica en una de las regiones más volátiles de Oriente Medio.",
+    "contexto": "La continuidad del organismo se debate en un escenario de extrema tensión geopolítica y fuertes críticas a su labor logística en los territorios afectados por los conflictos armados recientes.",
+    "cafe": "Asegura la escolarización de menores y la sanidad básica en campamentos donde viven millones de desplazados sin recursos propios. Atenta a: las restricciones presupuestarias que los países donantes puedan imponer en los próximos meses.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "asia",
+   "title": "What do Australian teenagers think of the social media ban one year on?",
+   "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+   "link": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Asia",
+   "date": "2026-12-08T05:08:56+00:00",
+   "others": [
+    {
+     "source": "The Guardian · World",
+     "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
+    }
+   ],
+   "score": 2,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cbe3/live/39db7d00-f205-11f1-99b6-a35a62fa4264.jpg",
+   "more": [
+    "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling information on Australian leaders and hiring a private investigator, the Australian…"
+   ],
+   "id": "s42",
+   "ai": {
+    "esencial": "Australia cumple un año desde que prohibió el acceso a diez plataformas de redes sociales a los menores de 16 años.",
+    "porque": "La medida transfiere la responsabilidad y las sanciones a las grandes tecnológicas, abriendo un debate global sobre la privacidad y el control digital.",
+    "contexto": "La legislación entró en vigor el 10 de diciembre de 2025 para proteger a la infancia, obligando a las empresas a aplicar filtros estrictos bajo la amenaza de multas de hasta 99 millones de dólares australianos por incumplimientos graves. Pese al castigo económico previsto, se reconoce de forma generalizada que muchos adolescentes siguen encontrando vías para acceder a las aplicaciones.",
+    "cafe": "Te recuerda a los debates sobre el uso del móvil en las aulas o las restricciones de edad que se debaten en Europa. Atenta a: los datos oficiales que evalúen si el veto realmente reduce el consumo digital juvenil.",
     "v": 2
    }
   },
@@ -1088,7 +1313,7 @@
    "more": [
     "Presented by Naturgy."
    ],
-   "id": "s38",
+   "id": "s43",
    "ai": {
     "esencial": "Las negociaciones sobre el próximo presupuesto plurianual de la Unión Europea condicionan la continuidad de António Costa al frente del Consejo.",
     "porque": "El éxito o fracaso en esta compleja distribución de fondos comunitarios marcará de forma directa sus opciones reales de asegurar un segundo mandato en el cargo.",
@@ -1100,145 +1325,59 @@
   {
    "sec": "international",
    "lang": "es",
-   "region": "europe",
-   "title": "Von der Leyen mira a Feijóo en sus pactos con Vox",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQlVfdHBjdHBVUms4Z1VGQzlPRUkyQnJWSUJfbmlFTGRLekl4bTNhTGE1MF9VUDcxZGJSS25wZjFTNW40cjk3QVJ6dlFzZ0tVSTFITFNjRG0taWVBZFhtaEZpckg2V3lIaDJrYVVuRVcwTU1NZHRPZjRqdmhjSTh2SzZldGJyRGduZDFPOFcwN3ljM1Fha3diQndLZ3BXbWJ1ZVlUR0FB?oc=5",
-   "source": "Artículo 14",
-   "date": "2026-12-08T04:15:00+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "UE",
-   "id": "s39",
-   "ai": {
-    "esencial": "Ursula von der Leyen observa con atención los movimientos del Partido Popular español y sus alianzas autonómicas con la formación de ultraderecha Vox.",
-    "porque": "Estas decisiones de política nacional en España repercuten en la estabilidad de los equilibrios estratégicos y los cordones sanitarios en el Parlamento Europeo.",
-    "contexto": "La arquitectura de mayorías que sustenta a la Comisión Europea se somete a constante tensión por la integración o el pacto con formaciones situadas a la derecha del Partido Popular Europeo. Las directrices y los posicionamientos de Von der Leyen buscan alinear a sus socios tradicionales sin fracturar la disciplina de grupo en Madrid y Estrasburgo.",
-    "cafe": "Para una estudiante, los pactos locales condicionan desde las tasas universitarias hasta las políticas de transporte público gestionadas por las comunidades autónomas. Atenta a: Los plazos de investidura y la reacción oficial de los grupos comunitarios ante cualquier cambio de socio en los ejecutivos autonómicos.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "europe",
-   "title": "UK under-16s social media ban could apply to 150 online services",
-   "summary": "Restriction is expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithm British teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media restrictions introduced in Australia. A minimum age of 16…",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
-   "source": "The Guardian · World",
-   "date": "2026-12-08T03:26:32+00:00",
-   "others": [
-    {
-     "source": "Al Jazeera",
-     "title": "UK to enforce under-16 social media ban from May 2027",
-     "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
-    }
-   ],
-   "score": 2,
-   "image": "https://i.guim.co.uk/img/media/9cad43ee181d29a7367e1731dd1f3836eeed7ad3/488_0_4512_3610/master/4512.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=138adb892bc55cd7336cac7ef94a6c37",
-   "id": "s40",
-   "ai": {
-    "esencial": "El gobierno británico prohibirá a partir del 26 de mayo el acceso a las redes sociales a menores de 16 años en hasta 150 plataformas diferentes.",
-    "porque": "La medida busca proteger a la infancia frente a los algoritmos de recomendación y el consumo compulsivo, superando los límites de la legislación aplicada en Australia.",
-    "contexto": "El primer ministro británico, Andy Burnham, detalló que la restricción afectará a servicios con feeds infinitos, como YouTube, Instagram, TikTok, Facebook, Snapchat y X, además de aplicaciones secundarias para evitar que los adolescentes eludan el veto. El regulador Ofcom supervisará el cumplimiento, calculando que millones de menores de entre 13 y 17 años poseen perfiles activos que deberán bloquearse mediante sistemas de verificación de edad más estrictos que los ensayos previos en el hemisferio sur.",
-    "cafe": "Las aplicaciones de mensajería y foros que utilizas habitualmente para organizarte o conectar con gente nueva exigirán controles de identidad más rigurosos. Atenta a: La lista definitiva que publique Ofcom con todas las webs obligadas a bloquear cuentas juveniles antes de que finalice la primavera.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "us",
-   "title": "Nasa publishes first images of the Universe from new space telescope",
-   "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-   "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · US & Canada",
-   "date": "2026-12-08T00:26:24+00:00",
-   "others": [
-    {
-     "source": "Al Jazeera",
-     "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-     "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
-    }
-   ],
-   "score": 2,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png",
-   "id": "s41",
-   "ai": {
-    "esencial": "La NASA ha publicado las primeras imágenes panorámicas capturadas por el telescopio espacial Nancy Grace Roman desde su órbita a 163.000 años luz.",
-    "porque": "Este observatorio ofrece una capacidad de campo de visión cien veces superior a la de los telescopios Hubble o James Webb, abriendo una nueva era en astrofísica.",
-    "contexto": "Lanzado el pasado 30 de agosto y situado en su primer punto de observación tras cien días de misión, el dispositivo ha inmortalizado la Gran Nube de Magallanes con un nivel de detalle sin precedentes. El administrador Jared Isaacman destacó que sus tomas superan la resolución de cualquier pantalla actual. Durante los próximos cinco años, el equipo científico utilizará esta tecnología para esclarecer la expansión del universo y rastrear más de cien mil nuevos exoplanetas.",
-    "cafe": "Los datos recopilados servirán para avanzar en la búsqueda de mundos con condiciones óptimas para albergar vida fuera del sistema solar. Atenta a: Los descubrimientos de exoplanetas que la comunidad científica anunciará conforme el telescopio procese los mapas galácticos.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "es",
    "region": "global",
-   "title": "EE.UU. acusa a Rusia y China en la ONU de ocultar sus incumplimientos de las sanciones a Irán",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3pwc2xjTU5FUGQ1b1N1RUc2R3FJZUNlOW50dnppdl9lbWNGRFBVdzhGbnhtSjFKamJzN1dDdGZaOWFyeVU0aEgxQ0lsaGxybjdtZDg1Wk9yenl1V2ZMWk50MHZWc2JhOFFKZnZwRG9uNEdNQXpRUFB5bnZhVjVSSkN4OVRtWDJ4Smd4SmJUQ21DMGpmN2tiRGkwSEViODJmT0djMV9yM011RFZMa0pZSmtVTnpqRl94M2c?oc=5",
-   "source": "RTVE.es",
-   "date": "2026-12-08T00:02:28+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "ONU",
-   "id": "s42",
-   "ai": {
-    "esencial": "Estados Unidos ha denunciado ante el Consejo de Seguridad de la ONU que Rusia y China encubren las violaciones internacionales del régimen iraní.",
-    "porque": "Este choque diplomático bloquea la efectividad de las medidas punitivas y agudiza la fractura entre las potencias con derecho a veto en la organización internacional.",
-    "contexto": "Las acusaciones mutuas en el organismo multilateral reflejan la incapacidad crónica de consensuar resoluciones de obligado cumplimiento cuando los intereses geopolíticos de Moscú y Pekín colman la agenda de Oriente Medio. Washington sostiene que ambos socios comerciales facilitan vías de escape financieras y logísticas para burlar los vetos económicos impuestos a Teherán.",
-    "cafe": "Las tensiones geopolíticas en la ONU repercuten directamente en los mercados energéticos globales y en el coste de los carburantes que pagas al repostar o viajar. Atenta a: Las próximas votaciones y réplicas diplomáticas que se produzcan en la sede neoyorquina.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "es",
-   "region": "global",
-   "title": "Belice fortalece capacidades y alianzas para avanzar hacia ciudades más resilientes al clima - ONU-Habitat",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcE84QTRkS0xZTTZJdGxZRkdBbWxTNzA5R2hwd0J0b0tGQWw1M2k4ZXlYUmVSVGpsMHRfWHRWalRfa1BmZ19iVU1GckZnWFhIYTFPcVBQSUptN3ltSXZocDJ1YUI4WjluekRMUmd3SHRiT21jUEtkcHctRFRxZmU3d3RHY04zQW0wT0xRWWp4bXEtUzY4Q21zSWJIZVFPTUFWR24tTjQxUjNVTjdVVl8tYmUwTlpuTWNyaUw2dUJVekx4YXVM?oc=5",
-   "source": "ONU-Habitat",
-   "date": "2026-12-07T23:18:32+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "ONU",
-   "id": "s43",
-   "ai": {
-    "esencial": "Belice ha impulsado nuevas alianzas estratégicas con ONU-Habitat para consolidar infraestructuras urbanas capaces de resistir fenómenos meteorológicos extremos.",
-    "porque": "El proyecto refuerza la planificación local frente a la vulnerabilidad climática que amenaza de forma directa los asentamientos costeros del país centroamericano.",
-    "contexto": "La iniciativa se enmarca dentro de las directrices globales para adaptar los núcleos urbanos al aumento del nivel del mar y a la intensificación de huracanes. Las autoridades locales y los expertos internacionales han evaluado la financiación disponible, la capacitación técnica de los ayuntamientos y la necesidad de rediseñar los sistemas de alcantarillado y vivienda social para evitar catástrofes humanitarias recurrentes.",
-    "cafe": "Este tipo de cooperación internacional sirve como modelo piloto para gestionar fondos de adaptación climática en regiones vulnerables del sur global. Atenta a: La ejecución de las partidas presupuestarias destinadas a la construcción de los primeros barrios sostenibles.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "us",
-   "title": "Boy, 17, indicted over killing of Chinese chef after thousands-strong protest and Donald Trump's offer to NYC",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdHBYLUZzRE91YXkya2FvU3pNYjBHX1JONXBYVllsbDZjZ1VfTE1BLU5OSTdMa1dvOURqMkc5OWpjdEFTNDEzUVhnODl6VExJeDNhTDYxTHA2ZlFxQ05kV0RRLVFkS2xHM1drSXlKanBKTzJMRlB1d0FOTEVzSVJhUzdwc21iODhJOXB1aXkwVUZzTzBUQTFiVmQ5VTV0ODUtNENQZDdqeDRsbmNxMUFTMUxUeGxqbTQ5TWQwSi1qR2VmNnpQVTROZlo2ZmRfMUliMkUydWtNWVhmQQ?oc=5",
-   "source": "Sky News",
-   "date": "2026-12-07T23:17:08+00:00",
+   "title": "Eisenkot quiere desbancar a Netanyahu con los irreconciliables: tiene el apoyo de los árabes y no descarta a los ultraortodoxos",
+   "summary": "El exjefe del Estado Mayor no descarta ninguna alianza, los árabes ya le apoyan y él insiste en formar un Gobierno \"de emergencia\".",
+   "link": "https://www.20minutos.es/internacional/eisenkot-quiere-desbancar-netanyahu-con-los-irreconciliables-tiene-apoyo-los-arabes-no-descarta-los-ultraortodoxos_7070494_0.html",
+   "source": "20minutos",
+   "date": "2026-12-08T05:00:00+01:00",
    "others": [
     {
-     "source": "BBC · US & Canada",
-     "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-     "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss"
+     "source": "Financial Times",
+     "title": "Eisenkot’s gambit to oust Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uSmpUS1RXM2JocFZSWG5yR2pWU1lHRzNCT0dpS1hWcTJyQnpmV3Z6T1Bqd2ZVbjZ5cXQya3dVZlhfRmRqbHhnTURNOERoTlhuWXl3NU5iR25iRjVQVU5OVWVyckxJMzdtSllhVUVMMmw?oc=5"
     }
    ],
    "score": 2,
-   "image": "",
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/02/6b106a7c4eca59-67849429.jpeg",
+   "id": "s44",
+   "ai": {
+    "esencial": "Gadi Eisenkot comunicó al presidente Isaac Herzog la formación de un ejecutivo alternativo para apartar a Benjamín Netanyahu.",
+    "porque": "Intenta un pacto transversal que unifique a fuerzas políticas teóricamente incompatibles para superar la crisis de gobernabilidad.",
+    "contexto": "El dirigente de Yashar logró aglutinar el respaldo de los partidos árabes al borde del límite legal, tras denunciar el uso partidista de la seguridad nacional y las presiones a Estados Unidos para atacar Irán. La mayoría absoluta en la Knéset requiere 61 escaños.",
+    "cafe": "Demuestra cómo las crisis institucionales obligan a los políticos a pactar con sus rivales ideológicos más lejanos para descabalgar al líder de turno. Atenta a: el debate parlamentario previsto para este jueves y si los ultraortodoxos se suman finalmente a la moción.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "La boda en Mallorca de Casey y Jack: un vestido de novia de Danielle Frankel y una celebración en una fortaleza restaurada del siglo XIX",
+   "summary": "A continuación, todos los detalles de la boda en Mallorca de Casey y Jack:",
+   "link": "https://www.vogue.es/galerias/boda-mallorca-fortaleza-cap-rocat-vestido-novia-danielle-frankel",
+   "source": "Vogue España",
+   "date": "2026-12-08T06:30:13+00:00",
+   "others": [
+    {
+     "source": "Vogue España",
+     "title": "La boda en Portugal de Margy y Davey: un vestido de novia de Danielle Frankel y una celebración muy divertida en la antigua finca de Sir Arthur Conan Doyle",
+     "link": "https://www.vogue.es/galerias/boda-portugal-sintra-vestido-novia-danielle-frankel"
+    }
+   ],
+   "score": 2,
+   "image": "https://media.vogue.es/photos/6b1715b968fe9cc8cd9baac1/master/pass/La-Dichosa-Casey-Jack-WeddingDay-844.jpg",
    "more": [
-    "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway."
+    "A continuación, todos los detalles de la boda en Portugal de esta pareja:"
    ],
-   "id": "s44"
+   "id": "s45",
+   "ai": {
+    "esencial": "Casey y Jack contrajeron matrimonio en la fortaleza de Cap Rocat en Mallorca, luciendo un diseño de Danielle Frankel.",
+    "porque": "Refleja las tendencias actuales en bodas de lujo dentro de enclaves históricos del Mediterráneo.",
+    "contexto": "La pareja, con raíces culturales en California, Grecia, México, Ucrania y el Reino Unido, se conoció en San Francisco y reside en Londres. La planificación corrió a cargo de Mille Papillons, priorizando una estética sobria y un diseño de mesas inspirado en sus cuadernos de viaje.",
+    "cafe": "Una boda de destino ideal para inspirarse en la decoración minimalista y en cómo integrar elementos sentimentales personales en eventos grandes. Atenta a: las nuevas colecciones nupciales de firmas exclusivas para la próxima temporada de enlaces.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
@@ -1248,60 +1387,25 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYkNxYU5tTUV6UEwzV1M2T2doVlhmU0p1VEdnbXdGREtYMDNzRlNSLXBYUUxHZHZmSG5SOGJvZ0R0OU1HbW5BcjJYRHBYcG45ZW02aFo3M05GQ1hwY1BOYms4NGNBVXVuVVdXNTcwN1I1eXR0Q0FlUXFyQWxRVFdScw?oc=5",
    "source": "El Mundo",
-   "date": "2026-12-07T19:27:32+00:00",
+   "date": "2026-12-08T06:23:33+00:00",
    "others": [
     {
-     "source": "Heraldo de Aragón",
-     "title": "Rosalía encabeza la lista de personas más estilosas del año del New York Times por sus \"looks etéreos\" y sus \"experimentos de moda\"",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPc2YyeFJTODloUGlMT1NUcE9xTy1GaFBsbWNkTkVESWppakgtbHRhMzNQcDc1a3N3WEFCNVNYdDd1b1NURWc3MjJ0RDhfb3dmdEJHa3pnUkh0MzhnU0tXUzdYSmlxblgxMlA0N1Y3NGx3Zmh3b0VLWi1tSFBudEcxRGtUeVVWMmp1QVlMWXdzTFAta1lraEkweEJaX2wtUVFfa0dZYnJTaWRFOFo3eF9vZnd2bDFqZ0xnYUh3djdWUV8wNGl6dk1NNmJvWmtSSlZVcENMYW0yYmJ0NWg2ZWRWYkE4R2o2SWJ6TzhCLXZNUFdIMVh5bmpMc2lRMDBrMnVTMUgw0gGIAkFVX3lxTFB5bnlKeXdHYmJzNWIwZk9sX1E5Sml3OWVqODF2SXZJclNvclF2bnBrSnk2VDE3WXRJQVdJc3NZSjkyOC1KdEJsbExYMGtZQm01ckM2YTEtY08xbXgzdUJUNnVaSEJKb3g1T1hkeFdiYXZmS19pS0RPdDd3ZG83bW1TdVJHaDl1OVhTcXRTVTlQSmFtSF8xSnJjR204OTBKQzdpWU5HY2VmM1BXcnRUbWx1c0NTM2dJQUdYcF9LNTI0WWJuTVl2ZTgwRXFGZ3RLbk96MXZaYm1COHBHWklTQkEzaVhZUmg0cnRDWFI5LWpRS0tabWVMcmo5dEF6MXRKajBlYXJ3NlR4Tg?oc=5"
+     "source": "La Razón",
+     "title": "Rosalía se corona como la gran referente de estilo de 2026 según \"The New York Times\": los españoles que triunfan en la lista",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZGZOdTFvN29GdE5LNFlfa2RnRHJ1S3dzME0xUFdwR2ZNWjNrdTBoVkhiTjVjOWNwOUttb0U0OVpHOVhjZTc3dmlxQkR4Z1R3T0thWUVGdkRuU2pvRnBEV3NkMG56WnlDQ1BFM2dBby1ObWhjY0RGZkZGUktZMHpiUHhRbzF3V09EdE85ZjR2bTZlSXA3MVprWDA2Z2xkdHN4OFE4VC1ucE15cGlRR1kxQWRONExfRm1Jd1BZYkY4VlB3NVExZUN5d1lpWjM1SVpXQ3AxTTc3OFlLcDRqaTVVVnowOXhjM2xJTzFnMmNhY2dzWHpxYkxSZk1xYTJHRXZkOEU3d0tRSdIBmwJBVV95cUxQM2tZbXI0YTlZeU5xR3d2amlVaGt5Um9GRDVyQk1TdFE0UDl6SV84NVJhWGl4UWM1ZXJoMldDczhXTFEyakw2QVh2Ul92RER5YS1Fb0ZJNDA4azRfaUtZUmVpNU9NQllaUWNxdjJMNnJsMVAwaUs4STBTTUFsWkxDcW5UdEJkWWxEazZ5enprSjZPdkhDdzUxZGtOQkIzc0lCV2JrSG94TS1QRklXaEUyNGVWdmNSVUpPZlRuNHFNN0RVektXVWJRQ0ZFckhXdml0cFMxVGUtdVB4VWtjT3V4V21wcldHdFpQbnItdXgyWDJ1aW1Md0ZUNUMyeVZ0NUlDU1RGaFlsTnMyY29vMWVTSGlLWm9UTHNRRjI4?oc=5"
     }
    ],
    "score": 2,
    "image": "",
    "more": [],
-   "id": "s45"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "Los mejores consejos de expertos para llevar vaqueros con estilo en las fiestas de fin de año",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQlFvSGxmRGpDUFFYNFJKZ1AtT1lBRlRpc2hKUjVMN01wZUYwQVRFekpxc2FXSUR1S0NCQ2w1UThEa3ExT3VndDhTdXhNMG5QcVRMaTdCZUU0anNQRWpvdlpqT3RHRXhrT1RWZHBMblkza2paUFpDRkRpc1BFYzBUS1Jtdjh4bU5TUzk3Ty1tNzA0bEctN0lEVkMwY3NZZjllVkhMd1lkbzhtTlkwZzhKakRVUGZWMmp1cmdlcDc1V3FnVEl1aGdrb3VRZk4tYWpZUENQR05GONIB6wFBVV95cUxOSEhCMl9GM3Vnd2hadUZvLVNEOXBmRHFCSjBtVnpacm5Nd1ZkalNSX3o5QVZma2JPcUVCUzl2VXBRMnBKd0RFYXhIQlRvREo2ZDd3ZmhPZWRLZzhiLTZYVDRMUDZGb3NRak1vSk14dnRHVVpFLTRvakhiRGQ0ck1YdEFUN1ZjRmV2QjZoMU14VHlEdFBNbGpVanIwcjNqYnFYSFgzZXFHYzd4Zk1rLUJ3eExnampDWDQwbDVIMFBibVJlbGxrcnpIRlNTczZVcXpOWGFCYndOcHdWRGFSMk9IZ0I0dXZBemNFeGsw?oc=5",
-   "source": "La Razón",
-   "date": "2026-12-08T05:00:39+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s46"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "Amaia Artieda, diseñadora de moda nupcial: \"No he querido perder mi filosofía\"",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdm9UdHBFZ1E2OThtZ0wzVkhpcDl6ZU9FUkpQU0p4OGI4a3lnVllNY2NsUGNySTRsbGthZFpFVkpiZl9ZVGlQX0JFYjFmVjRzWkh1YkQtTFlJX2szVjBJVGNXT0tlck4zLWxXVGgtU1huWEY3S01adGF0eGxYd2pvUWdBUlRMOXdQNlM1dmsxbk1KRjJpaklPSDVpcExjbWdoTGJQVWNqRG1RTXptcV95dG5yV0ZTZDNMNlFjMGNYVENZRnpXaWI3ZldTbWtPcTRVWndDZU1NVDNwSmZfd2c?oc=5",
-   "source": "Diario de Navarra",
-   "date": "2026-12-08T04:00:00+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s47"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "Del clic al probador: por qué las marcas de moda nacidas en internet están volviendo a abrir tiendas en la calle",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNHJyeGM2WEdnUlU1VmtNZGk1QS1pb0RKdGQzZWJiR0E0ZEdDMkFVZzBfbHVrOHJjUGNibUNLeFpzYm5PSmFMM2RXLVFkWExRdDNqd2k5T0ViVFRLMU5fdUhaZV9XbHVXUEhOcjFiN05lY05YMS1iS1A0am5BQ0ZSMkZCd0FDeTJGUUNDT24wdnN1MHFadVF4SEFnVVMyVENoTi1BNnFndGFRNEFOWEJrbDBpLUlXdjVqYlh5d2ZLa2hzeG1aLWpRU3p2YXQtb2RsSmxLN0hGRWhsb0kzX0E?oc=5",
-   "source": "Vanitatis",
-   "date": "2026-12-08T04:00:00+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s48"
+   "id": "s46",
+   "ai": {
+    "esencial": "La artista catalana encabeza el apartado de tendencias y elegancia del rotativo estadounidense para el presente año.",
+    "porque": "Consolida su proyección internacional más allá de la industria musical, marcando las pautas estéticas globales.",
+    "contexto": "El listado incluye también a figuras nacionales tan diversas como la actriz Penélope Cruz y los deportistas Lamine Yamal y Carlos Alcaraz, destacando la influencia de creadores y talentos de España en la cultura pop mundial.",
+    "cafe": "Sirve de escaparate definitivo para fichar qué marcas emergentes y qué combinaciones de ropa van a dominar el feed de Instagram en los próximos meses. Atenta a: las primeras apariciones públicas de la cantante con los estilismos elegidos por la cabecera.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
@@ -1311,25 +1415,83 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUG5FY2V1X3NRZEVRbnJpWjFLYTh2ZW9Sa1VvMjNJbHhfV2UtajBIOEJuSWt5Y0dkVGhhUGkxUGcxcnJwWVoyWVJ6WE8tMjRRWmhEelBSRTJrNC0xcUpuTkd5OVc2NWpvSUVxeVY0QmFvYWNQYUlCaEQtUWtjb0laSmdjdXNKWHJYbGFrdFJOTkhSZnVLUDkyZ3M1VTA?oc=5",
    "source": "20 Minutos",
-   "date": "2026-12-08T04:00:00+00:00",
-   "others": [],
-   "score": 1,
+   "date": "2026-12-08T05:00:00+01:00",
+   "others": [
+    {
+     "source": "20minutos",
+     "title": "Pilar Torrecillas, de Pilar Dalbat: \"Una diseñadora debe ser embajadora de su territorio\"",
+     "link": "https://www.20minutos.es/mujer/moda/entrevista-pilar-torrecillas-ceo-pilar-dalbat_7069649_0.html"
+    }
+   ],
+   "score": 2,
    "image": "",
-   "id": "s49"
+   "more": [
+    "En una industria que ha convertido la velocidad en un mecanismo de producción y consumo, detenerse a reivindicar el tiempo, el conocimiento y la excelencia artesanal constituye casi una declaración de principios. Pilar Torrecillas, CEO de Pilar Dalbat, lleva 26 años construyendo un universo creativo desde Granada, donde moda, identidad, patrimonio y cultura…"
+   ],
+   "id": "s47",
+   "ai": {
+    "esencial": "Pilar Torrecillas lidera como CEO la firma Pilar Dalbat desde Granada, acumulando veintiséis años de trayectoria en el sector.",
+    "porque": "Reivindicar la producción local frente a la vertiginosa caducidad de la moda rápida afianza la identidad cultural y la excelencia artesanal.",
+    "contexto": "La industria textil prioriza con frecuencia la inmediatez globalizadora, dejando de lado los tejidos de proximidad. Desde Andalucía, la marca defiende la vinculación directa entre el diseño de autor y el patrimonio histórico local, apostando por la supervivencia de oficios tradicionales amenazados por la deslocalización fabril y los ritmos de consumo masivo actuales.",
+    "cafe": "Cuando compras ropa, eliges entre la inmediatez de usar y tirar de las grandes cadenas o apoyar marcas que fabrican de forma local y sostenible. Apostar por firmas arraigadas en el territorio suele implicar prendas más duraderas pero con un precio notablemente superior, inaccesible para la mayoría de estudiantes. Atenta a: cómo el auge de la moda lenta intente hacerse hueco en los armarios juveniles frente a la presión de los precios bajos.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Los botines de piel de Mango que elevan cualquier look de invierno: negros, con solapa y tacón bajo",
+   "title": "Roberto Verino, diseñador: \"A mis 83 años, la palabra jubilación no existe para mí. No puedo sentir mayor alegría que venir a trabajar cada día\"",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcy1BYVAwaFVvbHVKblhCNDhFYzBHbVJCMHd2VWVrS2prSUdjcmF6bzM2aGF5UThkbm1pV2RaeVpTMFdyVkVvb2w1YmwxZXV0YWI2ZXd3OEZJX1hKdG5oMlJDbTZ1RnRTOUNUTWpJZVluWVdWdU8wRGNhMnp1SUVETlY5bnNwbTB6Y1hiMi1Gd3lpVnBUamtYT2xFQjVvTjBOX1B2cnF6Y0hHTGo4RmpxZC1uQQ?oc=5",
-   "source": "Vanitatis",
-   "date": "2026-12-08T04:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEJCWFJtdFJGTHdvaW9nYWNzUmFVQ0lLLWJCOHJwM1V4Y0pUMkNWMXN0QWtMSjd6ZDFBZjZONi1KYUlSZlA0eHV1TEVmWHVlMlRNaW10eWZ1Z3o2UnJTM3ZLVFVHNGE3OHRGNm5CcWFYT0NUYmtBbWstaUxkS3FiRDJfdGJ4ZlU?oc=5",
+   "source": "HOLA",
+   "date": "2026-12-08T06:31:00+00:00",
    "others": [],
    "score": 1,
    "image": "",
-   "id": "s50"
+   "id": "s48"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "El maquillaje, según la psicología: “Puede acompañar la confianza, pero no debería ser la condición necesaria para tenerla”",
+   "summary": "Dicen los profesionales del sector que una de las partes más bonitas de su trabajo es poder cambiar el estado de ánimo mediante el color",
+   "link": "https://www.vogue.es/articulos/maquillaje-psicologia-estado-animo-confianza-bienestar",
+   "source": "Vogue España",
+   "date": "2026-12-08T06:30:01+00:00",
+   "others": [],
+   "score": 1,
+   "image": "https://media.vogue.es/photos/6b1024f2abcc00aedfa24cbc/master/pass/British_Vogue_MARCH_MAKEUP_04_V3_CMYK.jpg",
+   "id": "s49",
+   "ai": {
+    "esencial": "Expertos en maquillaje y psicología señalan que los cosméticos actúan como un apoyo emocional, pero no deben ser indispensables para tener seguridad.",
+    "porque": "Refleja cómo el sector de la belleza reivindica su capacidad para influir en el bienestar diario y en la expresión personal.",
+    "contexto": "Profesionales con trayectoria vinculada a figuras públicas y portadas históricas apuntan que el proceso de automaquillaje ayuda a paliar tensiones y transformar el estado de ánimo en pocos minutos.",
+    "cafe": "Tu neceser puede darte un empujón anímico un lunes gris de exámenes, pero el valor real lo pones tú misma sin depender del espejo. Atenta a: cómo evolucione la tendencia a priorizar el bienestar emocional frente a la presión estética.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Así es Sinfonía, la primera alianza entre Suarez y Studio Amfitheatrof",
+   "summary": "Hablamos con Francesca Amfitheatrof, directora creativa del estudio, sobre esta primera colaboración con la firma española de joyas",
+   "link": "https://www.vogue.es/articulos/sinfonia-colaboracion-joyas-suarez-studio-amfitheatrof",
+   "source": "Vogue España",
+   "date": "2026-12-08T06:29:59+00:00",
+   "others": [],
+   "score": 1,
+   "image": "https://media.vogue.es/photos/6b093e9afb5e21d99873d2de/master/pass/PU26089-OA-5.jpg",
+   "id": "s50",
+   "ai": {
+    "esencial": "La diseñadora Francesca Amfitheatrof debuta con la firma española Suarez mediante 'Sinfonía', una colección de 19 piezas de oro de 18 quilates y diamantes.",
+    "porque": "Supone la primera colaboración de su estudio independiente con una marca nacional, reinterpretando el logotipo histórico de la compañía.",
+    "contexto": "La creadora, con pasado en Tiffany & Co. y Louis Vuitton, mezcla influencias de su educación entre Italia y Japón para fusionar la S y la Z con un rayo, buscando un diseño funcional enfocado al uso cotidiano.",
+    "cafe": "Si buscas una inversión duradera para autorregalarte en exámenes o graduación, esta línea apuesta por piezas versátiles que huyen de la caja fuerte. Atenta a: la recepción de estas joyas en tiendas para ver si marcan el rumbo del diseño local.",
+    "v": 2
+   }
   }
  ],
  "top": [
@@ -1338,15 +1500,23 @@
    "size": "xl"
   },
   {
+   "id": "s34",
+   "size": "m"
+  },
+  {
    "id": "s21",
    "size": "m"
   },
   {
-   "id": "s22",
-   "size": "m"
+   "id": "s11",
+   "size": "s"
   },
   {
-   "id": "s11",
+   "id": "s35",
+   "size": "s"
+  },
+  {
+   "id": "s22",
    "size": "s"
   },
   {
@@ -1355,14 +1525,6 @@
   },
   {
    "id": "s12",
-   "size": "s"
-  },
-  {
-   "id": "s1",
-   "size": "s"
-  },
-  {
-   "id": "s34",
    "size": "s"
   }
  ],
@@ -1376,10 +1538,10 @@
    "sec": "international",
    "show": "Global News Podcast (BBC)",
    "spotify": "https://open.spotify.com/search/Global%20News%20Podcast",
-   "episode": "Global battery giant suffers cyber attack",
-   "link": "http://www.bbc.co.uk/programmes/p0pryx8k",
-   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pryv8h.mp3",
-   "date": "2026-12-07T16:05:00+00:00"
+   "episode": "NASA publishes 'magical' first images from new telescope",
+   "link": "http://www.bbc.co.uk/programmes/p0ps164l",
+   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps15m2.mp3",
+   "date": "2026-12-08T05:53:00+00:00"
   },
   {
    "sec": "international",
@@ -1410,22 +1572,22 @@
   {
    "name": "Google Noticias · España",
    "ok": true,
-   "items": 29
+   "items": 28
   },
   {
    "name": "Google Noticias · Economía",
    "ok": true,
-   "items": 30
+   "items": 29
   },
   {
    "name": "Google News · World",
    "ok": true,
-   "items": 31
+   "items": 29
   },
   {
    "name": "Google Noticias · Moda",
    "ok": true,
-   "items": 18
+   "items": 17
   },
   {
    "name": "El País",
@@ -1435,17 +1597,17 @@
   {
    "name": "El País · Economía",
    "ok": true,
-   "items": 21
+   "items": 18
   },
   {
    "name": "El Mundo",
    "ok": true,
-   "items": 23
+   "items": 21
   },
   {
    "name": "El Mundo · Economía",
    "ok": true,
-   "items": 16
+   "items": 15
   },
   {
    "name": "elDiario.es",
@@ -1460,12 +1622,12 @@
   {
    "name": "ABC",
    "ok": true,
-   "items": 20
+   "items": 23
   },
   {
    "name": "20minutos",
    "ok": true,
-   "items": 33
+   "items": 34
   },
   {
    "name": "Expansión",
@@ -1475,12 +1637,12 @@
   {
    "name": "Cinco Días",
    "ok": true,
-   "items": 24
+   "items": 20
   },
   {
    "name": "BBC · Europe",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "name": "BBC · US & Canada",
@@ -1500,7 +1662,7 @@
   {
    "name": "BBC · Middle East",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "name": "BBC · Africa",
@@ -1530,12 +1692,12 @@
   {
    "name": "BBC · Business",
    "ok": true,
-   "items": 15
+   "items": 16
   },
   {
    "name": "Vogue España",
    "ok": true,
-   "items": 13
+   "items": 18
   },
   {
    "name": "The Guardian · Fashion",
@@ -1545,7 +1707,7 @@
   {
    "name": "El País · Internacional",
    "ok": true,
-   "items": 12
+   "items": 11
   },
   {
    "name": "The Guardian · Business",
@@ -1560,7 +1722,7 @@
   {
    "name": "The Economist · Finance & economics",
    "ok": true,
-   "items": 2
+   "items": 1
   },
   {
    "name": "NPR · Business",
@@ -1585,7 +1747,7 @@
   {
    "name": "Politico Europe · Politics",
    "ok": true,
-   "items": 13
+   "items": 12
   },
   {
    "name": "BBC · Politics",
@@ -1645,7 +1807,7 @@
   {
    "name": "Podcast · Global News Podcast (BBC)",
    "ok": true,
-   "items": 293
+   "items": 294
   },
   {
    "name": "Podcast · La Primera de Expansión",
