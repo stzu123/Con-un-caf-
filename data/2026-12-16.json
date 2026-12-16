@@ -1,44 +1,35 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T04:51+00:00",
+ "generated_at": "2026-12-16T06:23+00:00",
  "headline": "Delcy Rodríguez advierte a Feijóo en vísperas de un gran contrato con Repsol: \"No estoy para extorsiones. No pongan en riesgo las inversiones españolas\"",
  "headline_sec": "politica",
- "sources_ok": 46,
+ "sources_ok": 47,
  "sources_total": 49,
  "stories": [
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Desconfianza y cautela ante la reapertura del AVE Madrid-Sevilla",
-   "summary": "El corredor del AVE Madrid-Sevilla recupera este jueves apenas el 60% de sus circulaciones tras cincuenta días cerrado por el siniestro de Urda en el que murieron 69 personas. Los maquinistas validan la reparación del tramo, pero advierten de limitaciones de velocidad vigentes y señalización desgastada mientras la causa judicial sigue bajo secreto. Los…",
-   "link": "https://www.abc.es/espana/desconfianza-cautela-ante-reapertura-ave-madridsevilla-20261216012548-nt.html",
-   "source": "ABC",
-   "date": "2026-12-16T01:27:00+01:00",
+   "title": "Una generación ante el reto de la IA",
+   "summary": "La inteligencia artificial está transformando las oportunidades académicas y laborales de toda una generación. El reto es conseguir que esta transformación no deje a nadie atrás. Ayuda en Acción explora cómo combinar tecnología y acompañamiento humano para que más jóvenes puedan decidir sobre su futuro.",
+   "link": "https://www.20minutos.es/branded-content/tecnologia-oportunidades-juventud-reto-ia-orientacion_7073161_4.html",
+   "source": "20minutos",
+   "date": "2026-12-16T05:00:00+01:00",
    "others": [
     {
-     "source": "ABC",
-     "title": "Los negocios de Atocha, al límite tras 51 días sin AVE: «Antes era un continuo trasiego de gente y ahora está casi vacío»",
-     "link": "https://www.abc.es/espana/madrid/atocha-pierde-ventas-tras-dias-ave-era-20261216012553-nt.html"
-    },
-    {
-     "source": "Cinco Días",
-     "title": "Adif reabrirá la línea Madrid-Sevilla de alta velocidad el jueves 17 con un 60% de las circulaciones",
-     "link": "https://elpais.com/economia/2026-12-15/adif-reabrira-la-linea-madrid-sevilla-de-alta-velocidad-el-jueves-17-de-diciembre.html"
+     "source": "La Voz de Galicia",
+     "title": "Facua denunciará al centro comercial que organizó el reto de la mano pegada al coche",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdXdjMU5uWHFoUkZGcTQ5MUlNNDF3QzlhaWxlU25qb2N3djNhSkhrcFp6UjlhSTVnUVc1REVVWEY4SXBITjZzdDJRbnUzNVQ4WngwTUJqaVlmRU8yZ2xIYjdNU2FnMnZQemd1eWRxcnh1OVVkd1lrWlcycHJXVksxMEhmN0R2S0VRbi12MTdvU0lpVHRmaDQ5b1Z1N284eHRzTWd6ZWhCMUhRTDdmelBDRmo2LUdkYzd4LTFFYVJUMklIRDROM0R0dmNpUFpCclQ1QmE2czRCNVBMV0h3V3FQVUF0dVEyd0E0ZllrRTJfU0VuaE41Y3FJQy1QRQ?oc=5"
     }
    ],
-   "score": 3,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/1506179925-R60CfyOd2mWdSyYEqZTRGAM-1200x840@diario_abc.jpg",
-   "more": [
-    "Los trenes de alta velocidad entre Madrid y Andalucía volverán a circular este jueves, después de 51 días de interrupción, tras el accidente ferroviario de Urda . La estación madrileña ha pasado casi dos meses con buena parte de sus conexiones con el sur suspendidas y sus comercios han sufrido las consecuencias: algunos calculan pérdidas de hasta el 70%…",
-    "La recuperación del tráfico será escalonada, hasta alcanzarse el 100% de la oferta habitual de Renfe, Iryo y Ouigo en un plazo de dos meses"
-   ],
+   "score": 2,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/14/6b1fe08e587377-87927303.jpeg",
    "id": "s1",
    "ai": {
-    "esencial": "El trayecto ferroviario de alta velocidad entre la capital y Andalucía recupera este jueves el 60% de sus circulaciones habituales.",
-    "porque": "Los maquinistas alertan de limitaciones de velocidad y señalización desgastada, lo que reaviva el recelo de los viajeros ante posibles fallos.",
-    "contexto": "La infraestructura llevaba cincuenta días paralizada tras el trágico accidente en Urda que costó la vida a 69 personas. La estación madrileña de Atocha y sus negocios han sufrido mermas drásticas de ingresos cercanos al 70%. La causa judicial sigue bajo secreto mientras el gestor planea una vuelta escalonada que tardará dos meses en completarse.",
-    "cafe": "Si planeas viajar a casa estas navidades en este corredor, el regreso será limitado y con un clima de evidente inquietud institucional y vecinal. Atenta a: la evolución del servicio y el grado de cumplimiento de los plazos de normalización previstos por Adif.",
+    "esencial": "La tasa de paro juvenil se situó en el 24% para los menores de 25 años en el primer trimestre de 2026.",
+    "porque": "El riesgo de confiar ciegamente en herramientas algorítmicas radica en descartar vocaciones o salidas laborales formativas sin un análisis humano crítico.",
+    "contexto": "El Instituto de la Juventud refleja también que el desempleo afecta al 18% de las personas de hasta 30 años en España. Ante esta barrera de acceso al mercado laboral, diversas organizaciones sociales desarrollan programas de orientación académica que integran plataformas generativas. El objetivo es enseñar a filtrar propuestas curriculares y simulaciones de entrevistas, evitando que los sesgos de las respuestas automáticas condicionen la elección formativa de quienes carecen de redes de apoyo profesional.",
+    "cafe": "Utilizar ChatGPT para redactar tu currículum o preparar preguntas de entrevista laboral puede ahorrarte horas, pero asumir sus recomendaciones sobre qué máster cursar o a qué puestos postular puede limitar tus opciones. La tecnología agiliza la búsqueda, pero no sustituye tu propio criterio sobre tus aptitudes. Atenta a: los talleres de competencias digitales y pensamiento crítico que convocan universidades y servicios públicos de empleo para recién graduadas.",
     "v": 2
    }
   },
@@ -46,34 +37,26 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "‘La bola negra’ arrasa con 20 nominaciones a los Goya e iguala el récord de ‘El buen patrón’",
-   "summary": "La película de Javier Calvo y Javier Ambrossi se confirma como la gran favorita de esta edición. 'El ser querido' le sigue como la segunda más nominada Premios Goya 2027: lista completa de nominados La bola negra llegará a la ceremonia de los Goya el próximo 6 de febrero en Pamplona como la gran favorita tras arrasar en las nominaciones con 20 menciones…",
-   "link": "https://www.eldiario.es/cultura/cine/bola-negra-arrasa-20-nominaciones-goya-e-iguala-record-buen-patron_1_13736922.html",
-   "source": "elDiario.es",
-   "date": "2026-12-15T14:27:16+01:00",
+   "title": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
+   "summary": "Navegue por los pasajes más relevantes de la resolución de la Audiencia Nacional y profundice en los argumentos jurídicos que sustentan la condena",
+   "link": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
+   "source": "El País",
+   "date": "2026-12-16T04:30:01+00:00",
    "others": [
     {
-     "source": "20minutos",
-     "title": "'La bola negra' iguala el récord de nominaciones de los Goya que tenía una película del año 2021",
-     "link": "https://www.20minutos.es/cinemania/noticias/bola-negra-javis-iguala-record-nominaciones-premios-goya-tenia-pelicula-2021_7073715_0.html"
-    },
-    {
-     "source": "elDiario.es",
-     "title": "Los Javis celebran las 20 nominaciones a los Goya de ‘La bola negra’: “¡Viva España, y viva el colectivo LGTBI!”",
-     "link": "https://www.eldiario.es/cultura/cine/javis-celebran-20-nominaciones-goya-bola-negra-viva-espana-viva-colectivo-lgtbi_1_13738146.html"
+     "source": "EL PAÍS",
+     "title": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQWhtUTdha3gxYWFMUDlXaGYxVGx2dnk3UVZHcHcyYzB2aFRQTHZmWHdhVElmUDZ3V3VSM0psUVY0WnFLUXlJclBPTHBDUHJ1ZEliRllOYWJrNHlWcnlVWnV2SnlaMm9PbEF1M08tcU93c0x4VDZGYlA0NHdSRGVicXl5MHJUYjNlVC16a19UVTZ2NHhjMjJzSjVvNF9lc3pHaTNUQUY5NFh2d09EVUJ5SUt5a2hzeFNtaU5ncDlBZ0pkWkFwejRiSkZweEZuS004Z0tv?oc=5"
     }
    ],
-   "score": 3,
-   "image": "https://static.eldiario.es/clip/9a217c82-773e-4fe2-8aec-85d83cc198fa_16-9-discover-aspect-ratio_default_0_x1086y538.jpg",
-   "more": [
-    "Las películas nominadas atienden a la prensa tras desvelarse las candidaturas de la 41 edición. Todos celebran el gran año. \"No es una competición, estamos celebrando el cine español\", apunta Rodrigo Sorogoyen ‘La bola negra’ arrasa con 20 nominaciones a los Goya e iguala el récord de ‘El buen patrón’ Premios Goya 2027: lista completa de nominados Tras los…"
-   ],
+   "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/DOEXAEG4EVHLZIMYNPHYLDAB54.jpg?auth=c6223d718ed9cdd06f7126299b46ec7618ade0af1c8ccb21e2306fd5132bf1cc",
    "id": "s2",
    "ai": {
-    "esencial": "La película dirigida por Javier Calvo y Javier Ambrossi ha conseguido 20 nominaciones para la próxima gala de los Goya.",
-    "porque": "La cifra iguala el récord absoluto histórico que ostentaba 'El buen patrón' desde el año 2021 en los galardones del cine español.",
-    "contexto": "La obra se inscribió en 21 categorías y compitió con éxito en casi todas, incluyendo apartados técnicos y menciones destacadas para sus intérpretes. Quedó fuera de la lista final 'Amarga Navidad' de Pedro Almodóvar, mientras que la favorita de Rodrigo Sorogoyen se situó segunda con 14 menciones y una comedia temporal de Javier Ruiz Caldera sorprendió con siete.",
-    "cafe": "Un hito cultural que consolida a los creadores en la primera línea de la industria audiovisual del país de cara a la gala del 6 de febrero en Pamplona. Atenta a: los pronósticos y la pugna por superar el récord histórico de estatuillas en una misma noche.",
+    "esencial": "La Audiencia Nacional dicta condenas contra la cúpula policial y política implicada en el espionaje al extesorero del Partido Popular.",
+    "porque": "El fallo constata el uso ilegal de fondos reservados y recursos del Estado para ocultar pruebas de corrupción partidista.",
+    "contexto": "La causa judicial Kitchen examinó la operación parapolicial montada en 2013 desde el Ministerio del Interior para sustraer documentos comprometedores al extesorero Luis Bárcenas, con el fin de evitar que llegaran al juzgado que investigaba la contabilidad paralela de la formación política. La resolución desgrana cómo se captó al chófer del tesorero como confidente policial pagado con partidas presupuestarias reservadas. Los magistrados desestiman las eximentes de cumplimiento del deber alegadas por los acusados, fundamentando la responsabilidad penal de mandos operativos e institucionales.",
+    "cafe": "La sentencia muestra cómo los mecanismos de control judicial persiguen la utilización irregular de las instituciones públicas. Comprender este caso permite entender por qué las investigaciones sobre corrupción tardan años en resolverse y cómo las pruebas obtenidas de forma ilícita pueden anular procedimientos o acabar en condenas de prisión para altos cargos. Atenta a: los previsibles recursos de casación que las defensas presentarán ante la Sala Segunda del Tribunal Supremo.",
     "v": 2
    }
   },
@@ -81,11 +64,11 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Los países de la UE acuerdan las cuotas de pesca para 2027 \"con sabor agridulce\"",
-   "summary": "La delegación española se reunirá en Bruselas con los representantes del sector para comunicarles el resultado de las negociaciones.",
-   "link": "https://www.20minutos.es/internacional/los-paises-ue-acuerdan-las-cuotas-pesca-para-2027-con-sabor-agridulce_7074010_0.html",
-   "source": "20minutos",
-   "date": "2026-12-16T04:53:12+01:00",
+   "title": "El presupuesto de la Unión Europea y España",
+   "summary": "Sobre la petición de Pedro Sánchez de aplazar la aprobación del Presupuesto de la UE para 2028-2034, es importante recordar: que la propuesta de la Comisión Europea no se vota en el Consejo Europeo, se negocia y se aprueba por unanimidad. El negociador tiene que ser Feijóo, dado que el futuro marco financiero le va a condicionar al menos toda su primera…",
+   "link": "https://www.eldiario.es/economia/presupuesto-union-europea-espana_129_13738603.html",
+   "source": "elDiario.es",
+   "date": "2026-12-16T03:12:42+00:00",
    "others": [
     {
      "source": "RTVE.es",
@@ -94,141 +77,112 @@
     }
    ],
    "score": 2,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/15/6b218ba7806e88-99950299.r_d.1069-375.jpeg",
-   "id": "s3"
+   "image": "https://static.eldiario.es/clip/9ea89c28-6447-4fd4-8ffa-deb076ec8148_16-9-discover-aspect-ratio_default_0_x905y372.jpg",
+   "id": "s3",
+   "ai": {
+    "esencial": "Pedro Sánchez solicita aplazar la aprobación del Marco Financiero Plurianual de la Unión Europea para el periodo 2028-2034.",
+    "porque": "La decisión condicionará el modelo económico y las ayudas comunitarias de España durante la próxima década, obligando al futuro Ejecutivo a liderar una negociación compleja.",
+    "contexto": "Los presupuestos a largo plazo de la UE se remontan a los paquetes Delors de finales del siglo pasado. Con el Tratado de Lisboa de 2009 adoptaron la denominación actual y requieren el visto bueno del Parlamento Europeo. En los años noventa, bajo el mandato de Felipe González, el país alcanzó su récord de financiación en relación con la Renta Nacional Bruta, una época en la que la competencia interna ya generaba fuertes disputas políticas antes de las sucesivas ampliaciones hacia el Este.",
+    "cafe": "Para pagar tu matrícula, el piso de estudiantes o comprar billetes de tren, Bruselas destina fondos clave a la cohesión territorial y a becas que sustentan a miles de jóvenes. Atenta a: cómo se reorganicen los calendarios de negociación en el Consejo Europeo tras esta petición de aplazamiento.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Localizan el cuerpo del tercer ocupante de la avioneta siniestrada frente a la costa de Oia",
-   "summary": "La recuperación del cuerpo se ha producido diez días después del accidente, tras reflotar la avioneta hundida a unos 70 metros de profundidad y rescatar a los otros dos ocupantes.",
-   "link": "https://www.20minutos.es/galicia/pontevedra/localizan-cuerpo-tercer-ocupante-avioneta-siniestrada-frente-costa-oia_7073865_0.html",
-   "source": "20minutos",
-   "date": "2026-12-15T23:23:36+00:00",
-   "others": [
-    {
-     "source": "La Voz de Galicia",
-     "title": "Recuperan el cuerpo de la tercera víctima de la avioneta de Oia",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaENJMGR5VWFGbk5Zc3lIVmRGRWlIN0VJX0xHSXRYcU1wcDZtd1RIZUtkYi1ic0htTWNyaE5vTHBnaDF2V0RfNlhZbUh1UkZoOHhqS2FLUmlITmJTcHc4SUV4NHZ1X2JKaXNxd3ZEWlFQWkM4NFdmbHdsNGlzQWpMMzh6dXN5dGktcUM1X3Y0aVloYXN4cnZpN2hodFMycmFib1hROWtPbGd3TFdBOTF4NUFJTlI2QVpzRkJaZTFubWdPRG95WjBocXUyWdIB5wFBVV95cUxNUFBxVnhXRldKVVI4eGhZOUZuUWZlTzRfdzhkZUlVem9GUWhSMTlMeWJPVW9obldySlVpMEtaQlpsSmVneEgycWN1cG83UzNsTGJxb3RhUEJBc2lDOHJtbTM0eVphSWhSaU9EQk4ySEpBNG44Y0xRbzV4OFM5alk5VzVjQkZwSFRiZHM0VUc5X0hLNEM2cDA2eXB6WXNWTHh4SGlBeElWSXZFdUxkbFFyMWQ2bGhIQ19LUFJKZFgyekZkUHFIRE9KcDI1TUFCTnE5MkxxUVpLaFAtWHRacjhxdmlEYk9OYXM?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/15/6b21653a817066-89393493.jpeg",
+   "title": "Helicópteros de rescate, bulldocers y coche prototipo: Andalucía destina 312 millones a mejorar su sistema de Emergencias",
+   "summary": "Andalucía refuerza su sistema de emergencias de cara a 2027 con 312 millones de euros, de los que 67 millones serán para inversión . El año que viene, la región tendrá helicópteros de rescate, así como más bulldocer para contener los incendios o, incluso, vehículos prototipo el desplazamiento de los efectivos en zonas de riesgo. Es la reacción de la…",
+   "link": "https://www.abc.es/espana/andalucia/helicopteros-rescate-bulldocers-coche-prototipo-andalucia-destina-20261216071334-nts.html",
+   "source": "ABC",
+   "date": "2026-12-16T07:13:34+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/15/inofca-inundacion-malaga-RnuTCM8owLvBifKpi0xIn4J-1200x840@diario_abc.jpg",
    "id": "s4"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "'La bola negra’ continúa con paso firme hacia los Oscar y pasa el primer corte en cinco categorías",
-   "summary": "La película de Javier Calvo y Javier Ambrossi igualan el récord que el año pasado alcanzó Sirat. La noticia llega tras las 20 nominaciones a los Goya. Tres cortometrajes con producción española logran también pasar el primer cribado ‘La bola negra’ arrasa con 20 nominaciones a los Goya e iguala el récord de ‘El buen patrón’ Tras las 20 nominaciones a los…",
-   "link": "https://www.eldiario.es/cultura/cine/bola-negra-continua-paso-firme-oscar-pasa-primer-corte-cinco-categorias_1_13739291.html",
-   "source": "elDiario.es",
-   "date": "2026-12-15T20:21:20+01:00",
-   "others": [
-    {
-     "source": "20minutos",
-     "title": "'La bola negra' a por el Oscar: pasa el primer corte en mejor película internacional",
-     "link": "https://www.20minutos.es/cinemania/noticias/bola-negra-pasa-primer-corte-oscar-pelicula-internacional_7073617_0.html"
-    }
-   ],
-   "score": 2,
-   "image": "https://static.eldiario.es/clip/bac6b43d-90c4-4f0f-b956-2bbdbe844f47_16-9-discover-aspect-ratio_default_1156676.jpg",
+   "title": "Gibraltar anuncia su segundo relleno en un mes para ganar 52.250 metros cuadrados sobre aguas españolas",
+   "summary": "El Gobierno de Gibraltar ha vuelto a desafiar la reivindicación histórica de soberanía española sobre las aguas que rodean el Peñón al anunciar este martes un nuevo proyecto urbanístico en Coaling Island que incluye la construcción de 296 viviendas y la ejecución de nuevos rellenos marítimos. Se trata de la segunda macrooperación residencial que el…",
+   "link": "https://www.abc.es/espana/andalucia/gibraltar-anuncia-segundo-relleno-mes-ganar-52250-20261216070443-nts.html",
+   "source": "ABC",
+   "date": "2026-12-16T07:04:43+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/info2-RdQIWCper0eqvWzNKo4udWO-1200x840@diario_abc.jpg",
    "id": "s5"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Una administración vende por error 203 décimos de un número adquirido por una asociación para papeletas",
-   "summary": "Desde que se percataron de lo ocurrido, tanto la organización Andares como el establecimiento han intentado llegar a un acuerdo, por ahora sin éxito, y la situación está ya en un juzgado de Santander.",
-   "link": "https://www.20minutos.es/cantabria/administracion-santillana-vende-por-error-203-decimos-navidad-78-233-adquiridos-por-una-asociacion-para-papeletas_7073944_0.html",
-   "source": "20minutos",
-   "date": "2026-12-15T20:00:07+00:00",
-   "others": [
-    {
-     "source": "RTVE.es",
-     "title": "Una administración de Cantabria vende por error 203 décimos de Navidad reservados por la asociación Andares",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2tkVXZFdndhc0o4bUo3WFpYRG4wMW1RQjQwZndSU091blpQUC1BQ1owUnRUaVNDXzdudWx6VWZVNmJmU1BadHd2YXlheTl0M2pDNUlJTzlsX3I3VzJ6UTBWTUhpTnhVbHVndG5sMi1jdF9BT1dyNFVCMXI0SzE4aENteEtyTkVId3d2WTZfaWRHX2FZZURZTTI0V3kzVndTTjB6X3huVEdSdmpF?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/15/6b218cf5ecd765-55156170.png",
+   "title": "Siete de cada diez chicos andaluces creen que «el feminismo ha ido demasiado lejos»",
+   "summary": "El universo digital es el terreno capital donde se forma el pensamiento de los jóvenes como comunidad y en el cual se libran las principales batallas emocionales, culturales e ideológicas. Sin buscarlo y sin saberlo, de ahí su relevancia, su importancia y su peligrosidad. Las fallidas políticas de igualdad impulsadas en este inicio de siglo y potenciadas en…",
+   "link": "https://www.abc.es/espana/andalucia/siete-diez-chicos-andaluces-creen-feminismo-ido-20261216135149-nts.html",
+   "source": "ABC",
+   "date": "2026-12-16T07:03:55+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/cover-feminismo-redes-horiz_20261215185531-RFhEj6dDoMxWKXBTUEgFeVN-1200x840@diario_abc.jpg",
    "id": "s6"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "El líder ultraderechista de Sajonia-Anhalt anuncia una oficina para la \"remigración\"",
-   "summary": "Esta medida forma parte de su programa de choque que el político de 36 años quiere llevar a cabo en los 100 primeros días y la ha anunciado Ulrich Siegmund en su primera declaración de Gobierno en el Parlamento regional de Magdeburgo Qué quiere hacer AfD en su primer gobierno: profesores para el “impulso patriótico”, izado de la bandera en las escuelas y…",
-   "link": "https://www.eldiario.es/internacional/lider-ultraderechista-sajonia-anhalt-anuncia-oficina-remigracion_1_13738177.html",
-   "source": "elDiario.es",
-   "date": "2026-12-15T14:41:15+00:00",
-   "others": [
-    {
-     "source": "El País · Internacional",
-     "title": "La extrema derecha alemana creará una oficina para la remigración en Sajonia-Anhalt",
-     "link": "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html"
-    }
-   ],
-   "score": 2,
-   "image": "https://static.eldiario.es/clip/4043a411-4d63-4187-ae61-0f43ac13fea8_16-9-discover-aspect-ratio_default_0_x1163y561.jpg",
-   "more": [
-    "La oposición avisa que la pérdida de población extranjera lastrará la economía y los ingresos del ‘land’"
-   ],
+   "title": "Javier Fernández, entre las religiones y la condena de la inmortalidad: «Una vida alargada durante siglos pierde el sentido»",
+   "summary": "El miedo a la muerte forma parte de la misma naturaleza del ser humano, pero Tereo , el protagonista de 'Uno, el Todo', la última novela del escritor cordobés Javier Fernández , es inmortal y tampoco es feliz. Durante mil años, desde el siglo II hasta la decadencia de izancio, emprende un viaje por el Oriente de Europa y por Asia en busca del Jardín del…",
+   "link": "https://www.abc.es/espana/andalucia/cordoba/javier-fernandez-religiones-condena-inmortalidad-vida-alargada-20261216065505-nts.html",
+   "source": "ABC",
+   "date": "2026-12-16T06:55:51+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/javier-fernandez-todo-RYB9UEky1pbMUEjnYRw4LeL-1200x840@diario_abc.jpg",
    "id": "s7"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Premios Goya 2027: lista completa de nominados",
-   "summary": "La 41 edición de la gala de entrega de los galardones de la Academia de Cine se celebrará el 6 de febrero en Pamplona ‘La bola negra’ arrasa con 20 nominaciones a los Goya e iguala el récord de ‘El buen patrón’ Mejor película 'Cinco minutos más' 'El director' 'El ser querido' 'La bola negra' 'Tres adioses' Mejor dirección Javier Ruiz Caldera por '5 minutos…",
-   "link": "https://www.eldiario.es/cultura/cine/premios-goya-2027-lista-completa-nominados_1_13737279.html",
-   "source": "elDiario.es",
-   "date": "2026-12-15T11:23:08+00:00",
-   "others": [
-    {
-     "source": "Vogue España",
-     "title": "Premios Goya 2027: lista completa de nominados",
-     "link": "https://www.vogue.es/articulos/premios-goya-2027-lista-nominados"
-    }
-   ],
-   "score": 2,
-   "image": "https://static.eldiario.es/clip/2dc62e98-4e4b-4c30-9b97-dc413bb4618a_16-9-discover-aspect-ratio_default_0.jpg",
-   "more": [
-    "Un año excelente para el cine español que tendrá su colofón en la ciudad de Pamplona"
-   ],
+   "title": "Besamanos por la Esperanza en la agenda de las cofradías de Córdoba",
+   "summary": "A pocos días de la llegada de la Navidad, el viernes 18 de diciembre, día de la Expectación del parto de la Virgen, conlleva para las hermandades numerosos cultos con los que honran a María, tanto en triduos de preparación como en besamanos a sus titulares.La hermandad de la O dispondrá en besamanos a María Santísima de la O el viernes en la parroquia de…",
+   "link": "https://www.abc.es/espana/andalucia/cordoba/semana-santa/besamanos-esperanza-agenda-cofradias-cordoba-20261216065539-nts.html",
+   "source": "ABC",
+   "date": "2026-12-16T06:55:40+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/cultos-esperanza-agenda-RO8WTtaW5GzqB90AzuQjAZL-1200x840@diario_abc.jpg",
    "id": "s8"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Metro de Madrid pone fecha a la reapertura de la línea 10 tras las obras en la estación de Santiago Bernabéu",
-   "summary": "La línea 10 de Metro de Madrid recuperará prácticamente toda la normalidad con el cambio de año. Desde finales del mes de marzo de 2026 el servicio está suspendido entre las estaciones de Nuevos Ministerios y Cuzco , en ambos sentidos, por obras para la renovación integral y accesibilidad de Santiago Bernabéu.El pasado martes Metro de Madrid anunció a…",
-   "link": "https://www.abc.es/espana/madrid/metro-madrid-pone-fecha-reapertura-linea-obras-estacion-bernabeu-20261216051500-nt.html",
+   "title": "El Archivo Histórico Provincial de Córdoba acoge la exposición 'Entre lanas y merinos. Una historia con futuro'",
+   "summary": "El Archivo Histórico Provincial de Córdoba, dependiente de la Consejería de Cultura, Patrimonio Histórico y Deporte de la Junta de Andalucía, ha inaugurado hoy la exposición 'Entre lanas y merinos. Una historia con futuro', que podrá visitarse hasta el 27 de febrero de 2027 en la Capilla de los Escribanos.Al acto inaugural han asistido el vicerrector de…",
+   "link": "https://www.abc.es/espana/andalucia/cordoba/archivo-historico-provincial-cordoba-acoge-exposicion-lanas-20261216065455-nts.html",
    "source": "ABC",
-   "date": "2026-12-16T05:15:06+01:00",
+   "date": "2026-12-16T06:54:56+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/tren-metro-madrid-kwBG-U40890741019pt-1200x840@diario_abc.jpg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/15/archivo-historico-cordoba-RM4usOprf0aDWugOeGDR4OP-1200x840@diario_abc.png",
    "id": "s9"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "El refugio de Albert Rivera en Barcelona: casas modernistas, una farmacia del siglo XVIII y un entorno natural privilegiado",
-   "summary": "Nacido hace 47 años en la Barceloneta, uno de los barrios con mayor tradición marinera de la capital catalana, Albert Rivera guarda algunos de los mejores recuerdos de su infancia lejos de las calles de Barcelona. El que fuera presidente de Ciudadanos creció en el seno de una familia de comerciantes que regentaba una tienda de electrodomésticos y con la que…",
-   "link": "https://www.abc.es/espana/cataluna/refugio-albert-rivera-barcelona-casas-modernistas-farmacia-20261216051500-nt.html",
-   "source": "ABC",
-   "date": "2026-12-16T05:15:02+01:00",
+   "title": "Cuando nuestro gato se acerca al final de su vida: cómo acompañarle y hacer especial el tiempo juntos",
+   "summary": "Preparar con antelación algunas decisiones difíciles puede ayudarnos a afrontar la despedida con mayor serenidad y reducir los sentimientos de culpa.",
+   "link": "https://www.20minutos.es/animaleros/gatos/cuando-nuestro-gato-se-acerca-final-su-vida-como-acompanarle-hacer-mas-especial-tiempo-juntos_7071110_0.html",
+   "source": "20minutos",
+   "date": "2026-12-16T06:53:09+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/albert-cataluna-kM1E-R0uomGPP07imBRywzdO4VnN-1200x840@diario_abc.jpg",
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/09/6b19337289fed7-49935326.r_d.1901-959-0.jpeg",
    "id": "s10"
   },
   {
@@ -239,7 +193,7 @@
    "summary": "Responde así al 'líder popular': \"Pretendieron chantajearme con unas sanciones que no han impactado en mi vida para nada. No hay un europeo que pueda decir que yo he pedido que me quiten esa sanción\" Leer",
    "link": "https://www.elmundo.es/espana/2026/12/15/6b218a70e85ececc2d8b458c.html",
    "source": "El Mundo",
-   "date": "2026-12-16T04:45:00+00:00",
+   "date": "2026-12-16T06:28:15+01:00",
    "others": [
     {
      "source": "RTVE.es",
@@ -262,12 +216,17 @@
      "link": "https://www.abc.es/espana/delcy-rodriguez-amenaza-feijoo-ponga-riesgo-inversiones-20261215200529-nt.html"
     },
     {
+     "source": "20minutos",
+     "title": "Delcy Rodríguez amenaza a Feijóo por sus palabras sobre Venezuela: \"No ponga en riesgo inversiones españolas\"",
+     "link": "https://www.20minutos.es/internacional/delcy-rodriguez-advierte-feijoo-que-no-ponga-riesgo-las-inversiones-espanolas-venezuela_7073942_0.html"
+    },
+    {
      "source": "El País · Economía",
      "title": "Repsol recibe petróleo de Venezuela al mayor ritmo en casi 25 años en pleno choque entre Feijóo y Delcy Rodríguez",
      "link": "https://elpais.com/economia/2026-12-16/repsol-recibe-petroleo-de-venezuela-al-mayor-ritmo-en-25-anos-en-plena-ofensiva-de-feijoo-contra-delcy-rodriguez.html"
     }
    ],
-   "score": 6,
+   "score": 8,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972959898017.jpg",
    "more": [
     "Tras la captura de Maduro por parte de la Administración Trump, Caracas ha relanzado su operativa con varias petroleras internacionales con el favor de Estados Unidos"
@@ -298,8 +257,8 @@
     },
     {
      "source": "elDiario.es",
-     "title": "La Audiencia Nacional condena a 12 años de cárcel al exministro del Interior del PP Fernández Díaz por la operación Kitchen",
-     "link": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html"
+     "title": "¿Tiene que entrar ya en la cárcel el exministro Fernández Díaz? Preguntas y respuestas de la operación Kitchen",
+     "link": "https://www.eldiario.es/politica/entrar-carcel-exministro-fernandez-diaz-preguntas-respuestas-operacion-kitchen_1_13738369.html"
     },
     {
      "source": "La Vanguardia",
@@ -310,9 +269,14 @@
      "source": "ABC",
      "title": "Jorge Fernández Díaz, el ministro que 'pecaba' con los fondos reservados",
      "link": "https://www.abc.es/espana/jorge-fernandez-diaz-ministro-pecaba-fondos-reservados-20261216012559-nt.html"
+    },
+    {
+     "source": "20minutos",
+     "title": "La Audiencia Nacional condena a 12 años al exministro Fernández Díaz y su ex número dos por 'Kitchen'",
+     "link": "https://www.20minutos.es/nacional/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-su-ex-numero-dos-por-caso-kitchen_7073768_0.html"
     }
    ],
-   "score": 5,
+   "score": 6,
    "image": "https://imagenes.elpais.com/resizer/v2/WE25WZGFCNB73PZW2BK3DKAA3M.jpg?auth=7f9eb54c0a63e103865f2fda2ab4c9101c356fff398be8137bdc982f3340f1ff",
    "id": "s12",
    "ai": {
@@ -327,34 +291,36 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "El juez Calama autoriza a los peritos de Zapatero a examinar las joyas para elaborar su propio informe",
-   "summary": "El magistrado permite fotografiar, medir y analizar con rayos X las piezas halladas en la caja fuerte del ex presidente del Gobierno, pero no revisar el análisis previo de Yanes Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/15/6b213cb9e4d4d8a2418b45ae.html",
+   "title": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
+   "summary": "Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
    "source": "El Mundo",
-   "date": "2026-12-15T14:30:02+01:00",
+   "date": "2026-12-16T01:20:46+01:00",
    "others": [
     {
-     "source": "La Vanguardia",
-     "title": "El juez Calama autoriza la pericial solicitada por Zapatero sobre sus joyas",
-     "link": "https://www.lavanguardia.com/politica/20261215/11709145/juez-calama-autoriza-pericial-solicitada-zapatero-sobre-joyas.html"
+     "source": "elDiario.es",
+     "title": "Sobre el indulto del fiscal general del Estado",
+     "link": "https://www.eldiario.es/contracorriente/indulto-fiscal-general_132_13738472.html"
     },
     {
-     "source": "20minutos",
-     "title": "El juez permite que dos peritos propuestos por Zapatero realicen un tercer análisis sobre las joyas",
-     "link": "https://www.20minutos.es/nacional/juez-permite-zapatero-realizar-un-analisis-pericial-independiente-sus-joyas_7073743_0.html"
+     "source": "La Vanguardia",
+     "title": "Sánchez deja el indulto al ex fiscal general pendiente de su último Consejo de Ministros",
+     "link": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html"
+    },
+    {
+     "source": "ABC",
+     "title": "El Gobierno lleva al límite el indulto al ex fiscal general del Estado",
+     "link": "https://www.abc.es/espana/gobierno-lleva-limite-indulto-exfiscal-general-estado-20261216011938-nt.html"
     }
    ],
-   "score": 3,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/06/17912812178342.jpg",
-   "more": [
-    "La joyería Yanes tasó su valor en más de un millón de euros y la UDEF ha identificado a la firma libanesa Tufenkjian como la autora de los tres juegos más valiosos de la colección."
-   ],
+   "score": 4,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973373968233.jpg",
    "id": "s13",
    "ai": {
-    "esencial": "Un juzgado de la Audiencia Nacional ha dado luz verde a los expertos del exmandatario para examinar las joyas intervenidas.",
-    "porque": "La medida busca garantizar el derecho de defensa mediante un dictamen contradictorio y autónomo respecto a las tasaciones oficiales previas.",
-    "contexto": "Las piezas, localizadas en una caja fuerte y tasadas inicialmente por encima del millón de euros, incluyen diseños identificados por la policía vinculados a una firma libanesa. Los gemólogos designados deberán acudir en enero al complejo policial de Canillas bajo estrictas condiciones de seguridad y sin alterar los efectos.",
-    "cafe": "Un capítulo técnico y judicial dentro de una compleja trama de corrupción y blanqueo que afecta a la clase política anterior. Atenta a: las conclusiones del nuevo informe pericial que presenten los especialistas de la defensa.",
+    "esencial": "El Gobierno en funciones aplaza al 21 de diciembre su última opción de perdonar la pena impuesta por el Tribunal Supremo a Álvaro García Ortiz.",
+    "porque": "Conceder una medida de gracia a un alto mando judicial condenado en funciones tensaría al máximo la separación de poderes y abriría una fuerte batalla parlamentaria.",
+    "contexto": "Tras la sentencia condenatoria contra el ex fiscal general del Estado, el Ejecutivo ha evitado pronunciarse de forma definitiva alegando que el expediente técnico tramitado por el Ministerio de Justicia debía completarse primero. Desde el adelanto electoral, la oposición acusa a Pedro Sánchez de preparar un perdón arbitrario, mientras el gabinete defiende su legitimidad legal recordando que gobiernos previos de distinto signo concedieron más de un centenar de indultos estando también en funciones. Todo depende ahora de la decisión que adopte el presidente antes del traspaso de poderes.",
+    "cafe": "Los indultos son la excepción donde la política puede anular una sentencia judicial firme, algo que toca de lleno el principio democrático de que las leyes se aplican a todos por igual. Si estudias Derecho o simplemente sigues la actualidad institucional, verás hasta qué punto este tipo de choques desgasta la confianza ciudadana en la Fiscalía y los tribunales. Atenta a: la reunión del Consejo de Ministros del próximo 21 de diciembre para comprobar si se formaliza el decreto en el Boletín Oficial del Estado.",
     "v": 2
    }
   },
@@ -362,10 +328,42 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "El Constitucional paraliza los requisitos ideológicos de Vox para dar ayudas al cine en Castilla y León",
-   "summary": "El pleno del tribunal de garantías admite a trámite el recurso del Gobierno y suspende cautelarmente la cláusula impuesta por la Consejería de Cultura de Vox para excluir de las subvenciones a películas y series aquellos productos que incluyan \"propaganda partidista\" El Gobierno lleva al Constitucional las ayudas al cine de Castilla y León por considerar…",
-   "link": "https://www.eldiario.es/castilla-y-leon/constitucional-paraliza-requisitos-ideologicos-vox-dar-ayudas-cine-castilla-leon_1_13736828.html",
-   "source": "elDiario.es",
+   "title": "La Generalitat y el Parlament despiden con honores y carga simbólica a Pasqual Maragall",
+   "summary": "La capilla ardiente estará abierta este miércoles para todos los ciudadanos y los actos institucionales de homenaje al ex presidente catalán y ex alcalde de Barcelona durarán hasta el jueves Leer",
+   "link": "https://www.elmundo.es/cataluna/2026/12/15/6b21738621efa0550c8b458c.html",
+   "source": "El Mundo",
+   "date": "2026-12-16T06:00:00+01:00",
+   "others": [
+    {
+     "source": "elDiario.es",
+     "title": "Pasqual Maragall, un marciano maravilloso",
+     "link": "https://www.eldiario.es/opinion/tribuna-abierta/pasqual-maragall-marciano-maravilloso_129_13737361.html"
+    },
+    {
+     "source": "La Vanguardia",
+     "title": "Elogio de Pasqual Maragall",
+     "link": "https://www.lavanguardia.com/politica/20261216/11709443/elogio-pasqual-maragall.html"
+    }
+   ],
+   "score": 3,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973561285853.jpg",
+   "id": "s14",
+   "ai": {
+    "esencial": "El Parlament instaló la capilla ardiente tras recibir el féretro con honores policiales de gala y la entrega a la familia de una senyera conmemorativa.",
+    "porque": "Las ceremonias despiden a una figura clave del autogobierno catalán y transformador de la Barcelona moderna, cerrando cuatro jornadas de duelo oficial.",
+    "contexto": "El dirigente político falleció a los 85 años dejando una trayectoria marcada por dos etapas cruciales: quince años al frente de la alcaldía barcelonesa, periodo en el que impulsó la transformación urbana ligada a los Juegos Olímpicos de 1992, y su mandato como jefe del gobierno autonómico entre 2003 y 2006, cuando lideró la reforma del Estatut. El féretro llegó escoltado por la policía catalana vestida de época decimonónica hasta el parque de la Ciutadella, donde sonaron piezas de Pau Casals en presencia de representantes de todo el arco parlamentario.",
+    "cafe": "Gran parte del modelo de ciudad que hoy disfrutas si estudias o visitas Barcelona —desde la apertura al mar hasta sus rondas y espacios públicos culturales— nació bajo su gestión municipal. Además, su defensa de un modelo territorial federalista sigue siendo un referente en el debate político actual sobre la descentralización del Estado. Atenta a: los homenajes ciudadanos durante las últimas horas de capilla ardiente antes del entierro privado de este jueves.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "El Constitucional suspende las ayudas al cine de Castilla y León impugnadas por el Gobierno",
+   "summary": "La Consejería dirigida por Vox condiciona las subvenciones a una cláusula para “combatir la ideologización”",
+   "link": "https://www.lavanguardia.com/cultura/20261215/11709043/constitucional-suspende-ayudas-cine-castilla-leon-impugnadas-gobierno.html",
+   "source": "La Vanguardia",
    "date": "2026-12-15T13:10:23+01:00",
    "others": [
     {
@@ -374,19 +372,47 @@
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNjFEc0Z3T2NlQTJYZzBRMEpMOTVWTUxjRlVQQUJHZnl6bm5uUUFJZEpWekVMTlh6bkJ3WUJkTEk2RHZZX3VjVUFGV0kxQ09tZXF6SjMwWmZlNjN6VWtIQk10TWR5QzJLVVFteU9NLTdGa0lGZFI1UVFTLVlpdHFDSVc4Qkc3Q2kzSVNqczFOVl9ydk12bld6S1NSREFZakJqNWNQVk9teEdnbld0Z3l5Ny1wcWpwVW1kM0M2OF9zdkNpb3JsWlY0SnNoSVU1VUVNdzVCUWZRSGYwQdIB2gFBVV95cUxNRkFBSUZsZkw2cmk3NGYteFhHSXRORGttOVZTNFZsaXRET2F4VS1FNmxYUHdicEZiMGpycl9SUnFnUDFtMW9DZ3hFaEtpYzkwbFZZdnF6QVRIR2NqUGdjb3BwcF95NDFjRVIzYzJGYWZqZXRVTXhIWVZJVjFnbk9VVGhMRmRTWUpqOTY2X3ZPb29LdlJDbGRpd25qekJyaVkycGEyQWktekNpQ2pHaEViYlFUWUFHd3J0SnN0NkZ3cXgzWUx1MERReW0zSlF6Vm1YcDZwWTRQdWZrZw?oc=5"
     },
     {
-     "source": "La Vanguardia",
-     "title": "El Constitucional suspende las ayudas al cine de Castilla y León impugnadas por el Gobierno",
-     "link": "https://www.lavanguardia.com/cultura/20261215/11709043/constitucional-suspende-ayudas-cine-castilla-leon-impugnadas-gobierno.html"
+     "source": "RTVE.es",
+     "title": "El Constitucional suspende la ley del 'concebido no nacido' de Ayuso tras un recurso del Gobierno",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmlEUmhwWUVjdjRiMVNmdEJCQmhtTjZmOWRiSVY1NFA0MTdZazdDRlBUYnlEXzQtZy1GdjRVeXZhZjFDLXc1cGpFdEZSbWNtaERQTVlrMG9FaW00QWxKV1RPU25RZUtSM3FhQ0hsTDNmNjlkQVlLVGVGYnF4aHV3WFEwT041a0w1c1J5N01sZ0xwY0ZUZzdQcnhrNmJSYUJuQ2xCMnZoOTFLSDB3MXEyNkNpMDItVU45UU9XVXdUWnVqbHZKNWgzcjRsc1gtcGx3Mmc?oc=5"
     }
    ],
    "score": 3,
-   "image": "https://static.eldiario.es/clip/2e356fd0-3794-46dc-8025-7aae012864b8_16-9-discover-aspect-ratio_default_0_x797y389.jpg",
-   "id": "s14",
+   "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/01/6b0eae0c44495.jpeg",
+   "more": [],
+   "id": "s15",
    "ai": {
-    "esencial": "El alto tribunal ha suspendido de forma cautelar los criterios ideológicos fijados por la consejería autonómica de Vox.",
-    "porque": "El Ejecutivo central recurrió la orden por considerar que vulnera la libertad de creación artística, de expresión y los derechos constitucionales.",
-    "contexto": "La normativa regional exigía excluir de las subvenciones a películas y series cualquier producto que incluyera propaganda partidista o adoctrinamiento, bajo el juicio de una comisión específica. La decisión del tribunal llegó el mismo día en que la junta autonómica concedió las ayudas a la mitad de los proyectos presentados.",
-    "cafe": "Un pulso competencial entre el Gobierno central y la extrema derecha sobre los límites de la intervención política en la cultura pública. Atenta a: la resolución definitiva sobre la constitucionalidad de estos requisitos en el sector cinematográfico.",
+    "esencial": "El tribunal admitió por unanimidad el recurso del Consejo de Ministros, congelando las convocatorias autonómicas durante un plazo cautelar de cinco meses.",
+    "porque": "Se frena cautelarmente un criterio que supedita la financiación audiovisual a filtros políticos, evitando que se sienten precedentes de control ideológico en la creación artística.",
+    "contexto": "Las convocatorias publicadas a comienzos de octubre por el departamento autonómico de Cultura abarcaban ayudas económicas a la producción de largometrajes, cortometrajes, documentales y series de televisión. El texto incluía como requisito expreso que las obras aspirantes demostraran combatir la ideologización cultural, lo que motivó la impugnación estatal al considerar que vulneraba la libertad creativa y el principio de no discriminación ideológica. Al invocar el Ejecutivo el precepto constitucional de impugnación gubernamental, la corte de garantías aplicó la paralización automática sin entrar todavía en el fondo del asunto.",
+    "cafe": "Si estudias Comunicación Audiovisual, Bellas Artes o quieres emprender en el sector cultural, este caso define las reglas del juego para financiar tus proyectos sin que una administración juzgue tus ideas. Que una ayuda pública dependa de alinearse con el ideario del partido de turno condiciona qué historias se pueden contar y cuáles no. Atenta a: la resolución final de los magistrados dentro de cinco meses, que fijará doctrina sobre los límites ideológicos en subvenciones culturales.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "La capilla ardiente, tal como Maragall la quiso",
+   "summary": "El salón Sant Jordi, construido hace cuatro siglos como una capilla, se abre al público hoy miércoles, de 9 de la mañana a 9 de la noche, para el velatorio del president",
+   "link": "https://www.lavanguardia.com/politica/20261216/11709048/capilla-ardiente-maragall-quiso.html",
+   "source": "La Vanguardia",
+   "date": "2026-12-16T06:00:00+01:00",
+   "others": [
+    {
+     "source": "RTVE.es",
+     "title": "El féretro de Maragall descansa en el Palau de la Generalitat y este miércoles se abrirá la capilla ardiente",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDR0X25pWHR0eEZqTjdjOVNTZ3hVNVF3dERxYkpfTmg1dGMxUGpiTVNua2doRkdNb1U0SjYzRk0tMVJHdDQ1dklORXVNckx4ZjBWdGFSUEdTdjVDNmhFUUNqN2M3b1g4X0JVUlVLbWtXcnZyTXJZMGtzbUNoNHFfMlFqSHdUUndoUGVqMHZlTmZ6V1A0WkdWQ0h1SUZHZTQxck8zUGlMUlJ5YnYxTGpmV3pkLTdCVmhYT0E?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b218e7940c44.r_d.2479-1661-903.jpeg",
+   "id": "s16",
+   "ai": {
+    "esencial": "El salón Sant Jordi del Palau de la Generalitat acoge la capilla ardiente de Pasqual Maragall, abierta hoy de nueve a nueve.",
+    "porque": "El velatorio coincide con la culminación de una profunda reforma arquitectónica impulsada por el propio expresident para recuperar el diseño original del siglo XVII.",
+    "contexto": "Las obras comenzaron en mayo de 2023 y finalizaron en septiembre del año pasado con un presupuesto de 1,9 millones de euros a cargo de la empresa Urcotext. La intervención principal consistió en retirar los murales historicistas de las paredes y bóvedas, 24 pinturas de gran formato y 45 menores que ocultaban la estructura renacentista de tres naves. Al quitar los revestimientos, los técnicos hallaron estuco blanco intacto, devolviendo al espacio la sobriedad y la luz natural que Maragall ideó durante su mandato sin llegar a verlas ejecutadas.",
+    "cafe": "Cuando pasees por Barcelona o visites edificios históricos, fíjate en cómo la arquitectura pública cambia según los consensos políticos de cada década. Atenta a: la afluencia de ciudadanos que acudan a rendir homenaje al expresident en este espacio renovado.",
     "v": 2
    }
   },
@@ -408,7 +434,34 @@
    ],
    "score": 2,
    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b204e8317e18.r_d.3489-2924-641.jpeg",
-   "id": "s15"
+   "id": "s17",
+   "ai": {
+    "esencial": "Alberto Núñez Feijóo traslada al presidente en funciones seis peticiones de información por escrito en su primera reunión de traspaso de poderes.",
+    "porque": "El líder popular busca marcar la agenda institucional y condicionar la acción del Consejo de Ministros antes de su más probable investidura a mediados de enero.",
+    "contexto": "El encuentro se prolongó durante dos horas y abordó cuestiones de calado internacional e interno. Entre las exigencias figuraban el estado de las negociaciones comunitarias sobre el marco presupuestario, el acuerdo sobre Gibraltar pendiente de convalidación europea, las relaciones diplomáticas con Marruecos tras los episodios migratorios recientes, y la postura sobre el Sáhara Occidental adoptada en 2021. Asimismo, reclamó detalles sobre las cuentas públicas, la tramitación de los presupuestos de 2027 y una prórroga de las sanciones a Delcy Rodríguez.",
+    "cafe": "Si estás ojeando oposiciones o contratos públicos, los cambios de gobierno alteran los plazos administrativos y las prioridades de los ministerios de inmediato. Atenta a: la respuesta oficial que el Ejecutivo en funciones dé por escrito a estas exigencias del líder del PP.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "El “crédito sin fisuras” a Manuel Morocho, el inspector jefe al que el PP trató de destruir",
+   "summary": "La sentencia de Kitchen respalda el testimonio y el trabajo del agente de la Policía, principal investigador del ‘caso Gürtel’ y objetivo durante años de los ataques del partido",
+   "link": "https://elpais.com/espana/2026-12-16/el-credito-sin-fisuras-a-manuel-morocho-el-inspector-jefe-al-que-el-pp-trato-de-destruir.html",
+   "source": "El País",
+   "date": "2026-12-16T04:30:01+00:00",
+   "others": [
+    {
+     "source": "EL PAÍS",
+     "title": "El “crédito sin fisuras” a Manuel Morocho, el inspector jefe al que el PP trató de destruir",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUpMR3BDSWh2cVRJWTZ2Q1RuUVViM3hrWEFNaWNrUXZ1RzllOENhSmo0cXBqUERZRmk5TVJqYkVYSUJuekpoSUI0TXdpWHNjb0NVUVVmOWxXUExPb0lyV2ZSeWRObzViWldxTW43TUtzUmRaV3hYSU9IamVIM1A4YXVpNklQTk9kRGhRY0hoU0J3N09lc2xFYVFSM0VLZmlfVVVKd0czbkZaMDFGWTF6MjlzTTZuNUZMQURzcWVlZmJkSUFVWGhtQnVB0gHeAUFVX3lxTFAxMVB6Q1N1Xzdsb3Y2RjVmVVpiWDY0SG9LMXBScTdwYXl2UlVvSjUxMUh4WEFLSTVDb1BFODlpUGZxUFdEbHFFX08xd3ItY2piYWdnVVQ5Ny1qbkcxU2gxRktlT19ydGtsVktQUmVQUlJaa2c1WjNfVDc5cFNXMk43ZzVyR09CSHl4cUFrdU5xVDZwR0gyMGhUaXR0dG4tX1BjZHRCTWZiS0hSdnl1NE41czdibVYwSDh6ektyT2YxSXd0d0VYMUREanYzMkpweWdzME5DVkpxM29VelU2dw?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/HJEHVXZDWZF75MCV7HQM6N2XDU.jpg?auth=6b7e58e8fb064e0db6e7da9b2735cf53dc9cefe3da1ad194628a48926f6c13bb",
+   "id": "s18"
   },
   {
    "sec": "politica",
@@ -431,102 +484,57 @@
    "more": [
     "One ring to bring them all — and in Belgium bind them."
    ],
-   "id": "s16"
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "Feijóo, sobre la sentencia: “Las decisiones judiciales se acatan. En España hay independencia judicial”",
-   "summary": "Los estatutos del PP prevén que, cuando una sentencia sea firme por “corrupción”, ha de procederse a la expulsión definitiva del partido",
-   "link": "https://elpais.com/espana/2026-12-15/el-pp-respeta-el-fallo-de-fernandez-diaz-mientras-el-psoe-exige-explicaciones-a-feijoo.html",
-   "source": "El País",
-   "date": "2026-12-15T22:20:38+01:00",
-   "others": [
-    {
-     "source": "ABC",
-     "title": "Feijóo, tras la condena a Fernández Díaz: «Las decisiones judiciales se respetan. En España no hay 'lawfare'»",
-     "link": "https://www.abc.es/espana/genova-tras-condena-jorge-fernandez-diaz-respetamos-20261215163456-nt.html"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/FBURWIHEHJD4JC5RVFMNYFDSHY.jpg?auth=561eed43aaf3c3d18426a7db4a23eef7bfab853953642ef3c467d59bfd345cd2",
-   "id": "s17"
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "Catalunya despide con un funeral de país a Pasqual Maragall",
-   "summary": "El Govern decreta cuatro días de luto institucional con actos en el Parlament y la Generalitat",
-   "link": "https://www.lavanguardia.com/politica/20261215/11708459/catalunya-despide-funeral-pais-pasqual-maragall.html",
-   "source": "La Vanguardia",
-   "date": "2026-12-15T18:35:53+00:00",
-   "others": [
-    {
-     "source": "elDiario.es",
-     "title": "Catalunya despide a Maragall con una meticulosa ceremonia institucional y a la espera del adiós popular",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQclRsNVZ5c0JtczhNUXUyNmlPdGNqRWlwMWlLV3NJNHFZZUtkY1V4aGhEUF9ta0VrWGY3eWp3bHVQblU4NFJWVU1tb3RXT2dIdUo4eFY0X3BEeGg4dDZqdDhBbjhYcnJaZnk3T2ozYU13WGxyODE3T244Y0pPbkZ4V1RmTUNJZy12end3a29xUEhlM1lycmV4d25tOU9ISXNpbzdBY1M0U2RHeDhtRVZSMDVrUjFwTWxmcVRCZTY3eUJ3Sm14OE0xUkpHNNIB0AFBVV95cUxPckIwVnFndVVFYUNaM1VQMloyYmtuZnZSV21vTFJ4UkI1Z2dDRTV5TzdTQXVqV05jVmRDMzl2a2tlUkpWMXliX0k3Y2Z4UUgzaDZoN2p3MnYyZGpicmdYbmxyMXJFdjAyM2thdkFzMHdoYmZyQUE1dUplVzd6ZXJlTUlCOGtLNm41V3FsZ1lSMEpTa05Bdld6dF9ZckFPZGt0bElXU0NvZTFzSElET09qb05Ic2xGeExod0ZuTFdHaEtRVHhaTUhzVDVGNHpONmd4?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/14/6b20415c83a35.jpeg",
-   "id": "s18"
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "Felipe González desafía al PSOE ante la amenaza de expediente: \"Mi partido nunca me suspenderá de militancia\"",
-   "summary": "El expresidente del Gobierno responde a la agrupación gaditana de Puerto Real, que votará este viernes pedir su sanción tras anunciar su voto en blanco el 29-N, y reclama un partido \"socialdemócrata, constitucionalista y con vocación mayoritaria\" Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/15/6b214957e4d4d85d3e8b4599.html",
-   "source": "El Mundo",
-   "date": "2026-12-15T16:52:29+00:00",
-   "others": [
-    {
-     "source": "El Periódico",
-     "title": "Felipe González: \"Mi partido nunca me suspenderá de militancia\"",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM0VjRDd2Q3ctVlRoYjZTcVlNUUpUdkx2RzJ4NndhN2djRFpfd3lpVlhaem1PYVowZXgxQ3B0ZHFtNXlfa2s0TlpsTlhMY0ZXZ01HWDZ3YjBkOWtRWWJKTWllVEtGZjFIY2RLWEVPSVRLVDNLeFVvS2dxX1ZYQzhueUZUbTJkVmZXNk45QzhXR3dCVUJiczBub2lRbmdGcmFfczNJSzFXTmJ5ZXdGN1HSAa4BQVVfeXFMTjhRaGpseGJXVXJabTJNajJnX18wOHB5TlRnenJSckJtN3JQbk5sSEZMRXFLZ2Zfd1J2X3V4bFB1RFJmTm1VemxmNVJDZGNEVUN2cXFMY0xBWF9CR0xZLTZabW9PZXFOQ2FmTTZINGIzckgyU2xUYmk4SkhZQ1hTRWwyS1hlU0VkNXA5MHVKckk5b1hReEROanRhTnhzT1NHNW9Xckl2VThLWEU5X3Rn?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973436099698.jpg",
    "id": "s19"
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
-   "summary": "Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
-   "source": "El Mundo",
-   "date": "2026-12-15T16:48:27+01:00",
+   "title": "PP y Vox expresan dudas y piden garantías técnicas para la reapertura del AVE a Andalucía",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNlE4cHJpMjJqbWo2RGJmSGVWUHdpSkJSM0NEc3BHeS0zSWc3NXBZTTFHS0ljWVA1QUgxOE5HQVgta3dBa19qVjVvWGNXQzM1MTlEdjdjb3I5TDFWTWtzeXltZVp0M25QTFV4NlU2ZHJUa1VZTGVHVHF0UERmYTZQNXRJbjNFV3A0Z0k3TURtYmZnNGJRZzBfVzduUDZPU3gyanpRbHk3M0tUWWtwcXNnVlNvTDBsaGVDSV94U3dib3BhVFlrdUg5YzdFM09jRy1XSU9XSEVmblVFWUlGVFJRVXk2UQ?oc=5",
+   "source": "El Confidencial",
+   "date": "2026-12-16T01:27:00+01:00",
    "others": [
     {
-     "source": "La Vanguardia",
-     "title": "Sánchez deja el indulto al ex fiscal general pendiente de su último Consejo de Ministros",
-     "link": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html"
+     "source": "ABC",
+     "title": "Desconfianza y cautela ante la reapertura del AVE Madrid-Sevilla",
+     "link": "https://www.abc.es/espana/desconfianza-cautela-ante-reapertura-ave-madridsevilla-20261216012548-nt.html"
     }
    ],
    "score": 2,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973373968233.jpg",
-   "id": "s20"
+   "image": "",
+   "more": [
+    "El corredor del AVE Madrid-Sevilla recupera este jueves apenas el 60% de sus circulaciones tras cincuenta días cerrado por el siniestro de Urda en el que murieron 69 personas. Los maquinistas validan la reparación del tramo, pero advierten de limitaciones de velocidad vigentes y señalización desgastada mientras la causa judicial sigue bajo secreto. Los…"
+   ],
+   "id": "s20",
+   "ai": {
+    "esencial": "El PP y Vox reclaman garantías técnicas y expresan cautela ante la reapertura del corredor ferroviario de alta velocidad entre Madrid y Andalucía.",
+    "porque": "La línea recupera apenas el sesenta por ciento de sus circulaciones habituales tras cincuenta días de clausura obligada por el trágico siniestro ferroviario de Urda.",
+    "contexto": "El accidente provocó 69 víctimas mortales y mantuvo la infraestructura inoperativa mientras los maquinistas validaban las reparaciones del tramo dañado. Los profesionales del sector han advertido de la existencia de limitaciones puntuales en las velocidades permitidas y de un evidente desgaste en la señalización actual. Entre tanto, la investigación judicial sobre las causas exactas del siniestro continúa desarrollándose bajo secreto de sumario.",
+    "cafe": "Si viajas a menudo en tren por motivos de estudio o visitas familiares, los retrasos y los ajustes de velocidad en vías críticas repercuten directamente en tus trayectos cotidianos. Atenta a: los informes definitivos de los maquinistas sobre el estado real de la infraestructura tras estos primeros días de circulación parcial.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "El FMI aprueba novecientos millones de dólares para Argentina, pese a incumplimiento fiscal - EFE",
+   "title": "FMI aprueba tercera revisión del acuerdo con Argentina; destraba desembolso por 900 mln dlr",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRlpaWnBHRmlUTk1UVS1tV0R2MVpaU25LNElRQ1JBQTY0Y2l1eEhtV3JjMVFHRHlBSUMtUmRKZzF3amNoU21MSlp3LWpYZnZPaVhGNG5UcjJrb3Zydlh6MUVIanNiNmVZYnRUNDR1cmV3QVhtcHlxeFE4cTFIbl9mYXdRN2s2UjZ5eG1iQVdUVWk?oc=5",
-   "source": "EFE - Agencia de noticias",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nTWt6QmZnV0VoakN3SWxydElSaGpmVmNybVczNm56YVlVc3hnNjFJNkRqWVVHOGVGOU5oelE3LUZsR3ludnhuN0JLLWw5VGg4UTdFQUJnWU5xWFpRUHpHMEhuVFZlVXBfMzEyU2E0Y0lQRUprYmhN?oc=5",
+   "source": "TradingView",
    "date": "2026-12-16T02:41:14+00:00",
    "others": [
     {
-     "source": "TradingView",
-     "title": "FMI aprueba tercera revisión del acuerdo con Argentina; destraba desembolso por 900 mln dlr",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nTWt6QmZnV0VoakN3SWxydElSaGpmVmNybVczNm56YVlVc3hnNjFJNkRqWVVHOGVGOU5oelE3LUZsR3ludnhuN0JLLWw5VGg4UTdFQUJnWU5xWFpRUHpHMEhuVFZlVXBfMzEyU2E0Y0lQRUprYmhN?oc=5"
+     "source": "El Nuevo Herald",
+     "title": "FMI aprueba tercera revisión del acuerdo con Argentina; destraba desembolso por 900 millones dólares",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRzBtYWZnVXFscVpfNVpEemVrNHQ3Wlp6dkhrZmRVdWtEMXlwWGNZYlpDVmRXaVF4NVl6UFU4WEpNQWdwNmdCUkI2bEFxMUd3M19ZZWxwTXF3UGVnNHVZcm1YSmhqZmNlbmNHQlc5Q2QyZnFocDR2UGlPdWVnT0JfNA?oc=5"
+    },
+    {
+     "source": "EFE - Agencia de noticias",
+     "title": "El FMI aprueba novecientos millones de dólares para Argentina, pese a incumplimiento fiscal - EFE",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRlpaWnBHRmlUTk1UVS1tV0R2MVpaU25LNElRQ1JBQTY0Y2l1eEhtV3JjMVFHRHlBSUMtUmRKZzF3amNoU21MSlp3LWpYZnZPaVhGNG5UcjJrb3Zydlh6MUVIanNiNmVZYnRUNDR1cmV3QVhtcHlxeFE4cTFIbl9mYXdRN2s2UjZ5eG1iQVdUVWk?oc=5"
     },
     {
      "source": "MarketScreener España",
@@ -534,17 +542,17 @@
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNc3RpdEtqV29fX0ZRSWxMTnhKSFNVZVFKNER4TlU1LU5ld0hkMXVCRERSRGRLMjlsNU1HUko3SHJaZm5wa3B3UXd5cG1BTHJHeE1tMkRvQnZqdG9aTDN0bnZWaDZXdmlvOTZNaHY3aUw5RlJ6T052Snota19QUkFMUHJwU3IzZk14Q3ZVZVNfMGJCNlhicmRjV0o4WnpkdENqX052NjZxTXdpLXVPYXd3VnZMa3BKTk16bzNJZmR6SkxQTDJ4b0Z5MVNWd1AwX3ZucUYtb3FZbXRKNjJ5U2d2NGs4UlhNNWxZVHktTg?oc=5"
     }
    ],
-   "score": 6,
+   "score": 7,
    "image": "",
    "inst": "FMI",
    "sub": "mundo",
    "more": [],
    "id": "s21",
    "ai": {
-    "esencial": "El organismo multilateral desbloquea el desembolso correspondiente a la tercera revisión técnica de su programa de asistencia financiera tras pactar una exención extraordinaria.",
-    "porque": "Garantiza liquidez inmediata al banco central para evitar tensiones de balanza de pagos y busca empujar al Estado a financiarse de nuevo mediante bonos privados internacionales.",
-    "contexto": "Buenos Aires arrastra una prolongada dependencia de los créditos del Fondo Monetario Internacional para refinanciar vencimientos de deuda insostenibles. En los últimos trimestres, el Ejecutivo intentó sanear las cuentas públicas mediante fuertes recortes del gasto y ajustes monetarios. Sin embargo, la caída de ingresos y el coste de la transición impidieron cumplir los techos de déficit comprometidos en el calendario original. El visto bueno del directorio supone validar el rumbo general pese a admitir desviaciones contables en las metas pactadas.",
-    "cafe": "Si piensas hacer un voluntariado, un intercambio o viajar al cono sur, la estabilidad de las divisas define cuánto rinde tu dinero y cómo suben el transporte o los billetes de avión. El respaldo externo busca frenar la devaluación brusca, aunque el ajuste interno sigue encareciendo la vida diaria a los jóvenes locales. Atenta a: la respuesta de los inversores privados y si compran los nuevos bonos que emitirá el tesoro argentino.",
+    "esencial": "La autorización del organismo financiero se produce a pesar de que el país sudamericano no cumplió los objetivos de disciplina fiscal pactados previamente.",
+    "porque": "El envío de divisas da oxígeno a las reservas monetarias del banco central y busca facilitar el regreso del país a los mercados privados de crédito.",
+    "contexto": "El acuerdo crediticio vigente exige a Buenos Aires someterse a exámenes periódicos sobre sus cuentas públicas e inflación para recibir tramos escalonados de financiación. Durante este último ciclo de supervisión técnica, las metas presupuestarias quedaron comprometidas, lo que generó dudas sobre la viabilidad del desembolso. Con este visto bueno técnico de la tercera revisión, la dirección del organismo prioriza evitar un estrangulamiento de liquidez externa mientras apremia a las autoridades argentinas a reducir su dependencia de los préstamos multilaterales.",
+    "cafe": "Aunque suene a macroeconomía lejana, la inestabilidad del peso y la deuda argentina afectan a las inversiones de empresas españolas donde muchos graduados buscan empleo, así como al coste de viajar o estudiar allí de intercambio. Si un Estado no logra financiarse por sí mismo, los ajustes internos suelen traducirse en mayor inflación y recortes sociales que complican el día a día de sus jóvenes. Atenta a: si el gobierno argentino logra colocar bonos soberanos en el exterior sin pagar tipos de interés prohibitivos.",
     "v": 2
    }
   },
@@ -564,61 +572,21 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQzNROUZXczZ4OHRjem9ibWZaZGIwZllTVVFGSmx4VXNVTXMxQlFTVUp2VDcyRDN2WWp2WmpFZ3dLUjJIOFdPbVY5TGtBRV9MQnh2UXJKZmtob1FHQ2FVNzN2MWpZZTNWM0djZVI4aHJFN0l0NTZPZlJ0NGxlX05FRTNSR1M5UnM2ZlFObGhvYWRSOVhyQ0pLemhKS0JLaUxCWUtlYmx6X25wNWJVMUHSAbMBQVVfeXFMUHpJSDdBb3NRcFhlZFJ2Y1NxT2NZcGw5R3EwVTZFYlhhaUN4d000bGhhTTNBN3hkY1pzTkg5Tm5UTWJ2NWpZSTZIcWlxZy1yRnkwQWktQlh4NGJ1Q3NkMDNtTkxOdk14UC12UVlURVZ3cDFiWW02SmFoeVo4WEIybk83ekF2cDVVcGw5LW1iaEttaW9GQ2RsX3RrNkFPWmxKZE1FYmlGUGN1UTN4RGlkRkR0TU0?oc=5"
     },
     {
-     "source": "El Mundo",
-     "title": "La Eurocámara confirma su apoyo al español Hernández de Cos como nuevo presidente del BCE",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtZDMxVkc0OWxxaEJuems5YmtrSE5GcU56Q19UeThlOHRSaEpyeHlfZTF0RDB1QzEwVFNLdEktdkdFUExxMm9uV0swR2JYV3ROWk5hTFpyb3FRSVVpYkd1M3Q1a0kxZk1QTDhPUzBvSmlVc2VRU2FLam9fa2zSAXxBVV95cUxQWFlhYVNBV2tFbVdSd2o5WG9DaUR6b1lrWHRTNlZWcktpaUl1S3NRaXdfV2YzUFlmdE5Ob1FuaVhRcGE2bjNxTWZzQVphRk9ZeWZOTGk3YTRLSktYdS1TbGdManRmS2ZtcVNGeVhRUnRsOEtabFdpQmlxOC1J?oc=5"
-    },
-    {
-     "source": "European Parliament",
-     "title": "El PE respalda el nombramiento de Hernández de Cos como presidente del BCE | Noticias | Parlamento Europeo",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ3ppd3JaZWc1VXN5M1AyQ1pfRTR5UEVSSUg4SnY0UjJaMXA2ZnEySlVCUlVsc2F1Z2ZFTGRrekptWEJMVUpQOEhTY042d3dNSVZZMnczZERHb2FPTklvZVJxSHdpeWhUcjd5NEtQY1lyRG9pb2J4WDVhVXpGOHZiOTM4ck1IRVdBYXpHdDZhdjJpTk5pQzh3RXZRQ2dySW9Ia0RDNFBjVWZsbkdCTmppcVh3dnRCMXFnelVEWmtxSEFOX0k1VXExQUtZZWRvQ0VuWVBmTXVfWkw?oc=5"
+     "source": "EFE - Agencia de noticias",
+     "title": "La Eurocámara confirma su apoyo al español Hernández de Cos como nuevo presidente del BCE - EFE",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRMzBUMGZpR0hSXzdhb1JmaDN5VWlYOFZnbGJSeEFMUU5RZ0Z4LThKVmJ4aTI4RWozNVV1V3FTNUdyUVYzTE9XTjdYcldGaXlJNUhlR2NXT0MyMjFIUVhBLVcyajJIUEVpOEhrOWVkbnVlZGlybFgw?oc=5"
     }
    ],
-   "score": 5,
+   "score": 4,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973410036825.jpg",
    "inst": "BCE",
    "sub": "mundo",
-   "more": [],
    "id": "s22",
    "ai": {
     "esencial": "El relevo en Fráncfort se formalizará este miércoles en la cumbre de jefes de Estado y de Gobierno tras el retiro adelantado de Christine Lagarde en febrero.",
     "porque": "Coloca por primera vez a un perfil técnico nacional al mando de la política monetaria común y de la fijación de los tipos de interés de la eurozona.",
     "contexto": "La salida anticipada de la mandataria gala, quien asumirá la presidencia del Foro Económico Mundial, precipitó la carrera sucesoria frente al exgobernador del banco central neerlandés Klaas Knot. El candidato, hasta ahora al frente del Banco de Pagos Internacionales, defendió ante los eurodiputados una línea continuista para encarar las presiones sobre el coste de la vida derivadas de la crisis en Oriente Próximo. Su estrategia rechaza compromisos rígidos de calendario y apuesta por ajustar el precio del dinero reunión a reunión en base a los indicadores económicos.",
     "cafe": "Las decisiones de este organismo marcan el euríbor de una hipoteca, el interés al financiar un máster o lo que te renta una cuenta de ahorro joven. Un perfil moderado al frente del emisor significa prudencia ante subidas bruscas, buscando que el crédito fluya sin desbocar la cesta de la compra. Atenta a: la confirmación unánime de los líderes comunitarios en la cumbre de Bruselas y sus primeras previsiones sobre tipos.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-   "summary": "El Consejo de Ministros aprueba este martes el incremento, que se situará entre el 8,8% y el 14,2% para las mínimas y las no contributivas",
-   "link": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-   "source": "El País · Economía",
-   "date": "2026-12-15T11:30:54+00:00",
-   "others": [
-    {
-     "source": "Cinco Días",
-     "title": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-     "link": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html"
-    },
-    {
-     "source": "Finect",
-     "title": "El IPC se modera al 4% en noviembre y las pensiones subirán un 3,5%",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPemw0ZHJldEJkM2tkQTF5VXFISEhaUXpTc3VGbHUzSklwSWJ5ZWFXQ0lMWm5oMWZOZDNYNWYyZWVteUF4TTN2MG1NTFF0SXduN1N5TS02SW9kX2pybEZxTGFvQnludTVPOUM2RU43ZjZPaV9rNFFqSk8wQmpvd0ExeGNjbFA2RllSYUc3TFpFM1RBZ3N3eGJVR1FUNmc5QnA4OXc2R2FCNHBKSkJTXzk5M0VicWtUdUNSeEtR?oc=5"
-    }
-   ],
-   "score": 4,
-   "image": "https://imagenes.elpais.com/resizer/v2/G2MF2RW5PBIDJIKO3V6C5WH2BY.jpg?auth=ea3ba4cf9bc29da762d6ce14726a282f3f3473b5bef48ef2347b3108ca72524c",
-   "inst": "Datos oficiales",
-   "sub": "bolsillo",
-   "id": "s23",
-   "ai": {
-    "esencial": "El Ejecutivo formaliza la actualización de las prestaciones ordinarias referenciada al promedio del índice de precios de los doce meses precedentes.",
-    "porque": "Protege el poder adquisitivo de los jubilados con rentas más vulnerables, pero tensa el equilibrio de la Seguridad Social y el volumen de gasto público obligatorio.",
-    "contexto": "Desde la reforma del sistema público, la revalorización anual dejó de decidirse por decreto discrecional para quedar vinculada por ley a la evolución del coste de la vida acumulado entre diciembre y noviembre. En esta ocasión, la moderación en los precios registrada hacia final de año fijó la media para las prestaciones generales, mientras que las asignaciones asistenciales y más reducidas reciben una compensación notablemente mayor para reducir la brecha de pobreza respecto al umbral mínimo de ingresos.",
-    "cafe": "A corto plazo beneficia a tus abuelos, pero en el largo plazo impacta directamente en las cotizaciones que te descontarán de tu primera nómina laboral para sostener la caja común. El dilema de fondo es cómo garantizar ingresos dignos a los mayores sin ahogar fiscalmente las condiciones laborales de los menores de treinta años. Atenta a: los próximos informes de la Autoridad Fiscal sobre la sostenibilidad del fondo de reserva de la Seguridad Social.",
     "v": 2
    }
   },
@@ -643,41 +611,12 @@
    "inst": "Datos oficiales",
    "sub": "bolsillo",
    "more": [],
-   "id": "s24"
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios” de sus clientes",
-   "summary": "La compañía explica que desde “el primer momento en que tuvo conocimiento del incidente y de forma inmediata” activó los protocolos de seguridad",
-   "link": "https://cincodias.elpais.com/companias/2026-12-15/nuek-indra-sufre-un-ciberataque-en-su-plataforma-de-pagos-que-afecta-a-varios-de-sus-clientes.html",
-   "source": "Cinco Días",
-   "date": "2026-12-15T20:30:23+00:00",
-   "others": [
-    {
-     "source": "RTVE.es",
-     "title": "Nuek, la filial de pagos de Indra, restablece su plataforma tras un ciberataque y sin indicios de robo de datos",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX3BtdVYxV080d0tORjZTS0I0R2d0S1FoRlFNMzlLOE5NcnBvQk0ydkJ2b0xqcmY3a0g5Mnd2Y0pxem5hakZzTmo1N2VGa2EzbHFGNjVJN0VBSTBpUzdXSFJjT2RJalo3NUF2R3o5SEMwWWVycFJNajlzTGhHdHFKMTAtMFlrRksybXdRSGVJOVVFazMxUGVMbGtmRXpsUjdJX1E3R0c3TG5rX3g2MTJUc0xwT1lSLTJabmd6MFYxMFlFTXlkZGtmWG1MUEMyWXc?oc=5"
-    },
-    {
-     "source": "elDiario.es",
-     "title": "Otro ciberataque obliga a Indra a desconectar su plataforma de pagos tras el caso Redsys",
-     "link": "https://www.eldiario.es/tecnologia/ciberataque-obliga-indra-desconectar-plataforma-pagos-caso-redsys_1_13737226.html"
-    }
-   ],
-   "score": 3,
-   "image": "https://imagenes.elpais.com/resizer/v2/S7CZXCXM6REUHHZU2MMEWAP3CU.JPG?auth=e5913f85dcd9b1a6ddd19fc1c82db1311e18e596f4d0fd33ae365b5330acd9fd",
-   "sub": "mundo",
-   "more": [
-    "La tecnológica asegura que no ha detectado robo de datos tras el ciberataque que ha paralizado el servicio de su división Nuek, aunque la investigación sigue abierta Un ciberataque contra Redsys roba los datos de al menos medio millón de tarjetas de crédito españolas La división de medios de pago de Indra, Nuek, ha registrado un incidente de ciberseguridad…"
-   ],
-   "id": "s25",
+   "id": "s23",
    "ai": {
-    "esencial": "Nuek, la filial de medios de pago de Indra, ha restablecido su servicio tecnológico tras sufrir un ciberataque, sin indicios de robo de datos.",
-    "porque": "El incidente pone de relieve la vulnerabilidad de las infraestructuras de pagos digitales en España tras el precedente de Redsys.",
-    "contexto": "La compañía tecnológica activó sus protocolos de seguridad de forma inmediata para contener la brecha y asegurar que la interrupción del servicio no comprometiera la información de los usuarios. Las investigaciones siguen abiertas mientras se revisan los sistemas para evitar nuevas caídas.",
-    "cafe": "Si usas tarjetas o pasarelas de pago de marcas blancas vinculadas a esta red, tus compras cotidianas en comercios online podrían haberse demorado unos minutos. Atenta a: la auditoría final que confirme si realmente no se filtró ninguna credencial bancaria.",
+    "esencial": "La inflación general española se situó en el 4% interanual tras descender nueve décimas impulsada por la bajada en el precio de los carburantes.",
+    "porque": "La revalorización automática de las prestaciones contributivas compromete miles de millones de gasto público adicional que condicionarán las cuentas del Estado el próximo ejercicio.",
+    "contexto": "El mecanismo legal actual vincula la subida de las prestaciones contributivas a la media de la inflación registrada durante los doce meses previos, cerrando el cómputo con el indicador consolidado de noviembre. Durante este periodo, los precios de consumo mostraron oscilaciones marcadas por la energía y la cesta de la compra, aunque el alivio reciente de los combustibles permitió amortiguar la tasa de cierre. El cálculo resultante fija la subida de las nóminas de la Seguridad Social para el año entrante sin necesidad de aprobación parlamentaria extraordinaria.",
+    "cafe": "Para los universitarios esto importa por partida doble: tus abuelos cobrarán más cada mes, pero a la vez aumenta la presión sobre el sistema público que sostendrá tu generación laboral. El gasto en pensiones es la partida más grande de los Presupuestos, por lo que cada subida reduce el margen presupuestario para partidas como becas, ayudas al alquiler juvenil o inversión en investigación. Atenta a: los informes de la Seguridad Social sobre el impacto financiero que tendrá esta actualización en el déficit público anual.",
     "v": 2
    }
   },
@@ -685,32 +624,100 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "Banco Santander reduce el ERE de su filial tecnológica un 15%, hasta los 1.952 empleados",
-   "summary": "La entidad había propuesto alrededor de 2.300 bajas voluntarias, equivalente al 35% de su plantilla en España.",
-   "link": "https://www.20minutos.es/lainformacion/empresas/banco-santander-reduce-despidos_7073893_0.html",
-   "source": "20minutos",
-   "date": "2026-12-15T18:58:18+01:00",
+   "title": "La vivienda dispara el IPC hasta un 11,5%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOXy1LblNlc2xRSDY0akVmZ3RlN3pGWllHYlZiZzdCVlFRc1BJZF9rNGpNNjdYZm1oNGRkT01kenp4Vi1rQWJDSHBMaFZSYy1xXzlnRENxbjR6MzhfbmtvTXFuSExRNWVzTDhueDMzRlFLWnZGdEZsNTVtX3dtd3p4M29MQ3NvZ0VoWFpaaWYyU2RZaXNobFlLdko3cWg0bTR3UGR2bEtKdWk0UkxYOUJETDA0by1TX3NFVzBnVU9TQkI?oc=5",
+   "source": "Diario Palentino",
+   "date": "2026-12-16T05:52:40+00:00",
    "others": [
     {
-     "source": "TradingView",
-     "title": "Santander reduce un 15,42% el ajuste en la filial tecnológica y ahora plantea 1.952 salidas",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pVTNSMzhINUdnaGZRQXE3QWJ4VXBHN1ZNRlV0UjBFSzhPbkpXVldFa1Q0Y1EwTTNrRGx1eUlpczdTN1g1eDRVcjJUdkdiRDZ6azFWcDY2OHlBREtXcFduOGxBZ185QQ?oc=5"
-    },
-    {
-     "source": "Cinco Días",
-     "title": "El Santander reduce el ERE en sus filiales tecnológicas a 1.952 empleados, un 15% menos",
-     "link": "https://cincodias.elpais.com/companias/2026-12-15/el-santander-reduce-el-ere-en-sus-filiales-tecnologicas-a-1952-empleados-un-15-menos.html"
+     "source": "ORAIN",
+     "title": "Los salarios crecen al ritmo del IPC, pero no tanto como el precio de la vivienda",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWjl0ZkVWX0c5Z1NYMDBqbGZpV296UmowcExNXzhocHM3Qmw4dzkteTBNMUE5Q0xYNXBVTEw2ZWFCQVNjbkJvcTFVTHRxT3hnX1V0Q1NjUTNLd1ZjTEljalNrSWtqV3REcjNtazBwWExXM0Q4MW5KU0ZkZDBRR0ZPWVpWYlBGampqYllQVnhlMnZtMlVpekZxYlo3ZWVKZHZxNW55UHNoY194eXFFVDFjbEs1eS1ELTc0dGZEcw?oc=5"
     }
    ],
    "score": 3,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/09/07/6a9edd1c5d7814-78291349.jpeg",
-   "sub": "empresas",
+   "image": "",
+   "inst": "Datos oficiales",
+   "sub": "bolsillo",
+   "id": "s24",
+   "ai": {
+    "esencial": "Los sueldos aumentan a la par que la inflación general, pero quedan rezagados frente al encarecimiento del mercado inmobiliario.",
+    "porque": "El poder adquisitivo real de los hogares mengua cuando el gasto básico obligatorio absorbe una porción desproporcionada de los ingresos mensuales.",
+    "contexto": "La tasa de inflación general alcanza el 11,5%, impulsada principalmente por el componente habitacional. Mientras las retribuciones salariales medias han intentado acompañar la subida del índice de precios de consumo para evitar pérdidas nominales drásticas, el coste de alquilar o adquirir un inmueble avanza a un ritmo superior. Esto genera una brecha financiera acumulativa para quienes no disponen de vivienda en propiedad, consolidando el esfuerzo financiero residencial como la principal fuente de tensión presupuestaria.",
+    "cafe": "Si buscas piso compartido o te planteas independizarte, el alza inmobiliaria devora cualquier mejora salarial de un convenio o un primer empleo. Aunque tu nómina suba al ritmo del IPC, el alquiler consume un porcentaje mayor de tu cuenta corriente cada mes, reduciendo tu capacidad de ahorro para másteres, viajes o imprevistos. Atenta a: las próximas revisiones salariales de los convenios colectivos y a las medidas gubernamentales de control de rentas.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "El nuevo Gobierno extremo del no de Sajonia-Anhalt, de bruces contra la economía",
+   "summary": "No a médicos importados; no a la UE; sí a Putin. La ultraderecha golpea el equilibrio económico de Alemania",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-16/el-nuevo-gobierno-extremo-del-no-de-sajonia-anhalt-de-bruces-contra-la-economia.html",
+   "source": "El País · Economía",
+   "date": "2026-12-16T04:40:00+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "El nuevo Gobierno extremo del no de Sajonia-Anhalt, de bruces contra la economía",
+     "link": "https://cincodias.elpais.com/opinion/2026-12-16/el-nuevo-gobierno-extremo-del-no-de-sajonia-anhalt-de-bruces-contra-la-economia.html"
+    },
+    {
+     "source": "El País · Internacional",
+     "title": "La extrema derecha alemana creará una oficina para la remigración en Sajonia-Anhalt",
+     "link": "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html"
+    }
+   ],
+   "score": 3,
+   "image": "https://imagenes.elpais.com/resizer/v2/L3WURWXYSBJENET7ZHW42RSBGE.jpg?auth=dbc5cccb1103956bf8e838ae120a4c5360fdfa4f6fb02c56fe6825af1ef03ddc",
+   "sub": "mundo",
+   "more": [
+    "La oposición avisa que la pérdida de población extranjera lastrará la economía y los ingresos del ‘land’"
+   ],
+   "id": "s25",
+   "ai": {
+    "esencial": "El ejecutivo regional ultraderechista pondrá en marcha un departamento para la remigración de extranjeros, vetando personal sanitario de fuera de la Unión.",
+    "porque": "La expulsión y el freno al talento foráneo amenazan con colapsar los servicios públicos y reducir drásticamente los ingresos fiscales de la región.",
+    "contexto": "Sajonia-Anhalt, en el este del país germano, experimenta un giro institucional tras la entrada de la extrema derecha en el poder local. Su programa rechaza los tratados comunitarios europeos y busca acercarse a Moscú, al tiempo que promueve medidas contrarias a la mano de obra migrante. La oposición parlamentaria denuncia que esta agenda provocará un grave déficit demográfico y una crisis de cobertura en hospitales y empresas, en un territorio que ya arrastra problemas de envejecimiento poblacional.",
+    "cafe": "En un mercado europeo donde las oportunidades de empleo y las becas dependen de la libre circulación de profesionales, el aislamiento regional muestra cómo la política local puede cerrar fronteras a titulados sanitarios o técnicos. Si planeas hacer prácticas en Alemania o ejercer allí, el clima laboral de ciertos estados federados se endurece. Atenta a: los recursos legales ante el Tribunal Constitucional alemán frente a las medidas discriminatorias del nuevo gobierno regional.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "En abril de 2028 acaba mi contrato de alquiler, por lo que he pedido la prórroga extraordinaria de dos años. ¿Puedo solicitar después la de tres años?",
+   "summary": "Los lectores envían sus preguntas al consultorio de vivienda de EL PAÍS en colaboración con Legálitas",
+   "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-16/en-abril-de-2028-acaba-mi-contrato-de-alquiler-por-lo-que-he-pedido-la-prorroga-extraordinaria-de-dos-anos-puedo-solicitar-despues-la-de-tres-anos.html",
+   "source": "El País · Economía",
+   "date": "2026-12-16T04:30:00+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "En abril de 2028 acaba mi contrato de alquiler, por lo que he pedido la prórroga extraordinaria de dos años. ¿Puedo solicitar después la de tres años?",
+     "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-16/en-abril-de-2028-acaba-mi-contrato-de-alquiler-por-lo-que-he-pedido-la-prorroga-extraordinaria-de-dos-anos-puedo-solicitar-despues-la-de-tres-anos.html"
+    },
+    {
+     "source": "Cinco Días",
+     "title": "Alquilo un piso y una plaza de garaje por un precio global. ¿Puedo actualizar la renta de cada inmueble por separado?",
+     "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-15/alquilo-un-piso-y-una-plaza-de-garaje-por-un-precio-global-puedo-actualizar-la-renta-de-cada-inmueble-por-separado.html"
+    }
+   ],
+   "score": 3,
+   "image": "https://imagenes.elpais.com/resizer/v2/CUHCLO6IIZHXRG45WPRAWPF3CU.jpg?auth=1ff1dae85811042c6c75b6b78e77d1f5369dd4f32e820a91a9d2d9eb18212ef8",
+   "sub": "bolsillo",
+   "more": [
+    "Los lectores envían sus preguntas al consultorio de vivienda de EL PAÍS en colaboración con Legálitas"
+   ],
    "id": "s26",
    "ai": {
-    "esencial": "El Banco Santander ha rebajado a 1.952 las salidas previstas en su ERE tecnológico en España, un 15% menos que la cifra inicial.",
-    "porque": "La negociación busca equilibrar la unificación de plataformas digitales con la presión sindical ante un ajuste que afecta al 30% de la plantilla.",
-    "contexto": "El plan de bajas afecta a Santander Digital Services, con presencia en centros de Madrid, Málaga y Barcelona. La entidad ha propuesto rentas de hasta el 70% del salario bruto para los trabajadores de entre 55 y 61 años, e indemnizaciones de 40 días por año para el resto, aunque los sindicatos tachan la propuesta de insuficiente.",
-    "cafe": "Trabajar en el sector tecnológico bancario exige adaptarse a reestructuraciones constantes a medida que los bancos automatizan procesos. Atenta a: la respuesta definitiva de los sindicatos tras analizar detalladamente los colectivos incluidos en el recorte.",
+    "esencial": "La prórroga extraordinaria de dos años por real decreto y la prórroga tácita de tres años de la LAU son incompatibles si se invierte su orden.",
+    "porque": "Elegir mal el mecanismo de extensión al vencer los cinco años obligatorios puede extinguir el contrato de forma definitiva sin opción a prorrogar más.",
+    "contexto": "Según la Ley de Arrendamientos Urbanos, un contrato con casero particular garantiza cinco años. Si el dueño no avisa con cuatro meses de antelación de su intención de recuperarlo, opera una prórroga tácita de hasta tres años adicionales. El Real Decreto Ley 29/2026 de 6 de octubre introdujo una prórroga extraordinaria de dos años para evitar desahucios. Sin embargo, si el inquilino activa esta última tras el quinto año por negativa del casero, el arrendamiento expira al completarse esos 24 meses, perdiendo el derecho a la prórroga de tres años.",
+    "cafe": "A la hora de negociar tu contrato de alquiler, las fechas de preaviso son determinantes. Si tu casero no te dice nada antes del plazo límite de cuatro meses, ganas automáticamente tres años de tranquilidad sin necesidad de invocar decretos de urgencia ni justificar emergencias. Conocer estos plazos te evita sustos al salir de la universidad y buscar estabilidad de vivienda. Atenta a: la fecha exacta del calendario en la que se cumplen los cuatro meses previos al vencimiento de tu contrato.",
     "v": 2
    }
   },
@@ -749,35 +756,27 @@
    "sec": "economia",
    "lang": "en",
    "region": null,
-   "title": "Will the Nvidia scandal help rival chip makers?",
-   "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+   "title": "The key questions Lutnick could face over Nvidia scandal",
+   "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC · Business",
-   "date": "2026-12-15T06:11:00-05:00",
+   "date": "2026-12-16T05:55:59+00:00",
    "others": [
     {
      "source": "BBC · Technology",
-     "title": "Will the Nvidia scandal help rival chip makers?",
-     "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR · World",
-     "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-     "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+     "title": "The key questions Lutnick could face over Nvidia scandal",
+     "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "score": 3,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
+   "score": 2,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
    "sub": "empresas",
-   "more": [
-    "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls."
-   ],
    "id": "s28",
    "ai": {
-    "esencial": "Jensen Huang, consejero delegado de Nvidia, enfrenta investigaciones federales por relaciones personales que distraen a la empresa líder en chips de inteligencia artificial.",
-    "porque": "La pérdida de foco del gigante tecnológico abre una ventana de oportunidad para que sus competidores ganen terreno en el suministro de centros de datos.",
-    "contexto": "Nvidia domina más del 76% del mercado de chips especializados en entrenar modelos de lenguaje avanzado. Sin embargo, las audiencias en Washington sobre controles de exportación y la gestión de la infraestructura que alimenta herramientas como ChatGPT complican su hegemonía frente al auge de rivales emergentes.",
-    "cafe": "Los microchips avanzados determinan la velocidad y el coste de todas las herramientas digitales que usas a diario, desde asistentes virtuales hasta aplicaciones de estudio. Atenta a: si los competidores logran arrebatar cuota de mercado mientras Nvidia resuelve sus disputas en Estados Unidos.",
+    "esencial": "El secretario de Comercio comparecerá ante el comité bancario del Senado por la venta ilegal de semiconductores avanzados.",
+    "porque": "Se investiga la posible dejación de funciones de su ministerio al permitir que una firma asiática bloqueada adquiriera componentes tecnológicos millonarios.",
+    "contexto": "Las restricciones vigentes impiden que entidades del gigante asiático compren componentes norteamericanos clave para inteligencia artificial. El departamento de comercio vigilaba a la firma Megaspeed desde 2024 por sospechas de desviar dichos componentes, pero la empresa continuó operando hasta que salió a la luz un escándalo de espionaje que vinculaba a la cúpula directiva con los servicios de inteligencia de Pekín. El fabricante de los microchips ya había respondido previamente ante el mismo comité sobre sus vínculos con el caso.",
+    "cafe": "Los microchips avanzados determinan el ritmo de la tecnología y la investigación global, afectando al precio y desarrollo de cualquier herramienta digital que utilices a diario. Atenta a: la comparecencia parlamentaria del jueves, que podría forzar un endurecimiento drástico en las licencias de exportación tecnológica.",
     "v": 2
    }
   },
@@ -785,78 +784,142 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "Hughes Beuzelin, consejero delegado de la gestora BDL: “Todo en la IA va demasiado rápido, la gente perderá mucho dinero”",
-   "summary": "La boutique de fondos francesa administra casi 4.500 millones y quiere crecer en España",
-   "link": "https://elpais.com/economia/negocios/2026-12-16/hughes-beuzelin-consejero-delegado-de-la-gestora-bdl-todo-en-la-ia-va-demasiado-rapido-la-gente-perdera-mucho-dinero.html",
+   "title": "La banca, en la encrucijada digital, debe mirar por los clientes",
+   "summary": "Faltó transparencia tras el ciberataque a Redsys, pese al daño que estas decisiones provocan en su reputación",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-16/la-banca-en-la-encrucijada-digital-debe-mirar-por-los-clientes.html",
    "source": "El País · Economía",
-   "date": "2026-12-16T04:30:00+00:00",
-   "others": [
-    {
-     "source": "EL PAÍS",
-     "title": "Hughes Beuzelin, consejero delegado de la gestora BDL: “Todo en la IA va demasiado rápido, la gente perderá mucho dinero”",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONHZwalpEVkhrV1Qzd2dRMTVmTzQ0dWVpdTBEZWlkaVZPUzdIemNaTExJTmRxc0g0bHFyUmt3YjRHOFRUN1Fmc3ZUZFJ6VUlIMWRjNmhsVElTYUpNTUl3ZE9XdF9JSGo4UnU1S054R21ocGlwQVpfRzJQTkpXVkZtd0t4c3ZOemJzN2dOZHpTYXYzRUM4VkxHTlByQUpfMndsb1pJVk9IdkFXd3NRdzBrZXNyTUN4Q2FaNHVTczdoTHNVVmVzVHhIWVVLdnY0VVBocGFJNXBlbnc3cVVOQllsQXVsb3cwWmFIS3ZVLWlHUHZyTzFKLTN1RmMtcjYtQdIBkgJBVV95cUxPUm5CZktHOGxjaVlpVWJNR3JJVlJla0tmamE5bXZnLWJaRDdmQlB0MG9WNmxrUjBMZE9lM2c2a3VTb2FrNGhnYWw4c2dIcEtWQ1hvNTZWWWZ5QTFXai1mNHpLLXRDV0xaUDRHQWhYX18tbFo1RVVuZ3YtS3FSc2tXRUVfakEwWmdQN2Y0ZGFrNkRrcmtBYzJrUGRkUUZUcnpoUmJlMi1XUkJEbDNNcWlZeHZYTXZMVlRJTnA1cTFZelN6b1dJd3pBNlhnV0lmMjR0cTZXMUdGY2xVNzVSVTI3WWZMMFkyRXZUQ1FTbFVXbUZtOEhNNnh0OG51cXN0eDBLbk9FS0VzNXkwUjRvV3VzV3Jn?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/IT2KLQL5HZFTPD3QGZ2Y3DQUYE.jpg?auth=feb422a46526371bdba8be5d9e523307c595663f3c2d0c9f44fc0ebd264e915a",
-   "sub": "empresas",
-   "id": "s29"
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "El BCE subirá los tipos de interés en diciembre hasta el 2,75% y las hipotecas volverán a encarecerse antes de acabar el año",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUU10NWRTMVJJR0JjWGJmQ1pncGI4MVdJSEw5cldWRW9BdmllVkdGM2JZV0RvRXh2T1hkWEczYnpMRzhOdWZTcmZ0SU8yNzFKYmhXRGVtVkY1aEtfRkd3R1pQWk56UFFsTVpqQkwtWEFnT3U5b3YwRVZ4U3pzX1F6aVNrQWpobmhQN0V6MlJqMEJpY1NJRnBCeURYZTZ4MGlrSS1ibUlLbW9EeFlSMU04eFZDQUNKUHFlMlBMMmlvUW5VYU9IU3hlVzBjVzlfbkZUY3RGdW5CV3kxcVYwN2Y1eHpuR3BFMmhLSXNZOGJMeHdDNGZUVVVoNdIBkwJBVV95cUxPUkgtTmQ1SV9WSkRGWmM3NTNkNnRrM2dYQk9HdXlzYV9HZDdNZ0FFTnEzTHpFcEp4VlhBbHlvdEY5R1hYeTVDWGw1RDNlelF0d2RKZXdpYnZ5YjJvSDBvSmlvUkdBTmdrN21UNXBPQmhHMEZsNWpPVUNLYzNMbWNzS1IwU3J0Y0d1RllLWkhwUEFRaE5FZDBLYnVzN1ljUzUwdGZLZkxLc2hOX3FCQzFlOFZYYmZPR1pZQWl3eXlGNmp4RjJOeE95MEdKc2h3c0xHZlgyWUNxX0d6VEljSGd6cTdEa2pUTVluY1djb0JkUktPUC1Uc3RaRGZaeTJMYl9meEZfUDRTbnhKSHZubzh4dUZaVQ?oc=5",
-   "source": "Infobae",
-   "date": "2026-12-16T04:30:00+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "BCE",
-   "sub": "bolsillo",
-   "id": "s30"
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "En abril de 2028 acaba mi contrato de alquiler, por lo que he pedido la prórroga extraordinaria de dos años. ¿Puedo solicitar después la de tres años?",
-   "summary": "Los lectores envían sus preguntas al consultorio de vivienda de EL PAÍS en colaboración con Legálitas",
-   "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-16/en-abril-de-2028-acaba-mi-contrato-de-alquiler-por-lo-que-he-pedido-la-prorroga-extraordinaria-de-dos-anos-puedo-solicitar-despues-la-de-tres-anos.html",
-   "source": "El País · Economía",
-   "date": "2026-12-16T04:30:00+00:00",
+   "date": "2026-12-16T04:40:00+00:00",
    "others": [
     {
      "source": "Cinco Días",
-     "title": "Alquilo un piso y una plaza de garaje por un precio global. ¿Puedo actualizar la renta de cada inmueble por separado?",
-     "link": "https://elpais.com/economia/vivienda/consultorio/2026-12-15/alquilo-un-piso-y-una-plaza-de-garaje-por-un-precio-global-puedo-actualizar-la-renta-de-cada-inmueble-por-separado.html"
+     "title": "La banca, en la encrucijada digital, debe mirar por los clientes",
+     "link": "https://cincodias.elpais.com/opinion/2026-12-16/la-banca-en-la-encrucijada-digital-debe-mirar-por-los-clientes.html"
     }
    ],
    "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/CUHCLO6IIZHXRG45WPRAWPF3CU.jpg?auth=1ff1dae85811042c6c75b6b78e77d1f5369dd4f32e820a91a9d2d9eb18212ef8",
-   "sub": "bolsillo",
-   "more": [
-    "Los lectores envían sus preguntas al consultorio de vivienda de EL PAÍS en colaboración con Legálitas"
-   ],
-   "id": "s31"
+   "image": "https://imagenes.elpais.com/resizer/v2/HDPQ5QJ5GRCMFB4D7KKUUBMBXQ.jpg?auth=cea0e613a934ec292d17e93cbefa9bc425fbabc8bb302af165f2541536fb37fb",
+   "sub": "mundo",
+   "id": "s29",
+   "ai": {
+    "esencial": "La opacidad informativa tras la caída de una gran red de pagos electrónicos ha dañado severamente la confianza de los usuarios.",
+    "porque": "La falta de claridad perjudica la reputación corporativa en un momento de plena digitalización de los servicios de pago.",
+    "contexto": "Los incidentes informáticos que paralizan sistemas financieros de uso cotidiano se multiplican, exigiendo respuestas rápidas por parte de las entidades gestoras. Con frecuencia, la prioridad de las corporaciones es minimizar el impacto público inicial en lugar de ofrecer explicaciones técnicas transparentes a los afectados, lo que genera desconfianza generalizada en la seguridad de las plataformas digitales.",
+    "cafe": "Cuando cae una red de pagos, tu tarjeta deja de funcionar en tiendas y webs, dejándote sin alternativa instantánea para comprar o mover tu propio dinero. Atenta a: cómo reaccionen los reguladores financieros para exigir compensaciones o protocolos de comunicación más estrictos.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "La vivienda dispara el IPC hasta un 11,5%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOXy1LblNlc2xRSDY0akVmZ3RlN3pGWllHYlZiZzdCVlFRc1BJZF9rNGpNNjdYZm1oNGRkT01kenp4Vi1rQWJDSHBMaFZSYy1xXzlnRENxbjR6MzhfbmtvTXFuSExRNWVzTDhueDMzRlFLWnZGdEZsNTVtX3dtd3p4M29MQ3NvZ0VoWFpaaWYyU2RZaXNobFlLdko3cWg0bTR3UGR2bEtKdWk0UkxYOUJETDA0by1TX3NFVzBnVU9TQkI?oc=5",
-   "source": "Diario Palentino",
-   "date": "2026-12-16T04:00:00+00:00",
-   "others": [],
+   "title": "Las claves: el problema de la deuda francesa no se resolverá fácilmente, con o sin sorpresas",
+   "summary": "El auge de Lisnard desafía a los extremos políticos",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-16/las-claves-el-problema-de-la-deuda-francesa-no-se-resolvera-facilmente-con-o-sin-sorpresas.html",
+   "source": "El País · Economía",
+   "date": "2026-12-16T04:40:00+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "Las claves: el problema de la deuda francesa no se resolverá fácilmente, con o sin sorpresas",
+     "link": "https://cincodias.elpais.com/opinion/2026-12-16/las-claves-el-problema-de-la-deuda-francesa-no-se-resolvera-facilmente-con-o-sin-sorpresas.html"
+    }
+   ],
    "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/VD4CCWOVRFN3LH4NTL2POD7DQI.jpg?auth=ccc21d43a271f9b5a50041cfc79a9f6d2a483537389873e3270110adf95d317f",
+   "sub": "mundo",
+   "id": "s30",
+   "ai": {
+    "esencial": "Francia afronta graves problemas de endeudamiento público que escapan a cualquier solución a corto plazo.",
+    "porque": "La inestabilidad financiera condiciona los presupuestos estatales y la prima de riesgo de toda la zona euro.",
+    "contexto": "El panorama político galo se complica con el ascenso de figuras locales que desafían tanto a la izquierda como a la derecha tradicional. La fragmentación parlamentaria dificulta la aprobación de ajustes fiscales profundos, dejando las cuentas públicas en una situación muy vulnerable ante los mercados internacionales.",
+    "cafe": "Los desajustes presupuestarios de las grandes economías comunitarias acaban repercutiendo en los tipos de interés de las hipotecas y en las condiciones de financiación estudiantil o laboral. Atenta a: los próximos debates parlamentarios en París sobre el techo de gasto.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "La UE diversifica sus suministros con una ofensiva dispersa pero sensata",
+   "summary": "Renuncia a imponer límites a las compras a un único proveedor y prefiere evaluar cada cadena de suministro",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-16/la-ue-diversifica-sus-suministros-con-una-ofensiva-dispersa-pero-sensata.html",
+   "source": "El País · Economía",
+   "date": "2026-12-16T04:40:00+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "La UE diversifica sus suministros con una ofensiva dispersa pero sensata",
+     "link": "https://cincodias.elpais.com/opinion/2026-12-16/la-ue-diversifica-sus-suministros-con-una-ofensiva-dispersa-pero-sensata.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/PXFEKS5WLJNHTJZB5H7FUAND5E.jpg?auth=613c5f34998da9810bb135f5a31ce4f863525325007a9204d03d4a51ca89b993",
+   "sub": "empresas",
+   "id": "s31",
+   "ai": {
+    "esencial": "Bruselas descarta fijar topes estrictos a las compras centralizadas y opta por auditar de forma independiente cada canal comercial.",
+    "porque": "Se busca blindar el mercado comunitario frente a futuras crisis de abastecimiento sin provocar tensiones innecesarias con los socios comerciales.",
+    "contexto": "La estrategia tradicional de buscar un único suministrador barato ha demostrado ser frágil ante tensiones geopolíticas y bloqueos logísticos globales. La Unión Europea ha optado por un enfoque flexible que examina los puntos críticos de cada sector industrial para evitar una dependencia excesiva del exterior.",
+    "cafe": "Esta descentralización comercial busca evitar que escaseen componentes electrónicos, ropa o medicamentos en los estantes de las tiendas o plataformas online. Atenta a: los nuevos acuerdos bilaterales que Bruselas firme este trimestre para asegurar materias primas.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Los nuevos billetes de euro son un aburrimiento",
+   "summary": "La propuesta aprobada por el BCE tiene un diseño agradable pero muy conservador que muestra una triste falta de ambición gráfica",
+   "link": "https://elpais.com/economia/2026-12-16/los-nuevos-billetes-de-euro-son-un-aburrimiento.html",
+   "source": "El País · Economía",
+   "date": "2026-12-16T04:30:01+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "Impecable pero conservador: los diseñadores españoles evalúan los nuevos billetes del euro",
+     "link": "https://elpais.com/economia/2026-12-16/impecable-pero-conservador-los-disenadores-espanoles-evaluan-los-nuevos-billetes-del-euro.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/ATX2YYDRYJHZXLATQCYBLLXUM4.jpg?auth=9557d4521edaf35eaebb438c6018749be2de0991af4928302f50b54d7d70e6ec",
+   "sub": "mundo",
+   "id": "s32",
+   "ai": {
+    "esencial": "El Banco Central Europeo ha aprobado un nuevo formato para el papel moneda que los expertos califican de conservador y poco innovador.",
+    "porque": "El diseño desaprovecha la oportunidad de modernizar la identidad visual de la moneda única europea.",
+    "contexto": "El organismo rector inició hace meses un proceso de revisión estética enfocado en la seguridad contra falsificaciones y en la aceptación ciudadana. Sin embargo, las propuestas seleccionadas han priorizado la continuidad gráfica y la sobriedad institucional frente a propuestas más arriesgadas y vanguardistas.",
+    "cafe": "Aunque uses cada vez más el móvil para pagar, estos billetes seguirán cruzando tus manos en efectivo durante años para pequeñas transacciones. Atenta a: la presentación oficial de los prototipos definitivos antes de su entrada en producción.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "es",
+   "region": "global",
+   "title": "Se agota el tiempo en la carrera por la ONU: el bloqueo de las potencias aumenta la posibilidad de un liderazgo interino",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdHB2V2JKbkF3ZzZTenJpUEhFQjFwVWJSSVkyQWRXaEVkd3NZd2dqR1FvakJUYlhIcjY4WGxSU2o3bnUyZEROR2lucHIyZ1d2NkR4RDg1WG05UFFMOVlOOHJJSHBBTXVtSDVtOWxESlowUGI0UEljbmp2dHl5ZS1tTC01dE83QlBLQkhRZWxQam9VRkJwQlVyT0ctSndEZ3hPWE1SUHFuVjlIeWlBOFQ1aVN3QzFldUIxaFdfRmh3OGJpanY1aDRoNUQ4bnRGN2M4b3o1Y180QUUxZjQ2bjNfcGhIcVB2cTNpN0tvbHJaUDR2SUhmbEQ2azVzWjbSAZACQVVfeXFMT1JUNG4xZ1ViRlhWN2JJTDJ0RjUweThHYkZSYWhodTJDT1Y1R1pPcURqSkU5MTlKMUhyd0tVRS1sd2hYNUo1NXFVa2o4XzVwZi1rX2JCX1pQdUVSY0U4b1kta0NpV2MyYjBEQVJBUFB4QnJ6eTAydThQb2xuUy1JUUJuQVg4TVc0SEtCclBNRXZsWUFxVGFrQ01GX2dSQ0p0WGdBeWMxR1VkSk03dFMtRWhjY3dyYzg3QXdBOXNZdzdXSXc0TUhxU0hHZk4zbTVsWlN3VWN5RTFPa3ZGczA4VVE5QkZYTTBvMmFoamptcEUtRVlKZWhXTmhLSFhqX2RnVTVPeE01OEp6Rk92VERHOEU?oc=5",
+   "source": "EL PAÍS",
+   "date": "2026-12-16T04:45:00+00:00",
+   "others": [
+    {
+     "source": "El Confidencial",
+     "title": "La carrera para dirigir la ONU depende ahora de un solo hombre: el primer ministro de Reino Unido",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZEZSMktyRDJYQ1F5UW04YlhpSnRqN0pZci1yNnAwUk9aeV9uODBLbGcxQWFEY3BrLWpiajhuWm5nWk16bGUteDI5U3kxQ0hBWU9LS2NrWHdrTzlMWldYdi1pXzhSRmw1N3VfUXpldUFOY2xuQmVxXzFWS3VaS1k5QTlnb3FZY0d3OEpWSnUxNWhybGlEM1FtaFFla0xhckRZYWg5SnFDakE2UlE5OFdIVzVzZlNGXzhQWVNF?oc=5"
+    }
+   ],
+   "score": 4,
    "image": "",
-   "inst": "Datos oficiales",
-   "sub": "bolsillo",
-   "id": "s32"
+   "inst": "ONU",
+   "more": [],
+   "id": "s33",
+   "ai": {
+    "esencial": "El primer ministro de Reino Unido retiene la clave diplomática para desbloquear el nombramiento ante las discrepancias de los miembros con derecho a veto.",
+    "porque": "Una jefatura temporal debilitaría la capacidad de intermediación global del organismo en plena escalada de conflictos bélicos y crisis humanitarias internacionales.",
+    "contexto": "La designación de la máxima autoridad de Naciones Unidas requiere una recomendación favorable del Consejo de Seguridad antes de someterse al voto plenario de la Asamblea General. Las cinco potencias permanentes —Estados Unidos, China, Rusia, Francia y Reino Unido— mantienen vetos cruzados sobre los perfiles propuestos, lo que ha paralizado el relevo ordinario. Ante la falta de consenso a pocos días de que expire el mandato actual, cobra fuerza el escenario insólito de designar un responsable provisional para evitar un vacío institucional absoluto en la sede neoyorquina.",
+    "cafe": "Si te interesa la diplomacia, la cooperación o los derechos humanos, esta parálisis muestra cómo el diseño de la posguerra mundial frena respuestas rápidas ante emergencias humanitarias o crisis climáticas. Cuando las grandes potencias no se ponen de acuerdo, la ONU pierde peso como árbitro internacional y los acuerdos globales quedan en papel mojado. Atenta a: la postura definitiva que adopte Londres en las próximas horas para evitar que se declare formalmente una interinidad en la Secretaría General.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
@@ -866,17 +929,17 @@
    "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
    "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
    "source": "BBC · US & Canada",
-   "date": "2026-12-16T03:32:21+00:00",
+   "date": "2026-12-16T02:02:13+00:00",
    "others": [
-    {
-     "source": "Financial Times",
-     "title": "‘The pure Trump show’: US rebuffs Ukraine in fractious G20 summit",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQalhRMGh0Nl9XclYxTkFGbmZWa3lIQlVYcloyY1JGOGZ3dGtWYllnQ1FfdHFfZjhLeVRtLUhULVNDYmRITmxsQjBOVzIwM1A0RW9hV3c0M3RCV1JpdWRCY2lFdkJGNkxoOFBCM3piR3lIWXI2b2xaZHE0UWdlZzB1dmlfV3k?oc=5"
-    },
     {
      "source": "BBC",
      "title": "Divisions over Ukraine overshadow Trump's G20 summit",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydGNiYTBMQjJhcW5BdjVhSXdRM2VaOE9Jc2xkTVFjNzB6ZnBXbmtMRXBwdjV4Ql9JdXA5NTlrb3A5N01id0dMdkZoNDFpUjBGY0M0OTRWVFRfLW8?oc=5"
+    },
+    {
+     "source": "The Jerusalem Post",
+     "title": "Donald Trump concludes Miami G20 summit, says that America is respected again",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43dnpfWXpRT0p5WFpKbEwwN3ZXNnZDbFBYLUJlUzFWRG5rdU1qdk5KTjMzbGY0enNMd1RDajlmcE5Pd0JLallZTU5Ba3RhdGowMy1scW5tdnJnaG1va1Rn?oc=5"
     },
     {
      "source": "NPR · World",
@@ -886,49 +949,12 @@
    ],
    "score": 4,
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
-   "id": "s33",
+   "id": "s34",
    "ai": {
     "esencial": "La cumbre de mandatarios mundiales sesiona rodeada de símbolos del emporio inmobiliario del anfitrión, incluida una estatua dorada recibiendo a las delegaciones.",
     "porque": "Desdibuja la frontera entre los negocios particulares y la representación del Estado, alimentando críticas éticas y tensiones geopolíticas en plenas discrepancias sobre Ucrania.",
     "contexto": "La elección del club de golf privado en el sur de Florida provocó controversia desde su anuncio por el evidente conflicto de intereses que supone utilizar dependencias comerciales privadas para eventos multilaterales de máxima seguridad. Desde la residencia presidencial insisten en que el alquiler y los servicios se facturaron a precio de coste sin margen comercial para la corporación familiar. Sin embargo, la puesta en escena y el rechazo a consensuar una declaración unánime sobre la guerra europea evidencian el tono personalista que rige este encuentro multilateral.",
     "cafe": "Imagina que el rector de tu universidad organiza un congreso internacional obligatorio en el hotel de su familia para promocionarlo mundialmente. Ese choque ético es el que suscita usar una cumbre pública para revalorizar una marca privada. En un foro donde se negocia ayuda militar o tratados comerciales, el escenario proyecta poder e intereses propios. Atenta a: si los líderes firman un comunicado final conjunto o si la cita concluye sin acuerdo explícito.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "us",
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · US & Canada",
-   "date": "2026-12-16T01:35:40+00:00",
-   "others": [
-    {
-     "source": "The Guardian",
-     "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTWVMZXpudEd0M29NTkxuTnpVREU0UVN3N0J2WGR6cGZVWi1xZTNkTVJJVnlKUVZpX3hjZGhtaWJkUEsxaDRYV3NNNUFzd3pzd2Z3Z1ZuN3Zoam9aNDB4dENqWkZCQWRuY3pGclZUc3k4RFFHY0w4VEJwTFlJTk96bnVxWWYtTlo2aUdlUkVzbWNGVHZiajlUVHhfZmNCektqaTVhQXV1MURKaXFFMjVTZVhoTkVoOEtFSW02R3FkQms1VWFoakNmOGJqQlRsYUdPUF9iYkIxSG51QXd6MFpTNDZLRlVHT0t4cFVnUDFB?oc=5"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss"
-    },
-    {
-     "source": "NPR · World",
-     "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-     "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-    }
-   ],
-   "score": 4,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
-   "id": "s34",
-   "ai": {
-    "esencial": "El presidente de EE. UU. intervino en la cumbre del G20 celebrada en Miami, donde reclamó a Ucrania negociar.",
-    "porque": "La postura agrava el debate internacional sobre quién es el principal obstáculo para detener el conflicto y aísla aún más las demandas de Kiev.",
-    "contexto": "El primer ministro británico y otros líderes europeos abrieron la cumbre criticando duramente al líder ruso por perpetuar la contienda e iniciarla como una operación de supuesta liberación. El presidente ucraniano, excluido del foro pese a sus deseos de acudir, agradeció el respaldo exterior frente a las presiones de Washington para ceder.",
-    "cafe": "Para una joven interesada en la geopolítica global, muestra cómo las alianzas tradicionales occidentales tambalean ante los giros de la política norteamericana actual. Atenta a: los encuentros diplomáticos de este martes previos a que EE. UU. ceda la presidencia del G20 a Londres.",
     "v": 2
    }
   },
@@ -977,7 +1003,7 @@
    "others": [
     {
      "source": "BBC",
-     "title": "Trump-Xi G20 meeting: What's at stake as they meet for the fourth time this year?",
+     "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WeTltN1E4T19zTjNNSHhoOE9Db0UyZ0N6TzdwaWFlUlhKY2Z3cDN2ZHh5T2M4azJwRkwwQlg1aXo4eUh3U2docC0waE1EV21nZkx6NnlQRTBXcTA?oc=5"
     },
     {
@@ -1018,7 +1044,104 @@
    "more": [
     "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
    ],
-   "id": "s37"
+   "id": "s37",
+   "ai": {
+    "esencial": "Donald Trump firma en el G20 acuerdos interinos con India y Vietnam que incluyen ventas de aviones Boeing y tecnología nuclear.",
+    "porque": "Washington busca rebajar aranceles bilaterales, reducir su déficit de 178.300 millones con Hanói e impulsar su industria agraria y de defensa.",
+    "contexto": "Las firmas en la cumbre de Miami alivian meses de tensión comercial. Con Nueva Delhi, tras haber elevado los gravámenes estadounidenses al 50% para luego bajarlos al 18%, el objetivo declarado es elevar el intercambio comercial anual a 500.000 millones de dólares hacia 2030. Con Vietnam, que rubricó compras por 19.200 millones de dólares, las negociaciones se desbloquearon en paralelo a la luz verde para una torre inmobiliaria de 916 millones de la marca Trump en su capital, proyecto del que el mandatario desvinculó su labor diplomática.",
+    "cafe": "Este tablero condiciona desde el precio de tus dispositivos tecnológicos fabricados en Asia hasta los costes logísticos de la ropa que compras. Cuando Estados Unidos pacta aranceles y desvía cadenas de producción fuera de China hacia Vietnam o India, altera el comercio global y los precios de consumo internacional. Atenta a: la fijación definitiva del porcentaje arancelario que Washington aplicará a las manufacturas vietnamitas tras este pacto preliminar.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "europe",
+   "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+   "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20…",
+   "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+   "source": "The Guardian · World",
+   "date": "2026-12-16T06:02:47+00:00",
+   "others": [
+    {
+     "source": "Politico Europe",
+     "title": "Burnham says UK bank withdrawals could be cut off by cyberattack",
+     "link": "https://www.politico.eu/article/andy-burnham-uk-bank-withdrawals-cut-off-cyberattack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "score": 2,
+   "image": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5a217212f774f0e72887a1faf1ea04ad",
+   "id": "s38",
+   "ai": {
+    "esencial": "El primer ministro británico ha alertado de que una ofensiva informática podría bloquear el acceso a las cuentas corrientes en semanas.",
+    "porque": "Existe el riesgo inminente de un apagón financiero masivo que deje a la ciudadanía sin poder retirar efectivo ni operar.",
+    "contexto": "Durante la reciente cumbre del G20 celebrada en Miami, varios mandatarios compartieron información sobre el incremento exponencial de la agresividad digital. Ante este panorama, el gobierno británico insiste en la necesidad urgente de elevar las defensas tanto en infraestructuras públicas como privadas para evitar escenarios de colapso monetario.",
+    "cafe": "Si un ciberataque tumba la banca online, podrías verte incapaz de sacar dinero del cajero para pagar el alquiler o la compra semanal de inmediato. Atenta a: las nuevas medidas de ciberseguridad que el Ejecutivo británico apruebe este mes para blindar cajeros y aplicaciones.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "asia",
+   "title": "New Zealand lays manslaughter charges over Pike River mine disaster",
+   "summary": "Police say a man has been arrested overseas and is awaiting extradition to face 29 manslaughter charges.",
+   "link": "https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Asia",
+   "date": "2026-12-16T06:00:47+00:00",
+   "others": [
+    {
+     "source": "Al Jazeera",
+     "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+     "link": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss"
+    }
+   ],
+   "score": 2,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d0d2/live/af340450-f8ef-11f1-8a7e-61ae51f7b93a.png",
+   "id": "s39"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "europe",
+   "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+   "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+   "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-16T05:09:41+00:00",
+   "others": [
+    {
+     "source": "Politico Europe",
+     "title": "What Europe wins from its big India deal",
+     "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/what-europe-wins-from-its-big-india-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "score": 2,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d15d32e84-1797068243.jpg?resize=1200%2C675",
+   "id": "s40"
+  },
+  {
+   "sec": "international",
+   "lang": "es",
+   "region": "global",
+   "title": "Así será la \"comisión Eisenkot\" que investigará los ataques de Hamás y ante la que testificará Netanyahu",
+   "summary": "Se analizará desde agosto de 2014 a enero de 2026 y el informe final debe llegar en dos años (habrá uno provisional en el plazo de un año).",
+   "link": "https://www.20minutos.es/internacional/asi-sera-comision-eisenkot-que-investigara-los-ataques-hamas-7-debera-tener-su-informe-dos-anos-netanyahu-testificara_7073755_0.html",
+   "source": "20minutos",
+   "date": "2026-12-16T05:00:00+01:00",
+   "others": [
+    {
+     "source": "El País · Internacional",
+     "title": "Israel y la UE escenifican el deshielo con la visita de Kallas, vetada por Netanyahu",
+     "link": "https://elpais.com/internacional/2026-12-15/israel-y-la-ue-escenifican-el-deshielo-con-la-visita-de-kallas-vetada-por-netanyahu.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/15/6b217952902853-19875804.r_d.325-148.png",
+   "more": [
+    "La jefa de la diplomacia comunitaria define el nuevo Gobierno de Eisenkot como una “oportunidad” para restablecer las relaciones. Es la primera dirigente internacional que visita el país desde el cambio, hace cinco días"
+   ],
+   "id": "s41"
   },
   {
    "sec": "international",
@@ -1033,7 +1156,7 @@
    "score": 2,
    "image": "",
    "inst": "UE",
-   "id": "s38"
+   "id": "s42"
   },
   {
    "sec": "international",
@@ -1050,118 +1173,22 @@
    "more": [
     "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song Sweet…"
    ],
-   "id": "s39"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "us",
-   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-   "summary": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · US & Canada",
-   "date": "2026-12-16T03:00:46+00:00",
-   "others": [],
-   "score": 2,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f359/live/ee38cbf0-f8fd-11f1-ad60-719e4f161e76.jpg",
-   "more": [
-    "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women."
-   ],
-   "id": "s40"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "europe",
-   "title": "Farage plots fightback with ‘big bang’ candidate reveal",
-   "summary": "The Reform UK leader wants to announce 250 of its general election candidates in January.",
-   "link": "https://www.politico.eu/article/nigel-farage-reform-uk-candidate-reveal-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "Politico Europe",
-   "date": "2026-12-16T03:00:00+00:00",
-   "others": [],
-   "score": 2,
-   "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/15/GettyImages-2303659184-scaled.jpg",
-   "more": [
-    "The Reform UK leader wants to announce 250 of its general election candidates in January."
-   ],
-   "id": "s41"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "europe",
-   "title": "All that’s left of Macron’s ambitions for the EU is to seal a budget deal",
-   "summary": "An agreement would be the French president's last chance to consolidate his pro-European legacy.",
-   "link": "https://www.politico.eu/article/emmanuel-macron-seeks-eu-budget-deal-presidential-legacy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "source": "Politico Europe",
-   "date": "2026-12-16T03:00:00+00:00",
-   "others": [],
-   "score": 2,
-   "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/15/GettyImages-2309282879-scaled.jpg",
-   "more": [
-    "An agreement would be the French president's last chance to consolidate his pro-European legacy."
-   ],
-   "id": "s42"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "us",
-   "title": "US Border Patrol agent charged with murder of Alex Pretti",
-   "summary": "US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-16T02:56:01+00:00",
-   "others": [
-    {
-     "source": "The Independent",
-     "title": "Immigration officer charged with murder in killing of Alex Pretti",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTU5mVDllYjdpQ1JBZ3BtRGxnN1VEYVFCTVJ3cXlHcktpaHROVjlvQ0RkcFpIZHFEMzBwRmkzbldDNHJoa3hGTmttd3RzdVdjRnF3S3lHRmFja1ZDTWpIWHRKRjhYYnVXem9ZNVZ1am5oU2tXaHlETEgwQTJPLWxJeXJPVDluRy01eXVJSmh0QjJId3p3NlN2aWsyRlNtVE1GZzJzYl85bmJUcU93T3hPeDBJNzhiSzR6NF9xSzk5bWdEMXVaYkdmRU1n?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797389684.jpg?resize=1620%2C1080&quality=80",
    "id": "s43"
   },
   {
    "sec": "international",
-   "lang": "en",
-   "region": "europe",
-   "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-   "summary": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the country – hours after Marco Rubio and JD Vance were pictured bantering…",
-   "link": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-   "source": "The Guardian · World",
-   "date": "2026-12-16T00:37:55+00:00",
-   "others": [
-    {
-     "source": "Politico Europe",
-     "title": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
-     "link": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-    }
-   ],
-   "score": 2,
-   "image": "https://i.guim.co.uk/img/media/cb6cab3ddabc95e1c14d26023bf7429eb60503f2/0_242_1171_936/master/1171.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=330c7d0f279d5e5b823c2fd4eac47555",
-   "id": "s44"
-  },
-  {
-   "sec": "moda",
    "lang": "es",
-   "region": null,
-   "title": "Iván Campaña adelanta las tendencias de invitada de 2027: “La moda flamenca no necesita renunciar a su identidad para ser contemporánea”",
+   "region": "europe",
+   "title": "El Consejo de la UE y el Parlamento Europeo pactan el euro digital y la protección del efectivo",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRkpNS0NyS3J3Q3NHZ3liTUV1SEJTY0MtYkdscGw2X2t5NDF0MkFHaGNNMzkwR3BLeEd0WUNESmNHUVZHNlVSNEZSWWRyNGRaOGU1VWUzZ0d4aWE0QWg5QVJDZjFGQl9XM2liZkl2d3MxWTFQeW40bU9WcDg3bkRoZXJiaDlvWUNibWZ5QUJybnVJTVRPeVJwSkNnMHNfamJERnFhRNIBrAFBVV95cUxQQTF3SEEzWnRaaEtRZ21ERWV5RTBoSVlHbG9sbmJQVk5fX1R2ejRtS091SU5TUUZGXzZzU1VBS1JLeGplRG05Y0RPQ3hlYmEtQTJCVUQtMXUzNmhYZlRocEgtS3E0dXJrRzZPdVlBM3V1MWhuOVQyMTM2c3BjWjZTMkhUTHc2Q2ptalo2UmpvUVctODIyX3F4anFUVDBvM215dnZqUzZwNUhXNmR6?oc=5",
-   "source": "ABC",
-   "date": "2026-12-15T13:52:45+00:00",
-   "others": [
-    {
-     "source": "noticierotextil.net",
-     "title": "La moda flamenca viaja en góndola",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0V2tncmNZS2c3RGR4akVOZlhpMHRoTS1ocnN3WGVvZDlsbXZyRkRuakItaU5Tcm9HVldqWnRiUGNfYnJVazdvd202dEU4WmlIMHl4eUJrdHhhcGdhTjlTcmdaMXBsNnV2ZU9mU1FWbkNnUW94bXc?oc=5"
-    }
-   ],
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0llWlIzM3ljeS1aR2VCLTV6S2s0NU9Md0V5cW5MM1g0cDd2SnRWNjY2ek8zNlFwNlBXbU00cjRUdHB0d3g1TVZXa3NlT0w2Z0VYbVhOcGRvWkZUeEZ5cy1VYVJTMzZ5Y1BZdUVHbXQ3Wk9WWDZ0OXAycEVtV3BWQXJwMHF0eTV0TnFoOXlMTDJYcE4wemlhaDkxbmRpcGExcW5sQ2pZRnFFQQ?oc=5",
+   "source": "esmartcity",
+   "date": "2026-12-16T03:26:23+00:00",
+   "others": [],
    "score": 2,
    "image": "",
-   "id": "s45"
+   "inst": "UE",
+   "id": "s44"
   },
   {
    "sec": "moda",
@@ -1184,7 +1211,7 @@
    "more": [
     "La actriz madrileña encabeza el reparto de una ambiciosa producción de la plataforma de streaming"
    ],
-   "id": "s46"
+   "id": "s45"
   },
   {
    "sec": "moda",
@@ -1207,17 +1234,31 @@
    "more": [
     "La responsable de los coloridos looks del gran hit de Netflix habló en exclusiva con ‘Vogue’ sobre la sexta y última temporada y de todo lo que pasó en The Last Runway, el desfile homenaje al universo de la serie, celebrado en el Grand Palais"
    ],
+   "id": "s46"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "La marca de moda 'low cost' que triunfa en Italia abre una nueva tienda en Madrid",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUzVtUFlseEprdmc1d0lWcnJZRmJ0cXBDaEgtMm9kTXkxd2otMVY1Q0wtNXFnLVJ6V1owd1pVdkFZWHdWSFg5eTgwOVdLZGt4LXhQODVXbDVEdXB3SFNMMWt4MUVPa2Z4dGMxV3h6Z2dCNXBqWksxWndxTGhHY2lEMTlXdG9TRUZFYm1XMmpBWFppUV9HMUxnYXJvSlJ4VjNpU2VDa21SZEFQcnNvXy1BdDVzRUhsS1NPOFNTY1RGbnowdlhhdkNVS0c0ekQwUGV6RUJTOEpIOFk5SG5FZ01SclJLM1lXelI2OFRtTXdtNW8?oc=5",
+   "source": "Time Out",
+   "date": "2026-12-16T06:00:00+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
    "id": "s47"
   },
   {
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Mango tiene el cárdigan de punto perfecto para llevar con vaqueros, faldas y pantalones.",
+   "title": "10 preciosos vestidos de elegancia silenciosa de Zara que quedan ideales con botas altas",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFZOdEp6bDkwcmVGYUtDblM5MDJrRi1EZFBMeGZOM0ZUTVFXZy1rNE1kVjZPRDBYRGw1QzN5d3RDZVJrZXdxa1VSNHVJWVZYMzlZV0lOUnhmeHN4T3o1WWlDbmY5TkVUV3N1V0hwdG9yeTdBV0c1ZW5ENWtSMnlCdWNFRDFMLTJfdE14QURwcldnWV9tMmJJYlpDellIMlJONklkYUpCVklxZTdMMzlEb1VQeWFHSHh2TVlQX3BSQzk3LWJMdWIwbVI2cjRmRUVvWWMyZtIB2gFBVV95cUxOcG5EMWVPX0pwVVQ4cGJERmVCVzJ3OGVIbXNybndaZUFoVnRZM0V1LW1zd2hMZXVWTzl3cU1UcE1Jc2VHUThQRkFkTjlPQkt3N0U2VHd5ajZ5M3FrZ0xnQmlUVHdRM0xDZGlfSzZiYXVFLWM3TEF2ekdCLTM1OUVLN3lMRHp0bzAxTzMwS0lkWlc4MzVWVlhRX1J5VmJaNUZtZDg4bjFVek1DaHhTVlhzUTRJcE0tbE5DZW5XU3dpM2JoWklHT2Q4QzJ1ZmlVRDNhZjVpNTM0ZTluUQ?oc=5",
-   "source": "MUNDIARIO",
-   "date": "2026-12-16T04:33:31+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVTdpTENPZDZxRU9EeUxjLWVubnk2U2M1eEpjTXp4VlB1VVFmUlhwVXJob3ZEakg4elUyYmtWWkRQWUh0ZjNSblpkdXM2YXdwZThBRG5memJRUi1SaS13LU0zVUZRS0FWd3JjemVDOTlOREhsckNRclJ2RkRqakdRZWc2aGVvSGJwd195cW1aUU11Z0pyNjdrNkpBWQ?oc=5",
+   "source": "ELLE",
+   "date": "2026-12-16T05:58:02+00:00",
    "others": [],
    "score": 1,
    "image": "",
@@ -1227,11 +1268,11 @@
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Las tres grandes firmas que estuvieron a punto de vestir a Penélope Cruz en 'La bola negra'",
+   "title": "Ni Zara ni Mango: las tiendas donde compran las expertas de moda sus looks de fiesta",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSEZSZjZCU2N6b0pFTC1fWHh6VllLZGRkYXIybjVCWjBUZFNDdUxZZDZRbkRvM2hBWmlxUE1McFNkeUQyVGRhaTVhTkN1cjlPYkxHQVFqZ3VPSE9rcG5vM1k2RnFGaTV3YUNwc3paekRkNnI2UWJCYjVrMG9aTFJxYUVXT3pEaDJ2d3pJMGdRODZlSmNVQUNXMTE1SllPZkMtbnIwdzFQbmdzZVVmMDlRLW5pVEtUc3N4eHdOLUpMTkVuRVRLWm5lQzFEbF8?oc=5",
-   "source": "Vanitatis",
-   "date": "2026-12-16T04:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY09naktIMGt5eWFJSlJhWF9zSXZzcFRHQ0Z2Sm5fR0I2Smgyam5PRU1OWmVNUHZ0NWREUnZLVExRM1lka2QzVkt2di1OZTRTQ3dYTFlUb1lodW9adEtibEpOMDZYanBCYzY5cE05MFVCZ2NWbS1zWTBNSDg4STBYRVRwOE1RanRQUFNQSUktWHJvMEU1Yy1oWW50ZEFZQQ?oc=5",
+   "source": "Cosmopolitan",
+   "date": "2026-12-16T05:35:37+00:00",
    "others": [],
    "score": 1,
    "image": "",
@@ -1241,11 +1282,11 @@
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "La nueva era de Zendaya en la moda: el audaz look que combinó una pieza rígida con pantalones anchos",
+   "title": "Maia, CEO de una firma de moda de Euskadi de los 90: \"Lo sostenible cuesta más, pero es nuestra identidad\"",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaTZoUjhOVG1GbDk2Rk8zTzMyZFpqV2RVeDdjLXNhS25pbTRLZjhDR1Z6dGdLQ2ZZaVQxaGEyVTJxZFVzZnktdXBYMEJTNXVfN0NFNjFoa1BCRWxyb3BhWkNtbGltRU0zVUJZRkU5YURqcHExRFdqaUs3RGxneUg5a05OMkFhT2stNXpndFVjcmM5LUlQNlBLMnk1aTZtMWpNTlQ3S1dERjBMYldabkhCb21xMk1Lck5zdC1SeVE0YW9WTWZzdWI2d3RfaHViOXFpSnhBSzM1NE1wSV9yY1VJ0gH6AUFVX3lxTE14VHh5TXp5YWttejlER0h6Q0lVSFFkbmJRc1MyZXVrT1VsTjVyMy1wYlFPVi1mMHEyZEZpNTlPM1dYUkdKTzlUOXVma2hXSVVtUm14LW5IZnQxOEVxWmNqaDVtXy0xTUhtSU1iNUFjYVhHMElZVjJWSGhFSlFFNEtvd1gtWjQ1TjZqdjJSaVVYLVpMdEZGcXYxa3g4ZW9WSnVWZHpQdGZKUkladTZVYkR5WFpJellCZi1vXy1uQjN3VWFubVhVRXlPT050aXM2RGhjaEVaQ09jUGhHQ2UzN09OcUZuTndDOHJ0N2ZVOUlfUm1zY0duOHlvUmc?oc=5",
-   "source": "Infobae",
-   "date": "2026-12-16T00:34:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaldqLTRmX1BJUkNZVzhSbnJkX0sycjlXc3pLQUxfcHNhUDFVRm5HczhKQzhmVURoSDJjalJPX2RjVjFYd0pkb211al9KYUhCYV94M1NRVzR0WE5RV2hxNGt3Q0hzQmQ5SFNYcjNQNS1POU5lNElTZFB5cG9PMXV6Qkx2dWdScm9yS1hBb3B4Q3RmcGVjWlN5U1R3RUlGczJYYzVXS2g2MGI3MmtLZ3FrUEdJMUV3RlZCd2pOT0tSTURyd9IBxwFBVV95cUxNVWFkd3BEOVowNHczWm80WlRwbk10dURMUlpfMWJTLTdXTE1neGhLZ3FCN2lLT3VvSzA0Uk14MGZPaFk5QzluTVlLeGRSYllEQUtrMmFNemxuZFVIaGY5RmpHYTlVbXVrbnU4ai1jY2VWeFVqQ1hFUlJDZTRjRW1ScFpXX29YZDVTeWoxb2V2U0RKNC1uN0s1T3Zkc3NVczNRVy0wZVNnWnlaNkxHQ0RWQUdhVndfVVZnZkIyemg4YWRCOTZPQ2dr?oc=5",
+   "source": "Crónica Vasca",
+   "date": "2026-12-16T05:00:00+00:00",
    "others": [],
    "score": 1,
    "image": "",
@@ -1266,10 +1307,6 @@
    "size": "m"
   },
   {
-   "id": "s22",
-   "size": "s"
-  },
-  {
    "id": "s33",
    "size": "s"
   },
@@ -1278,11 +1315,15 @@
    "size": "s"
   },
   {
-   "id": "s23",
+   "id": "s13",
    "size": "s"
   },
   {
-   "id": "s1",
+   "id": "s22",
+   "size": "s"
+  },
+  {
+   "id": "s23",
    "size": "s"
   }
  ],
@@ -1296,10 +1337,10 @@
    "sec": "international",
    "show": "Global News Podcast (BBC)",
    "spotify": "https://open.spotify.com/search/Global%20News%20Podcast",
-   "episode": "Russia and Ukraine begin largest prisoner exchange",
-   "link": "http://www.bbc.co.uk/programmes/p0ptdf2t",
-   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptdd5f.mp3",
-   "date": "2026-12-15T15:58:00+00:00"
+   "episode": "G20 wraps but AI and Ukraine divisions remain",
+   "link": "http://www.bbc.co.uk/programmes/p0pth197",
+   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pth15r.mp3",
+   "date": "2026-12-16T05:44:00+00:00"
   },
   {
    "sec": "international",
@@ -1310,10 +1351,10 @@
    "sec": "economia",
    "show": "La Primera de Expansión",
    "spotify": "https://open.spotify.com/search/La%20Primera%20de%20Expansi%C3%B3n",
-   "episode": "Grifols, Acerinox, Redsys, hipotecas y nuevo euro",
-   "link": "https://shows.acast.com/la-primera-de-expansion/episodes/grifols-acerinox-redsys-hipotecas-y-nuevo-euro",
-   "audio": "https://sphinx.acast.com/p/open/s/6a2934a3ec7c103dcafc05f5/e/6b20d9aa9c406a8a00a4f5b8/media.mp3",
-   "date": "2026-12-15T06:09:46+00:00"
+   "episode": "Ferrovial, Edmond de Rothschild, los Falcon, el G20, pesca, TSMC y Nvidia",
+   "link": "https://shows.acast.com/la-primera-de-expansion/episodes/ferrovial-edmond-de-rothschild-los-falcon-el-g20-pesca-tsmc",
+   "audio": "https://sphinx.acast.com/p/open/s/6a2934a3ec7c103dcafc05f5/e/6b222e3f3453b83326c6a802/media.mp3",
+   "date": "2026-12-16T06:22:54+00:00"
   },
   {
    "sec": "politica",
@@ -1330,12 +1371,12 @@
   {
    "name": "Google Noticias · España",
    "ok": true,
-   "items": 34
+   "items": 32
   },
   {
    "name": "Google Noticias · Economía",
    "ok": true,
-   "items": 30
+   "items": 28
   },
   {
    "name": "Google News · World",
@@ -1360,17 +1401,17 @@
   {
    "name": "El Mundo",
    "ok": true,
-   "items": 26
+   "items": 25
   },
   {
    "name": "El Mundo · Economía",
    "ok": true,
-   "items": 16
+   "items": 15
   },
   {
    "name": "elDiario.es",
    "ok": true,
-   "items": 36
+   "items": 37
   },
   {
    "name": "La Vanguardia",
@@ -1385,7 +1426,7 @@
   {
    "name": "20minutos",
    "ok": true,
-   "items": 33
+   "items": 36
   },
   {
    "name": "Expansión",
@@ -1395,37 +1436,37 @@
   {
    "name": "Cinco Días",
    "ok": true,
-   "items": 30
+   "items": 29
   },
   {
    "name": "BBC · Europe",
    "ok": true,
-   "items": 11
+   "items": 8
   },
   {
    "name": "BBC · US & Canada",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "name": "BBC · Asia",
    "ok": true,
-   "items": 11
+   "items": 10
   },
   {
    "name": "BBC · Latin America",
    "ok": true,
-   "items": 3
+   "items": 2
   },
   {
    "name": "BBC · Middle East",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "name": "BBC · Africa",
    "ok": true,
-   "items": 7
+   "items": 5
   },
   {
    "name": "The Guardian · World",
@@ -1435,7 +1476,7 @@
   {
    "name": "Al Jazeera",
    "ok": true,
-   "items": 25
+   "items": 24
   },
   {
    "name": "NPR · World",
@@ -1450,7 +1491,7 @@
   {
    "name": "BBC · Business",
    "ok": true,
-   "items": 16
+   "items": 17
   },
   {
    "name": "Vogue España",
@@ -1465,12 +1506,12 @@
   {
    "name": "El País · Internacional",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "name": "The Guardian · Business",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "name": "The Guardian · Technology",
@@ -1490,7 +1531,7 @@
   {
    "name": "BBC · Technology",
    "ok": true,
-   "items": 7
+   "items": 9
   },
   {
    "name": "El País · Tecnología",
@@ -1505,12 +1546,12 @@
   {
    "name": "Politico Europe · Politics",
    "ok": true,
-   "items": 10
+   "items": 11
   },
   {
    "name": "BBC · Politics",
    "ok": true,
-   "items": 13
+   "items": 12
   },
   {
    "name": "El País · Política",
@@ -1549,8 +1590,8 @@
   },
   {
    "name": "Google Noticias · ONU y OTAN",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "items": 4
   },
   {
    "name": "BCE · Comunicados oficiales",
@@ -1565,12 +1606,12 @@
   {
    "name": "Podcast · Global News Podcast (BBC)",
    "ok": true,
-   "items": 295
+   "items": 296
   },
   {
    "name": "Podcast · La Primera de Expansión",
    "ok": true,
-   "items": 1482
+   "items": 1483
   }
  ],
  "ai_engine": "generativelanguage.googleapis.com · gemini-flash-lite-latest"
