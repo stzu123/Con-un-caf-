@@ -1,0 +1,1385 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T05:05+00:00",
+ "headline": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+ "headline_sec": "international",
+ "sources_ok": 47,
+ "sources_total": 49,
+ "stories": [
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Restablecido el AVE entre Madrid y Andalucía tras caer un árbol en una catenaria dos días después de reabrirse la línea",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZHZNRmo4R0g0U3g4R2Z5c3dNdkU4Z0p0ZEViSldlaWYwcjVWeVhrMlZ5NjRDVnNfS2x6bnk2N2Fud2IwaVB6OWozQTFSc0hFc0xkZ0lLdjJENFBsNS1WbTJXamZsQ0FoZ2xDRnJUQjVwblMxWDNMLS1FWG5fWEYwQmk2cEJEb2lrSm9BdVdDdk1VTTJvSWR4OGVaU2JBcHFo0gGmAUFVX3lxTE1fcW1RVG9vVVdIN1BfUlpMMkRrNDJXVExpdkZISmNRTmNfbmp1RDE1Nkczb1FQRmprUzFNdllETHgycHRNb0VsRDhRallOS0FDWXZvUENVY0dDZHd1VkI0Z0NCd09YRC1VRWZWVWJMbUp4NWQxTDVna2hvbVBPd3pRalNjdzU5bENoWnpjb2ZYc2VoT1FXOHpwLUZVd0xQcFlWekpPSkE?oc=5",
+   "source": "Diario de Sevilla",
+   "date": "2026-12-20T14:26:49+01:00",
+   "others": [
+    {
+     "source": "El Mundo · Economía",
+     "title": "Una incidencia en Torrejón de Velasco causa detenciones y demoras en la alta velocidad de Madrid con Andalucía, Comunidad Valenciana y Murcia",
+     "link": "https://www.elmundo.es/economia/empresas/2026/12/20/6b27d60ce4d4d8d5528b4580.html"
+    },
+    {
+     "source": "El Mundo · Economía",
+     "title": "Restablecida la alta velocidad Madrid-Andalucía tras un corte por la caída de un árbol sobre una catenaria debido al temporal Diane",
+     "link": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html"
+    }
+   ],
+   "score": 3,
+   "image": "",
+   "more": [
+    "Están afectados los trenes de larga y media distancia Leer",
+    "Están afectados los trenes de Larga Distancia Alta Velocidad y Media Distancia Alta Velocidad que conectan Madrid con Puertollano y Andalucía Leer"
+   ],
+   "id": "s1",
+   "ai": {
+    "esencial": "Adif reparó el tendido eléctrico dañado por el temporal Diane en Torrejón de Velasco, normalizando los servicios hacia Puertollano, Valencia y Murcia.",
+    "porque": "El incidente reabre el debate sobre la vulnerabilidad de la red ferroviaria y la fiabilidad de las conexiones rápidas durante episodios climáticos adversos.",
+    "contexto": "El servicio se interrumpió por el impacto de ramas sobre la catenaria apenas 48 horas después de reanudarse la circulación en este tramo estratégico. El fallo en la infraestructura de Torrejón de Velasco provocó retenciones en cadena y demoras severas en convoyes de Media y Larga Distancia. La caída del árbol se produjo en pleno azote del temporal Diane, que afectó con fuertes rachas de viento a la zona centro peninsular y complicó las tareas de mantenimiento de los técnicos sobre el terreno.",
+    "cafe": "Un retraso ferroviario no solo arruina un fin de semana; puede hacerte perder una entrevista de trabajo, un examen universitario o una conexión aérea sin derecho a indemnización inmediata si se cataloga como causa de fuerza mayor meteorológica. Cada temporal pone a prueba una red que usas para viajar barato pero que depende de infraestructuras muy expuestas. Atenta a: los informes de mantenimiento de Adif y los partes meteorológicos si tienes previsto viajar en tren este fin de semana.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Esa cloaca",
+   "summary": "La guerra sucia del PP contra el independentismo catalán y Podemos sigue impune tras la sentencia de Kitchen",
+   "link": "https://www.eldiario.es/opinion/cloaca_131_13749912.html",
+   "source": "elDiario.es",
+   "date": "2026-12-21T02:27:20+01:00",
+   "others": [
+    {
+     "source": "ABC",
+     "title": "«A Maricarmen le ofrecieron comprar el piso, a nosotros la Sareb nunca nos dio esa oportunidad»",
+     "link": "https://www.abc.es/espana/andalucia/maricarmen-ofrecieron-comprar-piso-sareb-nunca-dio-20261221022720-nts.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://static.eldiario.es/clip/ea6d0e55-f435-4635-b8fe-20d9ef3816c5_16-9-discover-aspect-ratio_default_0.jpg",
+   "id": "s2",
+   "ai": {
+    "esencial": "La resolución judicial sobre el espionaje parapolicial a Luis Bárcenas deja sin castigo penal las maniobras contra formaciones políticas rivales.",
+    "porque": "La falta de consecuencias judiciales debilita la confianza institucional en la imparcialidad del aparato policial y la protección de los derechos democráticos.",
+    "contexto": "El caso Kitchen investigó el uso de fondos reservados y mandos de la Policía Nacional para robar documentación comprometedora al extesorero popular. Sin embargo, las pesquisas no derivaron en condenas por los montajes e informes fabricados contra dirigentes de Podemos ni contra líderes nacionalistas e independentistas en el marco de la llamada policía patriótica. Diversos sectores denuncian que la estructura de guerra sucia diseñada durante los mandatos conservadores concluye sin esclarecer totalmente las responsabilidades políticas ni depurar responsabilidades en los tribunales.",
+    "cafe": "Que el aparato del Estado se use para espiar a adversarios o inventar pruebas dinamita las reglas del juego democrático con las que creciste. Cuando votas, asumes que los partidos compiten en igualdad de condiciones y no bajo el sabotaje encubierto de ministerios públicos. Atenta a: si el Congreso crea nuevas comisiones de investigación parlamentaria o si se desclasifican documentos reservados que permitan reabrir causas en la Audiencia Nacional.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Caso fiscal general: indultada la verdad, el bulo sigue impune",
+   "summary": "La medida de gracia a favor de Álvaro García Ortiz hace justicia un año después mientras el doble fraude fiscal del exnovio de Ayuso sigue pendiente de juicio El Gobierno indultará este lunes al ex fiscal general del Estado Pocas veces un indulto hizo tanta justicia. El último consejo de ministros del Gobierno en funciones indultará en una horas a Álvaro…",
+   "link": "https://www.eldiario.es/politica/caso-fiscal-general-indultada-bulo-sigue-impune_129_13745624.html",
+   "source": "elDiario.es",
+   "date": "2026-12-21T05:01:22+00:00",
+   "others": [],
+   "score": 1,
+   "image": "https://static.eldiario.es/clip/a5c5288f-cf46-44c4-8d83-cb441b527ba7_16-9-discover-aspect-ratio_default_0_x1042y889.jpg",
+   "id": "s3"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Los indultos del último minuto, o de la vergüenza",
+   "summary": "En el del ex fiscal general del Estado, que se prevé aprobar en el tiempo de descuento, lo que hay es vergüenza y mucha opacidad por no haberlo sometido al escrutinio de las urnas.",
+   "link": "https://www.20minutos.es/nacional/los-indultos-ultimo-minuto-vergueenza_7075940_3.html",
+   "source": "20minutos",
+   "date": "2026-12-21T05:00:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/06/10/6a2983d225d6c5-44702710.webp",
+   "id": "s4"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
+   "summary": "20minutos accede al informe que aportó sobre la prórroga de la central nuclear, en el que indica que mantenerla disminuía el número de horas con riesgo de no poder responder a la demanda eléctrica. También que, aun con Almaraz funcionando, España necesita instrumentos para reducirlo aún más y para controlar la tensión de red y amortiguar oscilaciones.",
+   "link": "https://www.20minutos.es/nacional/ree-advirtio-aagesen-que-cerrar-almaraz-elevaba-riesgo-apagon-un-informe-donde-oculta-su-papel-para-controlar-tension_7074865_0.html",
+   "source": "20minutos",
+   "date": "2026-12-21T05:00:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/10/23/68fa5a661b93e.jpeg",
+   "id": "s5"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Enrique Arnaldo, magistrado del TC: \"La posición del Constitucional como árbitro ha quedado cuestionada\"",
+   "summary": "El magistrado del Constitucional y catedrático de Derecho ha publicado el libro 'El deporte en la literatura' (Espasa). Cree que el tribunal debe hacer el \"esfuerzo de recuperar la posición institucional\" que, a su juicio, ha perdido en los últimos años.",
+   "link": "https://www.20minutos.es/nacional/enrique-arnaldo-magistrado-tc-posicion-constitucional-como-arbitro-ha-quedado-cuestionada-ojos-ciudadania_7074427_0.html",
+   "source": "20minutos",
+   "date": "2026-12-21T05:00:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/16/6b22bc944719c0-05955783.jpeg",
+   "id": "s6"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "La banca española anticipa un freno en la concesión de hipotecas ante las condiciones más estrictas y el rally de precios",
+   "summary": "BBVA Research calcula que el encarecimiento de la financiación ha contribuido a contener las nuevas operaciones de crédito hasta un 1,1% este año.",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banca-espanola-anticipa-moderacion-hipotecas_7075316_0.html",
+   "source": "20minutos",
+   "date": "2026-12-21T05:00:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/18/6b252192769900-31681544.jpeg",
+   "id": "s7"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Descubre tu perfil de salud: ¿Qué dicen tus hábitos diarios sobre cómo te cuidas?",
+   "summary": "La alimentación, el ejercicio, el descanso y el bienestar emocional influyen en la salud. Te retamos a conocer qué aspectos de tu rutina puedes mejorar con este test.",
+   "link": "https://www.20minutos.es/salud/descubre-perfil-salud-dicen-tus-habitos-diarios-como-te-cuidas_7074344_0.html",
+   "source": "20minutos",
+   "date": "2026-12-21T05:00:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/16/6b22b0d588bc55-40675175.png",
+   "id": "s8"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Los profesores organizan cajas de resistencia, rifas 'merchandising' y colectas para mantener la huelga",
+   "summary": "El colectivo de profesionales educativos organizan rifas, conciertos solidarios y ventas de productos sobre la 'marea verde' para disponer de fondos adicionales y apoyar financieramente a los docentes que secundan los paros.",
+   "link": "https://www.20minutos.es/madrid/los-profesores-organizan-cajas-resistencia-merchandising-rifas-para-soportar-los-dias-sin-sueldo-mantener-huelga-madrid_7074382_0.html",
+   "source": "20minutos",
+   "date": "2026-12-21T04:55:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/16/6b22b66384af43-19291540.jpeg",
+   "id": "s9"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Josep Borrell: “Por experiencia sé que las primarias las carga el diablo y no suelen ser procesos pacíficos”",
+   "summary": "“El argumento de que necesitamos un liderazgo nacional fuerte para que los locales también lo sean no me convence mucho”, asegura el exjefe de la diplomacia europea y exministro con Pedro Sánchez y Felipe González",
+   "link": "https://elpais.com/espana/elecciones-generales/2026-12-21/josep-borrell-por-experiencia-se-que-las-primarias-las-carga-el-diablo-y-no-suelen-ser-procesos-pacificos.html",
+   "source": "El País",
+   "date": "2026-12-21T04:30:01+00:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.elpais.com/resizer/v2/JZIEFT77CRBVREUMYYTAMOR2AM.jpg?auth=71c3a786dadc70bd989ff0e0128869e3aa49aed25e8aff034865e51a0ae713af",
+   "id": "s10"
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "El Gobierno indulta este lunes al ex fiscal general del Estado",
+   "summary": "La medida de gracia para Álvaro García Ortiz se aprobará en el último Consejo de Ministros del año. El PP, indignado: “La condescendencia de Sánchez con el delito es enfermiza”",
+   "link": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
+   "source": "El País",
+   "date": "2026-12-21T02:38:51+01:00",
+   "others": [
+    {
+     "source": "elDiario.es",
+     "title": "El Gobierno indultará este lunes al ex fiscal general del Estado",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXBsZHZ4UFdReWtsYnM5VE5lSnMzNUttN1N6ZFNUNVVwWTMzUHFDOGk4MUVTM05feWlfNGk2ZHlubnVIZ2VEN2M0WmF1c3pkdVVDa2RZdmJvcGFyOFhyQ1hfeEdZT3FQT1JJekM5T1FIakluRENpRlFMLVI3VEsxY0xIbmJKM3BFYTVUQy1nRFpaX2NOMlNuNFhjVGNkYXN5SVE?oc=5"
+    },
+    {
+     "source": "El Mundo",
+     "title": "El Gobierno indultará este lunes a su fiscal general del Estado como último acto de la 'era Sánchez'",
+     "link": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html"
+    },
+    {
+     "source": "La Vanguardia",
+     "title": "El Consejo de Ministros indultará este lunes al ex fiscal general del Estado",
+     "link": "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html"
+    },
+    {
+     "source": "ABC",
+     "title": "Sánchez indultará a García Ortiz en el Consejo de Ministros de este lunes",
+     "link": "https://www.abc.es/espana/sanchez-indultara-garcia-ortiz-ultimo-consejo-ministros-20261221222702-nt.html"
+    },
+    {
+     "source": "20minutos",
+     "title": "El Gobierno indultará hoy al ex fiscal general Álvaro García Ortiz en el Consejo de Ministros",
+     "link": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html"
+    }
+   ],
+   "score": 6,
+   "image": "https://imagenes.elpais.com/resizer/v2/WQQV6X57ZRHQJM6E4RVCKXADAI.jpg?auth=e19ddbdc1fabacf43eb9d5734e7994c58632e0bf4b0d50ef04e2df809b1c463f",
+   "id": "s11",
+   "ai": {
+    "esencial": "El Consejo de Ministros aprueba la medida de gracia en su última reunión del año, un movimiento que ha provocado duras críticas de la oposición.",
+    "porque": "La decisión del Ejecutivo altera el tablero judicial y político, marcando un cierre de ejercicio muy tenso entre los principales partidos estatales.",
+    "contexto": "La medida llega tras meses de desgaste institucional en torno al poder judicial y las competencias de la fiscalía. Este trámite culmina una etapa marcada por la confrontación directa entre el bloque gubernamental y los grupos de la oposición, que acusan al Ejecutivo de erosionar los contrapesos democráticos y de utilizar las prerrogativas del Estado en beneficio propio.",
+    "cafe": "Cuando estudias oposiciones o derecho administrativo, este tipo de decisiones te recuerda cómo la teoría jurídica sobre la separación de poderes choca a menudo con la realidad política. Atenta a: la respuesta jurídica que puedan dar los tribunales o los partidos contrarios en los próximos días.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "Sánchez ultima la herencia a Feijóo",
+   "summary": "La nueva mayoría en el Congreso será la encargada de convalidar o derogar los reales decretos leyes que aprueba este lunes el Gobierno en funciones",
+   "link": "https://elpais.com/espana/2026-12-21/sanchez-ultima-la-herencia-a-feijoo.html",
+   "source": "El País",
+   "date": "2026-12-21T04:30:01+00:00",
+   "others": [
+    {
+     "source": "EL PAÍS",
+     "title": "Sánchez ultima la herencia a Feijóo",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUptUnRfOVJFUEpzazEwY1BDOWUzNXowd2JqUHcwYjFCUE9wdFg1UDk2NVp2TVE3LTlHTkFya24wY3p2X3MtRE9vMEdJVXV1dzZZZ0laRW02RExYWFczbW1QZ3FSZW9IVlRkcEpmSXNBdkR3YkJXUlFsR1FDRkF5d1AwY9IBlwFBVV95cUxNRVotTE1mUTVxSTNkQ2JEc2ZjX19KN3NUU3JPemxwcnRhTU9YX3VBVkh5MjZjN19kcTl2dEIxbFF2d3FrcUFPUWlkY09rRExlXzR6RE9ZTExQVjYwM2pXWmZ5dXJqNDJqNUt1RDRnU2EwSEZxSEV4amxpcGk3enBXNXBlVzVmWGpmWFZWd2dndHNEZV9meHV3?oc=5"
+    },
+    {
+     "source": "ABC",
+     "title": "La última peineta de Sánchez a la Justicia",
+     "link": "https://www.abc.es/espana/agustin-pery-ultima-peineta-sanchez-justicia-20261220231739-nt.html"
+    }
+   ],
+   "score": 3,
+   "image": "https://imagenes.elpais.com/resizer/v2/IDETGSFZ4NFRZKWEXR7G6OOISA.jpg?auth=8c68c27b7bd8f5bdf82bca4dcea9a1a6e3d95109a45f24f15cf6d527ce58ce10",
+   "id": "s12",
+   "ai": {
+    "esencial": "El nuevo hemiciclo surgido de los comicios deberá convalidar o tumbar las normas urgentes aprobadas este lunes por el Consejo de Ministros.",
+    "porque": "La correlación de fuerzas parlamentarias determinará la vigencia de las últimas medidas normativas del Ejecutivo saliente.",
+    "contexto": "El calendario político obliga al Gobierno en funciones a cerrar su etapa legislativa con un paquete de decretos que quedan pendientes de convalidación definitiva. Este mecanismo traslada la presión directamente a la Cámara baja, donde la aritmética de los partidos condiciona la supervivencia de las normativas.",
+    "cafe": "En las clases de derecho constitucional analizáis cómo el poder legislativo frena o convalida los decretos urgentes del Gobierno. Atenta a: los pactos de última hora entre los grupos parlamentarios para sacar adelante o tumbar estas normas.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "Hay un plan para cargarse la UE",
+   "summary": "De mayor a menor. De lo general a lo particular. Vamos a cerrar el año con inquietantes informes sobre la posibilidad de un incidente grave a escala mundial provocado por el descontrol de la inteligencia artificial. Directivos e ingenieros de esta nueva industria vienen advirtiendo desde hace meses que los riesgos se acrecientan a medida que se aceleran los…",
+   "link": "https://www.lavanguardia.com/politica/20261220/11712959/hay-plan-cargarse-ue.html",
+   "source": "La Vanguardia",
+   "date": "2026-12-20T19:08:49+00:00",
+   "others": [
+    {
+     "source": "BBC · Politics",
+     "title": "Briefings against King over Lords plan must stop, says No 10",
+     "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 2,
+   "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26fc0422b7e.r_d.570-292-0.jpeg",
+   "id": "s13",
+   "ai": {
+    "esencial": "El líder polaco Jarosław Kaczyński ha detallado una estrategia para debilitar la Comisión Europea y limitar las funciones del Tribunal de Justicia de la UE.",
+    "porque": "El proyecto soberanista busca transformar la Eurocámara en una asamblea de delegados nacionales, lo que amenaza con provocar una crisis orgánica comunitaria en el horizonte de 2027.",
+    "contexto": "La viabilidad de esta maniobra anti-institucional se jugará en una secuencia electoral clave que arranca en la primavera del próximo año con las presidenciales en Francia, continúa con los comicios legislativos en Italia y culmina en octubre de 2027 con las parlamentarias en Polonia. A esta presión política se suman las advertencias de altos cargos tecnológicos sobre riesgos sistémicos globales y la creciente vulnerabilidad digital, reflejada en incidentes recientes como el ciberataque sufrido por la empresa pública española Red.es.",
+    "cafe": "Si estudias derecho, economía o políticas, fíjate en cómo la arquitectura institucional comunitaria que conoces podría desmantelarse desde dentro mediante reformas legales impulsadas por bloques nacionalistas. Atenta a: los resultados de las urnas en Francia e Italia, que servirán de primer test para medir la fuerza real de esta hoja de ruta.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "Manos Limpias asegura que el Gobierno de Feijóo puede anular el indulto a García Ortiz",
+   "summary": "Según el abogado, el recurso de Manos Limpias permitiría al nuevo Gobierno aceptar la anulación del indulto, aunque la decisión definitiva correspondería al Tribunal Supremo.",
+   "link": "https://www.20minutos.es/nacional/manos-limpias-asegura-que-gobierno-feijoo-puede-anular-indulto-garcia-ortiz_7075963_0.html",
+   "source": "20minutos",
+   "date": "2026-12-21T05:35:15+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/15/6af994ca7b67d4-69034625.jpeg",
+   "id": "s14"
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "¿Puede la izquierda remontar 420.000 votos, la segunda diferencia más grande en 40 años?",
+   "summary": "La brecha entre bloques solo fue más alta en las elecciones generales de 2011; cuatro años después la izquierda logró el Consell, pero con cuatro años de margen y con un PP lastrado por la corrupción",
+   "link": "https://www.lavanguardia.com/local/valencia/20261221/11713300/izquierda-remontar-420-000-votos-segunda-diferencia-mas-grande-40-anos.html",
+   "source": "La Vanguardia",
+   "date": "2026-12-21T05:30:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b073c5070ded.r_d.3000-2000-0.jpeg",
+   "id": "s15"
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "42 meses de trabajo y 26,2 millones de inversión: la resignificación de Cuelgamuros que el PP y Vox pretenden meter en un cajón",
+   "summary": "El plan de ejecución de las obras, al que ha tenido acceso EL PAÍS, comprende más de 5.800 folios. El Gobierno defenderá “hasta el final” los derechos de los familiares de las víctimas enterradas allí sin su consentimiento",
+   "link": "https://elpais.com/espana/2026-12-21/42-meses-de-trabajo-y-262-millones-de-inversion-la-resignificacion-de-cuelgamuros-que-el-pp-y-vox-pretenden-meter-en-un-cajon.html",
+   "source": "El País",
+   "date": "2026-12-21T04:30:01+00:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.elpais.com/resizer/v2/VHKZ555ITVGBJCRGA675UVQ45A.jpg?auth=685330dffbb8f80a61f74b5c8bb7e60641fa8776a342d95771153c8ca77f616d",
+   "id": "s16"
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "Mariano Torcal: “El que se la juega de verdad en el gobierno de coalición es el PP”",
+   "summary": "El politólogo descarta que la polarización vaya a bajar y advierte de las consecuencias de las “charlas basura” de los líderes políticos que sugieren un pucherazo electoral",
+   "link": "https://elpais.com/espana/elecciones-generales/2026-12-21/mariano-torcal-el-que-se-la-juega-de-verdad-en-el-gobierno-de-coalicion-es-el-pp.html",
+   "source": "El País",
+   "date": "2026-12-21T04:30:01+00:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.elpais.com/resizer/v2/SOKWXFLKXNFWJLEZOR57K3RMZQ.jpg?auth=0549b0885c5c52c70057b56663d6e95bec3037ac8f2ea3429eeccdd9ff70ef41",
+   "id": "s17"
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "El PP se reafirma en su desconfianza con Sánchez: «El 99% de la documentación que nos han dado está en Internet»",
+   "summary": "Los contactos entre el Gobierno en funciones, PP y Vox sobre el traspaso de poderes han terminado convirtiéndose en una sucesión de reproches mutuos . Si el viernes pasado el Ejecutivo presumió de haber enviado «2.200 folios» a los partidos que aspiran a gobernar, asegurando que daban respuesta a todas las exigencias planteadas, este domingo –48 horas…",
+   "link": "https://www.abc.es/espana/pp-reafirma-desconfianza-sanchez-documentacion-dado-internet-20261220182408-nt.html",
+   "source": "ABC",
+   "date": "2026-12-21T04:20:41+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/20/1521787744-RGD6N1qOp6NTCuuZ2JZjfdN-1200x840@diario_abc.jpg",
+   "id": "s18"
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "Otegi saca pecho de los «enormes avances» en política penitenciaria con el Gobierno de Sánchez",
+   "summary": "El secretario general de EH Bildu, Arnaldo Otegi, ha sacado pecho de los «enormes avances» en política penitenciaria conseguidos durante el Gobierno de Pedro Sánchez, una de las principales reivindicaciones de la formación abertzale durante sus negociaciones con los socialistas. «Nadie puede negar que se han producido enormes avances, pero no porque ha…",
+   "link": "https://www.abc.es/espana/pais-vasco/otegi-saca-pecho-enormes-avances-politica-penitenciaria-20261220151456-nt.html",
+   "source": "ABC",
+   "date": "2026-12-21T04:20:37+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/20/1521257760--758x531.jpg",
+   "id": "s19"
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "El banco del Gobierno empuja a cien familias al desahucio tras vender las hipotecas a un fondo de inversión",
+   "summary": "Tener al Estado detrás de la hipoteca no ha servido de escudo social para decenas de familias de Aljaraque (Huelva), sino todo lo contrario: se ha convertido en la antesala del desalojo. En los últimos días han empezado a recibir burofaxes que las conminan a abandonar las viviendas en las que residen desde hace años. El ultimátum tiene su origen en una…",
+   "link": "https://www.abc.es/espana/andalucia/banco-gobierno-empuja-cien-familias-andaluzas-desahucio-20261221023000-nts.html",
+   "source": "ABC",
+   "date": "2026-12-21T02:30:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/corraless-RUpOXLjdpEfMshJn99zz3KI-1200x840@diario_abc.jpg",
+   "id": "s20"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
+   "summary": "El organismo supervisor busca mejorar el efecto disuasorio de su régimen de penalizaciones",
+   "link": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
+   "source": "El País · Economía",
+   "date": "2026-12-21T04:45:01+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
+     "link": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html"
+    },
+    {
+     "source": "EL PAÍS",
+     "title": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnF2VHRnaXJlMk0tdjVDZ2N4VUZLZFNXRXpzVTJsXzhHeGlfckwzZzBfNmdRaDdJWGcwNlpqN0V3alVoeUU1UVNZYzJIMlZFb3dvOU5LX3RvaWV0bnBvR3RNNXMwWXVBOXhDZkM3TzJ3TUxnaEhmMzY1bFJZWDdLanBhc1lLOVdIVlEtSV9UVExwaUhjMm1ydk9zV1dwNFM0Rzd5eTZ3djVKN09mYzhkOWdYWE1MTDRmZk5nRWVQQTRqVlNiLUtpOWhtVDlPUkh4ZVBXNExnb1RZZmtsZVV1LU9na9IB9wFBVV95cUxNOVZBcjlNQUhOeXNTTnZ1bFBsOWFPQlZVR05LOVBBUFBvQzFib2ZNZzd2NzRpTlQ3dkJvc3Z3Z2RFUGttVXpYWlM4WXdiN0FBcWJiRHpsV2pZUVhhUVM5bXpTckozYVhKQnFSckVTaTZXY01LcGVGOExnelRtdUd2SUlORnhjRVNRZnh1WE5ESXJnemttMkNpT0ZzYzlCYy1leWV1eGFhaHZWZ0JXemYzM2w0eGw5a1ZvdkNwc0pYZ3YwRnhaUFpxQjgtcjhkSnRTLXFfRTBpSkwtRmNBSE16TkNhZWFYWW56NDQ4Q3UtcmU1d3FuTWVV?oc=5"
+    }
+   ],
+   "score": 4,
+   "image": "https://imagenes.elpais.com/resizer/v2/7ZMOFC5JHZLZ5JPADAF35Z4LVQ.jpg?auth=a2bb7c595f8c3df085012c1421752b292049361926943519a0a5c3dee6ca38d2",
+   "inst": "Datos oficiales",
+   "sub": "bolsillo",
+   "id": "s21",
+   "ai": {
+    "esencial": "El supervisor bancario sopesa endurecer las sanciones económicas o incrementar la exposición pública de las entidades infractoras.",
+    "porque": "Se busca maximizar el impacto correctivo de los castigos para evitar malas prácticas en el sector financiero.",
+    "contexto": "Las autoridades vigilan de cerca el cumplimiento de la normativa por parte de las entidades para prevenir abusos a la clientela y fallos de gobernanza interna. Hasta ahora, el modelo se basaba en correcciones menos visibles o sanciones económicas que a menudo no disuadían con eficacia a los grandes actores del mercado.",
+    "cafe": "Afecta directamente a la confianza en tu entidad y a las comisiones o cláusulas abusivas que puedas firmar al abrir una cuenta. Atenta a: la decisión final del organismo sobre si prioriza el daño reputacional o los castigos económicos directos.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "El Oro devuelve ganancias mientras las expectativas de subida de tasas de la Fed limitan el alza pese a un USD más débil",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNa0VQRjY2bWNVMVF5bEFqTXVBX0E5U2JfdlZvMnp3cFU2RklHOUQ1djJ2SnFXUXJDeGdiRFBDQWJaV2M5UjFmeGJMSE5Fa2N2alFZTmhRMWpnMkF3RlFhcWpMdURJN0FRa0FWZ2JwX0xQVkVxd3JyTkpOTVUwT2daaGoweTRRT0xEZl9laHBuTjc0b3RGSFBuTjhrNENYeWN0WkVqY3A2eFNDOVFFTW5ZOGpRQklCbkM1akpITUZLZkdZWVZ3cWJCQmV5dS1ZeG5GZHFxN3VyM1BsZkNnZ044bG96Z3FDUHNoU3ZkcV91ZEdQT0FBTGE1S0llaWdaaFduS1lSaEwta3ZGUjA?oc=5",
+   "source": "FXStreet",
+   "date": "2026-12-21T04:44:53+00:00",
+   "others": [
+    {
+     "source": "DiarioBitcoin",
+     "title": "Trump expresa decepción con Warsh mientras la Fed vuelve a subir las tasas",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb3NjWFJ2RVpqeGhlQTNtNWQ4Q0dkRE41RlZRSEQwbmpXUUNvZ2FhWTdMdkdUODZFQXFHbnoxNnJIWkdDNW9uZGMzdU1aX2dBb0ZESFY1RUtqaktval9XRG1jdUNLLTNpOWJVeDBhTlNVUGxCVXB3Z3JKc1I0MDU5ZWNEaG9HWjdyTmpGdDE0V0dVN3B6dWtSUlVlZFRxcnd5M1JLNFNnXzRfeks5eE1XVEN6YnNmZlN5SnNZbg?oc=5"
+    }
+   ],
+   "score": 4,
+   "image": "",
+   "inst": "Fed",
+   "sub": "mundo",
+   "more": [],
+   "id": "s22",
+   "ai": {
+    "esencial": "El metal precioso recorta sus ganancias previas mientras las perspectivas de tipos de interés altos frenan su avance.",
+    "porque": "La fortaleza del precio del dinero frena los activos de refugio pese a la debilidad del billete verde.",
+    "contexto": "El mercado de materias primas reacciona con volatilidad a los mensajes de la Reserva Federal sobre el coste de los créditos. Las dudas sobre el rumbo de la política monetaria en Estados Unidos generan bandazos en las cotizaciones globales, alterando el atractivo de los valores tradicionales de inversión.",
+    "cafe": "Si te interesa el ahorro o la inversión en bolsa, verás que cuando el dinero es caro, los valores refugio pierden fuelle frente a la renta fija. Atenta a: las próximas actas del banco central estadounidense para ver si se confirman nuevas subidas.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "en",
+   "region": null,
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Business",
+   "date": "2026-12-20T00:40:33+00:00",
+   "others": [
+    {
+     "source": "BBC · Technology",
+     "title": "I asked an AI bot to make my phone calls. Here's what happened",
+     "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "UN set for caretaker leader: Here’s what we know",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZFBXWjZ0dzJOUXB3OUNIY2h6bUdTdVY4dkwxOEdiZ2MwXzdNQ0tmQ1UxOHJ3WkdMb3hPbUVPUjBremx3VEFFMEhodzIxdklWM3d0RUxVTjBpcGFtdUhWeHVqRUZFcl8xckVKYVVPRTZRMU1GZklURTJGMF94U1BTX2V4cTF3UjJfUFJiMEZMV25Hd9IBlwFBVV95cUxQcG9sT1FYU0ZpRHFXQklTS2pTUDdJTE9oUms4S1hQMVRrWldSRGxQeGlFNG5xUXduMV9mMmVPT1pReExTMVVVbUplM2o1b2lvYXhybVJmcFRZQTNTUExnWXpicDBxbnRtOGN5REM1LVh5U2E0TmZSeVdXSGtWRkpIRlZmQ3pWRTRwdzVjVUR6Nlgyc2JXMThZ?oc=5"
+    },
+    {
+     "source": "NPR · Business",
+     "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+     "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket"
+    }
+   ],
+   "score": 4,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+   "sub": "empresas",
+   "more": [
+    "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform."
+   ],
+   "id": "s23",
+   "ai": {
+    "esencial": "Más de 2,6 millones de llamadas automatizadas ya han sido gestionadas por asistentes virtuales en empresas estadounidenses desde julio.",
+    "porque": "El uso masivo de avatares telefónicos obliga a modificar los protocolos de atención al cliente y abre un debate legal sobre la responsabilidad de los usuarios.",
+    "contexto": "Las grandes tecnológicas han desplegado herramientas capaces de imitar voces sintéticas y dialogar en tiempo real con operadores humanos para realizar gestiones cotidianas. Las pruebas piloto demuestran su eficacia en tareas sencillas, pero los sectores financiero y asegurador ya advierten de problemas graves de seguridad a la hora de verificar la identidad de los clientes mediante contraseñas numéricas o datos postales.",
+    "cafe": "Te ahorra lidiar con esperas eternas para cancelar una suscripción o pedir cita, pero cuidado con delegar gestiones bancarias si luego asumes tú la culpa de un fallo informático. Atenta a: cómo adaptan las empresas españolas sus centralitas para bloquear o aceptar este tráfico artificial.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
+   "summary": "La cifra en la eurozona se eleva hasta los 313.081 millones, gracias al alza de tipos tras la guerra de Ucrania. Su retribución por parte del banco central dañó los ingresos de los Tesoros nacionales",
+   "link": "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html",
+   "source": "El País · Economía",
+   "date": "2026-12-21T04:45:01+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
+     "link": "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html"
+    }
+   ],
+   "score": 3,
+   "image": "https://imagenes.elpais.com/resizer/v2/N6ZXZW2EONOBJK7PWJUBNBHHPM.jpg?auth=d7b9762aa32583bef8035235567fc657c70d556e2529d3e9e52612905a6ae046",
+   "inst": "BCE",
+   "sub": "mundo",
+   "id": "s24",
+   "ai": {
+    "esencial": "Las entidades financieras de la eurozona ingresaron 313.081 millones de euros por su exceso de liquidez depositado en Fráncfort tras la guerra ucraniana.",
+    "porque": "Los fondos transferidos a la banca comercial recortaron directamente los ingresos de los Tesoros públicos, reduciendo el margen presupuestario de los Estados.",
+    "contexto": "El incremento de los tipos de interés para contener los precios provocó que el banco emisor europeo retribuyera masivamente los saldos ociosos que las entidades privadas mantenían en su ventanilla. Este mecanismo generó beneficios récord para el sector financiero español entre 2023 y 2025, al tiempo que las administraciones públicas vieron mermados los dividendos y retornos que habitualmente reciben de la autoridad monetaria para financiar servicios públicos y reducir deuda.",
+    "cafe": "Mientras tu cuenta corriente apenas te daba intereses y los préstamos o hipotecas se encarecían, las entidades obtenían rentabilidad garantizada y sin riesgo solo por guardar dinero en el banco central. Menos ingresos para el Tesoro significa además menos dinero disponible para becas, transporte público o sanidad. Atenta a: los próximos movimientos sobre los tipos de interés en Fráncfort y las presiones políticas para gravar extraordinariamente los beneficios bancarios.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "El Banco de España fía el avance del PIB a la IA y el resurgir de la construcción ante el menor consumo de ...",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNWc4MGl6cVpxX2lvVUt4NnZ6RW9nOTI1RVJnMTFURC1ZUEFPekFQWWpnbHJtOThWaWpWUVNYOUpTMXdXd0NsLVpMZmpvS2ZmMHZhNzVlVTBHSDRoS0R6RUd5bFZBUTVGZ1V0YmUwTnZ5V1ZjM2VFZ3RQaDY0ZlZVM19aTGRpZ1Z4TnRmdGJiaUMtbjlIbHRZeVV1Y3ZrU1JUMmc3SzZCdzc0RWE4SmNUbDMxd2Vubzg40gG-AUFVX3lxTE1UT1hSTmoxQS1KVjFRUXoyc2M5eFZONW9ZbzktTnpVckhJNnZLZ1ZFZkVoYWhQaFpfQWYxN0Nsb0JINkliSTBuc1pnZC02NDlBR1FKUUxLejRTMVo4RWdFX3FFeWExcWsyWnZzbXlXOHpDTmdCYjBvWl83S0ZPQzlxd2hYYV9YX094eFhOUnlJbV9BZ2NvZWl4WmdxRkw4dFhBMTBhS1dWY0xEekx4VDRNX1N4cW9tN3BTX2pWWkE?oc=5",
+   "source": "OkDiario",
+   "date": "2026-12-21T04:45:20+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "Datos oficiales",
+   "sub": "bolsillo",
+   "id": "s25"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Los europeos tenemos mucho que perder",
+   "summary": "Los logros sociales de la UE deberían servir para afrontar el auge de los ultras, la pelea por el presupuesto y el retraso en innovación",
+   "link": "https://elpais.com/economia/2026-12-21/los-europeos-tenemos-mucho-que-perder.html",
+   "source": "El País · Economía",
+   "date": "2026-12-21T04:45:01+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "Los europeos tenemos mucho que perder",
+     "link": "https://elpais.com/economia/2026-12-21/los-europeos-tenemos-mucho-que-perder.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/SRQI6TWKHRNTTBWN5WQQXCAW2M.jpg?auth=b3a9d157a7a7fe50548e3e645e977df297f4a675beee6140a5e99659f248fd99",
+   "sub": "mundo",
+   "id": "s26"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Patriotas por Europa, al servicio de Elon Musk",
+   "summary": "Apoyan los intereses del fundador de Tesla al defender una Europa fragmentada y más débil frente al poder tecnológico",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-21/patriotas-por-europa-al-servicio-de-elon-musk.html",
+   "source": "El País · Economía",
+   "date": "2026-12-21T04:40:00+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "Patriotas por Europa, al servicio de Elon Musk",
+     "link": "https://cincodias.elpais.com/opinion/2026-12-21/patriotas-por-europa-al-servicio-de-elon-musk.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/J4ARWWEF6FJANA4SCUOZGU7ODQ.jpg?auth=356ce872aa6ea92f31297fc50ad195f9e1b50d9a8e25b9c9e62cbd36b82b0606",
+   "sub": "bolsillo",
+   "id": "s27"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "El plan estratégico de Indra seduce a los inversores, pero depende de La Moncloa",
+   "summary": "El mercado premia los ambiciosos objetivos de la compañía, que están condicionados por las decisiones en defensa del próximo Gobierno",
+   "link": "https://elpais.com/economia/negocios/2026-12-21/el-plan-estrategico-de-indra-seduce-a-los-inversores-pero-depende-de-la-moncloa.html",
+   "source": "El País · Economía",
+   "date": "2026-12-21T04:30:00+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "El plan estratégico de Indra seduce a los inversores, pero depende de La Moncloa",
+     "link": "https://elpais.com/economia/negocios/2026-12-21/el-plan-estrategico-de-indra-seduce-a-los-inversores-pero-depende-de-la-moncloa.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/A3WPA5ZOGRB2NNCWCAMCXOWPUY.jpg?auth=f08f5d51cb9ac498b132cbbebafed67bd5bb316ce0104c74a65d2571693bb311",
+   "sub": "mundo",
+   "id": "s28"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "La IA no se queda sin chips, el desafío es la electrificación",
+   "summary": "La red eléctrica es hoy el verdadero límite del despliegue de la inteligencia artificial y, para el inversor, la oportunidad está en la infraestructura eléctrica",
+   "link": "https://cincodias.elpais.com/fondos-y-planes/2026-12-21/la-ia-no-se-queda-sin-chips-el-desafio-es-la-electrificacion.html",
+   "source": "El País · Economía",
+   "date": "2026-12-21T04:25:00+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "La IA no se queda sin chips, el desafío es la electrificación",
+     "link": "https://cincodias.elpais.com/fondos-y-planes/2026-12-21/la-ia-no-se-queda-sin-chips-el-desafio-es-la-electrificacion.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/XMEE67QCBBDNNP6UNIK2BL5NPA.jpg?auth=36a61327a6e51bc1149037df18db31d0dc3355dbe370bc0f0b002285c88af6c9",
+   "sub": "empresas",
+   "id": "s29"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "La Fed no está al rescate de la bolsa",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaGpQUndQM0NpRy01TlV3Q3ZYeThtNXlRbU9TRTJ1U2Z6NS1UNUN3VVdZT1NiMkhTNnhmd1lJbWVVbHpBZGxuQ1hkNjA2OHFvZDdjd0wwZnVva1BsLXdlQXdIMTNaZ1R1MFNGS2I2aDJPVFBaMGNvZTVGaXprN0VsVzRIVmlnWkV0SUdDSTNkOWdEMmhnZlhHVExueVlLd0k2TTdkRmNNR0hxSGZyVE5FMGdrX05rZnh6?oc=5",
+   "source": "El Confidencial",
+   "date": "2026-12-21T04:00:00+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "Fed",
+   "sub": "mundo",
+   "id": "s30"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Los futuros de Wall St se estabilizan ante la IA y la Fed",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaENGT3Uwamx1UVVsbHhMbVBYZDI4T0ZFZktlaU5DYXdBdl9KNWpwOFN4SjBRbHlkLTI1SFJmbVB0X0ZwV3doYlc5ZEVZTjhKVWJwckNIN28xMjVQMEZjRVJwSm5HNDFac0RKOVk5UEg4eHBELVFTQlFUYjJnMFptR1VkYWFjQ2JHQkxrYTZqNi1kZVdfSklzWXd1bkJpRkxhbmNYSlJPcVJmaFRYSHN5RjJBVQ?oc=5",
+   "source": "Investing.com España",
+   "date": "2026-12-21T00:28:00+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "Fed",
+   "sub": "empresas",
+   "id": "s31"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Según un Nobel de economía y un execonomista jefe del FMI, la IA aún no se ve en la productividad y puede provocar una recesión global",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOU2lndXdmSm5TanZyZmV4d3p6TmRhM2pEeFRMMW1XZmRMWVc5a1p2LV9qampZVFlEbFFTbGJZYWQyOEVvSk50aGJ0UXV1MDlRUDc5ZlNIV3JiSVI0ZHBBcHpYMlpxc19WVExLamdSUl9YTFVMNFZQcEVUT2gzOFlJZC1BZ0FwYWpMYjNuRy1MeFd0emRTaTBlZnE1NG9hd1VTYmw4TkgtSmNXWlJnMzBDRVlaZmJBN05kbDgwYlNBZDdPLTlnRnlSLVNuUzRfTDluNDVxY2NZT2NkSEdOcFFCWWVZVWNlNVAxYzhRLW9SRjNMV2dJRlVYbFVpeHFPTXh0RFdVNW04Qlp2d9IBpAJBVV95cUxNUE92YkNOcHBnWDBFT3NvSlRCa3hNbEdWcWlpX3k3NGp1WWNJNUQyUlhUWHZGNXp6WDFLalpFVkVGSDlDNWNCdzZKNGhJcFF5QUxuc001bG93UkdFZHFRWkl0ZURxWkIxMllIWlp3MUpwQXduTGFlb1U1eFAzRUdNZ1MxVlRuT2JRUW5GX3RiS0FwMEY2ZmFVdGF6dmJ1ZmFaUXd3dWFFS1E0cXNXMWJjUVZTY0s3S2lueWJaaWRQclFncThQOEtzMFdKMHo1cjE1OXFmZjduZ0FtNWhhbUhudlJMd3pUU29xSUNlUlRaRmN0RXIxUEhrcHNOUVJfUDJSZGFSMGQ5bzlMbTBhaFVrS1Y3NldJY1pOY2o3UWlOR3VpUU9q?oc=5",
+   "source": "Infobae",
+   "date": "2026-12-20T23:27:00+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "FMI",
+   "sub": "empresas",
+   "id": "s32"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "mea",
+   "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+   "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+   "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Middle East",
+   "date": "2026-12-21T03:20:39+00:00",
+   "others": [
+    {
+     "source": "The Guardian",
+     "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYm42anhyMWtfNHM2YTVZWUc5Z0U5WkhGVzlKS2xscEhSc1MyTHZNOXhKWjVkeGgzem1NczZpNlNvYWZ3MmdhMlByU1NyMGJ3U2FKcWRGOU1zM2h1Z0lOOVdDNUNFTXYxdmVQc3FlekthTERtLUlzVmxYc1JVN1dwSzVpaW84WDNaSnZiYkFJZU5MRW1KVmpSVmdR?oc=5"
+    },
+    {
+     "source": "The Guardian · World",
+     "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+     "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+    },
+    {
+     "source": "NPR · World",
+     "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+    },
+    {
+     "source": "BBC · Middle East",
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss"
+    }
+   ],
+   "score": 6,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+   "more": [
+    "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut."
+   ],
+   "id": "s33",
+   "ai": {
+    "esencial": "Más de 150.000 personas secundan la movilización en Beirut, donde se registraron disparos y una víctima mortal, según fuentes de seguridad.",
+    "porque": "La profunda crisis institucional amenaza con romper definitivamente la estabilidad del país al colisionar la autoridad central con el grupo armado.",
+    "contexto": "La tensión estalla tras el acuerdo alcanzado entre Líbano e Israel, mediado por Estados Unidos, que exige el desarme de las milicias chiíes. La organización rechaza frontalmente la medida al considerarla una rendición. Esta protesta supone el punto álgido de tres semanas de movilizaciones callejeras y representa el peor enfrentamiento con el Estado libanés en casi dos décadas, obligando al primer ministro a pedir unidad nacional.",
+    "cafe": "Si estás siguiendo la geopolítica de Oriente Medio en clase, este pulso demuestra cómo los acuerdos de paz internacionales se tambalean cuando no cuentan con la aceptación de los actores armados locales. Atenta a: si el primer ministro consigue mantener el control o si la violencia escala a un conflicto abierto.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "source": "The Guardian · World",
+   "date": "2026-12-21T01:46:28+00:00",
+   "others": [
+    {
+     "source": "Al Jazeera",
+     "title": "US Senate passes chip export controls amid Nvidia scandal",
+     "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=452ef850fbe95385c27ae5f70b805911",
+   "more": [
+    "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is…"
+   ],
+   "id": "s34",
+   "ai": {
+    "esencial": "La Cámara de Representantes votará el paquete legislativo para rastrear semiconductores y forzar a aliados a vetar ventas de maquinaria a Pekín.",
+    "porque": "Estados Unidos busca frenar el contrabando de chips hacia el desarrollo de inteligencia artificial china y limitar el dominio tecnológico de sus competidores.",
+    "contexto": "El paquete une tres propuestas: las leyes AI Overwatch, Chip Security y Match. Se tramitó tras naufragar la ley anual de defensa. El texto obligará a socios internacionales a restringir el mantenimiento y suministro de herramientas avanzadas de litografía profunda ultravioleta de la empresa neerlandesa ASML. Varios legisladores acusaron a Jensen Huang, consejero delegado de Nvidia, de anteponer sus ingresos a la seguridad nacional, tras detectarse que firmas chinas acceden a sus semiconductores pese a las restricciones vigentes.",
+    "cafe": "Gran parte de las herramientas de IA que usas para estudiar o programar dependen del hardware que diseñan empresas como Nvidia. Si Washington endurece el control sobre las cadenas de suministro mundiales, la fragmentación tecnológica encarecerá el desarrollo de software y ralentizará lanzamientos globales al dividir el mercado entre estándares occidentales y asiáticos. Atenta a: la votación en la Cámara de Representantes y la posterior firma de Donald Trump para convertir la norma en ley federal.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "europe",
+   "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
+   "summary": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a rightwing government could mean for the nearly 1.2 million people who have applied to regularise their…",
+   "link": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
+   "source": "The Guardian · World",
+   "date": "2026-12-21T00:27:51+00:00",
+   "others": [
+    {
+     "source": "BBC",
+     "title": "We're optimistic about the new Spanish government",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hUUFoZE8xdUtLTVBvSWFVNExVa1ZlVVhlcm1FTXZWZ09LT0lBc3BKYTFTVlRrWXBSckVpejhrX0V0RjVhZ3pmZHJCVlUyeXZLY0ExdFJVcGhEbFk?oc=5"
+    }
+   ],
+   "score": 3,
+   "image": "https://i.guim.co.uk/img/media/8a6481685839b28361ecbd44ce238f89c5ab6568/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a36e11af70760abc4110c03c98f4c4a1",
+   "more": [
+    "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a rightwing government could mean for the nearly 1.2 million people who have applied to regularise their…"
+   ],
+   "id": "s35",
+   "ai": {
+    "esencial": "Colectivos sociales exigen tramitar las solicitudes pendientes antes de que un eventual pacto de gobierno entre PP y Vox paralice el proceso.",
+    "porque": "Cientos de miles de solicitantes temen quedar en el limbo legal si el nuevo ejecutivo frena o impugna en los tribunales las autorizaciones concedidas.",
+    "contexto": "El movimiento Regularización Ya, que negoció durante más de seis años con el gabinete de Pedro Sánchez, denuncia colapso administrativo y retrasos en la entrega de tarjetas de identidad. Aunque medio millón de solicitantes ya están trabajando gracias a permisos temporales de residencia y trabajo de un año renovables, cerca de 1,2 millones de personas continúan a la espera. Durante la campaña electoral, la oposición conservadora prometió acudir a la justicia y a las instituciones comunitarias para revocar este mecanismo extraordinario.",
+    "cafe": "Si compartes piso o trabajas en hostelería, comercio o reparto, convives a diario con personas cuya vida entera depende de una cita previa y un papel oficial para poder cotizar o alquilar sin abusos. Una parálisis institucional aboca a la precariedad y a la economía sumergida a miles de compañeros de tu edad. Atenta a: las negociaciones para la investidura y las primeras órdenes que reciba la administración de extranjería sobre los expedientes abiertos.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+   "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · US & Canada",
+   "date": "2026-12-19T19:12:38+00:00",
+   "others": [
+    {
+     "source": "BBC",
+     "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rVml4ZW1mYXpKQjlzbDdsSVB5Y1loOUY2VjdZXy0zS3ZsbG5XZWh5UFJkN3h6ZWVGU2hQMWpzU0NRc2c2SmNONDZoSUJHS25CNHE2VTliUFg5SGc?oc=5"
+    },
+    {
+     "source": "BBC · Middle East",
+     "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+     "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+   "id": "s36",
+   "ai": {
+    "esencial": "El Departamento de Estado tramitó una venta de armamento por 7.800 millones de dólares a Israel, Emiratos Árabes Unidos, El Salvador y Georgia.",
+    "porque": "La maniobra elude el control del Capitolio durante el receso navideño y abastece con armamento pesado operaciones militares cuestionadas por el derecho internacional.",
+    "contexto": "El paquete para Tel Aviv incluye 40.000 proyectiles de casi una tonelada y 20.000 ojivas perforadoras de búnkeres para reponer arsenales empleados frente a Hamás y Hezbolá. La senadora Jeanne Shaheen y el congresista Gregory Meeks denunciaron que la administración de Donald Trump ignoró los bloqueos legislativos vigentes. Meeks alertó sobre el impacto de estas bombas en Gaza y Líbano, además de señalar a Emiratos por abastecer a grupos paramilitares en la guerra de Sudán. La operación coincide con la visita del primer ministro israelí Gadi Eisenkot a Florida.",
+    "cafe": "Este tipo de decisiones muestra cómo la diplomacia y el comercio militar de Washington operan al margen de los debates éticos globales sobre derechos humanos, condicionando la geopolítica de Oriente Medio. Para ti, la escalada bélica no es lejana: influye en el coste del combustible, la estabilidad internacional y las protestas estudiantiles en campus de todo el mundo. Atenta a: la reunión entre Trump y Eisenkot en Mar-a-Lago y las acciones legales que intenten congresistas demócratas para frenar el envío.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "es",
+   "region": "global",
+   "title": "La ONU no puede permitirse el vacío de poder",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMjEtZkt3Wm9BTl9TOUhrdmtKdU5MamNWR2RHbllhM2JDb2RzSzRsMTFJaGFtOEhucHo4WEQ3UExxc3JwcFdwXzFydmsyNVUyZk9IUnNkclhpY1pqaXY5MnEwZW5DUDRYXzh4dnpLdjdPbjBfLWJEUnFLbDlzNDhSbVhiVHFUZlYwYnBzTXZMZ0fSAaQBQVVfeXFMTVRScUlyN1A4R18yQWdMekZ1MkVsUHBjS3BtU0xwWmE5TXNlNHI5dzB5bkNMN3dwaUI5Tkhnd0VwX0pqSFZvQkppLVdmWDhLRWtjZUFMQk42a0JCMXZGeGR6MTRzTXJZdi1HcnBSMklYUUxKdThSV09kQUQwX2RnbDBBb3NhY3hVcHBHYTVkaGRKZGVpODlhbC1nRHYwTE5rd1hYVkE?oc=5",
+   "source": "EL PAÍS",
+   "date": "2026-12-21T04:30:01+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "ONU",
+   "id": "s37"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "asia",
+   "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+   "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring…",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+   "source": "The Guardian · World",
+   "date": "2026-12-21T04:07:50+00:00",
+   "others": [
+    {
+     "source": "NPR · World",
+     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+    }
+   ],
+   "score": 2,
+   "image": "https://i.guim.co.uk/img/media/1e6e783805a84dbdca0bb37732e2f081c5caf2a8/439_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8ba6eaadd5c7e1d2a007812476fb6d25",
+   "more": [
+    "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens."
+   ],
+   "id": "s38"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "latam",
+   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+   "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Latin America",
+   "date": "2026-12-21T03:15:23+00:00",
+   "others": [
+    {
+     "source": "Al Jazeera",
+     "title": "Copper mine in Chile still spilling contaminated water into river",
+     "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss"
+    }
+   ],
+   "score": 2,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+   "more": [
+    "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes."
+   ],
+   "id": "s39"
+  },
+  {
+   "sec": "international",
+   "lang": "es",
+   "region": "europe",
+   "title": "La Comisión Europea abre una consulta pública sobre requisitos de ecodiseño en el sector textil",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb25kQVhETGVTTGZtcWQ2Qm9ReU9jZURfdmJNc0tCaWdBeGdjTlI1R3hpbk5jZU5mZEV1U0xRYjNLTTNGMGdKOFVlRDYwZ0t1SWsxY1kyQ3VhYzlIanlpQ3YyVkFvSnFRR0lOTE5iSW5BZEE4bkpGeEdyRXlQSjY3RmpJcC1CZjZZNUNzTjZMamlPMU5sbXc?oc=5",
+   "source": "Residuos Profesional",
+   "date": "2026-12-21T03:03:49+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "UE",
+   "id": "s40"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "europe",
+   "title": "Lisnard’s online reach catches up with Le Pen and Mélenchon, study finds",
+   "summary": "France's three presidential contenders are far ahead of their rivals when it comes to online influence.",
+   "link": "https://www.politico.eu/article/lisnard-online-reach-catches-up-le-pen-melenchon-study/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "source": "Politico Europe",
+   "date": "2026-12-21T03:00:00+00:00",
+   "others": [],
+   "score": 2,
+   "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/10/GettyImages-2264636253-scaled.jpg",
+   "more": [
+    "France's three presidential contenders are far ahead of their rivals when it comes to online influence."
+   ],
+   "id": "s41"
+  },
+  {
+   "sec": "international",
+   "lang": "es",
+   "region": "europe",
+   "title": "El PP estalla por el traspaso de poderes: \"No podemos ir vendidos al Consejo Europeo\"",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNDd1MHJmdGVzQ044MS0yWFZhVTRWNWl4QmtfLVJwOVNGQ2tyWTctYkZTbEJaUlBPQmhzUDdaZkVVd1l3aDFfMUluN2xLb0RJYlNQR2c3TzNZOFBNTklENUwwUC1lbEZkM1J5ZHdJU3p6UXVSUkY2b21lRFlVd05mSlhQcGhtOEpXa3ZLZnUtR2hLVEl2RkdmNUF5UXdmcDhoYldqVE9sVTE4LUNlQWJDX3lTNXRHQVhpSVAxSllsUDFVYWvSAdcBQVVfeXFMTkFydDNWUnNrUFJHak85M0lQYXZkNFZOU1FydC02UmFBUUJNWEFoaVk2YU1lTkxOa25oa0FMY0F0ZFU5OW0zMzdRQzlMMWw5RDZ6ZXZpUGpUdkEzX0wxV1NQbjYyc0pMdjAwVmR1YmNMd2hRZEM2MWtBWFRWQWpMYzNLOHpKVERaUzZJdTFvVkFlT0hadHl0LVVpQnp4Q2VHSjd5WnJTaWk2dTRvZFBoWFYxZXJ1XzBvVENwdXYwWDhvNWhDTDdMX3FYeVkzRTd1YTJsSDJnZlE?oc=5",
+   "source": "La Razón",
+   "date": "2026-12-21T02:31:37+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "UE",
+   "id": "s42"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "mea",
+   "title": "Yemen's Houthis hit Saudi gas company with drone",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-21T02:25:07+00:00",
+   "others": [
+    {
+     "source": "Al Jazeera",
+     "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss"
+    }
+   ],
+   "score": 2,
+   "image": "",
+   "more": [
+    "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis."
+   ],
+   "id": "s43"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "europe",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Europe",
+   "date": "2026-12-21T02:05:00+00:00",
+   "others": [
+    {
+     "source": "The Telegraph",
+     "title": "Ukrainian strikes halt rail traffic on Crimean Bridge",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV213VGl0bFExSF9zUDhUeHN3dFA4QllZajEzSkw4NjlfNUJCZ1RsZTItbXlINE9iLTB6Z2ZTajZSME8zam1GblpNZ1VvMzdCMmM5enctQTVxUEkyUWNlNWpfNXhiZENOWDhnY0JfdWxOZUZfLTdlaWZpQ3J3NUdMVnFUY2hVQkwzMzFYT2w2QU44bENnYW9ENTBuT3lEN3FEZmpQVnhqQ18tNUta?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+   "id": "s44"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "9 bolsos de fiesta de Zara y El Corte Inglés, ideales para completar tus looks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNek9DOFZYQjNMMzQybzh5RnlFbFVVYnlSSW84cVM1SmF4ZGJtdXJudWx2WGJBMmZvOUR0S2pfM2F1cE9kc2VSZXJaSVB5MExDWUNCTFQ4bFZPTnZtX0k1ZUN2aExvcUFWOC0wMUplUnNUS2k0eFVHWXZyZG5XdFpMaQ?oc=5",
+   "source": "El Mundo",
+   "date": "2026-12-20T23:01:00+00:00",
+   "others": [
+    {
+     "source": "Harper's BAZAAR",
+     "title": "Zara tiene las sandalias de tacón con flor que parecen de Chanel y elevan cualquier look de fiesta",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXRUa0EtUjVkYnVlYllIN090RC0yU0pSWWtEc0I0dXN4MDBIZHd1V3lNczhRVHliaHowejZrY29rWDA3ZE1Nd1lHbUhaNW5hTVZhOXFLVHBqNEF3UERHZThHdTBqRGVoWTB0RHdsUVc3QnZqQjJtV2FrNHdUdUpkNDhaWDgwRFdabGVzSkRvNHQxZWpEc0tZSlp6WXJEb0U5bTFrU1dJV2JrT3B5?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "",
+   "more": [],
+   "id": "s45"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "El accesorio estrella de este invierno llega a Zara con estas 5 bufandas de pelo y de cuadros",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2VCb0I3UkNSTmFVOENGSm9hOVFLNzUyTmNxWU52YVJWRlpvbUMtTFBudDN3X2t3WlVnRURpcUlkbW0zMlZ0SkJ1cHVnVlk0MlgzV1dGNTdyQndsakx1TXBkdXpIQ0NDeUtRcl9iamxiNmhvSkdQZFM4WUJXNHRwVEJaRkZtRVcxeEYteGE3WEZwcVE?oc=5",
+   "source": "ELLE",
+   "date": "2026-12-20T20:39:20+00:00",
+   "others": [
+    {
+     "source": "ELLE",
+     "title": "Tamara Falcó sorprende en la Ópera con un abrigo de pelo reciclado de Isabel Preysler unido a un kimono de Zara",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3BJSmRkejRsUDZTcXk5a1pfTFoyb0FoSHpObjhhTE5OXzdFS3YxdVJCQjYwREItZkNaa1QyNGtnQVVhTTZCeTFZT083VlVza3JOQ3BBb25sdUY5eEFOVVZuU2FuWTVBemtxOUZ4cXJ1RlVTZ0p2a0ltbko3TlVlZTB6LWFYWHZwcGFjdUZXVERoRmNkaUJ4RXktMFZXWVkxbjJpZTlmNmVSZ0V3bzFhSTdoRmMtY00zN2pfag?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "",
+   "more": [],
+   "id": "s46"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Meghan Markle tiene los looks más elegantes y acogedores para una Navidad en casa: del color que transmite calma a su imagen más Audrey Hepburn",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0VUSDJlS1R2UnJUT3poU1BaS0tTdVprSV90N1VrUDJLVXU2UGNVTmdQaDI0cUdLcHlwVGpoUm83dl9LaHMxcTR1MWZrc1lHMWxnRGx2LUtIenBnbFFTVHZfTUp6T3VxMUdraXBiV0I2R2xfb0lORFY0VjFNOWpXODFwWjZTUEdsaGE0YWdTcE94S0VB?oc=5",
+   "source": "HOLA",
+   "date": "2026-12-21T05:01:00+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s47"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Estilos de moda: tendencias, personalidad y nuevas formas de expresión",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUFMb3o1ZFl0QUt5elA4QmdvNm5jWk5OSlZZMnExWkZzZkExM3E5V2VVMFhXZDMwOXdzWVNKcWFBdzlWcWotUTduaXZRTC1GaG1RVDVxYU41TlJGUkNHaElwYWZ0bnBPSTJhQ1VyV2lJMHFwcHhOTEhCUk9rNkpyUUNPSVFTZk9PQmxVUnFjRko0QnhRX3dUT2lrMkJPbm1RbFY2WVdB?oc=5",
+   "source": "HSB Noticias",
+   "date": "2026-12-21T04:16:13+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s48"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Inditex: golpes de efecto, más ritmo y algunas sombras en 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGlNS05nU2tqeWhBWkJ2NFhYNEZSeXMyblkzMWNjeEZsbUdqRE5zdkNtY015YmdMU0JaeGRLOURaYmtzczF2Yk5WdjYxUEd1THBIYVNCNUpvVDdBcDltQXczRlVCQUpWQzc1ZW9tOWlleWpCWWwyaDNIenBybXpqX0VwWGxKTkhGR1pTSHhXVjJoQ3BISlZN?oc=5",
+   "source": "Modaes",
+   "date": "2026-12-21T04:00:00+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s49"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Pakistán celebra semana de la moda para novias",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMElKTHdfblkyQlpoQjRDU25EOHpqUE5OYVNpenVaOTJIM3lYWlMtQi1wbjAzODdiMTBkYnlSdmd6am9aZFBmTWxmQ0d1VzBENzNSYlFMWWxLUHlvQm1MajdQTFFOY1lpNlBEQzNia3ZEVG5Oc0x6aEFLVWNIZG5NdUVKRQ?oc=5",
+   "source": "Xinhua Español",
+   "date": "2026-12-21T02:32:52+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s50"
+  }
+ ],
+ "top": [
+  {
+   "id": "s33",
+   "size": "xl"
+  },
+  {
+   "id": "s11",
+   "size": "m"
+  },
+  {
+   "id": "s21",
+   "size": "m"
+  },
+  {
+   "id": "s22",
+   "size": "s"
+  },
+  {
+   "id": "s23",
+   "size": "s"
+  },
+  {
+   "id": "s12",
+   "size": "s"
+  },
+  {
+   "id": "s34",
+   "size": "s"
+  },
+  {
+   "id": "s35",
+   "size": "s"
+  }
+ ],
+ "podcasts": [
+  {
+   "sec": "espana",
+   "show": "Hoy en EL PAÍS",
+   "spotify": "https://open.spotify.com/search/Hoy%20en%20EL%20PA%C3%8DS"
+  },
+  {
+   "sec": "international",
+   "show": "Global News Podcast (BBC)",
+   "spotify": "https://open.spotify.com/search/Global%20News%20Podcast",
+   "episode": "The Global Story: Why the US is betting on a controversial cancer test",
+   "link": "http://www.bbc.co.uk/programmes/p0ptys9j",
+   "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptyrtw.mp3",
+   "date": "2026-12-20T20:00:00+00:00"
+  },
+  {
+   "sec": "international",
+   "show": "The Intelligence (The Economist)",
+   "spotify": "https://open.spotify.com/search/The%20Intelligence%20from%20The%20Economist"
+  },
+  {
+   "sec": "economia",
+   "show": "La Primera de Expansión",
+   "spotify": "https://open.spotify.com/search/La%20Primera%20de%20Expansi%C3%B3n",
+   "episode": "Indra, Carlos Slim, Iberia, Nike, Amazon y Anthropic",
+   "link": "https://shows.acast.com/la-primera-de-expansion/episodes/indra-carlos-slim-iberia-nike-amazon-y-anthropic",
+   "audio": "https://sphinx.acast.com/p/open/s/6a2934a3ec7c103dcafc05f5/e/6b24d1560651d777db9af017/media.mp3",
+   "date": "2026-12-18T06:23:18+00:00"
+  },
+  {
+   "sec": "politica",
+   "show": "Un tema Al día (elDiario.es)",
+   "spotify": "https://open.spotify.com/search/Un%20tema%20Al%20d%C3%ADa"
+  },
+  {
+   "sec": "politica",
+   "show": "EL MUNDO al día",
+   "spotify": "https://open.spotify.com/search/EL%20MUNDO%20al%20d%C3%ADa"
+  }
+ ],
+ "status": [
+  {
+   "name": "Google Noticias · España",
+   "ok": true,
+   "items": 29
+  },
+  {
+   "name": "Google Noticias · Economía",
+   "ok": true,
+   "items": 26
+  },
+  {
+   "name": "Google News · World",
+   "ok": true,
+   "items": 32
+  },
+  {
+   "name": "Google Noticias · Moda",
+   "ok": true,
+   "items": 19
+  },
+  {
+   "name": "El País",
+   "ok": true,
+   "items": 15
+  },
+  {
+   "name": "El País · Economía",
+   "ok": true,
+   "items": 13
+  },
+  {
+   "name": "El Mundo",
+   "ok": true,
+   "items": 23
+  },
+  {
+   "name": "El Mundo · Economía",
+   "ok": true,
+   "items": 15
+  },
+  {
+   "name": "elDiario.es",
+   "ok": true,
+   "items": 37
+  },
+  {
+   "name": "La Vanguardia",
+   "ok": true,
+   "items": 15
+  },
+  {
+   "name": "ABC",
+   "ok": true,
+   "items": 23
+  },
+  {
+   "name": "20minutos",
+   "ok": true,
+   "items": 30
+  },
+  {
+   "name": "Expansión",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Cinco Días",
+   "ok": true,
+   "items": 19
+  },
+  {
+   "name": "BBC · Europe",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "BBC · US & Canada",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "BBC · Asia",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "BBC · Latin America",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "BBC · Middle East",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "BBC · Africa",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "The Guardian · World",
+   "ok": true,
+   "items": 22
+  },
+  {
+   "name": "Al Jazeera",
+   "ok": true,
+   "items": 21
+  },
+  {
+   "name": "NPR · World",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "name": "Politico Europe",
+   "ok": true,
+   "items": 8
+  },
+  {
+   "name": "BBC · Business",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "Vogue España",
+   "ok": true,
+   "items": 13
+  },
+  {
+   "name": "The Guardian · Fashion",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "El País · Internacional",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "name": "The Guardian · Business",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "The Guardian · Technology",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "name": "The Economist · Finance & economics",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "NPR · Business",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "BBC · Technology",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "El País · Tecnología",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "The Guardian · Spain",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Politico Europe · Politics",
+   "ok": true,
+   "items": 3
+  },
+  {
+   "name": "BBC · Politics",
+   "ok": true,
+   "items": 2
+  },
+  {
+   "name": "El País · Política",
+   "ok": false,
+   "error": "HTTPError"
+  },
+  {
+   "name": "El País · S Moda",
+   "ok": false,
+   "error": "HTTPError"
+  },
+  {
+   "name": "Google Noticias · BCE",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Google Noticias · Reserva Federal",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Google Noticias · FMI",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Google Noticias · Banco de España, INE y Eurostat",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Google Noticias · Unión Europea",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "Google Noticias · ONU y OTAN",
+   "ok": true,
+   "items": 4
+  },
+  {
+   "name": "BCE · Comunicados oficiales",
+   "ok": true,
+   "items": 1
+  },
+  {
+   "name": "Reserva Federal · Comunicados oficiales",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "name": "Podcast · Global News Podcast (BBC)",
+   "ok": true,
+   "items": 298
+  },
+  {
+   "name": "Podcast · La Primera de Expansión",
+   "ok": true,
+   "items": 1485
+  }
+ ],
+ "ai_engine": "generativelanguage.googleapis.com · gemini-flash-lite-latest"
+}
