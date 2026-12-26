@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T10:57+00:00",
+ "generated_at": "2026-12-26T11:57+00:00",
  "headline": "Von der Leyen promete defender 'cada rincón' de la UE tras el derribo de un misil ruso en Finlandia",
  "headline_sec": "international",
  "sources_ok": 45,
@@ -10,9 +10,9 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Sanidad pide extremar las precauciones ante la presencia de calima en Canarias: «El polvo en suspensión reseca las vías respiratorias»",
+   "title": "La Aemet pone fecha de fin a la calima en Canarias",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOG9PQ09lV1BvblNGbGRJNnBiV09xbWVJQ0pTeU9NZUhZV3VxdjJSS3NZRHk3RHVFMUFVSlhGOVpBWkgxRzlnTTU2eW5BY3Flakw0VFNmLUh0R19YYVR4UXpQZk52VldhUVVtX1VReFBLQWFMTEstc2xaSFU4RGpFQjBjc1RYZTZUN0RRNVA3X1lhUnlsSFNVU0xCQjdQbUptbDVtcWxDZ0hzYTR5aWR3MlM3bGxpanhTUklZ0gHAAUFVX3lxTE4yaDlLX1EwSWVDLUxwWmN3MzdlZ2dRM3B6M3p2YWJabjNZUE1IZEI5eExXYjg4QWpEV0JCZ1ZQaDhZM2Ntd3BKSFFwMVlUdGFreUJiVE92dnFRdHd0dFhMeUxUVFpFVHFfLXBENVVmaDMxTjNYbEI5WlR6eGxKQS13SHdHY21LOWNuWTJRM21GeHlSNTlHVGg5WEFibVF0bUFxYzVyNFVIT281MXc3T0VidnZhcnZnYkNMV092QXJIdg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXlUZE9jS3o0RUpBOUZmcEgzNWUtX2xWZ05qZGVlUVBtckg1d0h0WFR5VmtfV05FbkhwbWV4LVNldDI4QmNDWmpMd2o4ZzRSc1VpdFlyOFROQ0JldTB3VENtX1dRczBXcHlQWDI5b0pFTlVzazBwYTB2TXlGazlBTXhaLVZnQ212bmdqRXJxdm4tZmlyTDIyc9IBngFBVV95cUxNQ1gyeUtFTnlKSlVrZ3BZaVJ5VmF6ZmZaVk9HenlER3pkN2RiTk9VaW5HS3Z4Wi1ZV2NhQjZCeHVaLUFsUlY3WlpKSXdoMDMtNk0yTkltcm9Qcy1JdHgxaVBCczRNRGZ3WVl1V1hmMkZkcTg1TTV0TTlrUlhlVExIbUhxNE5iN0pJNHBITmZrWW9lQjhzbUNPc1RrbXRnQQ?oc=5",
    "source": "Canarias7",
    "date": "2026-12-26T10:04:42+01:00",
    "others": [
@@ -29,10 +29,37 @@
    ],
    "id": "s1",
    "ai": {
-    "esencial": "Las altas presiones mantienen cielos despejados en la mayor parte de la península, salvo en el noroeste.",
-    "porque": "La intrusión de polvo africano en el archipiélago canario incrementa notablemente los riesgos sanitarios y limita la visibilidad.",
-    "contexto": "El episodio meteorológico viene acompañado de avisos específicos por frío y oleaje en otras regiones del territorio nacional como Castilla y León y Cataluña. En el norte peninsular, la llegada de frentes atlánticos dejará precipitaciones débiles al caer la jornada, concentradas principalmente en Asturias y Galicia.",
-    "cafe": "Un episodio de calima intensa obliga a suspender actividades deportivas al aire libre y complica los desplazamientos aéreos y terrestres en las islas. Atenta a: la evolución de los niveles de calidad del aire si el polvo en suspensión persiste durante los próximos días.",
+    "esencial": "El sábado combina estabilidad anticiclónica en la mayor parte del país con avisos meteorológicos activos en el archipiélago, Castilla y León y Cataluña.",
+    "porque": "La coincidencia de polvo sahariano, frío intenso y mala mar condiciona los desplazamientos navideños por carretera, las conexiones aéreas insulares y la actividad en el litoral.",
+    "contexto": "La situación atmosférica viene dominada por altas presiones que mantendrán los cielos despejados en casi todo el territorio español durante la jornada. Sin embargo, el escenario varía según la región: en el noroeste peninsular, concretamente en Galicia y Asturias, se esperan precipitaciones débiles hacia el final del día. En cuanto a las alertas oficiales, en la meseta norte preocupa el descenso térmico, en la costa catalana el foco está en el fuerte oleaje y en las islas persiste un episodio de aire turbio que la agencia estatal prevé concluir próximamente.",
+    "cafe": "Si viajas estas fiestas o tienes un vuelo hacia el territorio insular, conviene revisar el estado aeroportuario y la visibilidad antes de salir, ya que las intrusiones de aire africano en suspensión suelen provocar retrasos y molestias respiratorias al hacer deporte fuera. En el resto de la Península, el ambiente seco invita a planes diurnos al aire libre, aunque el contraste térmico dispara la sensación invernal al anochecer. Atenta a: los próximos boletines oficiales para confirmar la hora exacta en que despejará la atmósfera y si remiten las alertas costeras.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Sale a la luz la declaración de la pareja de la exmujer de Freire: \"Nos amenazó con que nos iba a estrangular\"",
+   "summary": "El programa 'En boca de todos' desvela el testimonio del novio de Laura Cobo tras la presunta agresión del exciclista.",
+   "link": "https://www.20minutos.es/deportes/sale-luz-declaracion-pareja-exmujer-oscar-freire-ya-nos-habia-amenazado-con-que-nos-iba-estrangular_7077821_0.html",
+   "source": "20minutos",
+   "date": "2026-12-26T09:40:01+01:00",
+   "others": [
+    {
+     "source": "20 Minutos",
+     "title": "Sale a la luz la declaración de la pareja de la exmujer de Óscar Freire: \"Ya nos había amenazado con que nos iba a estrangular\"",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQV180Yk1RSHVNR3FxWEg3ZWh1TW81OUdsb3NQZmZZcVBnaHA5OWozaUlqaDR4QXl2NkJHeHlMcVdPdkJnSG1qR3d3dGlQckI1MUFmc3ZodF9MYVJIOElKajlnQ0E5OWhmMTN0aDlLcE9lM0FxRnJhRnFiZUxWZl83SWl5TTBNVkpXRVBEVXVkNGxZTFRKWWh2Qkt0OS14OVFTS3hLaDVkQTVzOHdTUzdQOEZWVTZHdTA3TnRhSjhzTTNrcmo5aEM0MGpaekJlYjJnZE0tY1o1NlFGODc2MXh5REZR?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b244ca5415692-24955340.jpeg",
+   "id": "s2",
+   "ai": {
+    "esencial": "El tres veces campeón del mundo de ciclismo permanece en prisión provisional desde los hechos ocurridos el 16 de diciembre en Santillana del Mar.",
+    "porque": "La difusión de este relato ante el juez agrava el escenario penal del caso, al describir presuntas amenazas de muerte explícitas y un forcejeo violento.",
+    "contexto": "Según el testimonio del actual compañero de Laura Cobo, el deportista irrumpió presuntamente en el dormitorio de la vivienda grabando con su móvil y reprochando haber sufragado los gastos de ella. Cuando la mujer anunció que lo denunciaría, él habría respondido que la mataría nada más salir de la cárcel. El denunciante aseguró que intervino para sujetarlo y permitir que ella escapara a avisar a la policía, momento en que recibió varios golpes en la cabeza con un objeto y temió que acudiera a la cocina a por un cuchillo para degollarlos.",
+    "cafe": "Más allá de la notoriedad pública del implicado, este procedimiento ilustra dos claves del Código Penal en violencia machista e intimidad: acceder sin permiso a un espacio privado para captar imágenes y proferir intimidaciones tras una ruptura puede sumar delitos graves a las lesiones físicas. El encarcelamiento preventivo decretado antes del juicio responde precisamente a la valoración judicial del riesgo tras escuchar a los testigos. Atenta a: si la defensa recurre la situación procesal del acusado o se añaden nuevos cargos durante la instrucción.",
     "v": 2
    }
   },
@@ -54,7 +81,7 @@
    ],
    "score": 2,
    "image": "https://imagenes.elpais.com/resizer/v2/L3CRCO73XITURDRO23GP6P4DPU.jpg?auth=24b0324ea1ff37d6fb2a08e113498221797537541b7a3060697fae0224a5333e",
-   "id": "s2",
+   "id": "s3",
    "ai": {
     "esencial": "El tribunal validó las misivas de arrepentimiento para conceder la libertad condicional a una exintegrante de la banda terrorista.",
     "porque": "Este criterio judicial redefine los requisitos de reinserción y los márgenes de supervisión en la aplicación de beneficios penitenciarios.",
@@ -67,113 +94,120 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Sanabria (Zamora) marca la temperatura mínima más baja del país, con -6,3 grados",
-   "summary": "La estación meteorológica de Sanabria , Robleda-Cervantes (Zamora) ha registrado la temperatura mínima de este sábado, 26 de diciembre, en España al marcar -6,3 grados , según datos de la Agencia Estatal de Meteorología (Aemet).Alcañices (Zamora) se sitúa en segunda posición, con -6 grados, seguida de Cuéllar (Segovia), con -5,8, mientras en cuarta posición…",
-   "link": "https://www.abc.es/espana/castilla-leon/sanabria-zamora-marca-temperatura-minima-baja-pais-20261226114422-nt.html",
+   "title": "CCOO cifra en un 70% el seguimiento de la huelga de 'riders' en Córdoba",
+   "summary": "La huelga de los trabajadores del sector del reparto a domicilio ha registrado un seguimiento del 70% en Córdoba , según los datos facilitados por la Federación de Servicios a la Ciudadanía de CCOO El paro, convocado a escala nacional, comenzó a las 0.00 horas del 25 de diciembre y concluyó a las 9.00 horas de este viernes.En el marco de la movilización, el…",
+   "link": "https://www.abc.es/espana/andalucia/cordoba/ccoo-cifra-seguimiento-huelga-riders-cordoba-20261226124751-nts.html",
    "source": "ABC",
-   "date": "2026-12-26T11:44:22+01:00",
+   "date": "2026-12-26T12:47:51+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/niebla-valaldolid-RYehqOW0Vn3tpmOBCTRaFdI-1200x840@diario_abc.jpg",
-   "id": "s3"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Cae una red de producción de marihuana con más de 2.800 plantas en Galicia",
-   "summary": "La Guardia Civil ha desarticulado un grupo criminal dedicado a la producción de marihuana a gran escala en Galicia, con instalaciones en las provincias de La Coruña y Lugo y cuyo centro logístico y de distribución se encontraba en Pontevedra. La denominada operación 'Yatocos', fruto de más de un año de investigaciones, se ha saldado con siete personas…",
-   "link": "https://www.abc.es/espana/galicia/cae-red-produccion-marihuana-2800-plantas-galicia-20261226114250-nt.html",
-   "source": "ABC",
-   "date": "2026-12-26T11:42:50+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/WhatsApp%20Image%202026-12-26%20at%2010.10.00-RRX85WmjfqrUFJkl9q5ASAK-1200x840@diario_abc.jpeg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/huelga-glovo-trabajadores-k5a-U4010634106337PH-1200x840@diario_abc.jpg",
    "id": "s4"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Andalucía lanza ayudas al alquiler de hasta 6.000 euros para familias vulnerables: se darán por orden de llegada desde el 25 de enero",
-   "summary": "El Boletín Oficial de la Junta de Andalucía ha publicado una nueva convocatoria de ayudas al alquiler para personas vulnerables de cara al próximo 2027 . Esta línea, gestionada por la Consejería de Vivienda, Juventud y Ordenación del Territorio, cuenta con un presupuesto total de 17 millones de euros que se reparten entre las ocho provincias y permitirá…",
-   "link": "https://www.abc.es/espana/andalucia/andalucia-lanza-ayudas-alquiler-6000-euros-familias-20261226111011-nts.html",
+   "title": "Sharan, el malagueño de 23 años con 42 matrículas de honor en Física y Matemáticas: «Mi padre se vino de la India con 15 años a trabajar»",
+   "summary": "Sacar adelante una carrera no es algo sencillo, pero terminar el doble grado de Física y Matemáticas con una media de 9,3 está al alcance de muy poca gente. Ese es el expediente que ha firmado Sharan, un joven de 23 años nacido en Málaga al que han entrevistado en el programa Andalucía Directo , de Canal Sur, para contar cómo ha conseguido sacar 42…",
+   "link": "https://www.abc.es/espana/andalucia/malaga/sharan-malagueno-anos-matriculas-honor-fisica-matematicas-20261113125559-nts.html",
    "source": "ABC",
-   "date": "2026-12-26T11:40:57+01:00",
+   "date": "2026-12-26T12:45:34+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/1487915123-kAsC-U40106249069132F-1200x840@diario_abc.jpg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/13/sharan-estudiante-RWYA8kef6WY9MyMEJBUDenO-1200x840@diario_abc.jpg",
    "id": "s5"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "La taberna madrileña favorita de Chicote para tomar tapas en Madrid: «Es el mejor sitio para el aperitivo. Se come muy bien»",
-   "summary": "Salir de tapas es una de las costumbres más arraigadas de Madrid. Sus bares siguen siendo uno de los grandes puntos de encuentro para disfrutar de cañas o vermuts que se acompañan con deliciosas raciones para compartir.Zonas como Ponzano , La Guindalera o las calles que rodean el Retiro se han convertido en lugares de referencia para quienes buscan…",
-   "link": "https://www.abc.es/espana/madrid/taberna-madrilena-favorita-chicote-tomar-tapas-madrid-20261226113000-nt.html",
+   "title": "El Turronero, sobre las críticas que recibe por su éxito: «Soy carne de cañón; si eres conocido y te juntas con famosos, la bomba es perfecta»",
+   "summary": "Aunque para muchos, sobre todo para los que no siguen la agenda social, José Luis López Fernández es un gran desconocido, para otros tanto, sobre todo si se habla de El Turronero, el personaje es fácilmente reconocible. Por eso sus apariciones públicas dan siempre que hablar, como ha ocurrido ahora con la entrevista que ha ofrecido el podcast 'Silla de…",
+   "link": "https://www.abc.es/espana/andalucia/turronero-sobre-criticas-recibe-exito-carne-canon-20261226122710-nts.html",
    "source": "ABC",
-   "date": "2026-12-26T11:30:00+01:00",
+   "date": "2026-12-26T12:35:45+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/taberna-chicote-RnJ60XKh1kAkOCd5VHmzeNO-1200x840@diario_abc.jpg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/turronero-penita-silla-kOeC-U401063432455vII-1200x840@diario_abc.png",
    "id": "s6"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "La Guardia Civil detiene a 30 personas y desmantela 18 plantaciones de marihuana en Toledo",
-   "summary": "La Guardia Civil ha dado por concluida la operación 'Alcahuete Verde' , que ha sido desarrollada en dos fases, contra una organización criminal dedicada al cultivo y elaboración de marihuana en interiores y al tráfico de drogas en la provincia de Toledo. El operativo se ha saldado con un total de 30 personas detenidas, 18 plantaciones de marihuana…",
-   "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/guardia-civil-detiene-personas-desmantela-plantaciones-marihuana-20261226104410-nt.html",
+   "title": "Andalucía cambia los impuestos de la vivienda a partir del 1 de enero: rebajas para comprar hasta 200.000 euros y menos requisitos para heredar entre hermanos",
+   "summary": "Tras la aprobación el pasado martes 22 de diciembre de los Presupuestos de Andalucía para 2027 , ya hay fecha cerrada para los cambios en los impuestos que llevaban meses sobre la mesa. Así, desde el próximo 1 de enero entrarán en vigor varias rebajas pensadas para quien quiera comprar una casa de segunda mano, para las familias que viven de alquiler y para…",
+   "link": "https://www.abc.es/espana/andalucia/andalucia-cambia-impuestos-vivienda-partir-enero-rebajas-20261226071754-nts.html",
    "source": "ABC",
-   "date": "2026-12-26T11:27:52+01:00",
+   "date": "2026-12-26T12:24:55+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/Guardia%20Civil-R7S63b3gPwlMLddnk1jd37O-1200x840@diario_abc.jpg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/foto-casa-RYiggBtT172H29T6l1hoMHJ-1200x840@diario_abc.jpg",
    "id": "s7"
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Molina de Aragón (Guadalajara) registra una de las temperaturas más bajas este sábado con -4,8 grados",
-   "summary": "La estación meteorológica de Sanabria, Robleda-Cervantes (Zamora) ha registrado la temperatura mínima de este sábado, 26 de diciembre, en España al marcar -6,3 grados, según datos de la Agencia Estatal de Meteorología (Aemet).Alcañices (Zamora) se sitúa en segunda posición, con -6 grados, seguida de Cuéllar (Segovia), con -5,8, mientras en cuarta posición…",
-   "link": "https://www.abc.es/espana/castilla-la-mancha/molina-aragon-guadalajara-registra-temperaturas-bajas-sabado-20261226111326-nt.html",
+   "title": "Emergencias Madrid rectifica las cifras de intervenciones en Nochebuena",
+   "summary": "Emergencias 112 de Comunidad de Madrid ha rectificado en la mañana de este sábado el balance correspondiente a la madrugada de Nochebuena (desde la medianoche y hasta las nueve de la mañana).Las cifras se mantienen en esta nueva actualización, si bien 112 de la Comunidad de Madrid corrige los porcentajes en relación a la primera comunicación .Así, según las…",
+   "link": "https://www.abc.es/espana/madrid/emergencias-madrid-rectifica-cifras-intervenciones-nochebuena-20261226120645-nt.html",
    "source": "ABC",
-   "date": "2026-12-26T11:13:26+01:00",
+   "date": "2026-12-26T12:24:04+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/mOLINA%20aRAGON-RAaNlnfYhYWgYDAgT6QFSoI-1200x840@diario_abc.jpg",
-   "id": "s8"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/emergencias-comunidad-madrid-kcAE-U401063165028lAG-1200x840@diario_abc.jpg",
+   "id": "s8",
+   "ai": {
+    "esencial": "Emergencias Madrid revisó su balance de Nochebuena: 1.996 llamadas (un 14% más), 123 agresiones, 30 accidentes, 32 incendios, 15 infracciones y 61 intoxicaciones etílicas.",
+    "porque": "La aclaración de porcentajes previene alarmas infundadas al corregir el incremento inicial de intoxicaciones etílicas de un llamativo 700% a un real 22%.",
+    "contexto": "El servicio de emergencias emitió una corrección oficial durante la mañana del sábado para rectificar los datos comparativos respecto al mismo periodo del año anterior. Entre los descensos destacan las agresiones, que bajaron un 10%, los accidentes viales, con un 19% menos, y las infracciones de tráfico, que cayeron un 29%. En contraste, los incendios duplicaron las cifras previas al registrar un incremento del 100%.",
+    "cafe": "Aunque en Nochebuena lo habitual es centrarse en planes y salidas, las estadísticas reflejan el reverso de la noche en las calles de la capital. Atenta a: cómo evolucionan los dispositivos de seguridad en las celebraciones de Nochevieja tras estos registros.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Juzgan a un anciano que había pactado un matrimonio para tener una esclava sexual",
-   "summary": "La Fiscalía pide siete años y siete meses de prisión para el acusado por trata con fines de servidumbre sexual y favorecimiento de la inmigración ilegal.",
-   "link": "https://www.20minutos.es/andalucia/granada/juzgan-un-anciano-que-habia-pactado-un-matrimonio-para-tener-una-esclava-sexual_7077841_0.html",
-   "source": "20minutos",
-   "date": "2026-12-26T10:54:51+01:00",
+   "title": "El viento derriba en Toledo la iluminación navideña sobre un coche aparcado en Palomarejos",
+   "summary": "La caída de unas luces de Navidad sobre un vehículo ha sorprendido a los bomberos de Toledo, que este sábado han compartido las imágenes del incidente en sus redes sociales con una pregunta : «¿Qué le ocurrió a este vehículo?».Según explican los bomberos, las fuertes rachas de viento provocaron el desprendimiento de parte de la iluminación navideña, que…",
+   "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/viento-derriba-toledo-iluminacion-navidena-sobre-coche-20261226121826-nt.html",
+   "source": "ABC",
+   "date": "2026-12-26T12:20:26+01:00",
    "others": [],
    "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2021/04/24/audiencia-de-granada.r_d.847-546.jpeg",
-   "id": "s9"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/luces-RHRnvXKIrKfKpNS4duUgMRO-1200x840@diario_abc.jpg",
+   "id": "s9",
+   "ai": {
+    "esencial": "El pasado 24 de diciembre en la calle Andalucía de Toledo, las fuertes rachas de viento derribaron parte del alumbrado navideño sobre un turismo.",
+    "porque": "El desprendimiento causó daños directos en el capó y el parabrisas de un coche estacionado en el barrio de Palomarejos.",
+    "contexto": "Los bomberos municipales y efectivos de la Policía Local intervinieron en el operativo tras el aviso y compartieron las imágenes del suceso en redes sociales durante el sábado. La estructura luminosa quedó apoyada sobre el vehículo, absorbiendo toda la carga del impacto directo contra la chapa y el cristal delantero.",
+    "cafe": "Dejar el coche aparcado en la calle en fechas con alertas meteorológicas adversas puede deparar sorpresas desagradables al ir a cogerlo. Atenta a: si los seguros de los ayuntamientos o los particulares asumen los desperfectos provocados por la caída de infraestructuras públicas debido al viento.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "La familia del cordobés preso en Guinea, ante su liberación: «Nuestra ilusión es que fuese en estos días»",
-   "summary": "La pesadilla que ha vivido el cordobés Javier Marañón , encarcelado, junto al granadino David Rodríguez , en la prisión guineana de Black Beach desde enero de 2025, tiene los días contados. El acuerdo extrajudicial firmado el pasado 2 de diciembre establece la liberación de ambos de manera «inminente» , si bien, por el momento, sus familiares desconocen…",
-   "link": "https://www.abc.es/espana/andalucia/cordoba/familia-cordobes-preso-guinea-ante-liberacion-ilusion-20261226105206-nts.html",
+   "title": "La Junta de Andalucía concede 20 millones para contratar a 162 jóvenes investigadores",
+   "summary": "La Consejería de Universidad, Industria, Energía e Innovación ha concedido a 22 entidades 19,98 millones de euros en ayudas para contratar a 162 jóvenes investigadores en formación predoctoral e investigadores doctores. El objetivo es «promover la cualificación de nuevo talento científico y el relevo generacional», así como impulsar la carrera profesional…",
+   "link": "https://www.abc.es/espana/andalucia/junta-andalucia-concede-millones-contratar-162-jovenes-20261226121935-nts.html",
    "source": "ABC",
-   "date": "2026-12-26T10:52:55+01:00",
+   "date": "2026-12-26T12:19:35+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/javier-malabo-prision-kvV-U40106226466630B-1200x840@diario_abc.jpg",
-   "id": "s10"
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/EuropaPress_7682796_laboratorio_donde_trabaja_id-RwISChCE5RG9tk4mA0oEWLJ-1200x840@diario_abc.jpg",
+   "id": "s10",
+   "ai": {
+    "esencial": "La Junta de Andalucía destinó 19,98 millones de euros para financiar la contratación de 162 nuevos investigadores predoctorales y doctores.",
+    "porque": "La inyección económica busca garantizar el relevo generacional y retener el talento científico mediante convocatorias competitivas en entidades públicas.",
+    "contexto": "El programa autonómico se divide en dos líneas: 10,97 millones para 97 contratos predoctorales y 9,01 millones para 65 plazas posdoctorales que incluyen compromisos de estabilización laboral. Las nueve universidades públicas de la comunidad acapararon casi el 88% de los fondos, con Granada y Sevilla a la cabeza en volumen de recursos y personal adjudicado. El 12% restante se repartió entre el Consejo Superior de Investigaciones Científicas y centros de salud andaluces.",
+    "cafe": "Si estás investigando o valoras hacer la tesis en el sur, estas ayudas configuran el principal salvavidas para conseguir un contrato formativo en la universidad pública. Atenta a: las fechas de incorporación de los seleccionados a lo largo de los próximos meses en los campus.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -300,15 +334,57 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
+   "title": "El PP denuncia que Page termina 2026 con «récord de recaudación y la inflación más alta de España»",
+   "summary": "El portavoz del Grupo Parlamentario Popular en las Cortes de Castilla-La Mancha, Santiago Serrano, ha hecho este sábado balance del año en materia de Hacienda y ha denunciado que Emiliano García-Page cierra 2026 «con más recaudación que nunca, mientras los castellanomanchegos soportan la inflación más alta de España, siguen alejándose de la renta media…",
+   "link": "https://www.abc.es/espana/castilla-la-mancha/pp-denuncia-page-termina-2026-record-recaudacion-20261226122631-nt.html",
+   "source": "ABC",
+   "date": "2026-12-26T12:29:14+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/Serrano%20PP-R1ABhUDxStWO5ozntjYUOXN-1200x840@diario_abc.jpg",
+   "id": "s15",
+   "ai": {
+    "esencial": "El Partido Popular de Castilla-La Mancha denunció que la región cerrará 2026 con récord de recaudación fiscal y la inflación más alta del país.",
+    "porque": "Los populares critican que el mantenimiento de la tarifa autonómica del IRPF desde 2015 ahoga fiscalmente a familias y rentas medias en un contexto de encarecimiento de precios.",
+    "contexto": "El debate surge tras la aprobación de los Presupuestos autonómicos y la Ley de Medidas Tributarias para 2027 con la mayoría socialista. Según datos del partido denunciante respaldados por el INE y el Consejo General de Economistas, la comunidad acumula un incremento de precios del 33,8% desde 2015 y un alza interanual del 4,4% en noviembre. Además, las cuentas proyectan subidas en impuestos directos y sucesiones, situando a un contribuyente soltero con 30.000 euros entre los que más tributan de España.",
+    "cafe": "Vivir, trabajar o comprar una casa en determinadas comunidades implica diferencias notables en la nómina y en los ahorros debido a la fiscalidad autonómica. Atenta a: cómo impactará el incremento del 20,89% en los impuestos directos en las declaraciones de la renta de los castellanomanchegos.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
    "title": "La edad de jubilación alcanza los 67 años en 2027 y culmina la reforma de Zapatero, que partió de 65",
-   "summary": "• La sobrecotización de las nóminas para la ‘hucha’ de las pensiones sube del 0,9% al 1%.",
+   "summary": "La sobrecotización de las nóminas para la ‘hucha’ de las pensiones sube del 0,9% al 1%.",
    "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/edad-jubilacion-alcanza-los-67-anos-2027-culmina-reforma-zapatero-que-partio-los-65_7077854_0.html",
    "source": "20minutos",
    "date": "2026-12-26T11:43:30+01:00",
    "others": [],
    "score": 1,
    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/21/6b01d1b30df8a1-95401955.webp",
-   "id": "s15"
+   "id": "s16",
+   "ai": {
+    "esencial": "Desde el 1 de enero de 2027, la edad ordinaria de jubilación sube a los 67 años para quienes no alcancen 38 años y medio cotizados.",
+    "porque": "Esta medida culmina el calendario transitorio de quince años fijado en la reforma de pensiones impulsada por el Gobierno de José Luis Rodríguez Zapatero en 2011.",
+    "contexto": "El cambio legislativo eleva progresivamente tanto la edad de retiro como los requisitos de cotización. Quienes acrediten al menos 38 años y seis meses de aportaciones podrán seguir jubilándose a los 65 años con el 100% de la base reguladora. Paralelamente, el Mecanismo de Equidad Intergeneracional incrementa su sobrecotización en las nóminas una décima, pasando del 0,9% al 1% para nutrir el fondo de reserva frente a la jubilación del 'baby boom'.",
+    "cafe": "Planificar la vida laboral a largo plazo exige contar con que la meta de la jubilación se aleja dos años respecto a los tradicionales 65 si no se acumula una larga trayectoria de cotización. Atenta a: cómo se reflejará esta subida de una décima en las cotizaciones de las nóminas a lo largo del año.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "Confidencialidad de precios: el TS antepone la Ley de Garantías a la de Transparencia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeTBYZXU1ZEhPd1VSRGdPeThHaG5PY21QVjdwMmd6WF9XLTdSUU5SSVNLT29IYVA3ZlE2eUJFU1paTzFuZzd3cDNMdzBkbzkwR2M0Unc2OHl0Z1NtMG5HNlJXcmNDeEFrMnVNdVBvVjFyZzBtcUNTckxhRlN0bEFSSDRoM25sUWp1UVA0c0pUdWsyYkpLcGhENTAtTEtMekJhTEY4YWhPR1hkS0QxUGJjOGtjQzFtNEN0bjJj?oc=5",
+   "source": "Diariofarma",
+   "date": "2026-12-26T11:14:11+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s17"
   },
   {
    "sec": "politica",
@@ -322,21 +398,21 @@
    "others": [],
    "score": 1,
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/image%20(1)-Rqm8tdS3g5qllpbpVb7PDKP-1200x840@diario_abc.png",
-   "id": "s16"
+   "id": "s18"
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "Vox defiende que la Junta de Andalucía tome medidas contra el «efecto llamada» en inmigración",
-   "summary": "«Se puede gestionar el efecto llamada y algunas cuestiones de la inmigración desde las competencias autonómicas, y en eso estamos». Así se ha pronunciado el portavoz de Vox en el Parlamento andaluz, Javier Cortés, que defiende que debe actuarse desde Andalucía pese a que la inmigración se trate de una materia competencia del Estado. De hecho, ha detallado…",
-   "link": "https://www.abc.es/espana/andalucia/vox-defiende-junta-andalucia-tome-medidas-efecto-20261226102959-nts.html",
-   "source": "ABC",
-   "date": "2026-12-26T10:30:39+01:00",
+   "title": "PP y Vox alargan los plazos mientras Abascal mantiene la incógnita de si gobernará con Feijóo",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3pGVGMxQzF1UG1JLXY4MEl3aUgwb1hIN1ludGhjZ3V6YmwtUlNsM2RvLXdKSEJSamczaHZDclVncjUwWlJXbndmVkFmUkpCaTJ4VWRFOFBRZlF3czZIOUZGN0xldlpEdENMQWtkNXpsUGdEdEZyVXR5ME4yV2NFMk1xb3NCVUhVR3Z0WlZEaEt5WXhHOTZSeXJDc05KaG9VWW1HeW9fNnZZNzVUUHNkRmxMTW1nUdIBuwFBVV95cUxOVUNmb2dLaTVBdm9NSkZDX1Z1a0dUZFRZRXFMZjhJNVBzcWlOZkEybXFXYVJQS0NkN1ZXMjFsQXdPYkpOQllGT3p0RTFIS216ZURrMVZkVWZVWThNT28yRmR4Nld6Qm9UQ0lCZEVxLXhEeUs2Z0dBQ2RNeHNjbHZnSkdMQThzS2VmcDBNT3RiYjZnQUh0VWttMGlDQTBBdkh6aXBZV3NuUTkzV0hEdElleFFrMjZNT3MwQXJZ?oc=5",
+   "source": "El Diario Vasco",
+   "date": "2026-12-26T10:25:15+00:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/vox-javier-cortes-RnRf5Qj8vgIGI7cWln5Jw9O-1200x840@diario_abc.jpeg",
-   "id": "s17"
+   "image": "",
+   "id": "s19"
   },
   {
    "sec": "politica",
@@ -350,34 +426,6 @@
    "others": [],
    "score": 1,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982739336886.jpg",
-   "id": "s18"
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "PP y Vox alargan los plazos para su pacto programático mientras Abascal mantiene la incógnita de si gobernará con Feijóo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUFJSdFFzSHl2MXdsMXV5dmM1SE9FYWZzVURQMW96S2F3TDY0MHZxVGIwd2JXbl83WVpBSmxzaXExcjZpNmxuRGxjQjRiU3pDclF5MnpqcDVaUG51dGE0T0dnS0x5d2VtWGczODJscjBDYUg0MVJoUXpRNUhHTVpGZzRzbXNNTVI5emVqZW1IaXMtb0l1WjIzZ2RvbWlybnhkQkVDanBWbVJhS2QwWjBjUVNCMGFkSDhVTUh0RGJGN0h4b09BNGQwT0pOdG9ZZDhDV3luRHVjLWdkYW80QmV0cU9hb2NiSWR3endhVy12cmRUZw?oc=5",
-   "source": "Europa Press",
-   "date": "2026-12-26T08:29:51+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s19"
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "Vox culmina su 'salto' electoral al pasar del vacío institucional... a cuatro 'vices' autonómicos y un posible gobierno con Feijóo",
-   "summary": "Los de Abascal han vuelto a tres de los Gobiernos autonómicos en los que rompieron con el PP en 2024 y se han estrenado en el de Andalucía ondeando con más fuerza sus banderas de la prioridad nacional, la desregulación y la remigración.",
-   "link": "https://www.20minutos.es/nacional/vox-culmina-2026-su-salto-electoral-pasar-vacio-institucional-cuatro-vices-autonomicos-un-posible-gobierno-con-feijoo_7076317_0.html",
-   "source": "20minutos",
-   "date": "2026-12-26T07:41:02+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/21/6b294baae65d93-76864865.jpeg",
    "id": "s20"
   },
   {
@@ -414,36 +462,6 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "Colombia no registra deuda vigente con el FMI, pero negocia una línea de financiamiento de USD 15.000 millones",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVjJ2bXVUWHhLMkplVlVwU2JZTEpCYkd5WmItN0x1TnpodF9WUkI2VTBJb2JpRzJFSkQ0a09EcTV3SEpwV29fZ1FsWXlCVnc0ZWdoRDB1OHRqcDBsb0J5MEVON2RjVElUbU5jOVN6cVc2ZGQyNDgwU3hnWjZyTk9NSGV0ZEFKb2R0T1ZuOUI2SC1zSkpqNWF1UWRUdVJ4M1RjeUxheld0YU5RQXNDRUZONDZmSlZTdDQ2UklDWmh4cFpkd043RDVZNlRuaUJsWEFneW85bl9NNDRLbHJ4aHhXN295aXB1QVdh0gGDAkFVX3lxTE9LUmc2bm5BUDloR1dsS3ZQNkFjMHRiVFRZWEpTNmpZU21rVkl6NjQ3UUZXLTBGelYyZHBvR1BrNE9ESWhrV2Q1SGNZZ1NuaXdPMHE4MVJXemxJWnBVRlR0b0pCQ21IZnVRYkFEOHNDT2l2a3FlVURfWGVmckMyVXlnX2tfcHZiZnVKU1A4SFNxbGI5bG9TSGc0OXRoazFXRUw2b040VDVfTVpDbVFVeW1hNTJRMlNNVk4xTTZXUlJQb3pNTFdfNFdUUDN5OVVUcFFwaFJxWTdnWUh4VWRNa2NaWUJfMlU5bkd1QkxqNVlwYXo0ZWkydllKSEFoVFExSzVMY1U?oc=5",
-   "source": "Infobae",
-   "date": "2026-12-26T03:00:00+00:00",
-   "others": [
-    {
-     "source": "Diario Hoy En la noticia",
-     "title": "Milei sigue atado al FMI y enfrenta un 2027 cargado de deuda",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYkRxTGRjNzI2X2VEQ2MwWC1YaGxXOXp5eUowMV94RGp4SkNob0toaXVSSnhPLUh3YkxjaFA1ZnlGRlluVkdYY3A2Z1hfdU8tQVhoZm1LSjRXLXozUk5lOW5pNkRua1EwZE9nZmVIVlpLZWdPaHEwMjFXai03ZnZwYUhvbVk2X1YzZmN2dHZXZTlhYVlfNUt3Y2lmaWFla1E?oc=5"
-    }
-   ],
-   "score": 4,
-   "image": "",
-   "inst": "FMI",
-   "sub": "mundo",
-   "more": [],
-   "id": "s22",
-   "ai": {
-    "esencial": "Bogotá negocia un paquete de crédito por valor de 15.000 millones de dólares con el organismo multilateral sin mantener pasivos previos.",
-    "porque": "Blindar esta reserva financiera permite al país sudamericano capear la volatilidad de los mercados internacionales sin la presión de un rescate urgente.",
-    "contexto": "El Estado colombiano se encuentra al corriente de pago con la entidad financiera internacional, lo que le otorga una posición de relativa fortaleza técnica para pactar condiciones ventajosas en esta nueva línea de liquidez preventiva frente a posibles sacudidas económicas globales.",
-    "cafe": "Aunque te parezca lejano, este tipo de operaciones de macroeconomía condicionan el valor de las divisas y los flujos de inversión extranjera en el continente americano. Atenta a: la firma definitiva del acuerdo y las exigencias de política fiscal que imponga el organismo.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
    "title": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
    "summary": "La lista de intrusiones informáticas en las últimas semanas ha afectado a Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y Booking, entre otras",
    "link": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
@@ -467,7 +485,7 @@
    "more": [
     "Los incidentes habrían comprometido datos personales de sus clientes."
    ],
-   "id": "s23",
+   "id": "s22",
    "ai": {
     "esencial": "Los accesos no autorizados a ambas compañías expusieron información personal de sus usuarios durante las fiestas navideñas.",
     "porque": "La vulnerabilidad continuada en servicios básicos eleva el riesgo de fraudes masivos y suplantación de identidad para millones de ciudadanos.",
@@ -498,7 +516,7 @@
    "more": [
     "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov…"
    ],
-   "id": "s24",
+   "id": "s23",
    "ai": {
     "esencial": "Entre el 39% y el 53% de los encuestados por YouGov en seis países occidentales expresa pesimismo hacia la inteligencia artificial.",
     "porque": "El rechazo popular presiona a los gobiernos para frenar el ritmo de desarrollo tecnológico frente al empuje comercial de las grandes corporaciones.",
@@ -532,7 +550,7 @@
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/05/08/17782403730332.jpg",
    "sub": "mundo",
    "more": [],
-   "id": "s25",
+   "id": "s24",
    "ai": {
     "esencial": "La aerolínea confirmó una brecha de seguridad con filtración de nombres, teléfonos, rutas de vuelo y domicilios de entrega de maletas.",
     "porque": "Los clientes afectados se exponen a campañas de estafa digital dirigidas mediante técnicas de suplantación con datos verídicos de sus viajes.",
@@ -568,7 +586,7 @@
    "more": [
     "El magistrado que sustituye a Peinado entiende que “no existen motivos” para seguir un proceso penal por los contratos del empresario"
    ],
-   "id": "s26",
+   "id": "s25",
    "ai": {
     "esencial": "El juez sustituto Carlos Valle Muñoz decretó el sobreseimiento penal respecto al consultor tras recibir un informe de la Guardia Civil.",
     "porque": "La resolución judicial debilita la tesis del presunto tráfico de influencias instruida inicialmente contra el entorno presidencial por contratos públicos.",
@@ -601,7 +619,7 @@
    "score": 3,
    "image": "https://imagenes.elpais.com/resizer/v2/VBJRUDUUNBE7NIEHHUJIJDBOGQ.jpg?auth=71c6ca957e0a1513beecd74999a8cb29be50d2ecd88471bf340cb725c393b55d",
    "sub": "bolsillo",
-   "id": "s27",
+   "id": "s26",
    "ai": {
     "esencial": "La calificadora Scope Ratings concluye que las firmas de lujo alemanas han perdido su barrera de entrada frente a los fabricantes asiáticos.",
     "porque": "La pérdida de ventaja tecnológica amenaza el margen operativo y la hegemonía del motor europeo en el mercado automovilístico mundial.",
@@ -609,6 +627,73 @@
     "cafe": "La industria del automóvil sostiene decenas de miles de empleos en Europa, desde ingenieros hasta plantas de montaje donde podrías buscar trabajo. Si las marcas tradicionales no pueden justificar el sobreprecio de sus coches eléctricos frente a alternativas con más autonomía y pantallas más avanzadas, la economía europea perderá uno de sus mayores pilares exportadores. Atenta a: posibles respuestas arancelarias de la Comisión Europea para frenar la entrada de modelos prémium asiáticos.",
     "v": 2
    }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Los países de América Latina con las mayores deudas ante el FMI al cierre de 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTGJoZngyR0Y2S3NXa3RoeTlyTkVxbmsyUXNJalFYblc4cjFRSV9SRnNrRW9FOE9qUkVkQVdNM3dTM2pBX3dSVWNZTktuTmU5Rldyc0pJdUJILWdQakZ2TGVZTXlRajR1dW5najRsVGpKZnFtdlVLY0hBQnlSeFVmUW5Kdm56MkEwX0NUMmkxVUo4OGdTMUFiQkY3NjNpVl9QZU5hcDBQcTdSMTZQSXE2UUZjbDBvWUM5RGVwdg?oc=5",
+   "source": "Emisora Costa del Sol 93.1 FM",
+   "date": "2026-12-26T11:55:23+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "FMI",
+   "sub": "mundo",
+   "id": "s27",
+   "ai": {
+    "esencial": "",
+    "porque": "El volumen de pasivos con el organismo multilateral condiciona el margen fiscal de los gobiernos regionales, sus costes de financiación en los mercados y la exigencia de ajustes económicos.",
+    "contexto": "La relación entre la región y el organismo financiero internacional suele tensarse en periodos de escasez de divisas o crisis inflacionarias, cuando los Estados acuden a sus líneas de crédito como prestamista de última instancia. Históricamente, economías como Argentina, Ecuador o Colombia han concentrado buena parte de la exposición por programas de rescate y liquidez preventiva negociados tras choques externos. A diferencia de los bonos privados, estos préstamos conllevan revisiones periódicas de las cuentas públicas y metas de déficit, convirtiendo cada cierre anual en un termómetro político.",
+    "cafe": "Cuando un país acumula un endeudamiento elevado con esta institución, el impacto acaba llegando al día a día en forma de recortes de subsidios, subidas impositivas o encarecimiento de servicios básicos para cumplir los objetivos de estabilidad. También influye en la cotización de las monedas locales frente al dólar y en las cuentas de empresas españolas con fuerte presencia allí, desde bancos hasta eléctricas. Atenta a: las próximas revisiones técnicas de los programas vigentes y a si algún Ejecutivo solicita renegociar sus plazos de pago en 2027.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+   "summary": "La sociedad de la familia Freire toma el control de la planta que traspasa la brasileña CSN",
+   "link": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
+   "source": "El País · Economía",
+   "date": "2026-12-26T11:26:25+00:00",
+   "others": [
+    {
+     "source": "Cinco Días",
+     "title": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
+     "link": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/RJJS2LGRZNF4JKSXY6GN2AWZ6A.png?auth=48d8155e52a69ffcc9703b0ae8af29f650a850f2f20a08756176ad2669d44b21",
+   "sub": "empresas",
+   "id": "s28",
+   "ai": {
+    "esencial": "La operación se ha cerrado por 550 millones de euros, cambiando de manos la planta germana.",
+    "porque": "La multinacional española gana músculo industrial en el centro de Europa frente a la competencia asiática y los elevados costes energéticos.",
+    "contexto": "El grupo siderúrgico gallego, controlado por la familia Freire, ha culminado la compra a la compañía brasileña CSN. Esta factoría germana está especializada en la producción de perfiles largos de acero y cuenta con una sólida implantación en los mercados del norte y centro del continente, lo que diversifica los centros de producción de la empresa compradora más allá de la península ibérica.",
+    "cafe": "Para quienes estudian ingenierías o economía, este tipo de operaciones demuestra cómo las grandes corporaciones industriales buscan economías de escala mediante adquisiciones transfronterizas. Si te interesa trabajar en la gestión de cadenas de suministro globales, seguir estas fusiones y adquisiciones ayuda a entender el mapa del empleo técnico pesado en la UE. Atenta a: cómo se integran las plantillas y si surgen nuevas ofertas para perfiles junior en la filial germana.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Impuestos en Europa: Presión fiscal, IVA y déficit (Eurostat)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92VDVrWVk2WEhjY3JGV2ZyWnc0QmhDZmpoejZXRUZWVndSLVFwcjU4cXZfVThjWVJreDlNYzU5UVlPUzMtb2FldkZrSWgxN1lkc0VZZ3FMNA?oc=5",
+   "source": "Euribor.com.es",
+   "date": "2026-12-26T11:03:43+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "Datos oficiales",
+   "sub": "bolsillo",
+   "id": "s29"
   },
   {
    "sec": "economia",
@@ -624,7 +709,7 @@
    "image": "",
    "inst": "Datos oficiales",
    "sub": "mundo",
-   "id": "s28",
+   "id": "s30",
    "ai": {
     "esencial": "El Banco de España vigila de cerca la financiación alternativa a la banca tradicional, que se ha incrementado notablemente en el último ejercicio.",
     "porque": "Preocupa el riesgo de impago y la falta de regulación estricta en estos préstamos a empresas fuera del circuito bancario convencional.",
@@ -647,7 +732,7 @@
    "image": "",
    "inst": "Fed",
    "sub": "mundo",
-   "id": "s29",
+   "id": "s31",
    "ai": {
     "esencial": "Los inversores asignan una probabilidad del 85% a un nuevo endurecimiento monetario de la Reserva Federal al comenzar el año.",
     "porque": "Esta medida busca enfriar la inflación persistente, encareciendo el coste de las hipotecas, los préstamos al consumo y la deuda pública.",
@@ -660,83 +745,17 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "Gasolina: el Gobierno ratificó al FMI el fin de la subvención desde enero",
+   "title": "Lois Powell y Night Wolf cantan al amor que permanece",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVdyaEtGRGRYWUx0bzVkY0otY2kzYmk5S1ZOdmthcnBaT2RERFRFUDM3dXRBRWp2WGE3ZVBCdUUwdW5IbmFKcWRXdFJVWDRaM2FneDM5MURJT0dITVYxeEtjTVY4NHlXZU5aeDRuOGl0cWN4ZlRPZzIwZVRicjg0SXNyLUJqOXJxRUd0VVhYUVBOQVI2OWwySWpjQ3ZiTmFFVml3SWtXZEpHdw?oc=5",
-   "source": "elpost.com.bo",
-   "date": "2026-12-26T05:05:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVEdaRFdfMEEteF9xU2ZNS2xIZlAxcDJGclRDZFM5bFE2T29EZE5sZ1UxTERtbVBqN1JidjRQZzJXa2xZMVM0RUxoOV84bGdGUlZGSDhZTm5vY2xGbFo4dXFDUjM2RFMxS2RSUjVMQ09PMzJuSHcySndGTWkzZ2NabUJR0gGHAUFVX3lxTE5lRXZ5bjZtSlluYlZYQ0N6Qk1hbU9XWUtYUjRFOVY2UlhvT0FQQlBhd0VkWUdBSG5mcWFXTEdreklZQTdRWV9pMVNTUmtIOGNmbVcyN053bkgzc0JvNXpWNElSZTZPQThvUUYzZFFrc196bjZnQlMyOHNSLU8wS0ZoYjlqQXItNA?oc=5",
+   "source": "La Caverna Cultura Para Todos, SC.",
+   "date": "2026-12-26T06:59:17+00:00",
    "others": [],
    "score": 2,
    "image": "",
-   "inst": "FMI",
-   "sub": "bolsillo",
-   "id": "s30",
-   "ai": {
-    "esencial": "El Ejecutivo ha comunicado oficialmente al organismo internacional la supresión definitiva de los descuentos al combustible a partir de enero.",
-    "porque": "Esta decisión elimina una medida de alivio fiscal extraordinaria, elevando el gasto mensual de los conductores y aumentando la recaudación estatal.",
-    "contexto": "La medida se aprobó originalmente para amortiguar el impacto del estallido bélico en Ucrania sobre la energía y el transporte. Prorrogada en sucesivos reales decretos, su retirada responde a la exigencia de cumplir con los objetivos de consolidación fiscal comprometidos con Bruselas para reducir el déficit público.",
-    "cafe": "Llenar el depósito del coche familiar o del utilitario compartido para ir a la universidad costará unos euros más cada vez que pases por la gasolinera. Atenta a: los márgenes que apliquen las grandes petroleras para mitigar el impacto en sus ventas de barrio.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "¿Cuánto tendrá que subir Wall Street en 2027 para que un inversor español no pierda dinero?",
-   "summary": "Las previsiones de JPMorgan e ING anticipan un escenario complicado para quienes inviertan en Wall Street desde España, donde la revalorización del euro podría neutralizar las subidas del S&P 500.",
-   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cuanto-tendra-que-subir-wall-street-2027-para-que-un-inversor-espanol-no-pierda-dinero_7077555_0.html",
-   "source": "20minutos",
-   "date": "2026-12-26T05:00:00+01:00",
-   "others": [
-    {
-     "source": "20 Minutos",
-     "title": "¿Cuánto tendrá que subir Wall Street en 2027 para que un inversor español no pierda dinero?",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMWg4OHJxQS04dUZXMGRKN0ZJajZCZGJ6X21aQzFTRGpxZnZoQ3k4dkZtZVozbV9Iekx4VEFkZlBubTViVWFMdjY3OERGakRaYW1qazV4ZUFVdVRRdzN5XzNvUTFGWGdPZ2xpZkV0YXR6ZHJBMU5kMk9rU2FlLTMwekl3cldtU0U1NGxfdDFja0pKV1JBMWl6em1NZ094SGRtd0MyVGYtdHVPM25hSkJWTzBhaFBUcVRobldyTm5tNUVUQTVEZVJPQ2lWTDJvNkxKVWJMcmQtNEZfa0xtcGJIUEhxY1pmdjIwMi1vYV9aSkxuUQ?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/09/15/6aa94e074d1464-89659803.jpeg",
+   "inst": "Fed",
    "sub": "mundo",
-   "id": "s31",
-   "ai": {
-    "esencial": "El S&P 500 necesitará registrar una revalorización superior al 8% en 2027 para compensar el tipo de cambio.",
-    "porque": "La apreciación proyectada del euro neutralizará las ganancias bursátiles de los inversores europeos en la Bolsa de Nueva York.",
-    "contexto": "Los expertos de JPMorgan han ajustado a la baja sus expectativas para Wall Street ante valoraciones exigentes, mientras que ING anticipa un fortalecimiento de la moneda europea. En ejercicios recientes, las ganancias en bolsa se difuminaron casi por completo al convertir los dólares a euros, demostrando que el factor divisa resulta tan determinante como la propia marcha de las empresas cotizadas.",
-    "cafe": "Invertir en fondos indexados globales requiere vigilar el tipo de cambio, porque ganar en bolsa no sirve de nada si al cambiar las divisas pierdes el margen. Atenta a: la evolución del cruce entre el dólar y el euro en las últimas sesiones bursátiles del año.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "Así es el BNPL, la práctica habitual navideña que genera una falsa sensación de solvencia: \"Crea microdeudas invisibles\"",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPQTVrYndYamtRSG9TWnl2WjZoT1ZVLURnc3NBZERGemlfUEFKMnZFd3hoZUppVld4RFN3eHZ0ZFN4RTlhZWRhSF9VMjNGZlZPUURfd0ItV3VabmxZSm82em95OEVTa1k4c0FSb0JYbWhjbjZFbldUWVhpMFlhX3FvZXRIYTVqUlR1TWp4bEMzVmRkdmk2Q3JwZW9Ib3IxNUhVWV9RRm1SZDVNaWoxNkhrWXZ0RUVGQ2dKS29iVG5EOXdzeXlpWkFNbEctT0R1V1pIemJZbUg3NnpGSDlzVWtJMno0QXUwN2dQTWMyVktmNjV2ckZEQ1lucjJpREM0MnRXQlRndFJPYk9DaFQ4SkE?oc=5",
-   "source": "20 Minutos",
-   "date": "2026-12-26T05:00:00+01:00",
-   "others": [
-    {
-     "source": "20minutos",
-     "title": "Así es el BNPL, la práctica habitual navideña que genera una falsa sensación de solvencia: \"Crea microdeudas invisibles\"",
-     "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/asi-es-bnpl-practica-habitual-navidena-que-genera-una-falsa-sensacion-solvencia-crea-microdeudas-invisibles_7073154_0.html"
-    }
-   ],
-   "score": 2,
-   "image": "",
-   "sub": "mundo",
-   "more": [
-    "El comercio electrónico y las carteras digitales han reducido a segundos la distancia entre el deseo de compra y la transacción"
-   ],
-   "id": "s32",
-   "ai": {
-    "esencial": "Las plataformas de pago aplazado instantáneo consolidan un modelo comercial que fragmenta los pagos y oculta el endeudamiento.",
-    "porque": "Facilita compras impulsivas sin evaluación rigurosa de solvencia, incrementando el riesgo de impagos y morosidad entre los jóvenes.",
-    "contexto": "El auge del comercio electrónico ha disuelto la fricción tradicional asociada a la solicitud de créditos al consumo tradicionales. Estas herramientas permiten fraccionar pequeñas compras en varias cuotas sin intereses aparentes, generando una falsa percepción de liquidez que enmascara compromisos financieros acumulados a corto plazo.",
-    "cafe": "Pagar a plazos las zapatillas o los regalos navideños mediante aplicaciones móviles puede descuadrar tu presupuesto mensual de golpe en enero si se acumulan varios cargos. Atenta a: la futura regulación del Banco de España para exigir mayor transparencia a estas financieras.",
-    "v": 2
-   }
+   "id": "s32"
   },
   {
    "sec": "international",
@@ -782,30 +801,104 @@
   },
   {
    "sec": "international",
+   "lang": "en",
+   "region": "mea",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Africa",
+   "date": "2026-12-26T09:08:28+00:00",
+   "others": [
+    {
+     "source": "BBC",
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5"
+    },
+    {
+     "source": "The Guardian · World",
+     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Chad says 56 soldiers killed in Boko Haram attack",
+     "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+    },
+    {
+     "source": "NPR · World",
+     "title": "Boko Haram attack kills dozens of Chadian soldiers",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+    }
+   ],
+   "score": 5,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "id": "s34",
+   "ai": {
+    "esencial": "El ataque, ocurrido el jueves cerca de la frontera con Níger, dejó también más de 100 heridos en las filas del ejército chadiano.",
+    "porque": "La retirada militar previa de Níger y la ruptura de alianzas con París debilitan la estabilidad de la zona frente al avance yihadista.",
+    "contexto": "El asalto duró cinco horas y se saldó con más de 200 militantes muertos, incluidos cuatro altos cargos. Esta zona lacustre, compartida por cuatro países, sufre una intensa escalada insurgente con la presencia de facciones vinculadas al Estado Islámico. El presidente francés condenó los hechos y el bloque africano reclamó un refuerzo militar urgente.",
+    "cafe": "Los problemas de seguridad en el Sahel y el Golfo de Guinea alteran las rutas comerciales y las inversiones energéticas globales, afectando a la estabilidad de los mercados de materias primas. Atenta a: si los gobiernos africanos logran articular una respuesta militar conjunta tras la salida de Níger de la fuerza multinacional.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
    "lang": "es",
    "region": "global",
-   "title": "Más Madrid reclama auditoría de la ONU sobre Covid",
+   "title": "Más Madrid reclama una investigación de la ONU sobre el Covid",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU1dvOHpEMDNRRDA1YWg2T0c3bXZxN3R5NWtpVTA1YnMwUV9xQ0piMHlrOXM5Z2Z3Wi1kelk1dDNwNEdCa0t6NDRzN2R3anlpQlVoNVNOd1JkcWFPbWdVSTR2NmpfUFI2MjNwWWtyOUhhVjhKZlh1SldZNUZvODdJUmxGVFEtemZHZ2dWNGJuckNHb2k2Rm9WejdRSk5BR2w5aWVwM2hZa0NsWDl0Snh6S2RWc0YxVHVQMlhsbGVRMG9sQQ?oc=5",
    "source": "Madrid Actual",
-   "date": "2026-12-26T10:48:19+00:00",
+   "date": "2026-12-26T11:49:00+00:00",
    "others": [
     {
-     "source": "Elplural.com",
-     "title": "Más Madrid quiere llevar ante la ONU los \"protocolos de la vergüenza\" de Ayuso",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcktQMW9pa29qSzFtY2JmMWNhXzJfdF9DS3UtLXhIMDRJZUY3SVBSbjhUdVFyc01FZ1lOaGVPOWt0ckZiM2tFcDgyQzZjRXRZUTVUSTExbVJtaVJJbl9VNG9SNWwxSjR6dDRVUzYxcVB6U2tXbEJrX3BkTFl0NWE2LV9YZmswNFZ2Q1U0NUdPWmZueEdVdnVmSHFuX1djdUp0T1RINmZrSXRWQdIBrwFBVV95cUxQQUM5dmpiLVFKRmkwWDd2Q2FLTHI5dmxZeWxiYUUxOGZPQlFRdk91ZHZEa2ZoR0FDb19ad1FaZzdQMWtYRE5sMUdHTFdJUUtCQnFHQ1Qza3E5bE9ZSXBTRUVmYWRjdGR3dkEzYmtZZ1RqbndIaXA5Wjl0UzdSREQ4QXNzeGE1T3FFeE1sb3lWVnhwcEVVVTJNQjhFR09nVXFqV2JpbUxJMjhnUkt1dWgw?oc=5"
+     "source": "Madridiario",
+     "title": "Más Madrid pide a la ONU una auditoría sobre la gestión de las residencias durante la pandemia",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQall3RWJpVXk2czI0bVVlUFVnaVpzTWFUVDhtMkstZkhmc1Jmc253dThWYXN4NF9nNVA3VUVyUGMyWHJLSkZUUndOSURnelVFTWZkMnlLUkpOLWoyY2V5Zi1yOHZZd2kzVGdGMUNpUUsyQnZxUzE2VklNUGxmaGtOTzd5V2lidkZaQnlUa1JtQXdEY1hXQ3RWQTN2cVZIdENkTURZaDZRMVBVV3JRZ214TldNNW9XcmY3VERNdHpR?oc=5"
     }
    ],
    "score": 4,
    "image": "",
    "inst": "ONU",
    "more": [],
-   "id": "s34",
+   "id": "s35",
    "ai": {
-    "esencial": "La formación madrileña solicita que la organización internacional investigue los protocolos sanitarios aplicados en residencias.",
-    "porque": "Llevar la gestión sociosanitaria a la esfera supranacional busca romper el bloqueo político autonómico sobre las muertes de mayores durante la pandemia.",
-    "contexto": "El partido político ha impulsado esta iniciativa para esclarecer las decisiones adoptadas por el Ejecutivo regional durante los momentos más críticos de la crisis sanitaria, un asunto que acumula años de disputas judiciales y parlamentarias sin una resolución compartida.",
-    "cafe": "Si viviste de cerca el confinamiento en la región, verás que el debate sobre la responsabilidad institucional de aquellos meses sigue muy vivo en los tribunales y los plenos. Atenta a: la posible admisión a trámite de la petición en las instancias de la ONU.",
+    "esencial": "El partido madrileño solicita específicamente una auditoría internacional sobre la gestión de las residencias de mayores durante la pandemia.",
+    "porque": "Busca llevar el debate político y judicial de la región a organismos internacionales ante el bloqueo de comisiones e investigaciones en España.",
+    "contexto": "Durante la primera ola sanitaria de 2020, los protocolos de derivación hospitalaria aplicados en los centros geriátricos autonómicos generaron una intensa controversia social y política. Desde entonces, la oposición parlamentaria ha intentado depurar responsabilidades mediante distintas vías institucionales y denuncias en los tribunales. Sin embargo, numerosas causas han sido archivadas por la justicia ordinaria y las comisiones en la Asamblea autonómica tampoco han prosperado por la mayoría absoluta del Gobierno del Partido Popular, lo que empuja ahora a buscar respaldo fuera de las fronteras nacionales.",
+    "cafe": "Conviene distinguir entre una fiscalización de Naciones Unidas y un juicio penal: el organismo no puede condenar a cargos públicos ni imponer sanciones, pero sus dictámenes generan presión diplomática y visibilidad mediática. En la práctica, funciona como un altavoz externo cuando se agotan los cauces internos, algo relevante si te importa la rendición de cuentas en los servicios sociosanitarios públicos. Atenta a: si la instancia internacional admite a trámite la petición y a la respuesta oficial del Ejecutivo autonómico.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "europe",
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Europe",
+   "date": "2026-12-26T09:35:19+00:00",
+   "others": [
+    {
+     "source": "Financial Times",
+     "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkUnRYRXdLbFF0R2VxcW1Yb1V6eXhSSjA1UFRreTlTV1ZkYjlWaHNHR2RQcHRKRDJDYWpBbThYSUdhMjZWUDhTMTFqUTN5OUd2NWRCYnU0c1VCLThWSmE5a3hoLXQ1Z3o2ay1kQmhVRGY?oc=5"
+    },
+    {
+     "source": "The Guardian · World",
+     "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+     "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+   "id": "s36",
+   "ai": {
+    "esencial": "Misiles balísticos impactaron en Kiev tras las 23:00, dejando un fallecido, 14 heridos y sin suministro de agua toda la ribera oriental del Dniéper.",
+    "porque": "La rapidez del ataque frustra las esperanzas de ampliar la tregua navideña mediada por Estados Unidos y pone en duda la eficacia de los próximos altos el fuego.",
+    "contexto": "La pausa de 48 horas había sido pactada para estas fiestas, pero Moscú rechazó prorrogarla durante todo el periodo vacacional. Según el alcalde Vitali Klitschko, uno de los proyectiles dañó un bloque residencial y un centro educativo en el distrito de Dniprovsky. Además, se registraron bombardeos nocturnos en Zaporiyia —con cinco heridos y un incendio en un edificio de nueve plantas—, en un buque mercante cerca de Odesa y en viviendas de Vinnytsia. Por su parte, Defensa rusa afirmó haber interceptado 87 drones ucranianos en cinco regiones, mientras Finlandia denunció dos incursiones aéreas esta semana.",
+    "cafe": "Cuando escuches hablar de treguas breves de dos días —como las programadas para Año Nuevo y la Navidad ortodoxa del 5 al 7 de enero—, ten en cuenta que no detienen la guerra, sino que actúan como respiraderos tácticos mínimos. Cerca del 40 % de los tres millones de habitantes de la capital reside en la zona afectada por los cortes básicos en pleno invierno, mientras ambos bandos mantienen la presión aérea. Atenta a: si los mediadores internacionales logran reactivar negociaciones más amplias antes de la siguiente pausa o si el frío agrava los daños energéticos.",
     "v": 2
    }
   },
@@ -820,11 +913,6 @@
    "date": "2026-12-25T16:09:00+00:00",
    "others": [
     {
-     "source": "BBC",
-     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VaWRsSEJFT0R1aXBXVXdrMWpJLUVBNmFibk9HRmZVN3ZTQWsxeG5MZkpRTUM1VGU3UC0xTkl1REFSM204cU9jYnkwcXBTaVQ1N0dvWHRLZUZ4YkU?oc=5"
-    },
-    {
      "source": "NPR · World",
      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
      "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
@@ -835,12 +923,12 @@
      "link": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html"
     }
    ],
-   "score": 4,
+   "score": 3,
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
    "more": [
     "El Papa llama a “despertar” de las conciencias en su mensaje de Navidad y reivindica “el poder del derecho y no el derecho de la fuerza”"
    ],
-   "id": "s35",
+   "id": "s37",
    "ai": {
     "esencial": "León XIV dedicó su mensaje de Navidad en el Vaticano a denunciar el impacto de la violencia bélica sobre la infancia.",
     "porque": "La crítica papal a la falta de humanidad y a la escasez de ayuda humanitaria presiona a los líderes internacionales implicados en los frentes abiertos.",
@@ -852,59 +940,22 @@
   {
    "sec": "international",
    "lang": "en",
-   "region": "mea",
-   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · Africa",
-   "date": "2026-12-26T09:08:28+00:00",
-   "others": [
-    {
-     "source": "The Guardian · World",
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Chad says 56 soldiers killed in Boko Haram attack",
-     "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
-    }
-   ],
-   "score": 3,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-   "id": "s36",
-   "ai": {
-    "esencial": "El ataque, ocurrido el jueves cerca de la frontera con Níger, dejó también más de 100 heridos en las filas del ejército chadiano.",
-    "porque": "La retirada militar previa de Níger y la ruptura de alianzas con París debilitan la estabilidad de la zona frente al avance yihadista.",
-    "contexto": "El asalto duró cinco horas y se saldó con más de 200 militantes muertos, incluidos cuatro altos cargos. Esta zona lacustre, compartida por cuatro países, sufre una intensa escalada insurgente con la presencia de facciones vinculadas al Estado Islámico. El presidente francés condenó los hechos y el bloque africano reclamó un refuerzo militar urgente.",
-    "cafe": "Los problemas de seguridad en el Sahel y el Golfo de Guinea alteran las rutas comerciales y las inversiones energéticas globales, afectando a la estabilidad de los mercados de materias primas. Atenta a: si los gobiernos africanos logran articular una respuesta militar conjunta tras la salida de Níger de la fuerza multinacional.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
    "region": "europe",
    "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-   "summary": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russia struck the Ukrainian capital with ballistic missiles after a 48-hour Christmas ceasefire ended, authorities said on Saturday, with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting…",
+   "summary": "One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three ​planned…",
    "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
    "source": "The Guardian · World",
-   "date": "2026-12-26T08:39:00+00:00",
+   "date": "2026-12-26T11:31:04+00:00",
    "others": [
-    {
-     "source": "The Guardian",
-     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5"
-    },
     {
      "source": "NPR · World",
      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     }
    ],
-   "score": 3,
+   "score": 2,
    "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cf5160645b8cb1761a00d07fbc5f0902",
-   "id": "s37",
+   "id": "s38",
    "ai": {
     "esencial": "Los bombardeos con misiles balísticos provocaron cortes de agua y dejaron al menos 11 heridos en la capital ucraniana.",
     "porque": "El rechazo del Kremlin a prorrogar la tregua navideña intensifica la presión sobre las infraestructuras energéticas esenciales en pleno invierno.",
@@ -931,12 +982,42 @@
    ],
    "score": 2,
    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/26/6b2f91fb848092-89393753.webp",
-   "id": "s38",
+   "id": "s39",
    "ai": {
     "esencial": "Un buque de guerra estadounidense ha sido localizado frente a las costas cubanas en medio de una escalada diplomática.",
     "porque": "El despliegue militar en el Caribe intensifica la presión sobre La Habana y abre la puerta a posibles operaciones de intervención.",
     "contexto": "El avistamiento del USS Hershel 'Woody' Williams se produce tras declaraciones cruzadas de la administración norteamericana sobre el régimen cubano y sus actividades de seguridad. Aunque desde Washington se ha matizado el alcance de los intereses económicos en la isla caribeña en comparación con otros vecinos de la región, los movimientos navales confirman un endurecimiento de la postura estratégica.",
     "cafe": "Sigue de cerca los acontecimientos internacionales si tenías pensado planificar un viaje de turismo a la isla ante posibles restricciones de vuelos o visados. Atenta a: las decisiones oficiales que Washington anuncie en las próximas dos semanas sobre esta crisis.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "mea",
+   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
+   "source": "Al Jazeera",
+   "date": "2026-12-26T10:43:43+00:00",
+   "others": [
+    {
+     "source": "Al Jazeera",
+     "title": "What’s happening along the Sudan-Ethiopia border?",
+     "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+    }
+   ],
+   "score": 2,
+   "image": "",
+   "more": [
+    "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire."
+   ],
+   "id": "s40",
+   "ai": {
+    "esencial": "Jartum califica de agresión directa el respaldo etíope a las Fuerzas de Apoyo Rápido, elevando la tensión fronteriza.",
+    "porque": "Este cruce de acusaciones frena cualquier vía diplomática y amenaza con internacionalizar un conflicto interno que ya ha provocado una crisis humanitaria devastadora.",
+    "contexto": "Las relaciones entre ambos vecinos del Cuerno de África arrastran fricciones históricas por zonas agrícolas disputadas como el triángulo de Al-Fashqa y la gestión de la gran presa del Renacimiento. Adís Abeba ha rechazado de plano los señalamientos de Jartum y exige un alto el fuego inmediato en la zona limítrofe, mientras la población civil sufre desplazamientos masivos ante el avance de las milicias paramilitares.",
+    "cafe": "Cuando los conflictos regionales escalan de esta manera, los precios de los alimentos y el transporte de mercancías en el este africano se resienten de inmediato, afectando a la estabilidad global. Si estás siguiendo la actualidad geopolítica en tus clases, este caso ilustra cómo las guerras civiles modernas se contagian fácilmente a los países vecinos a través de grupos armados interpuestos. Atenta a: posibles sanciones diplomáticas de la Unión Africana o nuevas reuniones de mediación internacional.",
     "v": 2
    }
   },
@@ -953,30 +1034,14 @@
    "score": 2,
    "image": "",
    "inst": "UE",
-   "id": "s39"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "global",
-   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sa0NpdS1iRE5SQTcxUHNzZW50VTVnQjYzSE1YVjZKc1hfZ01YODR2SHlIRG9CS2x5Mm95a0k2a2ZXUk5TbUxrd2ZrbGVfUFF3Vkx0bXJCbl9MdDA?oc=5",
-   "source": "BBC",
-   "date": "2026-12-26T10:25:09+00:00",
-   "others": [
-    {
-     "source": "Al Jazeera",
-     "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-     "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
-    }
-   ],
-   "score": 2,
-   "image": "",
-   "more": [
-    "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails."
-   ],
-   "id": "s40"
+   "id": "s41",
+   "ai": {
+    "esencial": "La Eurocámara debate equiparar los vehículos de combustión que utilicen carburantes ecológicos a los totalmente eléctricos.",
+    "porque": "Esta modificación del marco comunitario modifica las inversiones previstas por la industria del motor y alarga la vida comercial del combustible tradicional.",
+    "contexto": "La normativa original aprobada por las instituciones europeas fijaba el fin de la venta de coches nuevos con motor de combustión para 2030 con el objetivo de alcanzar la neutralidad climática. Sin embargo, varios gobiernos nacionales y fabricantes han presionado para abrir vías tecnológicas alternativas que eviten un colapso del mercado y aprovechen las infraestructuras de repostaje ya existentes mediante el uso de carburantes sintéticos o biocombustibles avanzados.",
+    "cafe": "A la hora de comprar un coche o plantearse un viaje por carretera en el futuro, esto significa que el mercado de segunda mano y las opciones de movilidad verde podrían ser mucho más variadas de lo que preveían los plazos más estrictos. Para tu bolsillo, esto podría frenar la subida de precios que se esperaba en los utilitarios si se apostaba de forma exclusiva por las baterías de litio. Atenta a: la postura final que adopten los ministros de transporte de los Estados miembros en el Consejo Europeo.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
@@ -991,50 +1056,14 @@
    "score": 2,
    "image": "",
    "inst": "ONU",
-   "id": "s41"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "mea",
-   "title": "What’s happening along the Sudan-Ethiopia border?",
-   "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-   "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-26T09:48:32+00:00",
-   "others": [
-    {
-     "source": "Al Jazeera",
-     "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-     "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
-    }
-   ],
-   "score": 2,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
-   "more": [
-    "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state."
-   ],
-   "id": "s42"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "europe",
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · Europe",
-   "date": "2026-12-26T09:35:19+00:00",
-   "others": [
-    {
-     "source": "The Guardian · World",
-     "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-     "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-    }
-   ],
-   "score": 2,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-   "id": "s43"
+   "id": "s42",
+   "ai": {
+    "esencial": "Doha ha presentado una queja formal ante las Naciones Unidas tras el ataque sufrido por el petrolero en aguas del Golfo.",
+    "porque": "El incidente pone en riesgo el tráfico marítimo de hidrocarburos en una ruta comercial crítica para el suministro energético mundial.",
+    "contexto": "El buque mercante navegaba por las rutas comerciales del Golfo Pérsico cuando fue alcanzado, un episodio que aviva los temores sobre la seguridad de las infraestructuras críticas y el comercio internacional en Oriente Medio. Las tensiones geopolíticas en la zona suelen repercutir de inmediato en las rutas logísticas que conectan los puertos asiáticos y europeos con los grandes productores de gas y petróleo.",
+    "cafe": "Cualquier altercado en estas rutas comerciales se traduce rápidamente en volatilidad para los precios del gas y carburantes que pagas al repostar o en tu factura energética. Si sigues los mercados financieros, este tipo de noticias provoca oscilaciones bursátiles instantáneas en las principales empresas energéticas del mundo. Atenta a: la respuesta oficial del Consejo de Seguridad de la ONU y si se despliegan más patrullas navales en la zona.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
@@ -1049,7 +1078,105 @@
    "score": 2,
    "image": "",
    "inst": "UE",
+   "id": "s43"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "europe",
+   "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQblNqTkdjd1FmaXRlbXNoZE43NEo5NFd0QXNvZTFfZk1CV2h1TEdZQmVFa3lacndFbHBfM3NsTlpWeUFWbEZLR2JRN2lnV2VBVU0xSnVXZGZpbTEwLXN0MGc1TzBSank3WlM0cW5XSTh0UzE3NlR6bXczNWE1TS1XOVJRRlhMWUxZalhjajNseGU3cG9odkRSTkVjNHpZZjlLbVBvUmZfRy0zMHFCQzJEMDhQekI1M3VvWUJKU1psamM?oc=5",
+   "source": "Euronews.com",
+   "date": "2026-12-26T07:46:15+00:00",
+   "others": [
+    {
+     "source": "The Guardian · World",
+     "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+     "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+    }
+   ],
+   "score": 2,
+   "image": "",
+   "more": [
+    "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully…"
+   ],
    "id": "s44"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Eugenia Martínez de Irujo y Tana Rivera posan a juego con dos looks ideales para Nochevieja",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdW5TODhnbFpwUnZUSDFkNGs0STh2LXFzNGN3TWFvalFZT3JCVjh1QV9yeU9rekJlTXpkMlVzdVRRSDBBN0Z5OVNjSkltX1doc29pRHNOWWx2cXkxWUkzQl9pTWp4aUtBXzlaTTg5NE43ckMtT3ItSWtCcXA0UUk3b1BPcnM4NHhjWjdmQzdINHZrNjk5alN1alRHSkY4clNIR2UwdXFGTmI5NW5tekd3V2pycjZVV3gwZ1VzUlp0Z1RLVmdNTDZZblE4NUo0TTgzal9NRURCb0pmX3EyNXVpTWtiVQ?oc=5",
+   "source": "ELLE",
+   "date": "2026-12-26T11:26:32+00:00",
+   "others": [
+    {
+     "source": "La Razón",
+     "title": "Tana Rivera y Eugenia Martínez de Irujo apuestan por dos looks negros de inspiración bohemia esta Navidad",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbWYxMXBBR2xTTUdfLUp2WEdhU3MwVjNxcDJDcW96YmdjVlRsSm9TZEpadThLMW1yMUgxYzlLOUdrYzNMVmhkTGpmVFZMY1pvYlhLc0VTOS1xMVlheV82ekM4WFNnUGNfWlVadjc2VVZCVVluR1lFRzh4VTc0c0VHclpIY2Fwbnc2RGdiUnFTd2RjejFncmU0NFhsMl9nSmhrdDNoa2t5OUpxS3BqakY4Q1ZOc3AyNjJlX1h3cHE3TmlGUjVnY0hOd2NCU1F5dndEaXVTODlsTkNLTWRiVWRGUDZqdHBlM3p4azhheS1zWExLbko4YWNzZTc2SGZJQdIBkgJBVV95cUxPQkhQZ2JVbnlqNzJEcVRzRmYyU0FXbkllVGRmS096TlFHMnVOa2hyZmI4dlFhWjhQWW5OSFJWZ0ZGTTFISUo5WVl2SUZGbkxrblZENVRmMC16TC00X0p4YkZZQWZiQy1vY090QWRpRmxZQnpSQ1BCV3R4a0EtRXB3cy1FN19zclc4VDV4SUVBdGZXYWZRX25sVkt2b3lLNW5uMktFaW5tcV9TbUZ3Zk91WVFYcFpiYXdDaUxnbmpncVVydkZkQUZMYWRua2NLUjdOWUR6elUtRXJWSEVLMFo2S1hjMjJ6VGxuTTFrQWxyTzBuVXNDWHVqeV9fMy1DSFhzUi1TaEdKYUFTSnZaTVlBY2hB?oc=5"
+    },
+    {
+     "source": "ELLE",
+     "title": "Los nuevos looks de fiesta de Sfera para la Nochevieja 2026",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd3RmVzFXWmw4OHk0MkhQZUJyV2o5M3haajFiSndZY09Ec2dmdDFVY240UG9FZ045SXM5SjYzaVlFQy1uZXRhWDBkamQxQW1hZTRxU3lyNFdDYVIzYkhxZTZJU0pxendQMnZKODNyYlhNZjMzVVJRZGFCZTNIRGthbGlXT2N0dXN4Ym1VYjc4UTlydExldU1xMjRZbmtlZFE5a2xXQV80cHpXc1NORnV3SVBhdU1sT2tzZHFF?oc=5"
+    }
+   ],
+   "score": 3,
+   "image": "",
+   "more": [],
+   "id": "s45",
+   "ai": {
+    "esencial": "Madre e hija han optado por estilismos en color negro y de inspiración bohemia para estas celebraciones navideñas.",
+    "porque": "Sirve de escaparate de temporada para el sector textil en una de las semanas de mayor gasto en ropa de fiesta.",
+    "contexto": "",
+    "cafe": "Cuando dos figuras mediáticas de distintas generaciones coordinan vestuario en diciembre, suele responder a una estrategia comercial para atraer tanto al público joven como al adulto hacia una misma tendencia, evitando compras impulsivas de prendas de un solo uso. El diseño oscuro y desenfadado funciona precisamente porque se recicla con facilidad en cenas o eventos posteriores sin parecer un conjunto exclusivo de cotillón. Atenta a: si detallan las firmas exactas en sus perfiles y si esas piezas se agotan antes de fin de año.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Ni lentejuelas ni grandes vestidos: Meghan Markle saca su lado más ‘cozy’ para celebrar la Navidad",
+   "summary": "La duquesa de Sussex ha compartido una instantánea en la que corrobora su apuesta por la comodidad en estas fechas",
+   "link": "https://www.vogue.es/articulos/meghan-markle-look-cozy-navidad-26-12-2026",
+   "source": "Vogue España",
+   "date": "2026-12-26T11:28:36+00:00",
+   "others": [],
+   "score": 1,
+   "image": "https://media.vogue.es/photos/6b2f968692cb84b46c703315/master/pass/963095315_1879236352975408_970658040851882128_n.png",
+   "id": "s46"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Los pantalones de pana más favorecedores están en Mango y estilizan mucho incluso con zapatos planos",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObVR3SnN5Q0dUQkh2cHM2TERvQ1JnOXBVcE4ycFItcjdQc25iLUx0aE10cUhrRW5KaVkxVm45XzZXQy1xdnJ0aG9HNlk1OHBGYmRwazduNFAydzRpOVJmVkZNOW5ObGtKb1RIVVZyNXZQXzlUTmw3MWFXWHdERWhKMWc0NG8zeXIyMUhTbEE5RnR0djdzRkhWYzJQekpLa0k?oc=5",
+   "source": "Cosmopolitan",
+   "date": "2026-12-26T11:03:45+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s47"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "AIMAS Creative Session: moda y diseño sostenible en La Habana",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTRlaWczT1BTdWVnLURSeW9qbmpZQkdqa2RPRk9UZGdoUWRETzMyTnd3NVhhQ2xVbFlEMHNqNlhlTUtNNDFpVW0xd1JtNlZiSVlLTFpjODZlTmRDNGd1UnhDbzJpYnFQbFc1a0s3Z29heFJ3YV82UmNqdGg1ZHRTN3FXTnA2VDVMOG1zMGxwZl81NDFOYlNxMGJKYjVDZmdERnlGddIBqgFBVV95cUxPR2EtdlZfa0gzUUkxZHFZakoxelJqRmxZM3BweEtQRzh3M0FFMEl1NUs0NTh0bjVVRExwODlySU12TXlsTmhVSXVtMGJXZldUTFJ4LXdIckZNYVc1SVhwQlBHTkV6U2s5Rm8zQW1NUTlud2xIank4S3FZZjZHaDUxaEgtOGJJbWNaODRaU2J5aVByclBLbTlldlB6bTRqVXV5V0YwTDZtSFBKZw?oc=5",
+   "source": "14ymedio",
+   "date": "2026-12-26T10:52:27+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s48"
   },
   {
    "sec": "moda",
@@ -1063,7 +1190,7 @@
    "others": [],
    "score": 1,
    "image": "",
-   "id": "s45"
+   "id": "s49"
   },
   {
    "sec": "moda",
@@ -1074,62 +1201,6 @@
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMnYwVjN2OUh1VjFuMEZwZzNnS3ViOTl4a1lHU0ZwR2FPZmRkS0ppV2NWV09lTWpNZWxqQ3BwblJWUldoWlVVanJJd2RTaC16N21zZUNnYTlGaWlJNUxmR0lFaXVxRE9MUERIQUVpOWdPUnRfRjNHRkdHRkZWV01kUVExTkhxbkY5aWdIa0lMbVExSGdvY0xvNHdxRTdOcU9FYUgtNlBTQWV1VXhMUnZyMG9jUndLTGZUb2pTUkQ4UFZlTGgtMFA5VVFvcXJhNVMxaFg5czNpRHRzSmxwajktSjkzclY?oc=5",
    "source": "marie-claire.es",
    "date": "2026-12-26T10:14:16+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s46"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "Así pasan (y visten) las Kardashian-Jenner esta Navidad 2026",
-   "summary": "Desde los estilismos para sentarse a cenar hasta los originales envoltorios de sus regalos: nada se le escapa a este célebre clan",
-   "link": "https://www.vogue.es/articulos/estilismos-celebraciones-decoracion-kardashian-jenner-navidad-2026",
-   "source": "Vogue España",
-   "date": "2026-12-26T10:05:20+00:00",
-   "others": [],
-   "score": 1,
-   "image": "https://media.vogue.es/photos/6b2f7c17aa831b6a46904fb2/master/pass/960727863_1927555682021837_3457736997611428023_n.png",
-   "id": "s47"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "Zendaya confirma la tendencia que veremos en todas las tiendas esta temporada: el top que realza cualquier ...",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOVdoR1FQRm5pMXNUbmFmSkhYMHh0bTN3VmhwT3lRRlZSX21DZE5fSExfUmFocDN5NTNXT0ptajN5M0E3clg3dHZxLVBMWVRsa2VKX1JSR1NYUzFYa2d0SUJlQlMtWldlTGdYMEF6RkxiUWVnU19RRDRrblZjSUJBTUJnU25DMHUxdzhWd1c0QVVHZk0xVkFfVlgyVXh4RzMxZkRna0VzenZRN1A1czRZdHpQTFUyaTdDQVBERXNMS09HY1lGVF9rNGhwTDRpODlHejJpeHM2YlPSAd4BQVVfeXFMT0pwY1hvQmVaQ3ZNTGtiT1oxM2RqdUw0bVdVVl9YWEJ1Slg4bFg0V24wRkNmZEk1V18tVEtoRWtqNVJqMEpHajJRR0ZseGpXYW9rVW14M3hJSWRMR2l0WFZsbEZ1c2dEclEzdDdPcFo4ZFlDQTBsNGVCQkc3YWNRTnpVV000b25fMzBubXVTZndhNXJ3ejVWclhLSUZvV1NzNUJ6TlFHR0xwS1BtU0pnc3haOWphdDgxVTZvejNOMmt5RGZOb0FfVzJLbHU3UWtESDczejVCR2otTjdwal9R?oc=5",
-   "source": "OkDiario",
-   "date": "2026-12-26T10:01:21+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s48"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "6 bolsos de Massimo Dutti que parecen de lujo y tenemos en nuestra lista de deseos para las rebajas de enero 2027 - marie-claire.es",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRHJ1SWtHdkhiNG5WQ1NXSUlkNFZ4SVFOVDNxaVVCOVVlY2Y3aW5aYlozdDlONGVmNTIyQXZiQXhZbjJyc2twZzQ2S1ZSQU9DU3hPc0ZOcnA0ZFhkcXJwQnpHRExveWl2a3VzU25EWGJLRkl4MHlLNHBiSC1WQW4zV3NndV9uQlUwTjYzMzMyTG5ROFBpdWQyNDk3eTMyaUlsbl9rR1k2d2pubFZjWEJEYg?oc=5",
-   "source": "marie-claire.es",
-   "date": "2026-12-26T09:56:17+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s49"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "Sastrería bespoke Savile Row: el nicho que se colecciona y ya supera a la moda industrial en escasez",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSmFuU0hlYTZpajVzTkJUVDFnejNhVW5CdDE3Y2t4dko4STdHTEhDbE1IUEJBRGZ6V2hHcDc2dFAwdWlPMUI1aW1PQk9obm9aWWtHRU5hc2hqNllBMVFhYld1QUFuYVVmLV9CTnJLRW1ER1M0X1NyZkNYVnRhOEc2elZ3eHdoT3ljM05FUA?oc=5",
-   "source": "Merca2.es",
-   "date": "2026-12-26T09:25:17+00:00",
    "others": [],
    "score": 1,
    "image": "",
@@ -1146,11 +1217,11 @@
    "size": "m"
   },
   {
-   "id": "s21",
+   "id": "s35",
    "size": "m"
   },
   {
-   "id": "s22",
+   "id": "s21",
    "size": "s"
   },
   {
@@ -1158,15 +1229,15 @@
    "size": "s"
   },
   {
-   "id": "s35",
+   "id": "s45",
+   "size": "s"
+  },
+  {
+   "id": "s22",
    "size": "s"
   },
   {
    "id": "s23",
-   "size": "s"
-  },
-  {
-   "id": "s12",
    "size": "s"
   }
  ],
@@ -1214,12 +1285,12 @@
   {
    "name": "Google Noticias · España",
    "ok": true,
-   "items": 36
+   "items": 35
   },
   {
    "name": "Google Noticias · Economía",
    "ok": true,
-   "items": 25
+   "items": 26
   },
   {
    "name": "Google News · World",
@@ -1239,7 +1310,7 @@
   {
    "name": "El País · Economía",
    "ok": true,
-   "items": 15
+   "items": 16
   },
   {
    "name": "El Mundo",
@@ -1264,7 +1335,7 @@
   {
    "name": "ABC",
    "ok": true,
-   "items": 24
+   "items": 23
   },
   {
    "name": "20minutos",
@@ -1309,12 +1380,12 @@
   {
    "name": "BBC · Africa",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "name": "The Guardian · World",
    "ok": true,
-   "items": 22
+   "items": 23
   },
   {
    "name": "Al Jazeera",
@@ -1324,7 +1395,7 @@
   {
    "name": "NPR · World",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "name": "Politico Europe",
@@ -1339,7 +1410,7 @@
   {
    "name": "Vogue España",
    "ok": true,
-   "items": 17
+   "items": 18
   },
   {
    "name": "The Guardian · Fashion",
@@ -1359,7 +1430,7 @@
   {
    "name": "The Guardian · Technology",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "name": "The Economist · Finance & economics",
