@@ -1,11 +1,31 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T11:08+00:00",
- "headline": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+ "generated_at": "2026-12-27T12:08+00:00",
+ "headline": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
  "headline_sec": "politica",
  "sources_ok": 45,
  "sources_total": 49,
  "stories": [
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Varios christmas",
+   "summary": "Mira todas las tiras de Manel Fontdevila y Bernardo Vergara",
+   "link": "https://www.eldiario.es/opinion/christmas_131_13759604.html",
+   "source": "elDiario.es",
+   "date": "2026-12-27T12:37:51+01:00",
+   "others": [
+    {
+     "source": "ABC",
+     "title": "Castilla-La Mancha libera aves esteparias con sueltas en varios puntos de Albacete",
+     "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/castillala-mancha-libera-aves-esteparias-sueltas-varios-20261227123751-nt.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://static.eldiario.es/clip/5d5bf4ba-992a-47cf-9062-895fc59819f6_16-9-discover-aspect-ratio_default_1158693.jpg",
+   "id": "s1"
+  },
   {
    "sec": "espana",
    "lang": "es",
@@ -27,66 +47,12 @@
    "more": [
     "La jueza Tardón dirige la causa hacia la acción o pasividad del Gobierno"
    ],
-   "id": "s1",
+   "id": "s2",
    "ai": {
     "esencial": "Residentes del campamento provisional de Loma Colmenar, en Ceuta, se han manifestado para denunciar menús en mal estado y escasez de agua potable.",
     "porque": "La falta de suministros básicos pone en riesgo la salud de los migrantes allí alojados y agrava la tensión humanitaria en la ciudad autónoma.",
     "contexto": "El dispositivo fue habilitado por el Gobierno central a finales de agosto en una zona de aparcamientos destinada habitualmente a la Operación Paso del Estrecho. Los hombres allí albergados, en su mayoría de nacionalidad marroquí, reclaman una regularización colectiva y denuncian restricciones severas en el acceso al agua que les provocan deshidratación, además de raciones de comida frías o en condiciones inadecuadas.",
     "cafe": "Cualquier persona que conviva en una residencia estudiantil o un espacio comunitario sabe que la gestión básica del comedor y los suministros es vital para la convivencia. Atenta a: la respuesta oficial de la Delegación del Gobierno para comprobar si se modifican las condiciones de habitabilidad del campamento.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "“Ya estoy harto”: Bárcenas se quejó en la cárcel del control al que era sometido durante la ‘Kitchen’",
-   "summary": "EL PAÍS accede a actas que muestran cómo la trama dirigida desde el Ministerio del Interior operó en Soto del Real",
-   "link": "https://elpais.com/espana/2026-12-27/ya-estoy-harto-barcenas-se-quejo-en-la-carcel-del-control-al-que-era-sometido-durante-la-kitchen.html",
-   "source": "El País",
-   "date": "2026-12-27T04:30:01+00:00",
-   "others": [
-    {
-     "source": "EL PAÍS",
-     "title": "“Ya estoy harto”: Bárcenas se quejó en la cárcel del control al que era sometido durante la ‘Kitchen’",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQblJLanZ5Z3pGZ0NuRi1CXzlTd2hlWmMzeW5Ob0otUmpNY0FGUUs2cjV0M1FKYUMxWHJqQUpvOXBkdTFOM0dNcGtwc3lERXJVbWFkMGNhd2toVVM3YVd2WnJDRlFaYXkzc28zSUdDaTYtdldqS2hpQzByWmNSdUxtWWJlNkhZWVhWZXViNnlHYzRYYXV5cEZZQ0ZVa0xIQlZZVlpVUm5XeVdEVzJ6bHhrUHJiRHR1TGFlLXFRY3M2cXR1UHhkNnBIR0wwYkJtc2dhLXpYc9IB6AFBVV95cUxNdHJ5U1NHQlNidFJUVW9Ib1c1WmR6dUpBeDFyc2VlN2dSREdDUkNkdy14bkk5RmZhUWkybXBRb0FaVVM3S3R4UE9oMjMxTGpmdzVuTkphdEVyaVdrdnktX0tqb1NDS1luRXRhUnVWcF9oVzNaZV9ha3dyU3pkbzZuNnNvT1hwYU5FUnFPUEJNWV9wMlJwdjQzUmdMUHRIZmF1Y0JZZzFTUGdtVC12Q0ZsVHQ4T1hvWWF2NXkwc0dIT25vNEI3a2pCYUR5RFJNSHlnZU9HMm8tYnJPaDBvUFQ4Z0lHd0JEalJf?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/UVH4SE3DFRHZTI2VTOKVD54ZHA.jpg?auth=68c44424ecefcb319c6af9b9e3c72bb88bf11eab536d717b197c1b09829c5d03",
-   "id": "s2",
-   "ai": {
-    "esencial": "Nuevas actas judiciales revelan que el extesorero del PP Luis Bárcenas sufría controles diarios y hostigamiento en la prisión de Soto del Real.",
-    "porque": "La documentación corrobora el alcance dentro de las instituciones penitenciarias del operativo parapolicial destinado a sustraer información sobre corrupción.",
-    "contexto": "El material procede de informes redactados por funcionarios de prisiones entre 2013 y 2015 que detallaban las llamadas y movimientos del recluso. Aunque la sentencia del caso Kitchen condenó al exministro del Interior y a su cúpula por esta trama ilegal, estos registros muestran la presión psicológica que vivió el entorno familiar del extesorero ante la sospecha constante de escuchas y seguimientos sin autorización judicial.",
-    "cafe": "Entender cómo funcionan los abusos de poder desde las altas esferas del Estado ayuda a dimensionar la importancia de los controles judiciales y la transparencia institucional. Atenta a: las posibles ramificaciones judiciales que surjan a raíz de la desclasificación de estos nuevos documentos internos.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "El pinganillo de Cervantes",
-   "summary": "Ni el PSOE ni la derecha han promovido que se enseñen en los colegios de toda España algunas nociones básicas y sencillas de euskera, catalán y gallego",
-   "link": "https://elpais.com/espana/2026-12-27/el-pinganillo-de-cervantes.html",
-   "source": "El País",
-   "date": "2026-12-27T04:30:01+00:00",
-   "others": [
-    {
-     "source": "EL PAÍS",
-     "title": "El pinganillo de Cervantes",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yOGRKYXpKVG9uT3d6NHZJYmhqZUtNU3dBUGtNZnJmSEtSYXZ4aTJsWWswTVNuTmNyUEFteVpHb1ZCNWRjZDJUWHp3Sjg1cHRydU9yRi01OTZDNElNZWdNN2tLSG1sVjNjWTQ5WUFodDV4UTRQUnlv0gGLAUFVX3lxTFA3UVFHekpoblBjRkp1c2F2X1NzQ000TkdZaTg4OWhSVkhsckIwTWo1d1l1NjQtVERqT3NRcXZVSS1RbE9fenAtbkt5NDN2TFZ1LTJycWdKU25jTExxeWd0c0JLUmlGRk9Ud1RzVWFVdThFYmY3UXFiTHNuLUlvellBVHBBTzhQMjFvWFU?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.elpais.com/resizer/v2/T7JAQBRTMBGBRIX4VEQXBF3YUA.jpg?auth=83eafa0be99e4debe93eac954751e62cf4bc1e30e4888bae92c6da35bd369472",
-   "id": "s3",
-   "ai": {
-    "esencial": "Una escena de El Quijote demuestra que la convivencia y el entendimiento entre el catalán y el castellano ya existían en el siglo XVII.",
-    "porque": "El uso político de los idiomas cooficiales en las instituciones choca con la naturalidad histórica con la que se han comunicado los hablantes peninsulares.",
-    "contexto": "En el episodio del bandolero Roque Guinart, los personajes conversan y se entienden con total normalidad a pesar de que unos emplean el catalán y otros el castellano. El texto cervantino incluye incluso términos locales precisos, reflejando una pluralidad lingüística que la Constitución española reconoce explícitamente en su artículo 3 al definir estas lenguas como parte de la riqueza cultural del país.",
-    "cafe": "Manejar distintos idiomas en el ámbito académico o laboral enriquece el perfil profesional, lejos de suponer una barrera comunicativa. Atenta a: los próximos debates parlamentarios sobre la utilización de los idiomas cooficiales en el Congreso.",
     "v": 2
    }
   },
@@ -108,7 +74,7 @@
    ],
    "score": 2,
    "image": "",
-   "id": "s4",
+   "id": "s3",
    "ai": {
     "esencial": "Lanzarote activará el Plan de Emergencias Insular en fase de prealerta por el riesgo de contaminación derivado de un barco varado con 1.500 litros de combustible.",
     "porque": "La acumulación de agua en la embarcación ha impedido su remolque al puerto, obligando a los servicios de emergencia a extremar la vigilancia.",
@@ -121,28 +87,85 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "Juzgan a un anciano que había pactado un matrimonio para tener una esclava sexual",
-   "summary": "La Fiscalía pide siete años y siete meses de prisión para el acusado por trata con fines de servidumbre sexual y favorecimiento de la inmigración ilegal.",
-   "link": "https://www.20minutos.es/andalucia/granada/juzgan-un-anciano-que-habia-pactado-un-matrimonio-para-tener-una-esclava-sexual_7077841_0.html",
+   "title": "Bellido sitúa la financiación municipal entre las principales reivindicaciones de la FAMP",
+   "summary": "El presidente de la Federación Andaluza de Municipios y Provincias (FAMP) y alcalde de Córdoba, José María Bellido , ha realizado un balance de la actividad de la entidad durante 2026, un año que ha estado «marcado por el diálogo institucional, el acompañamiento a las entidades locales y la defensa de los intereses municipales ante las distintas…",
+   "link": "https://www.abc.es/espana/andalucia/cordoba/bellido-situa-financiacion-municipal-principales-reivindicaciones-famp-20261227124341-nts.html",
+   "source": "ABC",
+   "date": "2026-12-27T12:43:42+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/jose-maria-bellido-kJnD-U40107148791851C-1200x840@diario_abc.jpg",
+   "id": "s4"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Recta final para estrenar la protonterapia en la sanidad pública gallega",
+   "summary": "Galicia ultima los preparativos para convertirse en la primera comunidad autónoma en ofrecer tratamientos de protonterapia en la sanidad pública. El centro construido por la Xunta en Santiago de Compostela, en el que se han invertido más de 60 millones de euros, encara ya la última fase de los trabajos previos a su entrada en funcionamiento, prevista para…",
+   "link": "https://www.abc.es/espana/galicia/galicia-encara-recta-final-estrenar-protonterapia-sanidad-20261227113810-nt.html",
+   "source": "ABC",
+   "date": "2026-12-27T12:20:15+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/261222_Pte_Sanidade_Protonterapia_DCS_02-RqlUmFP4OfZKP0E47f15rVL-1200x840@diario_abc.jpg",
+   "id": "s5"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Acompañar en el duelo en las Fiestas: «He puesto el Belén, pero la Navidad es ya un día cualquiera»",
+   "summary": "¿Qué se le pasa por la cabeza a cualquiera que tenga una pena muy grande dentro de sí cuando ve que el resto de la gente está de fiesta, brindando animadamente por la vida, por la amistad, por la felicidad compartida, por los buenos momentos del año que está terminando y por los que traerá el que no tardará en empezar? ¿Cómo se organiza una cena de…",
+   "link": "https://www.abc.es/espana/andalucia/mision-acompanar-duelo-navidad-20261227141004-nts.html",
+   "source": "ABC",
+   "date": "2026-12-27T12:17:38+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/reportaje-soledad-navidad-k9QE-RrX2QiwDIdIXouLUihdlybJ-1200x840@diario_abc.jpg",
+   "id": "s6"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Paralelo y equilibrado de neumáticos: qué son y cuándo necesita tu coche cada uno",
+   "summary": "La alineación ajusta los ángulos de la suspensión para que el vehículo avance recto y el equilibrado distribuye el peso de las ruedas para eliminar vibraciones.",
+   "link": "https://www.20minutos.es/motor/movilidad/paralelo-equilibrado-neumaticos-que-son-cuando-necesita-coche-cada-uno_7076658_0.html",
    "source": "20minutos",
-   "date": "2026-12-26T10:54:51+01:00",
-   "others": [
-    {
-     "source": "Telecinco",
-     "title": "Juzgan a un anciano en Granada por pactar un matrimonio para tener una esclava sexual",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN1MxeUx0UEJYYXFNdXNET2pmQzZPN1VqNE04N3hyYjlqTUFjV3gyS21KUF9NS0VuRkR4STY5XzJUbzJfRjVhR0xhVk9MQ0tCaFpPQUp4R0c2YnljRWFTZVpxQTh5Mm8xMXpTM2poa0JSSk05VkJFMlZ0QUhnQWJWazdMcEJwMzczS1hsSWlLX0pWVXpxc0VfeFNTdUhrek5fejh3SzZSVWRULXBMNXJtdWhpMGhlVDJtTmdscUUtY25mTEVqUVFndXBHcW9CV0FrbUN3VQ?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2021/04/24/audiencia-de-granada.r_d.847-546.jpeg",
-   "id": "s5",
-   "ai": {
-    "esencial": "La Fiscalía pide más de siete años de cárcel para un septuagenario acusado de concertar un matrimonio falso para explotar sexualmente a una joven marroquí.",
-    "porque": "El caso expone los mecanismos de captación de personas en situación de extrema vulnerabilidad para someterlas a redes de trata y servidumbre.",
-    "contexto": "La investigación judicial apunta a que el acusado conoció a la víctima a través de su hermana y, aprovechando su precariedad económica, ideó un plan con ayuda de familiares para traerla a España bajo falsas promesas de ayuda. El engaño quedó al descubierto en diciembre de 2023 gracias a las declaraciones de una testigo antes de que se formalizara el enlace en el registro civil.",
-    "cafe": "Estar alerta ante ofertas laborales sospechosas o condiciones de dependencia económica excesiva es clave para detectar redes de abuso en entornos cercanos. Atenta a: la celebración del juicio en la Audiencia de Granada el próximo 27 de enero.",
-    "v": 2
-   }
+   "date": "2026-12-27T12:00:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/08/27/68aeb0b93dcf0.jpeg",
+   "id": "s7"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "La vitamina que toman miles de personas para el pelo y las uñas y que puede alterar los resultados en analíticas",
+   "summary": "Las personas que toman biotina pueden obtener resultados de análisis inexactos haciendo que el tratamiento que reciban no sea el adecuado.",
+   "link": "https://www.20minutos.es/salud/vitamina-fortalecer-cabello-unas-biotina-puede-alterar-analisis_7065722_0.html",
+   "source": "20minutos",
+   "date": "2026-12-27T12:00:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/08/23/6a8af5163257e6-86679027.jpeg",
+   "id": "s8"
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "El suelo urbano se dispara un 32,8% en Castilla-La Mancha durante el tercer trimestre de 2026",
+   "summary": "El precio medio del metro cuadrado de suelo urbano aumentó un 32,8% en Castilla-La Mancha durante el tercer trimestre de 2026 respecto al mismo periodo del año anterior, hasta situarse en 150,8 euros. Así lo reflejan los datos del Ministerio de Vivienda y Agenda Urbana, que también contabilizan 1.028 transacciones de suelo en la comunidad autónoma entre…",
+   "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/suelo-urbano-dispara-328-castillala-mancha-tercer-20261227115251-nt.html",
+   "source": "ABC",
+   "date": "2026-12-27T11:52:51+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/WhatsApp%20Image%202026-12-27%20at%2011.42.57-RMdiD8rRZ0gcHlQRXWlgz1M-1200x840@diario_abc.jpg",
+   "id": "s9"
   },
   {
    "sec": "espana",
@@ -156,63 +179,49 @@
    "others": [],
    "score": 1,
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/Monitor%20Cerebral%20Alcazar-RGsO206o6hDr9BWFOZtD3XP-1200x840@diario_abc.jpg",
-   "id": "s6"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Galicia encara la recta final para estrenar la protonterapia en la sanidad pública",
-   "summary": "Galicia ultima los preparativos para convertirse en la primera comunidad autónoma en ofrecer tratamientos de protonterapia en la sanidad pública. El centro construido por la Xunta en Santiago de Compostela, en el que se han invertido más de 60 millones de euros, encara ya la última fase de los trabajos previos a su entrada en funcionamiento, prevista para…",
-   "link": "https://www.abc.es/espana/galicia/galicia-encara-recta-final-estrenar-protonterapia-sanidad-20261227113810-nt.html",
-   "source": "ABC",
-   "date": "2026-12-27T11:42:09+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/261222_Pte_Sanidade_Protonterapia_DCS_02-RqlUmFP4OfZKP0E47f15rVL-1200x840@diario_abc.jpg",
-   "id": "s7"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "El Hospital Clínico de Valencia abre las consultas de Rehabilitación en el nuevo edificio",
-   "summary": "El Hospital Clínico Universitario de València ha puesto en funcionamiento las nuevas consultas médicas del Servicio de Rehabilitación, ubicadas en el nuevo edificio de hospitalización. Esta apertura forma parte de la puesta en funcionamiento progresiva de las instalaciones y permite disponer de nuevos espacios para atender a los pacientes que necesitan…",
-   "link": "https://www.abc.es/espana/comunidad-valenciana/hospital-clinico-valencia-abre-consultas-rehabilitacion-nuevo-20261227113712-nt.html",
-   "source": "ABC",
-   "date": "2026-12-27T11:40:12+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/hospital-clinico-valencia-ReLBzuHkr5T8zIBw6iDC7PO-1200x840@diario_abc.jpg",
-   "id": "s8"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Michelangelo Pistoletto: «El deseo de saber está presente en mi arte igual que en la ciencia»",
-   "summary": "«Las obras que hago no pretenden ser construcciones ni fabricaciones de nuevas ideas, tampoco objetos que me representen para imponerlos e imponerme con ellos a los demás, sino objetos mediante los cuales me libero de algo», dejó escrito Michelangelo Pistoletto (Biella, Italia, 1933) en el catálogo que la galería genovesa La Bertesca realizó de su…",
-   "link": "https://www.abc.es/espana/castilla-leon/michelangelo-pistoletto-deseo-saber-presente-arte-igual-20261217164139-nt.html",
-   "source": "ABC",
-   "date": "2026-12-27T11:39:26+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/pistoletto-prueba-bueno-RwUUCzrOnCCngwq3D0kwRnL-1200x840@diario_abc.jpg",
-   "id": "s9"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Fe de Ratas de CyL",
-   "summary": "'Sin miedo a la IA', la viñeta de JM Nieto",
-   "link": "https://www.abc.es/espana/castilla-leon/ratas-cyl-20261223113612-nt.html",
-   "source": "ABC",
-   "date": "2026-12-27T11:36:12+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/nieto-RU28OSCuQmBxZYfq0u9CqkO-1200x840@diario_abc.jpg",
    "id": "s10"
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
+   "summary": "El grupo estará integrado por 12 senadores y será el tercero con mayor representación de la Cámara Alta Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/27/6b30fa3ae85eceba308b4577.html",
+   "source": "El Mundo",
+   "date": "2026-12-27T12:47:13+01:00",
+   "others": [
+    {
+     "source": "LaSexta",
+     "title": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUzZhWVJfLUE4b2VpX2QxZV82eWJvXzZEYVNsRTNvbzZYXzg0di1tMG40MFVDMGtlNEFVYnl4QkxNMlNZVXJ3QUNwaDh4VnhCRGxtVXJ1R09kZjNLSVpZcXp1MXRFYzF2VlpTYjlOQjlydG9DR2tfVkVYUkV4QlBhdDJ4OWJ2Q2t5RGpYekdJNmMzamp4dEZDdE9YN3lrT1h3djYyQVp2UUtLa205OGpUODNyUHJYcE51MFoycDVzY2pPZVgxbjYwUjlvdmVDeXo2VmxyR1VVNHRvZmtnYVB1blR1VXByOVNH0gHoAUFVX3lxTE1DWGZJcTk1R1BQU0gyWk1GOVI3eVRQc2NJcFE2RTVQd1ZtcXc5c2hGcm52WDE0RlVkMW5SWC10ckg0R1hjenVmX2tXaWVod3ZKSGhndmlodDdkRi1fWE4xZHBlUlp3M0dxODJlLUh0Ql83R2pUeUR6dWhsTEE4SHVvQUQ4YTVUOVBRX1gtU2RYdndaVkVtZE9aRUo0RWZpazI2MzE5bFJ1QXJRWnNDWG9DZTRveGhHc0FDOG9makttLWhWTElCZ0c4OEpiR2xJMEswbGExUnJzUHdiS2VuZE42TDgzMUV3aWw?oc=5"
+    },
+    {
+     "source": "elDiario.es",
+     "title": "EH Bildu, ERC y BNG forman un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
+     "link": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html"
+    },
+    {
+     "source": "La Vanguardia",
+     "title": "ERC, EH Bildu y BNG cierran un acuerdo para constituir un grupo conjunto en el Senado",
+     "link": "https://www.lavanguardia.com/politica/20261227/11717622/erc-eh-bildu-bng-cierran-acuerdo-constituir-grupo-conjunto-senado.html"
+    },
+    {
+     "source": "ABC",
+     "title": "EH Bildu, ERC y BNG se alían en el Senado bajo el nombre de 'Naciones por la Soberanía'",
+     "link": "https://www.abc.es/espana/bildu-erc-bng-alian-senado-bajo-nombre-20261227110618-nt.html"
+    }
+   ],
+   "score": 5,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/27/17983719888978.jpg",
+   "id": "s11",
+   "ai": {
+    "esencial": "El nuevo bloque parlamentario cuenta con 12 senadores, situándose como la tercera fuerza con mayor representación en la Cámara Alta tras un acuerdo formalizado este domingo.",
+    "porque": "Busca articular una oposición firme, coordinada y con vocación de estabilidad frente a la mayoría absoluta y el ejecutivo de PP y Vox, evitando políticas recentralizadoras.",
+    "contexto": "Las formaciones independentistas y nacionalistas de izquierda consolidan así un espacio de cooperación que ya venían ensayando en el Congreso y en la Eurocámara. La alianza responde a la necesidad de hacer frente común ante los previsibles recortes en autogobierno y los riesgos de involución social y democrática derivados de la nueva correlación de fuerzas políticas en el Estado.",
+    "cafe": "En la práctica, esta alianza busca blindar en Madrid los derechos lingüísticos, culturales y las inversiones públicas que afectan directamente a los territorios representados, desde la financiación autonómica hasta las políticas sociales. Atenta a: cómo se traduzca este peso parlamentario en la negociación de las próximas comisiones y presupuestos en el Senado.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -225,13 +234,13 @@
    "date": "2026-12-27T12:06:39+01:00",
    "others": [
     {
-     "source": "RTVE.es",
-     "title": "Feijóo pide a los nacionalistas que acudan a la ronda con el rey",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVmlyNVZoenFBZWF4RTNjWGNNRE1NRjkxeUJIVnFsM3Q2NzlLSUdSWkJhZjM2YmlvTGZITTlzSUNRdEpITkxtaVZQeHlWMDl6N3B4UEJTSnhHTWhRQXhxbU0zNF9Gang2d2lTY1N1N0ktN2I1VDljcjVrcTNNUTZPYVducFJ5UFF3dVQ0RTM4MlFoTnVHUUp2LUR2LU5mU19OdEJ4bjhSQXlPdw?oc=5"
+     "source": "LaSexta",
+     "title": "Feijóo pide a los grupos que darán plantón al rey que \"reconsideren su posición\": \"No hay épica en la desconsideración\"",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRXctQkR6ajZlejJpd3VWQ3N4YkI0S0N1THR5amQ1MHdXQVlOMGZuWUotSmZxSEdaTktuQXFKWTdfbEVVaG44RkxHVVlUMHp4M0M2aHBIVDkwenQtUlRfYWhZSE9MZUhpMFhwZklYVThPUWs0dVA1Z2xBOHZoUU84Ym1QYzYtTjZ6dGRaRzVhR0tfRlRRRG9tbTdnYlJGU294REpDY1RzXzV0U19IY1hmaDN0SXhSd3N5ZmR1UE5Lc1B4amxMOW0yd3Vyamp2OGc4QXUwRlFLbmhxcnRJd1J1d05lQnc5aTMzNTVFaVpJb3htYWczZTgxZExlZWVBM253cXlB0gGDAkFVX3lxTFBlV210NGlieHlFSWR5TW1oM3JhbVVhd1VtUzJ0a2l1a3RsX1Y3bmtGbU1QTlplb19oN3NPWEVhSWMyaXA2Z1hxRlBKY01GTGFGLWhLTURuVUtwYVlPU0pUSDNJTzVZWnZhbl9ZeHlsX2I5TW8yOFJFVFhqTm1yeXhmMDZyQklhTzY1YVpGcUdoNllra2thUXE1NUV6NUZHLTFKWU9ZWWpvVW0zZWl2RlI2WngxdkVsVm0zVjI1dG9PelRSa0xjejVVLUtGX21vWUVUNFpRRTZLcjNUakpfelBQTXJaYnc3U2xIR3Zsek5ncVR1TmlvNDg4bU1reDRlNDE4ODQ?oc=5"
     },
     {
      "source": "La Vanguardia",
-     "title": "Feijóo invoca el “respeto institucional” y pide a los partidos que plantan al Rey que lo “reconsideren”",
+     "title": "Feijóo invoca el “respeto institucional” y pide a los partidos que “reconsideren” su plante al Rey",
      "link": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html"
     },
     {
@@ -245,7 +254,7 @@
    "more": [
     "Adelante Andalucía, EH Bildu, ERC, Junts y BNG han anunciado que no acudirán a las consultas del monarca previas a la investidura."
    ],
-   "id": "s11",
+   "id": "s12",
    "ai": {
     "esencial": "Adelante Andalucía, EH Bildu, ERC, Junts y BNG han declinado acudir a la ronda de consultas previa a la investidura convocada por Felipe VI.",
     "porque": "Esta negativa institucional reabre el debate sobre la legitimidad de la Jefatura del Estado y la lealtad constitucional, evidenciando la profunda fractura territorial en la política española.",
@@ -258,53 +267,34 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "EH Bildu, ERC y BNG forman un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
-   "summary": "Las formaciones progresistas se posicionan así como tercera fuerza con mayor representación en la Cámara baja, por encima de Vox Junts, PNV, CC y ASG anuncian un acuerdo para formar grupo parlamentario en el Senado, aunque dependerán del PSOE Las izquierdas nacionalistas de EH Bildu, Esquerra Republicana (ERC) y BNG han formado un grupo conjunto en el…",
-   "link": "https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html",
+   "title": "Illa se compromete a reforzar el autogobierno, el catalán y la convivencia en su mensaje de Navidad",
+   "summary": "El president extiende la mano al nuevo Gobierno \"para acordar todo aquello que sea bueno para el país\" y reclama \"poner la mirada en el futuro y no en el pasado\" tras la victoria de las derechas en las Generales Illa pierde a su interlocutor en La Moncloa y quedan en el aire la financiación autonómica y el traspaso de Rodalies El presidente de la…",
+   "link": "https://www.eldiario.es/catalunya/illa-compromete-reforzar-autogobierno-catalan-convivencia-mensaje-navidad_1_13760183.html",
    "source": "elDiario.es",
-   "date": "2026-12-27T11:13:16+01:00",
+   "date": "2026-12-27T09:03:41+00:00",
    "others": [
     {
-     "source": "LaSexta",
-     "title": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado bajo el nombre \"Naciones por la Soberanía\"",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUzZhWVJfLUE4b2VpX2QxZV82eWJvXzZEYVNsRTNvbzZYXzg0di1tMG40MFVDMGtlNEFVYnl4QkxNMlNZVXJ3QUNwaDh4VnhCRGxtVXJ1R09kZjNLSVpZcXp1MXRFYzF2VlpTYjlOQjlydG9DR2tfVkVYUkV4QlBhdDJ4OWJ2Q2t5RGpYekdJNmMzamp4dEZDdE9YN3lrT1h3djYyQVp2UUtLa205OGpUODNyUHJYcE51MFoycDVzY2pPZVgxbjYwUjlvdmVDeXo2VmxyR1VVNHRvZmtnYVB1blR1VXByOVNH0gHoAUFVX3lxTE1DWGZJcTk1R1BQU0gyWk1GOVI3eVRQc2NJcFE2RTVQd1ZtcXc5c2hGcm52WDE0RlVkMW5SWC10ckg0R1hjenVmX2tXaWVod3ZKSGhndmlodDdkRi1fWE4xZHBlUlp3M0dxODJlLUh0Ql83R2pUeUR6dWhsTEE4SHVvQUQ4YTVUOVBRX1gtU2RYdndaVkVtZE9aRUo0RWZpazI2MzE5bFJ1QXJRWnNDWG9DZTRveGhHc0FDOG9makttLWhWTElCZ0c4OEpiR2xJMEswbGExUnJzUHdiS2VuZE42TDgzMUV3aWw?oc=5"
+     "source": "La Vanguardia",
+     "title": "Illa aboga por reforzar el autogobierno y el catalán en el mensaje de Navidad",
+     "link": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html"
     },
     {
-     "source": "ABC",
-     "title": "EH Bildu, ERC y BNG se alían en el Senado bajo el nombre de 'Naciones por la Soberanía'",
-     "link": "https://www.abc.es/espana/bildu-erc-bng-alian-senado-bajo-nombre-20261227110618-nt.html"
+     "source": "Europa Press",
+     "title": "Junts reprocha a Illa que no puede reforzar el autogobierno \"quien defendió la aplicación del 155\"",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTFJNcldDNWJKRG1ZU3RUV1d4SUROSjh5emoxQ3g4dTRiTThJLTludkh1Wkphd1F3ZDFvVXQ4OGpfWm1CdUNPZ3EwbjZrV1Vuc0ZmX0cyY3lUX3Ewb0w0Q2NDM3QzNWlSeGZLOTNsb25kZk9vaTA5eXNPV0FXVEpGcG9MUDJRZTZtczhmRGJheG44b1NzMzAzc2NHWlRISEZQZmQwMGJ1YmtYLVY0N3RadkFFOV9NSndpeTFVQTJyblJDbkdqZks4WjhCQVE3aHRUaDBmWWIwcUN6YVJiSnc?oc=5"
     }
    ],
    "score": 3,
-   "image": "https://static.eldiario.es/clip/e95a380b-5282-4d96-8313-cf3f3cca6cd5_16-9-discover-aspect-ratio_default_0_x424y308.jpg",
-   "id": "s12",
+   "image": "https://static.eldiario.es/clip/313f0381-98c6-4d40-a6b2-74d187a9e439_16-9-discover-aspect-ratio_default_0_x970y292.jpg",
+   "more": [],
+   "id": "s13",
    "ai": {
-    "esencial": "EH Bildu, ERC y BNG han registrado en el Senado el grupo conjunto \"Naciones por la Soberanía\", reuniendo doce escaños y superando a Vox.",
-    "porque": "Esta alianza estratégica altera el equilibrio de poder en la Cámara Alta y dota a los partidos soberanistas de mayor capacidad operativa y recursos económicos.",
-    "contexto": "El nuevo bloque parlamentario surge en respuesta a la mayoría de la derecha y la ultraderecha, y pretende frenar lo que denominan una agenda recentralizadora y una amenaza a los derechos lingüísticos y autonómicos. La coalición deja fuera a Adelante Andalucía y se constituye justo antes de que expire el plazo oficial fijado para el próximo 30 de diciembre, en paralelo a la formación de otros grupos como el de Vox, que logra autonomía propia por primera vez.",
-    "cafe": "En tu día a día universitario, las dinámicas de estos grupos determinan el bloqueo o la aprobación de leyes educativas y presupuestos que afectan directamente a becas o financiación autonómica. Atenta a: los debates en el Pleno y el reparto de comisiones que marcarán el control al Gobierno durante la legislatura.",
+    "esencial": "Salvador Illa ha reclamado mirar hacia el futuro y ha celebrado la aplicación definitiva de la ley de amnistía durante su tradicional mensaje de Sant Esteve.",
+    "porque": "Marca la estrategia institucional del Govern frente a La Moncloa tras el cambio político en el Estado, buscando proteger competencias autonómicas sin avivar la confrontación del pasado.",
+    "contexto": "El discurso se produce en un momento de incertidumbre institucional para Cataluña, tras el relevo en el Gobierno central que ha dejado en el aire carpetas clave como la financiación autonómica y el traspaso de Rodalies, y pocos días después del fallecimiento de Pasqual Maragall.",
+    "cafe": "Este equilibrio político condiciona desde las becas universitarias y el precio del transporte hasta las ayudas al alquiler y las plazas públicas. Atenta a: si el entendimiento con el nuevo Ejecutivo central se traduce en mejoras tangibles para la red de transporte y la vivienda.",
     "v": 2
    }
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "La fuerza del antisanchismo",
-   "summary": "El lema del PSOE en las pasadas elecciones, “La fuerza de la gente”, buscaba transmitir la idea de que el pueblo lo puede conseguir todo si pone su voluntad en ello, incluso doblegar a quienes cuentan con todos los resortes del poder. Se trataba de aprovechar que la oposición había centrado todo el mensaje en echar a Pedro Sánchez de la Moncloa para darle…",
-   "link": "https://www.lavanguardia.com/politica/20261227/11717283/fuerza-antisanchismo.html",
-   "source": "La Vanguardia",
-   "date": "2026-12-27T11:15:25+01:00",
-   "others": [
-    {
-     "source": "ABC",
-     "title": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
-     "link": "https://www.abc.es/espana/desaparicion-sanchez-busca-desactivar-antisanchismo-elecciones-mayo-20261227015658-nt.html"
-    }
-   ],
-   "score": 2,
-   "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/26/6b30152c53d68.jpeg",
-   "id": "s13"
   },
   {
    "sec": "politica",
@@ -327,7 +317,14 @@
    "more": [
     "“Feijóo propondrá a Illa una reunión, si va como president y no como dirigente de Sánchez podrán entenderse en muchas cosas”, señala el alcalde de Badalona y diputado del PP en el Congreso."
    ],
-   "id": "s14"
+   "id": "s14",
+   "ai": {
+    "esencial": "El Govern ha activado la prórroga técnica de sus cuentas para 2027 y ERC descarta negociar un nuevo marco económico.",
+    "porque": "Las izquierdas catalanas necesitan coordinarse para frenar a la derecha y sacar adelante leyes clave sobre vivienda o lengua, pero sus relaciones están muy deterioradas.",
+    "contexto": "Tras el fracaso del frente unitario que propuso Gabriel Rufián antes de las generales, las formaciones de izquierda han mantenido un tono de todos contra todos. No obstante, alcanzaron un pacto estratégico para las mesas del Congreso y el Senado que evitó un desastre institucional. Ahora, ante un posible Gobierno central hostil liderado por el PP y Vox, el PSC, ERC y los Comuns se enfrentan a la necesidad de tejer alianzas en el Parlament. Además, Salvador Illa prevé exigir explicaciones a Alberto Núñez Feijóo sobre financiación autonómica nada más llegar este a la Moncloa.",
+    "cafe": "Cuando los partidos no se ponen de acuerdo en los presupuestos autonómicos, las becas, las ayudas al alquiler o los fondos para las universidades quedan congelados con cuentas del año anterior. Atenta a: la reunión entre Illa y Feijóo, porque marcará el nivel de confrontación o colaboración institucional de los próximos meses.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -347,82 +344,96 @@
    ],
    "score": 2,
    "image": "https://imagenes.elpais.com/resizer/v2/VYWRI2SC7FOXTMMYK3SHDHLMR4.jpg?auth=771e2ab3305c0d45bb31c49ecea63d1f64e510ea991932e34c7f68d797ee49d2",
-   "id": "s15"
+   "id": "s15",
+   "ai": {
+    "esencial": "La presidenta de la gestora del PSOE, Francina Armengol, logró congelar la discusión sobre la sucesión de Pedro Sánchez hasta mediados de enero.",
+    "porque": "Permite al partido digerir la salida del Gobierno tras la derrota electoral del 29-N y abrir un armisticio entre los líderes territoriales.",
+    "contexto": "El Consejo Político Federal reunió a las baronías socialistas por primera vez desde 2022 para enfriar el calendario orgánico. La gran disputa interna radica en decidir si el congreso para elegir al nuevo líder se celebra antes de los comicios locales del 23 de mayo o si se pospone para concentrar esfuerzos en mantener el poder institucional. La mayoría de los dirigentes autonómicos, como los de Castilla-La Mancha o Andalucía, prefieren retrasarlo, mientras que Madrid, Navarra y Euskadi lo adelantarían. Los alcaldes también presionan para no desviar recursos en plena precampaña.",
+    "cafe": "Un cambio en la cúpula de un partido mayoritario altera las listas electorales de tu ciudad y las prioridades políticas que luego afectan a becas, empleo público o subvenciones juveniles. Atenta a: cómo se resuelva la pugna interna tras la investidura, ya que determinará el peso de los alcaldes frente a los barones regionales.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "Illa se compromete a reforzar el autogobierno, el catalán y la convivencia en su mensaje de Navidad",
-   "summary": "El president extiende la mano al nuevo Gobierno \"para acordar todo aquello que sea bueno para el país\" y reclama \"poner la mirada en el futuro y no en el pasado\" tras la victoria de las derechas en las Generales Illa pierde a su interlocutor en La Moncloa y quedan en el aire la financiación autonómica y el traspaso de Rodalies El presidente de la…",
-   "link": "https://www.eldiario.es/catalunya/illa-compromete-reforzar-autogobierno-catalan-convivencia-mensaje-navidad_1_13760183.html",
-   "source": "elDiario.es",
-   "date": "2026-12-26T21:05:00+01:00",
+   "title": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
+   "summary": "La reunión de las fuerzas soberanistas el 10 de enero en Gernika será más simbólica que operativa",
+   "link": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
+   "source": "El País",
+   "date": "2026-12-26T04:30:01+00:00",
    "others": [
     {
-     "source": "La Vanguardia",
-     "title": "Illa aboga por reforzar el autogobierno y el catalán en el mensaje de Navidad",
-     "link": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html"
+     "source": "EL PAÍS",
+     "title": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlVvNElhb1ZiZER1clVLUVdhSC1RWU5MajEtR0VzY3h5RDR6cFRmNGJQSVBLTWk0cmFzcnRiMkhfMGFEOHVaQXNhTk9Xa2hLeEJSbEFSZ3ppVmZJMFhTaUx4czdwbm9iVzdGMDItSFlVTWJnS21LTlhwU21ZWjBNUEQ4N1AxLUtBMEpHY1RSTVpfbFZ6dnJ0djVjMWQ3eDhNN1Z4dnBER0YwcUlzZDBsSHNrYkNCSWFFLWdsME1rMl80bWUzV21SWtIB3AFBVV95cUxPMHVTTUJTT1kzbU5pYWxUa3BsQlZQWndybnpsOHJVenJIS3ZtZS1UMmlJTWUwRjVEQjROeF9WV2Vuc0s2WTlITW1UbHJncmd0NE9fN3pjeExHelpPUFJlN3J5cDRaUHZDN0M5WTJEcmtMTHVqcTE5bm1FMTY1Zm5EOVJfSGtjNXlleEtiN0hIQUJSaF9pWXkwN1lnMTRxblBDaEtYTTBndGM5WlJmRHVvTk40UW11WW5QbXZpY3NlN3VCNFp5VFdWWGJNZldmSmxBdWxKRWRfLUJiN3Zh?oc=5"
     }
    ],
    "score": 2,
-   "image": "https://static.eldiario.es/clip/313f0381-98c6-4d40-a6b2-74d187a9e439_16-9-discover-aspect-ratio_default_0_x970y292.jpg",
-   "id": "s16"
+   "image": "https://imagenes.elpais.com/resizer/v2/2XOV7WV7KFHCRAJ6I3VO7CCMUQ.jpg?auth=c8cbee314cc4b48826766951f1a4c2cf0988c658b3c1cdc2bdd2338f2ebc79a6",
+   "id": "s16",
+   "ai": {
+    "esencial": "EH Bildu ha convocado una cumbre soberanista e izquierdista para el 10 de enero en Gernika.",
+    "porque": "Busca capitalizar su récord electoral y llenar el vacío dejado por la crisis del Frente Amplio y la dimisión de Pedro Sánchez.",
+    "contexto": "La formación abertzale obtuvo sus mejores resultados históricos en las generales del pasado 29 de noviembre, superando su récord de votos. Con la cumbre de Gernika, que coincide con el 90 aniversario de su destrucción, pretenden articular un bloque antifascista centrado en democratizar los aparatos del Estado y blindar la plurinacionalidad. Sin embargo, formaciones como Más Madrid, Adelante Andalucía y Chunta Aragonesista ya han declinado su asistencia, limitando el carácter operativo del encuentro. La cita también coincide con la tradicional manifestación a favor de los presos de ETA, un flanco que genera fricciones sobre la política penitenciaria vasca.",
+    "cafe": "Los movimientos de los partidos nacionalistas vascos reconfiguran las alianzas en el Congreso, algo clave cuando se debaten leyes estatales que afectan directamente a los derechos civiles o laborales de los jóvenes. Atenta a: la respuesta del resto de la izquierda alternativa a esta llamada y si Bildu logra consolidar su expansión territorial más allá de Euskadi y Navarra.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "El año que llevó a otro gallego a Moncloa, a SAIC a Ferrol y a Candia a la alcaldía de Lugo",
-   "summary": "El hito más destacado de 2026 tiene como protagonista a un gallego, aunque no ha tenido lugar -en un sentido estricto- en Galicia. Sin duda, la victoria de Alberto Núñez Feijóo en las elecciones generales del 29N y su llegada a la Presidencia del Gobierno -garantizada por Vox- son el hecho más relevante en la Comunidad en el año que está a punto de…",
-   "link": "https://www.abc.es/espana/galicia/ano-llevo-gallego-moncloa-saic-ferrol-candia-20261226114310-nt.html",
+   "title": "La Junta anima al profesorado a inscribirse en el IV Congreso de Digitalización Educativa",
+   "summary": "El Gobierno de Castilla-La Mancha ha animado al profesorado de la región a participar en la cuarta edición del Congreso de Digitalización Educativa de Castilla-La Mancha , que se celebrará el próximo 23 de enero de 2027 en el Campus de Ciudad Real de la Universidad de Castilla-La Mancha (UCLM).La directora general de Innovación Educativa y Centros, Mariló…",
+   "link": "https://www.abc.es/espana/castilla-la-mancha/junta-anima-profesorado-inscribirse-congreso-digitalizacion-educativa-20261227124147-nt.html",
    "source": "ABC",
-   "date": "2026-12-27T11:43:10+01:00",
+   "date": "2026-12-27T12:41:47+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/261209_Pte_Xacobeo_DCS_03-R1YZQrI0M397ZG4DDZUXVnO-1200x840@diario_abc.jpg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/Digitalizacion%20Educativa-Rs634ZUfMizAp4pMkmAMqmL-1200x840@diario_abc.jpg",
    "id": "s17"
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "El PP cuestiona la eficacia de las políticas de igualdad de Page y reclama «medidas con resultados»",
-   "summary": "La diputada regional del Partido Popular de Castilla-La Mancha Ana Cantarero, ha cuestionado la eficacia de las políticas de igualdad llevadas a cabo por el Gobierno de Emiliano García-Page y ha reclamado un cambio de prioridades para que estas medidas se traduzcan en mejoras reales en la vida de las mujeres de la región.Cantarero ha hecho un balance del…",
-   "link": "https://www.abc.es/espana/castilla-la-mancha/pp-cuestiona-eficacia-politicas-igualdad-page-reclama-20261227113434-nt.html",
+   "title": "Los socios de Adelante Andalucía allanan la entrada de Bildu en el Senado",
+   "summary": "EH Bildu, Esquerra Republicana y BNG han anunciado su acuerdo para formar grupo parlamentario conjunto en el Senado bajo el nombre de «Naciones por la Soberanía». Una alianza impulsada, detallan, para «articular una oposición firme, contundente y coordinada ante el nuevo Gobierno español del PP y Vox», pero que respeta, explican, la «autonomía» de cada…",
+   "link": "https://www.abc.es/espana/andalucia/socios-adelante-andalucia-allanan-entrada-bildu-senado-20261227121909-nts.html",
    "source": "ABC",
-   "date": "2026-12-27T11:34:34+01:00",
+   "date": "2026-12-27T12:27:43+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/PP%20CLM-Rg8MCEEoWOHvXfnPPP3oEXP-1200x840@diario_abc.jpg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/1521003860-RqjeeY7cOdFRm5ju3Rnnf8H-1200x840@diario_abc.JPG",
    "id": "s18"
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "Pepa Millán, la sustituta que acabó convertida en segunda autoridad del Congreso",
-   "summary": "Pocas imágenes son más representativas de la personalidad de Pepa Millán, la flamante vicepresidenta primera del Congreso de los Diputados, que su reacción al ser nombrada para el cargo. Con semblante serio, mientras escuchaba al presidente de la Mesa de Edad, el diputado de Vox Alberto Asarta, Millán no pudo contener la risa cuando su compañero pidió un…",
-   "link": "https://www.abc.es/espana/pepa-millan-sustituta-acabo-convertida-segunda-autoridad-20261227015522-nt.html",
-   "source": "ABC",
-   "date": "2026-12-27T11:19:35+01:00",
+   "title": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo: \"Nos jugamos mucho dinero\"",
+   "summary": "Los populares temen que la falta de información perjudique a España en la negociación de las ayudas agrícolas y los fondos de cohesión europeos.",
+   "link": "https://www.20minutos.es/nacional/pp-acusa-sanchez-ocultar-informacion-ante-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero_7078032_0.html",
+   "source": "20minutos",
+   "date": "2026-12-27T12:21:35+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/24/pepa-kKSF-RSlWBQvOH3ZNMOXreKtnCzO-1200x840@diario_abc.jpg",
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/27/6b30f4441763d0-36806966.jpeg",
    "id": "s19"
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "Por qué Le Pen y Meloni no son lo mismo... y Abascal está en medio: así se distribuyen las ideas en la \"refundación de Europa\"",
-   "summary": "Le Pen quiere una sociedad con Italia y España para cambiar la UE desde dentro, pero las diferencias en la derecha radical son más grandes de lo que parecen.",
-   "link": "https://www.20minutos.es/internacional/por-que-le-pen-meloni-no-son-mismo-abascal-esta-medio-asi-se-distribuyen-las-ideas-refundacion-europa_7073082_0.html",
-   "source": "20minutos",
-   "date": "2026-12-27T08:11:37+01:00",
+   "title": "El Gobierno regional entrega remolques de carga a 20 agrupaciones de Protección Civil",
+   "summary": "El Gobierno de Castilla-La Mancha, a través de la Consejería de Hacienda, Administraciones Públicas y Transformación Digital, distribuye entre 20 entidades locales de la región remolques de carga destinados a sus respectivas agrupaciones de Protección Civil.Estas 20 agrupaciones forman parte de las 171 que han sido beneficiarias de las subvenciones que ha…",
+   "link": "https://www.abc.es/espana/castilla-la-mancha/gobierno-regional-entrega-remolques-carga-agrupaciones-proteccion-20261227121750-nt.html",
+   "source": "ABC",
+   "date": "2026-12-27T12:17:51+01:00",
    "others": [],
    "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/07/13/santiago-abascal-y-giorgia-meloni-acto-campana-vox-valencia.jpeg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/27/Proteccion%20Civil-RMgm91BAlZLGpqjqBn5nrjK-1200x840@diario_abc.jpg",
    "id": "s20"
   },
   {
@@ -446,22 +457,29 @@
    "inst": "Datos oficiales",
    "sub": "bolsillo",
    "more": [],
-   "id": "s21"
+   "id": "s21",
+   "ai": {
+    "esencial": "El Instituto Nacional de Estadística publicará el próximo miércoles el dato adelantado del IPC correspondiente al mes de diciembre.",
+    "porque": "Permite calibrar la pérdida real de poder adquisitivo acumulada durante todo un ejercicio marcado por la carestía generalizada.",
+    "contexto": "El indicador llega tras doce meses consecutivos de tensiones inflacionistas que han mermado la capacidad de ahorro de los hogares y han puesto bajo presión la negociación colectiva. Queda por ver si el cierre del año confirma una moderación en la cesta de la compra o si los costes energéticos siguen pesando en el bolsillo.",
+    "cafe": "Con una subida salarial media muy justa, el margen para ahorrar o alquilar un piso se estrecha todavía más para quienes empiezan a trabajar. Atenta a: cómo impacte este dato en tus gastos fijos del inicio de año y en la revisión de los convenios colectivos.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "El BCE recomienda guardar entre 70 y 100 euros en efectivo en casa ante el auge de los ciberataques",
+   "title": "¿Por qué todos guardan dinero en efectivo en casa? El consejo del BCE ante los ciberataques",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmhfR2VULXU4TUlTLVZBZjdLdldQbF9iazVab1p6aG1SZ0QyN24yYzVNVTVfdWFHVWRoMzVDYXJvclFxWjMyaHRGckEtY05heGNUUDhxVnptNkZ0WDNhY1FDN1JFcnhZQkN2T2EtYllmcUpCamFJZ1F2LWUwMVB4VWNCbEJoa2twbkx6cl9KeFBSOTFCTkw3TUdXWVJlMUszOHM3Y2JyQ2U?oc=5",
-   "source": "El Confidencial",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPalNTTzl5UkdhaC1UXzlzYjVBcFNRbHNRcjEtd3FiUnZ5V3ExXzFNRDk2WHVfVzlEOXRrUkxkaF9UNlloby1ycTFQMWF6OGdVSWl3SmxPVkFqcUxWOVVaQkp3Tmo5Um9CVTljZjdPUG9INUktZGNXcHhaMThWOFB5cHFMajFEVXZGYlNDSFdsRGQxWnV0c2Zqeg?oc=5",
+   "source": "El Faro de Ceuta",
    "date": "2026-12-27T09:31:00+00:00",
    "others": [
     {
-     "source": "El Faro de Ceuta",
-     "title": "¿Por qué todos guardan dinero en efectivo en casa? El consejo del BCE ante los ciberataques",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPalNTTzl5UkdhaC1UXzlzYjVBcFNRbHNRcjEtd3FiUnZ5V3ExXzFNRDk2WHVfVzlEOXRrUkxkaF9UNlloby1ycTFQMWF6OGdVSWl3SmxPVkFqcUxWOVVaQkp3Tmo5Um9CVTljZjdPUG9INUktZGNXcHhaMThWOFB5cHFMajFEVXZGYlNDSFdsRGQxWnV0c2Zqeg?oc=5"
+     "source": "El Confidencial",
+     "title": "El BCE recomienda guardar entre 70 y 100 euros en efectivo en casa ante el auge de los ciberataques",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmhfR2VULXU4TUlTLVZBZjdLdldQbF9iazVab1p6aG1SZ0QyN24yYzVNVTVfdWFHVWRoMzVDYXJvclFxWjMyaHRGckEtY05heGNUUDhxVnptNkZ0WDNhY1FDN1JFcnhZQkN2T2EtYllmcUpCamFJZ1F2LWUwMVB4VWNCbEJoa2twbkx6cl9KeFBSOTFCTkw3TUdXWVJlMUszOHM3Y2JyQ2U?oc=5"
     }
    ],
    "score": 3,
@@ -470,10 +488,10 @@
    "sub": "mundo",
    "id": "s22",
    "ai": {
-    "esencial": "El Banco Central Europeo aconseja a los ciudadanos acumular entre 70 y 100 euros en metálico en sus hogares ante el riesgo creciente de ciberataques.",
-    "porque": "Una caída prolongada de los sistemas digitales dejaría inoperativos los cajeros y datáfonos, paralizando las transacciones cotidianas básicas.",
-    "contexto": "Las autoridades monetarias europeas llevan meses advirtiendo sobre la vulnerabilidad de las infraestructuras críticas financieras frente a sabotajes informáticos a gran escala. Aunque el dinero físico pierde terreno frente al pago con móvil y tarjeta, los organismos internacionales insisten en mantener reservas analógicas como red de seguridad elemental para los hogares.",
-    "cafe": "Seguro que pagas el café del campus o el abono transporte con el móvil sin pensarlo, pero depender al cien por cien de una aplicación bancaria te deja vulnerable si caen los servidores. Atenta a: si las entidades financieras endurecen los protocolos de seguridad o limitan temporalmente operaciones digitales.",
+    "esencial": "El Banco Central Europeo aconseja a los ciudadanos mantener entre 70 y 100 euros en efectivo en sus domicilios.",
+    "porque": "Previene posibles situaciones de colapso temporal en los sistemas de pago digitales derivados de ataques informáticos a gran escala.",
+    "contexto": "La creciente digitalización de la economía y la desaparición progresiva del dinero físico han elevado las alertas de los supervisores financieros sobre la vulnerabilidad de las infraestructuras bancarias ante apagones o ciberataques.",
+    "cafe": "Es un recordatorio de que depender exclusivamente del móvil para pagar el café o la tarjeta de transporte puede dejarte sin margen de maniobra si caen las redes. Atenta a: si los bancos comerciales adoptan nuevas medidas de ciberseguridad en sus aplicaciones este año.",
     "v": 2
    }
   },
@@ -514,6 +532,36 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
+   "title": "Estudiantes de Alaquàs hallan un pasodoble dedicado a la nieta de Franco, Carmen Martínez Bordiu, cuando fue FMI de València - Levante-EMV",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWE9KYWN4Szh2TWhabmZFR2pTaWhESklBLVBRUEEzdHAtM1NaSVBla3ZWQ2lKWE5TTmVWZDJZZjBIY2I2RDVrZzV5dFJIT2lvSFV3LWt3UlRiUjU3TUd5Tk1jc196VThpdVQtZ0FLaVdTaW1mbjlIMWpod281b3JyRVlCdmtQMG5hZjdyM2lhcWFvWW5NajVuMk5xX0pMZk42VVNIWGJ5eUFBMkxWQTJhZ2gtRkVuLVlFRklObnV6R3IyeFNDeTdPODE3dGVnSWlkVHNyMGpncXIwb0xtWjEtSXdGbEVIaElYX2s3akdzVmtfYkpQV1J3bTlTcldsX0Vy0gGGAkFVX3lxTE4zS2tyWEYxZllxYUZZMHFodGduVHZ4eHlXaV96eVdNcmpsQXNpLTZOcUx4TmJPV0hlejhEdHR4YkY4NGFZaXl0U0RVMGVOYkVqbllFZDVWaGlKajFyN3o5N2xPYi1DU2RqSmhablRoQlZnU2ZfVTZFZFhtZFVoS04xSVNIVG50YlRTTkR5bVh0VzFHeklfR0Y5eVgxY0NMbHZZV0J0VkZRSDd1YmpJZkxWLUhOVlZZQUItd25lM0RCWEE1ZUVIOFZXXzlELTRXbWpxNnA3b1dXVE8xQmVFWEoydmtnRWhtMjlIdGxhcnJHZXJoLWtkZXRic0tURExsWDRpMmdJMmc?oc=5",
+   "source": "Levante-EMV",
+   "date": "2026-12-27T05:00:47+00:00",
+   "others": [
+    {
+     "source": "Levante-EMV",
+     "title": "¿Dónde invertir en 2027? Los analistas auguran nuevos récords en Bolsa, tipos en el 3% y un año decisivo para la IA - Levante-EMV",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcXM4WVBXdHdUZG9oWTVpMXozT2pSMTdXOXdKdWg3V2lpWm1Gd0hyeU11M0JTM1BMdzlYZVFjN3c0OFhfVmZuM2RoaWRxRzdyWFU1NWZZb0NyYUxpY3pTRkZmemIwQktkeWtXd1YyVEhwZFNuNExfV0xla0cxZE9KSkFpbi02UHNjb2oxVjdhSVRUUlNDQWpkMnlsdVhIYmU4dUdZ0gGoAUFVX3lxTE5DdXdpb1NVNUt4TDY1b1JrN1l6UHBEMEQ3SmlRQnhaMVFwaXFBNmRZTTBqaS1jd3hIeGdRR0VNejZDVkk3d1dSb2pKNFhHZkMzTlJMT1hZdHFsRVljYnRkY0ItWDZqMm1qYkVIUm1jTjd0ZkVKXzRiR0NONXp0bkdGY25FN2Rab3AxODU2dDFhTkxsMDl4RmNsaVk2SkFlM1d0S0ZUblBlWg?oc=5"
+    }
+   ],
+   "score": 3,
+   "image": "",
+   "inst": "FMI",
+   "sub": "mundo",
+   "more": [],
+   "id": "s24",
+   "ai": {
+    "esencial": "Un grupo de estudiantes de Alaquàs ha descubierto una partitura histórica dedicada a la nieta de Francisco Franco cuando fue Fallera Mayor Infantil de València.",
+    "porque": "El hallazgo documenta la intersección entre las grandes sagas políticas del siglo XX y las tradiciones festivas locales valencianas.",
+    "contexto": "El descubrimiento se ha producido en archivos locales mientras se revisaban fondos musicales antiguos, aportando material inédito sobre la repercusión social y mediática que tenían las Fallas durante el régimen franquista.",
+    "cafe": "Muestra cómo la historia política de España a veces se esconde en los lugares más cotidianos, como una vieja carpeta de conservatorio o una fiesta popular. Atenta a: si el archivo local decide digitalizar y interpretar públicamente la pieza musical hallada.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
    "title": "Megasa adquiere la acería alemana Stahlwerk Thüringen por 550 millones",
    "summary": "La sociedad de la familia Freire toma el control de la planta que traspasa la brasileña CSN",
    "link": "https://cincodias.elpais.com/companias/2026-12-26/megasa-adquiere-la-aceria-alemana-stahlwerk-thuringen-por-550-millones.html",
@@ -534,7 +582,7 @@
    "score": 3,
    "image": "https://imagenes.elpais.com/resizer/v2/RJJS2LGRZNF4JKSXY6GN2AWZ6A.png?auth=48d8155e52a69ffcc9703b0ae8af29f650a850f2f20a08756176ad2669d44b21",
    "sub": "empresas",
-   "id": "s24",
+   "id": "s25",
    "ai": {
     "esencial": "El grupo siderúrgico gallego Megasa compró el 100% de la acería alemana Stahlwerk Thüringen por 550 millones de euros.",
     "porque": "La operación consolida la expansión industrial de la compañía familiar en el centro de Europa a través de un activo altamente complementario.",
@@ -557,7 +605,7 @@
    "image": "",
    "inst": "FMI",
    "sub": "mundo",
-   "id": "s25"
+   "id": "s26"
   },
   {
    "sec": "economia",
@@ -573,7 +621,30 @@
    "image": "",
    "inst": "Datos oficiales",
    "sub": "mundo",
-   "id": "s26"
+   "id": "s27"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "El Banco de España revisará en marzo las cifras de comercio exterior desde 2020",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckhlSWdneGtqM1ozQWxxRVFWcnRVZXRsVU16dWRaT3lFeGZjbV9LblJrZVhtVGxQNDlMS2gtRVRnaDFDUUNYTHE0dlA4cUIzT0JHUVFxcE40ZlktdVIyVm1vV2VOcVFFVUhTV052WHBaVVh4cklkMU9vSkx1SG5YczhRUQ?oc=5",
+   "source": "IEBS Business School",
+   "date": "2026-12-27T09:35:24+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "Datos oficiales",
+   "sub": "mundo",
+   "id": "s28",
+   "ai": {
+    "esencial": "El organismo supervisor actualizará las series estadísticas de exportaciones e importaciones de mercancías y servicios registradas tras la pandemia.",
+    "porque": "Modificar los registros históricos altera la lectura oficial sobre la recuperación económica, el peso del sector exterior en el PIB y la competitividad empresarial.",
+    "contexto": "Los datos macroeconómicos se calibran periódicamente para incorporar nuevas metodologías, fuentes de información aduanera o correcciones de desvíos acumulados. En los últimos años, las cadenas de suministro globales han sufrido disrupciones y oscilaciones de precios muy acusadas por la crisis sanitaria y energética, lo que dificulta medir con precisión milimétrica los flujos comerciales en tiempo real.",
+    "cafe": "Si estás preparando un trabajo de fin de grado o analizando las cuentas de una empresa exportadora, ten en cuenta que estas modificaciones retroactivas descuadrarán las comparativas anuales que uses. Atenta a: la publicación de los boletines de balanza de pagos para comprobar qué sectores sufren las mayores correcciones estadísticas.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -589,7 +660,14 @@
    "image": "",
    "inst": "FMI",
    "sub": "mundo",
-   "id": "s27"
+   "id": "s29",
+   "ai": {
+    "esencial": "El exministro de Hacienda colombiano advierte de la urgencia de pactar un programa de financiación con el organismo multilateral.",
+    "porque": "Este paso condiciona la estabilidad fiscal del país latinoamericano y su credibilidad ante los inversores internacionales en un contexto de restricción presupuestaria.",
+    "contexto": "Mauricio Cárdenas dirigió las carteras de Minas y Hacienda, acumulando experiencia en la gestión de crisis macroeconómicas bajo la supervisión de entidades financieras globales. Colombia afronta tensiones en su deuda soberana y en la recaudación tributaria, obligando a los expertos a debatir si se deben asumir las exigencias de ajuste que impone el fondo a cambio de liquidez.",
+    "cafe": "Para quienes estudian relaciones internacionales o economía global, el caso ilustra cómo los países emergentes dependen de los consensos con Washington para calmar a los mercados. Atenta a: si el Gobierno actual inicia contactos formales o descarta el auxilio financiero.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -605,7 +683,14 @@
    "image": "",
    "inst": "Fed",
    "sub": "mundo",
-   "id": "s28"
+   "id": "s30",
+   "ai": {
+    "esencial": "Los analistas proyectan un escenario complejo para la gestión de los tipos de interés dentro de tres años debido a desequilibrios estructurales.",
+    "porque": "Las decisiones que se adopten marcarán el coste de los créditos hipotecarios y la evolución del empleo en la mayor economía del planeta.",
+    "contexto": "La máxima autoridad monetaria estadounidense navega habitualmente entre los riesgos de una inflación enquistada y la desaceleración del mercado laboral. A medio plazo confluyen la transición energética, la fragmentación comercial y el envejecimiento demográfico, variables que alteran los modelos tradicionales de predicción de precios.",
+    "cafe": "Aunque veas este horizonte muy lejano, las decisiones que se tomen entonces repercutirán directamente en el euríbor y en las becas o programas de movilidad internacional denominados en dólares. Atenta a: los informes de proyecciones a largo plazo que la institución emita en sus reuniones trimestrales.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -621,7 +706,14 @@
    "image": "",
    "inst": "Fed",
    "sub": "mundo",
-   "id": "s29"
+   "id": "s31",
+   "ai": {
+    "esencial": "Los inversores cierran el ejercicio bursátil pendientes de la evolución de los precios internos y de las últimas directrices de la banca central estadounidense.",
+    "porque": "El comportamiento de estas variables determina la rentabilidad de los fondos de inversión y define el clima financiero con el que arranca el nuevo año.",
+    "contexto": "",
+    "cafe": "Si tienes algo ahorrado en fondos indexados o planes de pensiones, sabrás que estos días deciden la rentabilidad final del año en tu cartera. Atenta a: la resaca estadística de la primera semana de enero para ver si los mercados mantienen el optimismo o corrigen posiciones.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -637,47 +729,14 @@
    "image": "",
    "inst": "Fed",
    "sub": "mundo",
-   "id": "s30"
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "A 82 años de la creación del Banco Mundial y el FMI",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2RoamVsTUV1c3BfaEF1MUVLZVRoeDdIVm5SakdDMHBoUWZoMkU2STFDcTY3b29kMzk2aXBscl9Pdk5HcXg4RkRXT05jaVpuVkFjY3gzb2U4cmhFU0VNQVZjSDdlV1gxUDl5Ul9abGp3QmVJUEtZbmI5RTZQMmVSU0xYQ0p5dUtnblVNSlNyU1VLUdIBjAFBVV95cUxPREt4TlVhX3NiUi0zVkVoNXhoMkowWWhoLW5malFJanduSVNRLS03RDRaYzhCSGlxNEw2N1NNTGtBM2tGUlZicEQyTmV5c1hPeDJQYkdGbk1SNmhDc1hhNVF6ZVNiWHdJM2NFeW9JR1hxblU5YmROQm81SDFHVEs5WDIyM1p2VThDY2lReA?oc=5",
-   "source": "Mendoza Today",
-   "date": "2026-12-27T07:38:26+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "FMI",
-   "sub": "mundo",
-   "id": "s31"
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "Los coches de lujo de segunda mano que ahora cuestan lo mismo que un Dacia nuevo: hay BMW, Mercedes y Audi",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUFJmdjlEWllHM0RZbzRDbVJfSG5INTJfMlg3X1RUdDZ5eHBGOTcwZHZORnpseTl1Z0lMZHcySkdCX2ltR1B5QXprcldqTTlPc0pwNUFGWHR4cUZIaEFWYXF6RW9DcDJQQjhjNEJ5SWNtQ0pCVDgwQU9DTXVsVGloT3hMZzQ2M3JxMUlPT19uVDJxZVcyRkRrZFZrUlF4YWxaVDlBempSMmpYd1Qzekx5YTE3RmkzVjZXbUhjTGt5R2txTE3SAcgBQVVfeXFMTXVpWGxTN0pUR1YwN3UzMmZwXzk5N3c5akE2TDBhcFl0QWpSeDJTU2ZMazlINVM2aXAwT05pbVYxd24zSDVfVVF5M2k4UHVyYzh6S3QtdFZZN1JwNERzcUlQcmEweFNNdmRVRlZxbkVtVjZxNUdRRG1qekJ3TXcyOXI3aVMtSnk5S1BDN1lqUFVnZWl1MVpGbEoyYlRpQTdlSHljNHV0UnZSYXFTVElBS3FnZE14VXc4em8zdlVtQzc1RmotMEFjR0o?oc=5",
-   "source": "OkDiario",
-   "date": "2026-12-27T07:00:26+00:00",
-   "others": [
-    {
-     "source": "20minutos",
-     "title": "Hasta dos millones de coches BMW deberían pasar por un taller debido a un fallo técnico",
-     "link": "https://www.20minutos.es/motor/hasta-dos-millones-coches-bmw-deberian-pasar-por-un-taller-debido-un-fallo-tecnico_7077958_0.html"
-    }
-   ],
-   "score": 2,
-   "image": "",
-   "sub": "mundo",
-   "more": [
-    "Este problema podría acarrear riesgos de incendio, por lo que se recomienda a los conductores que aparquen en zonas libres de edificios."
-   ],
-   "id": "s32"
+   "id": "s32",
+   "ai": {
+    "esencial": "El ajuste del precio del dinero por parte de la Reserva Federal condiciona la asignación global de capitales en los mercados internacionales.",
+    "porque": "Unos tipos elevados encarecen la financiación de las empresas y desplazan el ahorro hacia productos de renta fija más seguros.",
+    "contexto": "Las autoridades monetarias han endurecido o relajado el precio oficial del dinero en función de cómo evolucionaba la presión sobre los salarios y el consumo. Este ciclo alcista responde al intento de enfriar una demanda desbocada tras los estímulos masivos aplicados en etapas anteriores.",
+    "cafe": "Afecta directamente al tipo de cambio entre el euro y el dólar, encareciendo lo que compras en plataformas online de fuera de la Unión Europea. Atenta a: las comparecencias de los miembros del comité federal para cazar pistas sobre futuras bajadas o pausas.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
@@ -699,7 +758,14 @@
    "image": "",
    "inst": "ONU",
    "more": [],
-   "id": "s33"
+   "id": "s33",
+   "ai": {
+    "esencial": "El secretario general de Naciones Unidas ha advertido este fin de semana de que la comunidad internacional no está preparada para la próxima crisis sanitaria global.",
+    "porque": "La falta de previsión institucional ante una nueva emergencia sanitaria pone en riesgo la estabilidad económica mundial y la salud pública a gran escala.",
+    "contexto": "Las advertencias sobre la aparición de patógenos zoonóticos y la resistencia antimicrobiana se multiplican ante el desfinanciamiento crónico de los organismos sanitarios internacionales y las tensiones geopolíticas que dificultan la colaboración científica transfronteriza.",
+    "cafe": "Afecta directamente a la financiación de la investigación científica y a la movilidad global, recordando que la ciencia joven necesita recursos antes de que estallen las crisis. Atenta a: si los gobiernos destinan nuevos fondos a prevención sanitaria en los presupuestos internacionales.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
@@ -712,9 +778,9 @@
    "date": "2026-12-26T15:19:58+00:00",
    "others": [
     {
-     "source": "The Guardian",
-     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2ljX1AyOEVVSDlhZ3VmX3VOYjhsMG1vVFdyM1BKZ003MkJYMk5rTWY3VHkwY1BJalR2TmlpWDJLMkFjY3ZUNzFISmg3WXlXN0UwMDFQcUI1Zl9mY250cjh5cXNnWVRLREZSRDNNd256Z3IyYlBkSl9IN3ZqeGFPZnNVQQ?oc=5"
+     "source": "Al Jazeera",
+     "title": "Chad says 56 soldiers killed in Boko Haram attack",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHc3WG56NjBHcmxwd0s1NmNYWW5LY0Mzdlp6U1BGX0dudDdQR052ZXVuX3pHYktsLWlVSDNNT1ktUHY5Y2JONGJtMTBEWXZlR3hqeDA2QlRseDFTQW5BVnFjemxqU0FheVo3NWdUTHl3UmdMdlNhbWFVdUIxWjdvdkNXT1pkaEI1Z1dheHNibnRCdzc5Q2fSAZsBQVVfeXFMUFZfTzNJa1dRM1FpRFNxUzRub2UyLU9lN0hRU0Z6SDhFazg5aFJCNlZXb3Bvc2prMVNhbks3cFB2WldxYzVfVzJMbW9UZHQ0aG5PbTdOb3hvWlZNcGcwb291bHRfbmtHLThBdWl5Mkg0dTIyZEw0RXk3c0FqcnBFMmdLelJyeEdDT2YwNFQ3RVR6T01HSUJpVkpGcnM?oc=5"
     },
     {
      "source": "The Guardian · World",
@@ -740,42 +806,6 @@
   },
   {
    "sec": "international",
-   "lang": "en",
-   "region": "mea",
-   "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
-   "source": "Al Jazeera",
-   "date": "2026-12-27T08:23:42+00:00",
-   "others": [
-    {
-     "source": "Al Jazeera",
-     "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-     "link": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
-     "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
-    }
-   ],
-   "score": 3,
-   "image": "",
-   "more": [
-    "UN migration agency says 5,000 people flee the town in a single day.",
-    "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation."
-   ],
-   "id": "s35",
-   "ai": {
-    "esencial": "La agencia de migración de la ONU confirmó la huida de 5.000 personas de una localidad fronteriza en un solo día.",
-    "porque": "Los combates intensos en la frontera elevan el riesgo de que la guerra interna sume a actores regionales y desate un conflicto internacional de mayor escala.",
-    "contexto": "La escalada militar en la zona oriental ha provocado un desplazamiento masivo de civiles tras los enfrentamientos directos entre el ejército sudanés y las fuerzas paramilitares rivales. Las autoridades de Jartum han denunciado una presunta agresión a través de potencias vecinas, lo que complica los equilibrios geopolíticos en el Cuerno de África. La falta de vías humanitarias estables en los puntos de tránsito deja a miles de refugiados expuestos a la intemperie mientras se intensifican las alertas internacionales sobre la expansión de los frentes de guerra.",
-    "cafe": "Cuando un conflicto armado local desborda sus fronteras inmediatas, el flujo de personas desplazadas colapsa las rutas comerciales y humanitarias de toda la región. Atenta a: posibles declaraciones diplomáticas de la Unión Africana o de potencias occidentales para frenar la apertura de este nuevo frente bélico.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
    "lang": "es",
    "region": "europe",
    "title": "El curso que la UE puso coto a la inmigración bajo el liderazgo de tres mujeres de distinto perfil: Meloni, Frederiksen y Von der Leyen",
@@ -796,7 +826,7 @@
    "more": [
     "Giro definitivo en la UE hacia una política migratoria dura con el apoyo de gobiernos de distintos colores."
    ],
-   "id": "s36",
+   "id": "s35",
    "ai": {
     "esencial": "Tres líderes políticas europeas han encabezado el giro comunitario hacia una política migratoria más restrictiva.",
     "porque": "La alianza de perfiles ideológicos diversos rediseña la gestión de fronteras y el control del asilo en el conjunto del territorio comunitario.",
@@ -824,45 +854,12 @@
    "score": 3,
    "image": "",
    "inst": "UE",
-   "id": "s37",
+   "id": "s36",
    "ai": {
     "esencial": "El líder del Partido Popular busca someterse a un debate de investidura a principios de enero para acudir como jefe de Gobierno a la cumbre europea.",
     "porque": "La estrategia busca maximizar la presión política sobre sus socios parlamentarios para desbloquear la legislatura antes de la cita internacional del día 21.",
     "contexto": "Las negociaciones entre las distintas formaciones políticas continúan estancadas a la espera de que los grupos alcancen acuerdos de gobernabilidad estables. La propuesta de fechas para someterse a la votación en el Congreso pretende fijar un calendario de presión directa sobre los posibles apoyos parlamentarios necesarios. El objetivo del partido es llegar a la cumbre de mandatarios comunitarios con plenas funciones ejecutivas, evitando la interinidad institucional en los foros internacionales.",
     "cafe": "Un cambio en la jefatura del Ejecutivo condiciona inmediatamente la postura oficial del país en las negociaciones presupuestarias y energéticas de la Unión Europea. Atenta a: los comunicados oficiales de los partidos minoritarios para ver si aceptan negociar el calendario propuesto.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "europe",
-   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-   "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting. The first ⁠of three…",
-   "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-   "source": "The Guardian · World",
-   "date": "2026-12-26T18:50:04+00:00",
-   "others": [
-    {
-     "source": "NPR · World",
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2prcUtwQVJXRVRMbHBPbGVxSkw5a2FrSUJWQ2ZRNTZ2WF8ybFo3S19sM1IzZUxXTFNjZFFjVi0ybDctVC1UZ3p4dHZBMFNteGVkb25kdFpteWpodG4xT0NGXzdySHJXcUhVMmlvczZpOXdKRnhoUXZLSWtKSld2YzB1TnRsOFEzQ3NzcmNBWXZMRGxWckhJT1ZlLW13SUJpckdsczVHcm5vQ3g4VjFxclRhMjRuRjDSAbwBQVVfeXFMUExlOFE5cHFmd3lYaUNER1VzTlYyUEQ5VU13a1FseU5mQVNmcHhPMmVEc0NDdHJpbFBhTlQ1OVpfLUh2bWpsNjR5ajZrdW96aGZLRkNwVXBTS1ppU1c1YmM3TkM3S0wyaVBJckxiVGhpd2Rqd2ZyNUNiTjNCS2gyZHpiYmI5OU52NW5IUFc0cU95VTljV2tkRWp0RVZMd0kxY3Bla292NzRLNnAyX3JzRzVCdTZGTU5Qb2JjOXM?oc=5"
-    }
-   ],
-   "score": 3,
-   "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cf5160645b8cb1761a00d07fbc5f0902",
-   "more": [],
-   "id": "s38",
-   "ai": {
-    "esencial": "Un ataque con misiles y drones contra Kiev dejó un muerto y más de una decena de heridos tras concluir una tregua navideña de 48 horas.",
-    "porque": "La ruptura de la tregua mediada por Estados Unidos reactiva una campaña de bombardeos sistemáticos contra infraestructuras críticas e instalaciones energéticas.",
-    "contexto": "El alto el fuego temporal, acordado bajo mediación estadounidense, concluyó a última hora del viernes sin visos de ampliación tras el rechazo ruso a prolongar las pausas festivas. Las fuerzas de defensa antiaérea ucranianas interceptaron decenas de aparatos no tripulados, aunque varios proyectiles alcanzaron subestaciones eléctricas y redes de suministro de agua. Como consecuencia de los impactos, miles de bloques de viviendas se quedaron sin calefacción en plena temporada invernal, agravando los daños acumulados en la red eléctrica durante los meses anteriores.",
-    "cafe": "Los cortes masivos de calefacción y luz en plena época invernal obligan a la población civil a reorganizar su día a día entre refugios y generadores de emergencia. Atenta a: los próximos anuncios de tregua para el Año Nuevo ortodoxo y la respuesta diplomática de Washington.",
     "v": 2
    }
   },
@@ -892,12 +889,42 @@
    "more": [
     "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
    ],
-   "id": "s39",
+   "id": "s37",
    "ai": {
     "esencial": "Al menos 17 personas han muerto en Ecuador y 73 en Perú por corrimientos de tierra y lluvias torrenciales asociados a El Niño.",
     "porque": "Las infraestructuras críticas y las rutas de transporte clave han quedado colapsadas, obligando a los gobiernos locales a redoblar esfuerzos de rescate en zonas de difícil acceso.",
     "contexto": "Las precipitaciones comenzaron de forma intensa a finales de diciembre en las provincias ecuatorianas de Esmeraldas y Atacames, obligando a decretar una emergencia nacional de 90 días. Paralelamente, en la región peruana de Puno, un deslizamiento sepultó dos autobuses y una veintena de viviendas, sumando decenas de desaparecidos. La Organización Meteorológica Mundial señala que este episodio de El Niño destaca por ser uno de los más intensos de las últimas décadas, provocando estragos climáticos en toda la región andina y obligando a la presidenta peruana a suspender compromisos internacionales.",
     "cafe": "Ver cómo las cadenas de suministro o las cosechas globales se tambalean por eventos climáticos extremos en el otro lado del mundo afecta directamente al coste de materias primas y alimentos. Atenta a: la evolución de las alertas meteorológicas y si se activan fondos internacionales de ayuda humanitaria urgente.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "mea",
+   "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+   "summary": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
+   "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-27T11:11:06+00:00",
+   "others": [
+    {
+     "source": "Vogue España",
+     "title": "‘You can see everything’: qué ver después de la película viral de Nathan Fielder",
+     "link": "https://www.vogue.es/articulos/you-can-see-everything-que-ver-despues"
+    }
+   ],
+   "score": 2,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2256821155-1798369077.jpg?resize=1920%2C1440",
+   "more": [
+    "Desde análisis en profundidad sobre la historia de Elizabeth Holmes hasta una selección esencial de Nathan Fielder"
+   ],
+   "id": "s38",
+   "ai": {
+    "esencial": "Los ciudadanos persas afrontan un balance anual marcado por la represión de las calles, los cortes de red y el conflicto bélico.",
+    "porque": "La deriva autoritaria profundiza el aislamiento internacional del país y deteriora sin tregua las condiciones de supervivencia cotidiana.",
+    "contexto": "El detonante estalló cuando los comerciantes del bazar de Teherán cerraron sus persianas contra el desplome de la moneda local y el encarecimiento radical de la vida. Aquellas movilizaciones iniciales se extendieron a los 31 territorios administrativos, dejando miles de víctimas mortales según organizaciones independientes y agencias humanitarias, frente a la versión oficial que achaca las revueltas a injerencias extranjeras y terrorismo.",
+    "cafe": "Mientras en España comentamos las últimas tendencias de consumo o estrenos culturales, la juventud de allí sufre apagones digitales deliberados que cercenan cualquier vía de comunicación con el exterior. Atenta a: los informes periódicos de la misión de investigación de la ONU sobre los abusos documentados.",
     "v": 2
    }
   },
@@ -919,7 +946,7 @@
    ],
    "score": 2,
    "image": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe73ea6f8f504660ac09ca8c0598a3f0",
-   "id": "s40"
+   "id": "s39"
   },
   {
    "sec": "international",
@@ -934,6 +961,26 @@
    "score": 2,
    "image": "",
    "inst": "ONU",
+   "id": "s40"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "mea",
+   "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+   "summary": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent protests in Tel Aviv by supporters of…",
+   "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "source": "The Guardian · World",
+   "date": "2026-12-27T09:45:53+00:00",
+   "others": [
+    {
+     "source": "The Guardian",
+     "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDVvNHlkLWhVVTBNbWxkazJQWTN0QnFLa1Y1VDN6NWtsM1k5elM2QW1uMlZIeVdGQnA3cl8zMjVPYU82OTVfZnB1aTB6UUNtd3dlc1RpdHY5LWZkbzRvNjljSzU0SnN2aklXZjRMQkdKSGhmemNMNnVZQ2tZZUFqRldEeHNuTWhWZWFPczE2OFpJdw?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "https://i.guim.co.uk/img/media/da6429711ead8ac290ec47746ce2c5f0665c7bb9/190_0_5840_4672/master/5840.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ae791a7c94f2ca7712b7c6e7d736eed3",
    "id": "s41"
   },
   {
@@ -1063,11 +1110,11 @@
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "5 blusas 'boho' lujosas de las rebajas de Slowlove para triunfar en 2027",
+   "title": "Nuestros expertos, sobre el mejor look de Kate Middleton en 2026: \"Le hubiera gustado a Isabel II y es perfecto para que lo herede la princesa Charlotte\"",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjRpTjZXbmlJTVlxc1VwczdqcGdDUVpCS3FXM21sNXBRRERSUzFKMFk1WmNlNDM2cW01UDhkUVcxWVk4UWlNR2J1UXRJc3VvTHlqSXVpMVRBeXRmUjh6YlJ4NHVYSU1QSjFXTFhmTlc3WUhvaUllWm9QWmpqNWtwMHM3RmRoVzd6M29naHhDUVBCbnFmTnZ1R0h3Z2ExUHUwSzRTSHRn?oc=5",
-   "source": "ELLE",
-   "date": "2026-12-27T11:02:42+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM3hFYXY0THFLaUdMdFJzQ2Iya1BsclhhZGx4NU1PNHF6MThpZkh2LXdwaDlYQ0tLOFdzTnhOUW80VHFQN2Y0TV9fZjZVeW5JREpRN0UxckFTMWRXR1k0LWxHbF9tMDhMaXA2RThXQ0xsMWVwbUlZWWR6dDc3NTJ3X0h1Q2RUTHlFY1QxNERYWUd3d1o0d2pwZVNYMWI1Y091QzA1X2lKVno1Tk9tazZJQ2xSNjY0TXVS?oc=5",
+   "source": "HOLA",
+   "date": "2026-12-27T12:01:00+00:00",
    "others": [],
    "score": 1,
    "image": "",
@@ -1077,11 +1124,11 @@
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Isabelle Junot confirma que las zapatillas de estar por casa también se llevan a la calle con mocasines de borreguillo",
+   "title": "Tamara Falcó cambia los vestidos elegantes por un look campestre para disfrutar de las fiestas con Íñigo Onieva",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQ0FKYjF1aG4tdG9Nb04wUGpUNGo3WEFEbmRjaExkQmhRQl9WR3d2QVFEUTlsOFVWczZjdVBfYm9vcWpzMkRHNTA5bzdGaWlJYTNqcmszSzlCaGVaaS1Fb0dKUVdiWVhBMk9JdUVCc0tNTjRkNU0yZVVyYW1VTlh2WDk0SlA1QnNkM2d0enV3YVo2M1lLNDlyRjNDTUk5c0t6SU4wdkFOZVF5Z2dnd2hMSFV0Qjl5WDhYVFM0dFM0dHctRVNYbGZZalJyam5CMG5kU2xYbUsxekZHVF90OVcyUS1VR3FSUXhlRy13OHdBdmF5RVNOUjhRNUtEZnDSAZACQVVfeXFMTWdlb1otckw3d05qcFZuVlBJMGRyWlc4TzJyMDlVcXVDRmZvR01kelcwN1NHTkZUUUt0bjUzT3pQMFRrSlVSNmhDcGc5a1d0dVRuR2k2c0NxUzhVRVhLaHYzTUdkemlrSU5SNk5kUi1Ib2ZoTVlIbXpLNTlhWENJYzlEWGtWWU5zeENIMVd2eUkyQmpxckM0N2xJTWNybUpuWElha2o1UlhfS3ZqSVNZNEVuVzJVbGc4ZmdmWG8tVkFQR1g2VTd6aTZTdFdRQUVrVVR5ZkV5N0xNcGw1b1RIUTlmQVNWSzA4OEhVR1RjdDkxRXEtMGxiVXlOcS1GajJ5eHZGbFpIWlVXcmI3MVhrSG0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUW14dTNCak9oQVljV25OUGlRNVFoUUFFcnpMeGRDcFRJT25RUnJjWFNsanRNZVZ4RzV3WHhweXhNVkpJYkZrd1lkaXFsOF9kUkJMWTV3SXo4ZnhFWDNSRkpPMlMtTzJLQXJsUC03d0pUUU82RGthWmlmS2lIeGx3bk5ON05HckpPY05NWHRhVGM2WHNKQ0lKN1BhcV9PMWhDTV9DRm5ROEl6V0Nlck5aX3FCa1RXU1pVWmhoRzlySmlyMjVyVU5vX2RmNXJ1OVE0YTB6X3Y5RWlzMVhLb3ZvZFVuUUlmTlVaSWNwNUdKOWxfZ9IBhgJBVV95cUxOSzA0ZE95VlFCY2JyOVRUR2RtMzRUQUtuSW9LYzBsQ05qaDBrSFlnTG5BOUxDNDBMaEl0V0wxRENvdHo4VGh2elc0LW5ISEVKN2gxeERNNlFURXh6Yk5KSmREQTlZRHV4RldTVE1kOTBKeDNwdjdpOG44bmVMaEc0ekd2UUJWMkJwbGRPcFMwY1NmakV4RFMzLTFqeHg3enZTTHQ0NTVOZHdhbDR2S2JubS1MakN2Z0t0MXRMcEZrelBhMlZmWjlLazMtMkg2ZEdnaGxQYnlRc0dYSFhpQUhhWXNwMy1BWTVBLUxlYzZBWVJfLXdZVnR6UVh2Zk11RXpQRU9iU2d3?oc=5",
    "source": "La Razón",
-   "date": "2026-12-27T10:33:59+00:00",
+   "date": "2026-12-27T11:33:33+00:00",
    "others": [],
    "score": 1,
    "image": "",
@@ -1091,14 +1138,14 @@
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Capelinas de encaje: el accesorio ‘boho’ con el que actualizar tus abrigos favoritos este invierno",
-   "summary": "Las capelinas de encaje o el accesorio que buscan desesperadamente las expertas en moda esta temporada",
-   "link": "https://www.vogue.es/articulos/capelina-encaje-tendencias-abrigos-invierno-2027",
+   "title": "Boas, la tendencia especial (e inesperada) que nos conquistará la próxima primavera 2027",
+   "summary": "Este dramático accesorio regresa en clave floral y en una versión mucho más ligera, vaporosa y etérea",
+   "link": "https://www.vogue.es/articulos/boas-accesorios-tendencias-primavera-verano-2027",
    "source": "Vogue España",
-   "date": "2026-12-27T09:46:50+00:00",
+   "date": "2026-12-27T11:22:47+00:00",
    "others": [],
    "score": 1,
-   "image": "https://media.vogue.es/photos/6b2fbe74db7e1fec979f2d89/master/pass/GettyImages-2258562843.jpg",
+   "image": "https://media.vogue.es/photos/6b30de9c7b0d4c79afbb5c73/master/pass/00004-christian-dior-spring-2027-ready-to-wear-credit-gorunway.jpg",
    "id": "s50"
   }
  ],
@@ -1108,19 +1155,19 @@
    "size": "xl"
   },
   {
+   "id": "s12",
+   "size": "m"
+  },
+  {
    "id": "s33",
    "size": "m"
   },
   {
    "id": "s21",
-   "size": "m"
-  },
-  {
-   "id": "s34",
    "size": "s"
   },
   {
-   "id": "s12",
+   "id": "s34",
    "size": "s"
   },
   {
@@ -1128,11 +1175,11 @@
    "size": "s"
   },
   {
-   "id": "s35",
+   "id": "s13",
    "size": "s"
   },
   {
-   "id": "s23",
+   "id": "s35",
    "size": "s"
   }
  ],
@@ -1180,12 +1227,12 @@
   {
    "name": "Google Noticias · España",
    "ok": true,
-   "items": 33
+   "items": 31
   },
   {
    "name": "Google Noticias · Economía",
    "ok": true,
-   "items": 25
+   "items": 24
   },
   {
    "name": "Google News · World",
@@ -1205,17 +1252,17 @@
   {
    "name": "El País · Economía",
    "ok": true,
-   "items": 17
+   "items": 12
   },
   {
    "name": "El Mundo",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "name": "El Mundo · Economía",
    "ok": true,
-   "items": 10
+   "items": 8
   },
   {
    "name": "elDiario.es",
@@ -1225,7 +1272,7 @@
   {
    "name": "La Vanguardia",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "name": "ABC",
@@ -1255,7 +1302,7 @@
   {
    "name": "BBC · US & Canada",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "name": "BBC · Asia",
@@ -1275,7 +1322,7 @@
   {
    "name": "BBC · Africa",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "name": "The Guardian · World",
@@ -1305,7 +1352,7 @@
   {
    "name": "Vogue España",
    "ok": true,
-   "items": 18
+   "items": 19
   },
   {
    "name": "The Guardian · Fashion",
