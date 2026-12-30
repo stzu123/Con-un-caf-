@@ -1,11 +1,82 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T11:51+00:00",
+ "generated_at": "2026-12-30T13:11+00:00",
  "headline": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
  "headline_sec": "politica",
- "sources_ok": 45,
+ "sources_ok": 44,
  "sources_total": 49,
  "stories": [
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "España propone que Móra la Nova acoja la gigafactoría de IA europea y deja en el aire la sede compartida con Madrid",
+   "summary": "El proyecto, en el que participa el Gobierno y la Generalitat junto con empresas privadas como ACS o Santander, matiza los planes iniciales de crear una multisede entre ambas comunidades Qué son las gigafactorías de IA y por qué el Gobierno ha apostado más de mil millones para traer una a España El consorcio público-privado que impulsa la candidatura…",
+   "link": "https://www.eldiario.es/tecnologia/espana-propone-mora-nova-acoja-gigafactoria-ia-europea-deja-aire-sede-compartida-madrid_1_13765893.html",
+   "source": "elDiario.es",
+   "date": "2026-12-30T12:56:48+00:00",
+   "others": [
+    {
+     "source": "20minutos",
+     "title": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
+     "link": "https://www.20minutos.es/cataluna/espana-presenta-formalmente-ante-ue-su-candidatura-para-albergar-gigafactoria-ia-mora-nova_7078997_0.html"
+    },
+    {
+     "source": "Cinco Días",
+     "title": "España propone Móra la Nova para la gigafactoría de IA y deja abierta la opción de Madrid",
+     "link": "https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html"
+    }
+   ],
+   "score": 3,
+   "image": "https://static.eldiario.es/clip/dfe28168-3a5b-45ff-9efe-b446cdb0a673_16-9-discover-aspect-ratio_default_0.jpg",
+   "more": [
+    "La candidatura matiza la configuración anunciada hace meses por el Ejecutivo español, que contemplaba un proyecto multisede"
+   ],
+   "id": "s1",
+   "ai": {
+    "esencial": "El consorcio público-privado propone ubicar en Móra la Nova la infraestructura europea de supercomputación, aparcando de momento la doble sede con Madrid.",
+    "porque": "La decisión concentra los esfuerzos en Cataluña para competir con garantías en el proceso de adjudicación de la Unión Europea.",
+    "contexto": "La candidatura española al lote 2 de las Gigafactorías de Inteligencia Artificial comunitarias ha dado un giro al registrar su propuesta formal ante EuroHPC. El proyecto cuenta con una inyección millonaria autorizada por el Consejo de Ministros y el respaldo de grandes corporaciones tecnológicas y financieras. Aunque inicialmente se barajó un formato compartido entre dos comunidades, la alianza ha optado por centrarse en la localidad tarraconense, dejando cualquier ampliación futura sujeta al visto bueno de los socios europeos y nacionales.",
+    "cafe": "Este tipo de proyectos tecnológicos atraen inversión masiva, talento técnico y contratos punteros que dinamizan el mercado laboral para perfiles especializados en programación y datos. Atenta a: la decisión definitiva de la Unión Europea sobre qué países ganan estos centros de supercomputación.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "La Nochevieja viene con frío polar en el tercio norte y se extenderá a toda España en Año Nuevo",
+   "summary": "Se esperan lluvias localmente fuertes, con tormentas y granizo en la zona del Cantábrico oriental. El tiempo mejorará para la jornada de Reyes Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/29/6b33bfd6fdddfff6498b4591.html",
+   "source": "El Mundo",
+   "date": "2026-12-30T12:53:17+01:00",
+   "others": [
+    {
+     "source": "ABC",
+     "title": "Mercadona confirma su nuevo horario para el jueves 31 de diciembre por Nochevieja",
+     "link": "https://www.abc.es/espana/comunidad-valenciana/mercadona-confirma-nuevo-horario-jueves-diciembre-nochevieja-20261230054500-nt.html"
+    },
+    {
+     "source": "Vogue España",
+     "title": "La tradición del beso de Nochevieja: la historia detrás del ritual con el que celebramos el Año Nuevo",
+     "link": "https://www.vogue.es/articulos/la-tradicion-del-beso-de-nochevieja-ritual-ano-nuevo"
+    }
+   ],
+   "score": 3,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985539919603.jpg",
+   "more": [
+    "Mercadona vuelve a implantar este jueves 31 de diciembre un nuevo horario en todos sus supermercados en España y Portugal con motivo de la Nochevieja. La cadena presidida por Juan Roig repite la estrategia seguida la semana pasada en Nochebuena y adelanta una hora el cierre de las tiendas en la víspera de Año Nuevo.De hecho, como ocurrió en Navidad, tampoco…",
+    "Descubre los orígenes de la tradición del beso de Nochevieja y aprende de la mano de una experta en relaciones cómo hacer que tu noche esté llena de fuegos artificiales"
+   ],
+   "id": "s2",
+   "ai": {
+    "esencial": "Una masa de aire polar dejará heladas generalizadas y temporal marítimo con olas de hasta ocho metros en las costas gallegas y cantábricas.",
+    "porque": "El empeoramiento repentino de las condiciones meteorológicas coincide con el cambio de año y los desplazamientos masivos por carretera.",
+    "contexto": "Las precipitaciones irán acompañadas de tormentas y granizo en el Cantábrico oriental, con una cota de nieve que descenderá hasta los mil metros en los sistemas montañosos. El episodio remitirá antes del seis de enero.",
+    "cafe": "Si vas a moverte en coche o autobús estas fiestas, revisa bien las alertas de la AEMET para evitar sustos en la carretera. Atenta a: que las temperaturas sigan bajando drásticamente durante la primera semana de enero.",
+    "v": 2
+   }
+  },
   {
    "sec": "espana",
    "lang": "es",
@@ -29,32 +100,12 @@
    ],
    "score": 3,
    "image": "https://imagenes.elpais.com/resizer/v2/NGHISIARZFMLTIDION4PQVUOGI.jpg?auth=f3d930898e39444dcaadf196d59073d32971aa761097292f0db9ead12924bb26",
-   "id": "s1"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
-   "summary": "La aerolínea, la única española que vuela a Cuba, toma la decisión después de anular los trayectos desde el lunes, en línea con las recomendaciones de la Agencia de Seguridad Aérea europea; los afectados podrán cambiar sus billetes gratuitamente hasta el 28 de febrero Ni Meliá, ni Iberia: repliegue histórico de las empresas españolas en Cuba por las…",
-   "link": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-4-enero_1_13766262.html",
-   "source": "elDiario.es",
-   "date": "2026-12-30T11:24:52+00:00",
-   "others": [
-    {
-     "source": "20minutos",
-     "title": "Air Europa cancela todos sus vuelos entre Madrid y La Habana hasta el 4 de enero",
-     "link": "https://www.20minutos.es/internacional/directo-ultimas-noticias-eeuu-ataca-cuba-trump-habana_7078959_6.html"
-    }
-   ],
-   "score": 2,
-   "image": "https://static.eldiario.es/clip/a4a9098d-39f4-4e6a-bb57-f99106c05f9e_16-9-discover-aspect-ratio_default_0.jpg",
-   "id": "s2",
+   "id": "s3",
    "ai": {
-    "esencial": "La aerolínea ha anulado todas sus conexiones entre Madrid y La Habana hasta el próximo 4 de enero por riesgos de seguridad aérea.",
-    "porque": "La medida deja aislada temporalmente a la única vía aérea directa que operaba una empresa española con el país caribeño.",
-    "contexto": "La Agencia de Seguridad Aérea de la Unión Europea emitió una directriz instando a evitar el espacio aéreo cubano hasta principios de enero de 2027 ante el peligro de confusión con sistemas de defensa antiaérea. Ante esto, la compañía ha ofrecido a los pasajeros afectados opciones de reembolso, bonos o desvíos a otros destinos americanos. Otras grandes firmas del sector ya mantenían sus rutas suspendidas desde hace meses debido a la grave crisis sociopolítica en la zona.",
-    "cafe": "Si tenías pensado volar o conoces a alguien con billetes hacia el Caribe, tendrás que gestionar cambios gratuitos hacia otros destinos como Miami o Santo Domingo antes de finales de febrero. Atenta a: si la recomendación europea de seguridad se prolonga más allá de la fecha prevista o si más aerolíneas internacionales se suman al parón.",
+    "esencial": "El narcotraficante José Ramón Prado Bugallo ha ingresado en la prisión cordobesa tras salir del centro pontevedrés de A Lama.",
+    "porque": "Se busca evitar conflictos, amenazas o que mantenga su influencia y actividad delictiva desde el centro penitenciario más cercano a su domicilio.",
+    "contexto": "El traslado ha sido ordenado por Instituciones Penitenciarias con el visto bueno de la jueza de Cambados, encargada de investigar el alijo de cinco toneladas y media de cocaína intervenido a principios de diciembre.",
+    "cafe": "Las gestiones penitenciarias y los traslados de presos preventivos se planifican minuciosamente para garantizar la seguridad durante las fechas festivas. Atenta a: si la ruta incluye una parada técnica en Madrid antes de llegar a su destino final.",
     "v": 2
    }
   },
@@ -62,26 +113,89 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "España propone que Móra la Nova acoja la gigafactoría de IA europea y deja en el aire la sede compartida con Madrid",
-   "summary": "El proyecto, en el que participa el Gobierno y la Generalitat junto con empresas privadas como ACS o Santander, matiza los planes iniciales de crear una multisede entre ambas comunidades Qué son las gigafactorías de IA y por qué el Gobierno ha apostado más de mil millones para traer una a España El consorcio público-privado que impulsa la candidatura…",
-   "link": "https://www.eldiario.es/tecnologia/espana-propone-mora-nova-acoja-gigafactoria-ia-europea-deja-aire-sede-compartida-madrid_1_13765893.html",
-   "source": "elDiario.es",
-   "date": "2026-12-30T10:16:02+01:00",
+   "title": "El DOCM publica los presupuestos de Castilla-La Mancha para 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1VFYWlsajFzR1ROOTZtZzF0OFRZb3FlYmlZUlZ2VmJzTld0Ujl2dGF3dXYxZm5mX2J5SDRsRE90RW5UbURTcktMd0FxbFRKcFR6ODRFMWpkU28yRVZrOVB0bXhhekVGTHNnTzBvYlRUbTMySlFyR0t4OWVId3hINUZNc3VlYVFscWZXY2dPZFdWbUFmWWo4THVZYTlXWVhVSDFnamZLckNkZzVjMXduWnJyM1BYdw?oc=5",
+   "source": "CMMedia",
+   "date": "2026-12-30T13:41:22+01:00",
    "others": [
     {
-     "source": "20minutos",
-     "title": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
-     "link": "https://www.20minutos.es/cataluna/espana-presenta-formalmente-ante-ue-su-candidatura-para-albergar-gigafactoria-ia-mora-nova_7078997_0.html"
+     "source": "ABC",
+     "title": "Castilla-La Mancha distribuye tiendas de campaña de primeros auxilios a ocho agrupaciones de Protección Civil",
+     "link": "https://www.abc.es/espana/castilla-la-mancha/castillala-mancha-distribuye-tiendas-campana-primeros-auxilios-20261230134121-nt.html"
     }
    ],
    "score": 2,
-   "image": "https://static.eldiario.es/clip/dfe28168-3a5b-45ff-9efe-b446cdb0a673_16-9-discover-aspect-ratio_default_0.jpg",
-   "id": "s3",
+   "image": "",
+   "more": [
+    "Ocho entidades locales de la región están recibiendo tiendas de campaña de primeros auxilios para sus respectivas agrupaciones de Protección Civil, tras haber resultado beneficiarias de las subvenciones que concede el Gobierno de Castilla-La Mancha con la finalidad de dotar a los grupos de voluntarios y voluntarias de uniformidad básica y medios materiales…"
+   ],
+   "id": "s4",
    "ai": {
-    "esencial": "El consorcio público-privado propone ubicar en Móra la Nova la infraestructura europea de supercomputación, aparcando de momento la doble sede con Madrid.",
-    "porque": "La decisión concentra los esfuerzos en Cataluña para competir con garantías en el proceso de adjudicación de la Unión Europea.",
-    "contexto": "La candidatura española al lote 2 de las Gigafactorías de Inteligencia Artificial comunitarias ha dado un giro al registrar su propuesta formal ante EuroHPC. El proyecto cuenta con una inyección millonaria autorizada por el Consejo de Ministros y el respaldo de grandes corporaciones tecnológicas y financieras. Aunque inicialmente se barajó un formato compartido entre dos comunidades, la alianza ha optado por centrarse en la localidad tarraconense, dejando cualquier ampliación futura sujeta al visto bueno de los socios europeos y nacionales.",
-    "cafe": "Este tipo de proyectos tecnológicos atraen inversión masiva, talento técnico y contratos punteros que dinamizan el mercado laboral para perfiles especializados en programación y datos. Atenta a: la decisión definitiva de la Unión Europea sobre qué países ganan estos centros de supercomputación.",
+    "esencial": "La inserción en el Diario Oficial de la comunidad formaliza las cuentas regionales para el nuevo año económico tras su tramitación autonómica.",
+    "porque": "Su aparición en el boletín es el requisito legal imprescindible para que la Administración pueda ejecutar gastos, inversiones y subvenciones públicas desde enero.",
+    "contexto": "La difusión normativa cierra el proceso anual tras su paso parlamentario, aunque el texto facilitado no desglosa cifras ni partidas concretas. De forma paralela a la gestión autonómica, ocho entidades locales de la región están recibiendo tiendas de campaña de primeros auxilios para sus agrupaciones de Protección Civil. Este reparto responde a las subvenciones del Ejecutivo regional destinadas a dotar de uniformidad básica y medios materiales a los grupos de voluntarios.",
+    "cafe": "Un presupuesto autonómico publicado es la hoja de ruta real de tus servicios diarios: decide cuánto dinero va a universidades públicas, becas regionales, hospitales o ayudas a la vivienda joven. Hasta que no se formaliza ese paso, ninguna consejería puede empezar a pagar nuevos proyectos ni abrir convocatorias. Atenta a: los plazos de solicitud de becas, empleo público y bonos juveniles que empiecen a activarse a partir de enero.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Toledo destina más de un millón de euros a bonificar los abonos y viajes del autobús urbano en 2027",
+   "summary": "El Ayuntamiento de Toledo destinará 1.019.223,68 euros a aplicar las bonificaciones en los abonos y títulos multiviaje del transporte público urbano colectivo durante 2027. Así lo ha anunciado el portavoz municipal, Juan José Alcalde , tras la reunión de la Junta de Gobierno Local celebrada este miércoles, en la que también se han aprobado diferentes…",
+   "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/toledo-destina-millon-euros-bonificar-abonos-viajes-20261230125040-nt.html",
+   "source": "ABC",
+   "date": "2026-12-30T13:21:25+01:00",
+   "others": [
+    {
+     "source": "ABC",
+     "title": "Toledo activa un dispositivo especial de tráfico por la San Silvestre y la Cabalgata de Reyes",
+     "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/toledo-activa-dispositivo-especial-trafico-san-silvestre-20261230131106-nt.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/WhatsApp%20Image%202026-12-30%20at%2012.39.37-RtbUv3UPYNPvdM1gFol50OL-1200x840@diario_abc.jpg",
+   "more": [
+    "El Ayuntamiento de Toledo ha establecido un dispositivo especial de tráfico para garantizar la seguridad durante la celebración de la San Silvestre Toledana , la verbena de Fin de Año y la Cabalgata de Reyes Magos, así como de las actividades del programa Navidad en los Barrios. Las restricciones comenzarán este miércoles, 30 de diciembre, en el paseo…"
+   ],
+   "id": "s5",
+   "ai": {
+    "esencial": "La Junta de Gobierno Local aprobó una partida exacta de 1.019.223,68 euros, anunciada este miércoles por el portavoz Juan José Alcalde.",
+    "porque": "Esta dotación asegura rebajas directas en los títulos multiviaje y tarjetas de transporte público colectivo, aliviando el coste habitual de desplazamiento para los usuarios de la red municipal.",
+    "contexto": "El acuerdo forma parte del paquete de resoluciones adoptadas en la última sesión semanal del Ejecutivo local de final de año. Además de planificar la financiación de la movilidad cotidiana, el consistorio ha activado un dispositivo especial de tráfico que arranca el 30 de diciembre para garantizar la seguridad en las celebraciones navideñas. Las restricciones de circulación afectarán a eventos multitudinarios como la San Silvestre Toledana, la verbena de Fin de Año, la Cabalgata de Reyes Magos y las actividades del programa Navidad en los Barrios.",
+    "cafe": "Si estudias o trabajas en otra ciudad, conviene revisar cómo renueva tu ayuntamiento los descuentos al transporte cada final de diciembre, porque de esa firma depende que el billete siga rebajado en enero y no vuelva a subir de golpe. Además, en estas fechas los cortes de calles por eventos festivos en el centro suelen desviar líneas enteras y alterar horarios habituales. Atenta a: si el porcentaje de descuento se mantiene igual o cambia según las ayudas estatales.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "El acusado de matar al logopeda de su hijo en Valencia podrá salir de prisión seis meses después del crimen con fianza de 20.000 euros",
+   "summary": "La Audiencia de Valencia considera que no hay riesgo de fuga ni de reiteración delictiva y valoran el arraigo del asesino confeso Leer",
+   "link": "https://www.elmundo.es/comunidad-valenciana/2026/12/29/6b33a161fdddff79598b457f.html",
+   "source": "El Mundo",
+   "date": "2026-12-30T12:22:40+01:00",
+   "others": [
+    {
+     "source": "20minutos",
+     "title": "El peculiar vídeo del abogado del agresor del logopeda de Valencia para comunicar la libertad a la familia: \"¿En serio?\"",
+     "link": "https://www.20minutos.es/comunidad-valenciana/valencia/peculiar-video-abogado-agresor-logopeda-valencia-para-comunicar-libertad-condicional-familia-serio_7079063_0.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985454664159.jpg",
+   "more": [
+    "Raúl Castañeda ha compartido el vídeo que se grabó mientras llamaba a la mujer del acusado para comunicarle la decisión de los magistrados."
+   ],
+   "id": "s6",
+   "ai": {
+    "esencial": "La Sección Segunda de la Audiencia provincial revoca la medida sin fianza al descartar riesgo de fuga, obstrucción judicial o reiteración delictiva.",
+    "porque": "La decisión corrige al juzgado inicial al estimar el recurso de la defensa y permite al investigado aguardar el juicio en la calle mientras avanza la causa penal.",
+    "contexto": "Los hechos ocurrieron a mediados de junio, cuando el joven de 24 años se entregó con las manos ensangrentadas en una comisaría de Burjassot tras apuñalar mortalmente al terapeuta de 32 años, alegando haberlo sorprendido abusando del menor. Aunque el juzgado de instrucción número 11 decretó entonces el encierro preventivo sin garantías económicas, el Tribunal Superior de Justicia autonómico señala que la nueva sala valora su comparecencia voluntaria y su arraigo con pareja, hijos pequeños y domicilio estable. Paralelamente, el abogado defensor Raúl Castañeda difundió un vídeo llamando por teléfono a la esposa de su cliente para darle la noticia.",
+    "cafe": "La prisión provisional no es una condena anticipada, sino una medida excepcional mientras se investiga un delito, aunque sea muy grave o haya confesión. Si un tribunal superior entiende que el sospechoso tiene vínculos fuertes que le impedirán escapar y que no destruirá pruebas, la ley permite cambiar la celda por un depósito económico y otras restricciones. Que salga pagando tampoco significa que sea absuelto ni cierra el procedimiento por el crimen. Atenta a: si la familia logra reunir el dinero y qué penas piden Fiscalía y acusación en la vista oral.",
     "v": 2
    }
   },
@@ -103,7 +217,7 @@
    ],
    "score": 2,
    "image": "https://static.eldiario.es/clip/5a3a0d03-0035-4fa0-a751-d3d01386dbc6_16-9-discover-aspect-ratio_default_0_x1282y630.jpg",
-   "id": "s4",
+   "id": "s7",
    "ai": {
     "esencial": "La Guardia Civil ha arrestado en Barcelona a un joven de 21 años como presunto autor del ciberataque que paralizó los trámites de tráfico.",
     "porque": "El arresto frena temporalmente una brecha de seguridad informática que colapsó las gestiones de vehículos en plenas fiestas navideñas.",
@@ -133,7 +247,7 @@
    "more": [
     "Los eventos políticos o electorales no afectan a lo penal. La mujer del presidente del Gobierno en funciones afronta una petición de 13 años de prisión Leer"
    ],
-   "id": "s5",
+   "id": "s8",
    "ai": {
     "esencial": "El magistrado de la Audiencia de Madrid Ignacio de Torres Guajardo presidirá el juicio contra Begoña Gómez.",
     "porque": "Su perfil profesional y su trayectoria marcarán el desarrollo procesal de una causa con alto voltaje político.",
@@ -146,70 +260,41 @@
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "El Papa acepta la renuncia del arzobispo de Rabat, el español López Romero, investigado por abusos sexuales a mujeres",
-   "summary": "El cardenal, de 74 años, se había apartado en julio de sus funciones para \"no entorpecer\" las pesquisas del Vaticano, aaunque rechazó siempre las acusaciones Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/30/6b34e8f8e9cf4ab8098b458c.html",
-   "source": "El Mundo",
-   "date": "2026-12-30T12:28:49+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/07/07/17834502817592.jpg",
-   "id": "s6"
+   "title": "Los Reyes de la Ilusión",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORFN0LThEbkh0dlJReWRTZldsQjdKZGtITjVXRVBhTVNIMjRhXzFfSUQyRC1ZUGMtRHQ2ZVEtVExCSnhQSmQtOVhQQzdKMEdfNGQ5YXcxVEdCMTRGT1hBMmFrUTlnNlZaRmEwcXhncjNuT2hsVkhCYkdRZG9zc2pMZ0d6dllsdmJWQkFReTY4a0sxV01pWC1rVA?oc=5",
+   "source": "Ajuntament de Barcelona",
+   "date": "2026-12-29T19:00:01+00:00",
+   "others": [
+    {
+     "source": "Idealista",
+     "title": "Cabalgata de Reyes de Barcelona 2027: recorrido, horario y cómo verla",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV0NjQldLMzRHd1BybVgwdXRDV2tLcnRxOUhOeWJMODhyUTVrLTQ5VHZoaTdvV1hYdFdDOUc2cjh1X3JBQVVMOHpJSVdJZzY0QjN1NndSMHJ2LTZTcXMwOWZvbEh3MkxDdHdTcVNTWWNJejc1eTZVcTBwS2Z5Nlc5X3NLNnR4X2QtdDN0SVVnRzF2cDM3b205Q0s2cC1ROTRYS1ZsdlJiNWVZdEl0aGJOSGQxMWVPT2dXQkprYjQ0a3V2QTF1c2Q1c29tbDl0THZILWtreVlGek9qVmFyMFlUQ9IB5gFBVV95cUxQSjdiNU0yTDBRNXpwVDhpQm4tNUkzak1IT25hTnpmZldBdGRvVlctZVhMc3dkVVhaRWxUMDJvVkNCenFDVzZzUVBELWFLbDZCS0oxYk50WnBkWXVnRnM2NWw5UEdwSm1KQ1VfQm8yMDNfdzdrNzVoa3lvTlRQbVFhYUo2T1FJdnp4ZzJ4cWZRYVYtOF9BNDg3LVlyM0x3YjIxaG9UZ010TjhpNzNtSk9kMXZpRjF1UmVIcEpfUXF0UU5OTHZfTk80cHVoNHJqdnpiT0tNRFg1NkNTV0FDQ09pUUhsTTI2Zw?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "",
+   "id": "s9",
+   "ai": {
+    "esencial": "La guía recoge los detalles de la Cabalgata de Reyes de 2027 en Barcelona, incluyendo su recorrido, horario y formas de seguimiento.",
+    "porque": "",
+    "contexto": "",
+    "cafe": "Aunque no vayas a ver las carrozas, un desfile así paraliza el centro de la capital catalana en vísperas festivas: calles cortadas, autobuses desviados y metros llenos justo cuando vuelves de últimas compras o quedas con amigas. Si planeas cruzar la ciudad esa tarde, conviene mirar el mapa de transporte público antes de salir. Atenta a: los avisos municipales sobre cortes de tráfico y refuerzos del metro.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
    "lang": "es",
    "region": null,
-   "title": "El Tropilla, ganadero desde hace 32 años: «De vender los lechones a 60 euros hemos pasado a 24 o 25»",
-   "summary": "En Vélez-Málaga, José Carlos, conocido como El Tropilla, mantiene una explotación de cerdos en la que viven unos 1.500 lechones . En esta granja, la calefacción, la limpieza y la atención constante es parte del trabajo diario para garantizar que las crías se mantengan vivas en los meses más fríos.El ganadero ha enseñado las instalaciones en un reportaje de…",
-   "link": "https://www.abc.es/espana/andalucia/malaga/tropilla-ganadero-anos-vender-lechones-euros-pasado-20261230121545-nts.html",
+   "title": "Alerta naranja en todo el litoral gallego por olas de hasta ocho metros",
+   "summary": "La Xunta activará a partir de esta medianoche la alerta naranja por temporal costero en el litoral gallego, donde se esperan olas de hasta ocho metros de altura. El fenómeno meteorológico adverso afectará inicialmente a las costas de las provincias de La Coruña y Lugo, para extenderse durante la madrugada a las de Pontevedra, dejando bajo aviso a todo el…",
+   "link": "https://www.abc.es/espana/galicia/alerta-naranja-litoral-gallego-olas-ocho-metros-20261230134723-nt.html",
    "source": "ABC",
-   "date": "2026-12-30T12:17:56+01:00",
+   "date": "2026-12-30T13:47:24+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/ganadero-el-tropilla-kdTF-U4011149557060pB-1200x840@diario_abc.png",
-   "id": "s7"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Dimite el consejero canario Manuel Miranda (CC) por motivos personales",
-   "summary": "El consejero de Política Territorial y Aguas del Gobierno de Canarias, Manuel Miranda (CC), ha presentado su dimisión por razones «estrictamente personales», señalan a Europa Press fuentes del Ejecutivo regional.A Miranda, que llevaba en el cargo desde el comienzo de la legislatura a raíz del pacto CC-PP-ASG-AHI, lo relevará el actual director general de…",
-   "link": "https://www.abc.es/espana/canarias/dimite-consejero-canario-manuel-miranda-motivos-personales-20261230105714-nt.html",
-   "source": "ABC",
-   "date": "2026-12-30T12:16:58+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/miranda-RDHTi62D5PMPcB2Hl5uMYZM-1200x840@diario_abc.png",
-   "id": "s8"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Se registran las primeras retenciones en la segunda fase de la 'Operación Salida' de Navidad",
-   "summary": "Uno de los momentos de mayor movilidad, según las estimaciones de la DGT, está previsto para este miércoles y el intervalo más desfavorable para viajar se concentrará entre las 16.00 y las 22.00 horas",
-   "link": "https://www.20minutos.es/nacional/directo-dgt-activa-este-miercoles-segunda-fase-operacion-salida-navidad_7079046_0.html",
-   "source": "20minutos",
-   "date": "2026-12-30T12:12:46+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/30/6b34e98fa3a8b3-13687597.png",
-   "id": "s9"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "La vacuna de la gripe repunta en los mayores de 60 hasta y llega a uno de cada tres menores de 11 años",
-   "summary": "La cobertura de vacunación frente a la gripe estacional en Castilla y León ha repuntado en los últimos días y cumple el tercer mes desde el inicio de la campaña con un 57 por ciento de las personas a partir de 60 años inmunizadas, según los datos aportados este miércoles por la Consejería de Sanidad y Bienestar Social, que ha animado a la población diana a…",
-   "link": "https://www.abc.es/espana/castilla-leon/vacuna-gripe-repunta-mayores-llega-tres-menores-20261230120259-nt.html",
-   "source": "ABC",
-   "date": "2026-12-30T12:02:59+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/ep-vacuna-gripe-R0uVKMXsq4DJtwKcUSAMKlM-1200x840@diario_abc.jpg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/1521900908-R5JYLM35DUCwegLIX0uDSpL-1200x840@diario_abc.jpg",
    "id": "s10"
   },
   {
@@ -220,11 +305,11 @@
    "summary": "Hasta ahora había mantenido un perfil bajo limitado a lo estrictamente protocolario Leer",
    "link": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
    "source": "El Mundo",
-   "date": "2026-12-30T12:19:55+01:00",
+   "date": "2026-12-30T13:39:15+01:00",
    "others": [
     {
      "source": "La Vanguardia",
-     "title": "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña",
+     "title": "Sánchez homenajea en Francia al presidente Azaña en uno de los últimos actos de su mandato",
      "link": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html"
     },
     {
@@ -233,21 +318,26 @@
      "link": "https://www.abc.es/espana/sanchez-despide-ano-homenaje-tumba-manuel-azana-20261230114703-nt.html"
     },
     {
-     "source": "El País",
-     "title": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
-     "link": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html"
-    },
-    {
      "source": "elDiario.es",
      "title": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
      "link": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html"
+    },
+    {
+     "source": "20minutos",
+     "title": "Sánchez visita la tumba de Azaña en Francia a dos semanas de abandonar la Moncloa",
+     "link": "https://www.20minutos.es/nacional/sanchez-visita-este-miercoles-tumba-manuel-azana-francia-dos-semanas-abandonar-moncloa_7079068_0.html"
+    },
+    {
+     "source": "El País",
+     "title": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
+     "link": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html"
     }
    ],
-   "score": 5,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986271314484.jpg",
+   "score": 6,
+   "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/30/6b34f4e0f108d.r_d.1582-527-0.jpeg",
    "more": [
-    "El presidente en funciones ya visitó en 2019 y 2021 el cementerio francés donde el presidente de la Segunda República fue enterrado en el exilio",
-    "Según ha adelatando el diario francés La Dèpeche y ha confirmado este periódico, se trata de una \"visita privada\" dentro de un acto organizado por el ministerio de Memoria Democrática al que Sánchez ha decidido incorporarse Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos” El presidente del…"
+    "Según ha adelantado el diario francés La Dèpeche y ha confirmado este periódico, se trata de una \"visita privada\" dentro de un acto organizado por el ministerio de Memoria Democrática al que Sánchez ha decidido incorporarse Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos” El presidente del…",
+    "El presidente en funciones ya visitó en 2019 y 2021 el cementerio francés donde el presidente de la Segunda República fue enterrado en el exilio"
    ],
    "id": "s11",
    "ai": {
@@ -269,26 +359,23 @@
    "date": "2026-12-29T14:14:33+01:00",
    "others": [
     {
-     "source": "LaSexta",
-     "title": "El Supremo rechaza el recurso de Vox y avala los resultados electorales en Melilla",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV1llVklFc0daUERwU3lVTFg1b29aRTBlNkFDWS0xY0s0YWJqMFdBRGVKTGZYN2VfeG1GbkhzcGd1ZEE3aU01OFlWXzVkMFREZmNvMHc3aU1tdl9iQW5uaHlGMjhMeXdNdlN2Z1ZQLS1LUnA5aEpSMmFfaGdZeXdubVhMeXNLVUJaTzFGM2V4dzU4eHQ2c2lIc01rMUV6TkcxLWw2bWdBYTAyNXpwc1k2b1hhX1lqX2R6dkdtUGxucHkyeGtkbXNiVFhZTENJSHNoSUR3WS1ZSWlDNGNW0gHcAUFVX3lxTE9LRDlnTTdlVEM1WlM0bDRoeWdCNnlobEFFYXpEeUZBT0ZSVk5uQmVpOUxuUG5SaHRQQVZScVdmZzM0bDVpSEd4dHdmaG5ZenNwaWRjTHhNd3dsMHpvOTRxeTZyNFdCRWlyUzJzLW5lVjVKcGttTm1xcGpzdnQ4Vk1NV0JGbGlZMzNrU3psYjc3Q0s2MTlFeW5XNDJvREhNNXpOYlJxVmNTWGpDSkVBTUwzeUtvRFZUdUZJZzlKYnhTUGI0XzRJRURRako0RkR2ck5uX29vQTZKaTdTZmg?oc=5"
-    },
-    {
-     "source": "La Vanguardia",
-     "title": "El Tribunal Supremo avala la victoria del PSOE en Melilla el 29-N",
-     "link": "https://www.lavanguardia.com/politica/20261229/11718716/tribunal-supremo-avala-victoria-psoe-melilla-29-n.html"
+     "source": "RTVE.es",
+     "title": "El Supremo avala las elecciones generales del 29N en Melilla y rechaza repetirlas como pedía Vox",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1RrZko0YzQ5bjRtYXNRUzh5VWI4ZW80dS0tRkJGdlRSWTlmcTVJZDRnT0NVYW9TN0tRbDVVV0lBS0hXWkRqbmhCcTZsUHdtd3lrYkx6eXR2NktaOGU4dThOYTc3enhwVW92Vm1jeG9QOG5pTHBWdURiZTdqdm9JRDZDRU1yUkhsOExhNE1CQjBjVnNPb1h5TA?oc=5"
     },
     {
      "source": "El Mundo",
      "title": "El Supremo rechaza repetir las elecciones generales en Melilla como pedía Vox",
      "link": "https://www.elmundo.es/espana/2026/12/29/6b3389dae85ece51208b4574.html"
+    },
+    {
+     "source": "La Vanguardia",
+     "title": "El Tribunal Supremo avala la victoria del PSOE en Melilla el 29-N",
+     "link": "https://www.lavanguardia.com/politica/20261229/11718716/tribunal-supremo-avala-victoria-psoe-melilla-29-n.html"
     }
    ],
    "score": 4,
    "image": "https://imagenes.elpais.com/resizer/v2/AEJVKLRTGZDJLJO7W5N7KESUZQ.jpg?auth=9e41bcdc7657bb231661857ab1cdd53acccec363bf8e9bf04e69fd67a14bff0a",
-   "more": [
-    "La Sala de lo Contencioso concluye que \"ninguna de las irregularidades\" denunciadas en \"viene avalada por datos que permitan valorarlas como indicios objetivos suficientes para cuestionar la totalidad del resultado\" Leer"
-   ],
    "id": "s12",
    "ai": {
     "esencial": "La Sala de lo Contencioso descarta repetir las elecciones generales en la ciudad autónoma al no apreciar indicios objetivos de irregularidades en los comicios.",
@@ -357,35 +444,39 @@
    ],
    "score": 3,
    "image": "https://imagenes.elpais.com/resizer/v2/C5LHALDWJBBV3NR6MFSPIYFI7M.jpg?auth=ed8ab5a9c83abb570319012079a848ec6ae93887547587f2972f497f746011ba",
-   "id": "s14"
+   "id": "s14",
+   "ai": {
+    "esencial": "Alberto Núñez Feijóo se someterá al debate de investidura los días doce y trece de enero tras recibir el encargo del monarca.",
+    "porque": "El candidato popular amarra la mayoría absoluta necesaria con los apoyos confirmados de Vox y UPN, desbloqueando la gobernabilidad.",
+    "contexto": "La presidenta de la Cámara baja ha criticado la ausencia de formaciones políticas en la ronda de consultas en La Zarzuela, tachando el gesto de puerilidad constitucional.",
+    "cafe": "Vuelve la actividad parlamentaria a pleno rendimiento tras semanas de interinidad política que afectan directamente a la agenda legislativa del país. Atenta a: los detalles del acuerdo que perfilan en secreto los equipos negociadores.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "El PSOE andaluz se prepara para la salida de María Jesús Montero tras su salto al Senado: «No aguanta otra campaña»",
-   "summary": "En el PSOE de Andalucía se da por descontado en privado que el ciclo de María Jesús Montero al frente de la federación con más militantes de España tiene fecha de caducidad. Aunque la secretaria general desde enero de 2025 y su entorno sostienen que compatibilizará la vicepresidencia primera del Senado con la portavocía del Grupo Socialista en el Parlamento…",
-   "link": "https://www.abc.es/espana/andalucia/psoe-andaluz-prepara-escenario-maria-jesus-montero-20261230070717-nts.html",
-   "source": "ABC",
-   "date": "2026-12-30T10:50:47+01:00",
+   "title": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+   "summary": "El líder del PP, que se someterá al debate de investidura el 12 y 13 de enero, aboga por un Gobierno \"estable\" y empuja al partido de Abascal a formar parte del Consejo de Ministros Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
+   "source": "El Mundo",
+   "date": "2026-12-30T13:18:08+01:00",
    "others": [
     {
-     "source": "ABC",
-     "title": "Críticos del PSOE andaluz exigen que María Jesús Montero dimita ya y una gestora para «no seguir siendo una sucursal de Ferraz»",
-     "link": "https://www.abc.es/espana/andalucia/criticos-psoe-andaluz-exigen-maria-jesus-montero-20261230104022-nts.html"
+     "source": "LaSexta",
+     "title": "Vox, en busca de tener un impacto profundo en el Gobierno de Feijóo mientras no desvela si Abascal entrará o no",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWlRlRWhIWE5VUXRHUUNfYjFqM0F2MnVpaV9KdGJBMUxiLXVqSWNqczNmRVh0bmxKREdkYXB0U0xoZGE5MVpBSGhQSEljMFExcG1TdURnVUZTenJFQXJNV3YzY2lmMG9JRngya2VBbEVxVjZOZ0pralQ2WjVnejNTUXJTM2VOdGRRUGdNY2kwSlp4YllORUZQVDFGM0Q2RWpUWjJFcENiTllPbm5YNkFReWN1R1BBNVBrU0ZsZGZhbXBjT1M3NEhhdFNvUEpsbV9PbTBfTGVxLW4yTmpRQVphbFI1eHpUeVR1N2p0WDNhRHBOb1nSAfMBQVVfeXFMTmpGTmJxRTVMeWJPamdKTGlTZTFNVGhaNm1wTWl6dGlaOC1DUXdaT2d5bGRvampJQU1xMlZxekxtMjhNaVN2dXYyeF9jTG52Vl9HSmlWQWFpWkdOemRfLURMT1RvRkNvSGlQbjdBS0VjbmY3aU8zaXpMcGV3c3ZPMDlqdDVTdS1ZdDRTRG1DMlpsUlA4ZTVFSHVJNEVhUXZmdEtmSlRybmlnY3UzQWRLRlZ1T2dsSnB0aU02NzBxWXB1NlRoazVHRUtwYXM4NXVOaWx0SlpKdTkzODFZM0l3bEpBaXNDRTJMUW4xZjdwWjU0c0xz?oc=5"
     }
    ],
    "score": 2,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/monet-R1kL7K2HDmtlrxu0FAXjDwM-1200x840@diario_abc.jpg",
-   "more": [
-    "Militantes críticos del PSOE de Andalucía exigen por primera vez de forma pública «la dimisión inmediata» de María Jesús Montero como secretaria general tras asumir nuevas responsabilidades en el Senado y reclaman la creación de una comisión gestora que dirija el partido hasta elegir a su sustituto. La corriente interna denominada Hacer más PSOE echa un…"
-   ],
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985706426280.jpg",
    "id": "s15",
    "ai": {
-    "esencial": "Los cuadros del PSOE andaluz dan por hecho que María Jesús Montero abandonará la secretaría general regional en los próximos meses.",
-    "porque": "La acumulación de cargos institucionales en Madrid y el desgaste electoral abren un debate interno sobre su sucesión.",
-    "contexto": "Tras asumir la vicepresidencia primera del Senado y mantener responsabilidades orgánicas en un momento de reorganización federal tras la salida de Pedro Sánchez, la dirigente afronta un fuerte desgaste tras los recientes reveses en las urnas. Diversos sectores del partido en la federación más numerosa de España discrepan sobre los plazos y la conveniencia de nombrar una gestora interina de cara a las elecciones municipales.",
-    "cafe": "Los cambios en las cúpulas de los partidos repercuten directamente en las estrategias territoriales y en la asignación de recursos para las próximas citas con las urnas. Atenta a: los posibles movimientos de los sectores críticos y la confirmación oficial sobre su relevo en la federación andaluza.",
+    "esencial": "El debate de investidura se celebrará el 12 y 13 de enero y el candidato popular cuenta ya con 186 votos asegurados.",
+    "porque": "De esa decisión depende si España estrena un Ejecutivo de coalición estable o un mandato en solitario con apoyo parlamentario externo, además de frenar las decisiones de última hora del gabinete en funciones.",
+    "contexto": "La presidenta del Congreso, Cayetana Álvarez de Toledo, fijó las fechas tras consultar a los grupos y hablar con el aspirante a La Moncloa. Previamente, Santiago Abascal trasladó a Felipe VI el respaldo de sus diputados, aunque mantuvo la incógnita sobre ocupar carteras mientras su formación busca un impacto profundo en la acción ejecutiva. El líder conservador rechaza cualquier demora porque acusa al equipo saliente de aprovechar el traspaso de poderes para comprometer gasto público y aprobar medidas polémicas, como el indulto al ex fiscal general del Estado. Asimismo, ha ofrecido diálogo para una reconstrucción nacional a todos los partidos salvo EH Bildu.",
+    "cafe": "Que un partido entre o no en los ministerios cambia por completo qué políticas terminan en el BOE: no es lo mismo pactar solo la votación inicial que sentar a sus cargos gestionando áreas como Educación, Trabajo, Vivienda o Igualdad con presupuesto propio. Con la mayoría ya amarrada, la gran duda es cuánto peso real exigirán los socios ultraconservadores en la agenda social y económica de los próximos cuatro años. Atenta a: el acuerdo programático que cierren antes del pleno y el reparto final de sillones.",
     "v": 2
    }
   },
@@ -410,27 +501,14 @@
    "more": [
     "Plantea una lista de peticiones al nuevo Gobierno que incluye un \"blindaje de la frontera\" y un nuevo marco de relaciones con el país vecino Leer"
    ],
-   "id": "s16"
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
-   "summary": "El líder del PP, que se someterá al debate de investidura el 12 y 13 de enero, aboga por un Gobierno \"estable\" y empuja al partido de Abascal a formar parte del Consejo de Ministros Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
-   "source": "El Mundo",
-   "date": "2026-12-29T22:47:37+01:00",
-   "others": [
-    {
-     "source": "LaSexta",
-     "title": "Vox, en busca de tener un impacto profundo en el Gobierno de Feijóo mientras no desvela si Abascal entrará o no",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWlRlRWhIWE5VUXRHUUNfYjFqM0F2MnVpaV9KdGJBMUxiLXVqSWNqczNmRVh0bmxKREdkYXB0U0xoZGE5MVpBSGhQSEljMFExcG1TdURnVUZTenJFQXJNV3YzY2lmMG9JRngya2VBbEVxVjZOZ0pralQ2WjVnejNTUXJTM2VOdGRRUGdNY2kwSlp4YllORUZQVDFGM0Q2RWpUWjJFcENiTllPbm5YNkFReWN1R1BBNVBrU0ZsZGZhbXBjT1M3NEhhdFNvUEpsbV9PbTBfTGVxLW4yTmpRQVphbFI1eHpUeVR1N2p0WDNhRHBOb1nSAfMBQVVfeXFMTmpGTmJxRTVMeWJPamdKTGlTZTFNVGhaNm1wTWl6dGlaOC1DUXdaT2d5bGRvampJQU1xMlZxekxtMjhNaVN2dXYyeF9jTG52Vl9HSmlWQWFpWkdOemRfLURMT1RvRkNvSGlQbjdBS0VjbmY3aU8zaXpMcGV3c3ZPMDlqdDVTdS1ZdDRTRG1DMlpsUlA4ZTVFSHVJNEVhUXZmdEtmSlRybmlnY3UzQWRLRlZ1T2dsSnB0aU02NzBxWXB1NlRoazVHRUtwYXM4NXVOaWx0SlpKdTkzODFZM0l3bEpBaXNDRTJMUW4xZjdwWjU0c0xz?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985706426280.jpg",
-   "id": "s17"
+   "id": "s16",
+   "ai": {
+    "esencial": "El presidente autonómico reclama adecuar la normativa migratoria y blindar el paso fronterizo con Marruecos tras una crisis que, asegura, impide recuperar la normalidad.",
+    "porque": "Las medidas buscan compensar el impacto económico y asistencial en las únicas lindes terrestres de Europa en África, fijar un nuevo marco bilateral y lograr beneficios equiparables a los de Canarias.",
+    "contexto": "La ofensiva política de Juan Jesús Vivas llega cinco meses después de que, según sus cálculos, unas 150.000 personas entraran en la ciudad autónoma entre el 29 y el 30 de julio. El dirigente denuncia pérdidas empresariales de un millón de euros diarios y saturación en sanidad y servicios básicos. En su balance de fin de año, incluyó además inversiones en infraestructuras, apoyo al tejido local y billetes marítimos y aéreos más baratos, exigiendo marcar la soberanía de ambas plazas como línea roja ante el país vecino. Sostiene también que el futuro mandatario español activará mecanismos para retornar menores y aplicará rechazos en el perímetro ante nuevos episodios.",
+    "cafe": "Lo que pasa en las fronteras exteriores de la Unión Europea afecta directamente a cómo se reparten los presupuestos del Estado y la tutela de jóvenes sin familia entre comunidades autónomas. Cada vez que repunta la tensión con Rabat, el debate salta de la diplomacia a los incentivos tributarios locales, la seguridad y el coste de los viajes para residentes. Además, impedir entradas en caliente o tramitar expulsiones depende tanto de tratados entre países como de límites legales comunitarios. Atenta a: si el próximo Ejecutivo logra que el país magrebí acepte traslados y qué reformas aprueba.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -450,34 +528,55 @@
    ],
    "score": 2,
    "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/29/6b33d81c1b3ee.jpeg",
+   "id": "s17",
+   "ai": {
+    "esencial": "Cayetana Álvarez de Toledo convoca la investidura de Alberto Núñez Feijóo para los próximos 12 y 13 de enero en el Congreso.",
+    "porque": "El candidato llega con 186 escaños amarrados, superando el umbral de la mayoría absoluta fijado en 176 votos, lo que le otorga opciones reales de éxito frente a la primera tentativa de septiembre de 2023.",
+    "contexto": "En su anterior intento, el líder popular acumuló 172 apoyos a favor y 178 en contra, quedándose a cuatro escaños de la mayoría absoluta y abriendo la puerta a que Pedro Sánchez revalidara el cargo en noviembre. Ahora, la aritmética parlamentaria ha cambiado y cuenta con el respaldo garantizado del Partido Popular, Vox y UPN. Además, mantendrá una ronda de contactos con el resto de formaciones políticas, excluyendo a Bildu, para intentar sumar nuevos respaldos antes de subirse a la tribuna de oradores. El reglamento del Congreso establece que el candidato abre la sesión sin límite de tiempo, seguido por las réplicas de los portavoces de los diferentes grupos parlamentarios de mayor a menor escaño, cerrando el PP. Las intervenciones cuentan con treinta minutos en el primer turno y diez en el segundo, con la posibilidad de que el aspirante responda de forma individual a cada formación.",
+    "cafe": "Para seguir el pleno con soltura, recuerda que la primera votación exige mayoría absoluta estricta mediante llamamiento individual de viva voz, y de no alcanzarse se celebraría una segunda vuelta por mayoría simple con tiempos reducidos. Atenta a: los posibles pactos de última hora en la ronda de contactos y cómo encaje el PSOE su primera réplica a través de Francina Armengol.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "Los terremotos ganan a la tradición: las campanas de la Torre de la Vela no sonarán el 2 de enero",
+   "summary": "Las circunstancias mandan y este 2 de enero obligan a que una tradición con dos siglos de historia tenga que romperse en Granada. Las campanas de la Torre de la Vela, el punto más alto de la Alhambra, no podrán ser tocadas porque ese punto está siendo sometido a obras de restauración tras los daños que causaron los terremotos de agosto. Sí que sonarán, pero…",
+   "link": "https://www.abc.es/espana/andalucia/granada/coyuntura-gana-tradicion-campanas-torre-vela-sonaran-20261230112410-nts.html",
+   "source": "ABC",
+   "date": "2026-12-30T13:47:48+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/Alhambra%20y%20Albaic%c3%adn%20m%c3%ada-REQFqxu5gWGEPAbamvgslgK-1200x840@diario_abc.jpeg",
    "id": "s18"
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "Aznar, contundente sobre el problema de la vivienda en España: «Cuando yo era más joven la vivienda era una expectativa, ahora es un derecho. Nunca sentí el derecho a tener una casa»",
-   "summary": "El pasado 11 de noviembre tuvo lugar la primera huelga general en 14 años. Los sindicatos convocaron esta manifestación para reclamar soluciones urgentes a la crisis de vivienda, además de mejoras salariales y avances en los derechos sociales. Esta convocatoria llegaba justo dos días antes del comienzo de la campaña electoral. Además, el jueves 12 se…",
-   "link": "https://www.abc.es/espana/jose-maria-aznar-contundente-sobre-problema-vivienda-20261230053000-nt.html",
+   "title": "PP y PSOE se enzarzan en una cruzada sin salida sobre quién engordó más a Forestalia",
+   "summary": "El parlamentario socialista en las Cortes de Aragón Jesús Morales parecía olvidar este miércoles 30 de diciembre durante algún momento que los mensajes que se han encontrado de Fernando Samper con Luis Simal, ya exdirector del Instituto Aragonés de Gestión Ambiental (Inaga), que revelan una relación de complicidad y conchabanza para lograr agilizar permisos…",
+   "link": "https://www.abc.es/espana/aragon/pp-psoe-enzarzan-cruzada-salida-sobre-engordo-20261230132529-nt.html",
    "source": "ABC",
-   "date": "2026-12-30T12:33:54+01:00",
+   "date": "2026-12-30T13:29:42+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/10/21/axzxx-k2qE-U401116002444WwC-1200x840@diario_abc.jpg",
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/IMG_6943.JPG-Rm5KRNqWCYtHMEEqFLjKk5M-1200x840@diario_abc.jpg",
    "id": "s19"
   },
   {
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "La coyuntura gana a la tradición: las campanas de la Torre de la Vela no sonarán el 2 de enero",
-   "summary": "Las circunstancias mandan y este 2 de enero obligan a que una tradición con dos siglos de historia tenga que romperse en Granada. Las campanas de la Torre de la Vela, el punto más alto de la Alhambra, no podrán ser tocadas porque ese punto está siendo sometido a obras de restauración tras los daños que causaron los terremotos de agosto. Sí que sonarán, pero…",
-   "link": "https://www.abc.es/espana/andalucia/granada/coyuntura-gana-tradicion-campanas-torre-vela-sonaran-20261230112410-nts.html",
-   "source": "ABC",
-   "date": "2026-12-30T12:27:27+01:00",
+   "title": "Álvarez de Toledo se reafirma en el recorte a los grupos parlamentarios pese a las protestas",
+   "summary": "Vox se muestra \"absolutamente a favor\" de reducir su financiación en el Congreso, mientras el PSOE lo ve un \"ataque al pluralismo\" Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/30/6b33fedde4d4d882318b457c.html",
+   "source": "El Mundo",
+   "date": "2026-12-30T13:16:24+01:00",
    "others": [],
    "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/Alhambra%20y%20Albaic%c3%adn%20m%c3%ada-REQFqxu5gWGEPAbamvgslgK-1200x840@diario_abc.jpeg",
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985711498715.jpg",
    "id": "s20"
   },
   {
@@ -501,12 +600,17 @@
      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQOGN1ekNvblVkV3RUdlQwanUwbHRYM0V1c1NEZWdyRU9sa1UzenRDLTVEZk9nV3ZCQ2V4azJpMnpUUVNJS1JmcFZ2SWFPZ3lBenpENUFEcW9HcjZJUWczOEpSTENaM282UU9wbjFzcERkdEJKWmlFU1JWM3ZzZkxhQUtacVFUWHE5YlRXVlZGbXJTTUUxM3E0RnZmTkpDYWlfX2FSUXduT3VHRHpnM0xSbXpsNE9hNHNZc1lydk1kdlNwSDRTMU9fejJwNnlxSHIteDZzeW5WdENjaEFBS0hXakRoaGYtZlZQRWdQWTdEVkp3Vk9DYnJ2SThTNHN5MlhEYy1ReW9Xa0NkWXFvTUE?oc=5"
     },
     {
+     "source": "Europa Press",
+     "title": "El IPC se modera cinco décimas en diciembre y cierra el año en el 3,5% por la bajada de los carburantes",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaHE4YlAybEZFcUY5YjJmc1RycU14cktCM1N6VEt1dnd0Y0VzNGotSm5VV3gyMF9PRW12eVVoNjQ0R3BwcW1lN0ZVbEtXOXAxdk0yRDdHT2xtbDl5elgyel9WQlF5aENkZWVOLWk5X0FReExqQldkSlRPSUJ3VF9CdTA3SlpQU2tLVkxRUDRRYWZnSXJWVW5uclJHWjlDSFhQdGdxWG1NQkFsRVBGS1o2ZjI5eGpzR2MtV2VJQm1YaWZyRlhfMVdUTE00cHhucEc1bENiRl9odnNRODR3dy1JZE9IZmdvUQ?oc=5"
+    },
+    {
      "source": "Finect",
      "title": "IPC diciembre 2026: la inflación baja al 3,5% y alivia la presión sobre el ahorro",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb0hLZW1raXhkeDZMelN6VGp2cTB0Slk1NU4zT3lIRlpIT2FGRHVFU3hNd1FCYTdIU1BGUldfal9qMjl6ZFh6Vmhwb1lkMGlaUGJ2a0ZPT19MM0hGNkpQbW1VdUJIclJTX2YwaWZZMkdpR3FadWh3TURtQVZYVmI0NWpWbGNGTEdRcjhWa2pJbFMzUkNrbnVWRWo2RV84VC1YZ0U0ZVZZN1dzUnhKdmdhMlJPb082NFViUG1Xdg?oc=5"
     }
    ],
-   "score": 5,
+   "score": 6,
    "image": "https://imagenes.elpais.com/resizer/v2/GNIN4CO4GFDX3GW3UPUMAQNSJ4.jpg?auth=671fb51ee611a5e29cc465559d0b36890ff2903016aafb69f09a2ff072b17165",
    "inst": "Datos oficiales",
    "sub": "bolsillo",
@@ -527,7 +631,7 @@
    "summary": "Alexandr Wang, director de inteligencia artificial de Meta, matriz de Facebook, se disculpa por ello, aunque acusa a 'The New York' Times de haber sacado sus declaraciones de contexto Leer",
    "link": "https://www.elmundo.es/economia/empresas/2026/12/30/6b34c1b3fc6c83b4148b459b.html",
    "source": "El Mundo · Economía",
-   "date": "2026-12-30T11:52:55+01:00",
+   "date": "2026-12-30T11:45:46+00:00",
    "others": [
     {
      "source": "elDiario.es",
@@ -538,86 +642,17 @@
      "source": "El País · Tecnología",
      "title": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
      "link": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html"
-    },
-    {
-     "source": "20minutos",
-     "title": "\"Los humanos son retrasados\": el jefe de IA de Meta se disculpa tras filtrarse sus palabras sobre un futuro sin trabajadores",
-     "link": "https://www.20minutos.es/tecnologia/inteligencia-artificial/alexandr-wang-jefe-ia-meta-disculpa-llamar-estupidos-humanos_7079057_0.html"
     }
    ],
-   "score": 4,
+   "score": 3,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986195316616.jpg",
    "sub": "empresas",
-   "more": [
-    "Alexandr Wang, director de IA de Meta, plantea un futuro en el que la inteligencia artificial sustituirá a los trabajadores y asegura que sus palabras se han sacado de contexto."
-   ],
    "id": "s22",
    "ai": {
     "esencial": "Alexandr Wang se disculpó en X tras filtrarse unas declaraciones privadas del pasado verano donde vaticinaba que la tecnología acabará sustituyendo a trabajadores y emprendedores.",
     "porque": "El revuelo reabre el debate sobre el impacto laboral de la automatización y expone las tensiones en la corporación, cuyo jefe, Mark Zuckerberg, defendía en agosto que estas herramientas generarían más empleo.",
     "contexto": "En una charla de 45 minutos en Silicon Valley ante fundadores de empresas emergentes, el directivo de 29 años afirmó que los algoritmos serán mejores creando compañías y ganando dinero, empleando el término inglés «retard», considerado muy ofensivo en Estados Unidos. El creador de Scale AI —que fichó por la matriz de Facebook en 2025 para participar en la concentración económica del sector— alegó que le pidieron plantear escenarios provocadores, versión respaldada por su entrevistador, Neil Mehta. Aun así, acusó al periódico que difundió la grabación de sacar sus palabras de contexto.",
     "cafe": "Si estás estudiando o buscando tus primeras prácticas, este episodio muestra cómo ven realmente el mercado laboral quienes diseñan los programas que usarás en tu carrera. Mientras en público el sector vende estas aplicaciones como un apoyo para trabajar mejor, en privado parte de la industria asume un relevo directo de tareas e incluso de perfiles cualificados. Esa brecha entre discurso y realidad pesará en la contratación de talento joven. Atenta a: si las tecnológicas frenan las ofertas para recién graduados o si los reguladores imponen límites.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "El IPC se modera cinco décimas y cierra el año en el 3,5% por el descenso de los carburantes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd2ZxNjhCa0tKX3dac1ZhdUVQRFJDOEhOMGNvSjVoeS1fbG1fb29Ib0NnTEp6VUdrLVpCNThQeWRJTGhBZnM2V2xESlF1R3Z3LU5tSXZJLW91NWd4OTJ0RnZLekZiWFNCNVI2ZDlORGM1cm55anFEZzRKbmJLeEcxZy1Ea0E0aWpjQjZJTVp3TXp2XzlDeUczOWkxZ29XRlFrQXlyaVUxRmdERE1QZGVBX9IBsAFBVV95cUxNQTlXYm1SVDh1M3BVVTQ2SG1xaEVCeFp5VEFnNGpTVHJZc2VERWJuLW1OUy1CazVZRUpjZkdBWW55dHdkeWpYX3Ntdm5hRlhsRTJzb2JyOFBxNlhiUzd3c3c4N1BjTUlDYW43T3lKcW5HZlQ4YUszZ1FqZmU1UkpKcHJTcXFfUklpc21VSmtwRktWdm52NmJ0alVndHhsNE94cUljSURNNTRZdWNHeWo3SA?oc=5",
-   "source": "Expansión",
-   "date": "2026-12-30T08:04:43+00:00",
-   "others": [
-    {
-     "source": "Servimedia",
-     "title": "El INE publicará hoy el dato adelantado del IPC de diciembre tras un año marcado por la subida de precios",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1JJbFhlWlJ2LS00QjNSTXA2Yk1EU1lMTGx5TkMtRFlnMzU5ZVJJV0EtcjZfYWpNQWFIWVAyVHpzTFo5d3ZSVVQ0TmZSUU0wRzJ3MVE3bnNLS2ZoeGNQdWM3YmhITzZMS2tJS3lkaXVsbjZQZ0R1cnl3cjdKZUExekFwU3MzdC0taERfa20zTi1QZFVlWkE0VWNUaHlPUkdLVjR0SDV2QnlKQWc5d25ST1huTnJVc0Q5SVdNTGRoSm5NdG8?oc=5"
-    }
-   ],
-   "score": 4,
-   "image": "",
-   "inst": "Datos oficiales",
-   "sub": "mundo",
-   "more": [],
-   "id": "s23",
-   "ai": {
-    "esencial": "El indicador adelantado que publica hoy el INE refleja el cierre provisional de un año marcado por el encarecimiento generalizado de la cesta.",
-    "porque": "Este registro de fin de ejercicio resulta clave porque condiciona revisiones de contratos, salarios y pensiones al arrancar enero.",
-    "contexto": "",
-    "cafe": "Aunque un menor coste al repostar da cierto respiro diario, que el índice baje solo significa que la vida sube más despacio que hace doce meses, no que los productos recuperen el precio anterior. Para quien comparte piso o depende del transporte, la confirmación oficial de esta estadística sirve a menudo como referencia directa al actualizar rentas y nóminas. Atenta a: la publicación del dato definitivo el próximo mes y a la evolución de los precios de la energía.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "economia",
-   "lang": "en",
-   "region": null,
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · Business",
-   "date": "2026-12-30T10:47:35+00:00",
-   "others": [
-    {
-     "source": "BBC · Technology",
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "score": 3,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-   "sub": "empresas",
-   "more": [
-    "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
-   ],
-   "id": "s24",
-   "ai": {
-    "esencial": "Piratas informáticos robaron el código fuente de dos modelos avanzados de inteligencia artificial de Google, Gemini 4 Hydrogen y Carbon, durante las navidades.",
-    "porque": "Constituye la primera filtración pública de este tipo en una gran tecnológica, elevando las alarmas sobre la seguridad en plataformas de pruebas.",
-    "contexto": "El ataque cibernético ocurrió entre el 24 y el 25 de diciembre tras vulnerar la credencial de un empleado en una plataforma de testeo digital. Aunque los equipos de seguridad lograron cortar el acceso del atacante sin comprometer los datos de los usuarios, el incidente se suma a una oleada de ataques globales vinculados al auge de sistemas de IA capaces de automatizar campañas de hackeo a gran escala.",
-    "cafe": "Pone sobre la mesa la fragilidad de los sistemas informáticos con los que estudias, trabajas e investigas a diario, donde el robo de propiedad intelectual acelera a la competencia de forma ilegal. Atenta a: las conclusiones de la investigación conjunta que Google lleva a cabo con el FBI.",
     "v": 2
    }
   },
@@ -640,39 +675,58 @@
    "score": 2,
    "image": "https://static.eldiario.es/clip/1a360cbe-f64a-40dc-b1e2-9cdfc68290fc_16-9-discover-aspect-ratio_default_0_x528y484.jpg",
    "sub": "empresas",
-   "id": "s25"
+   "id": "s23",
+   "ai": {
+    "esencial": "La Fiscalía pide cuatro años de cárcel y 72.000 euros de multa para José Elías por levantar su mansión sin licencia.",
+    "porque": "El ministerio público busca la demolición total de la residencia de lujo y la restitución ambiental completa de los terrenos afectados a costa del empresario catalán.",
+    "contexto": "El caso se judicializó en 2025 tras un largo recorrido administrativo que arrancó en 2021, cuando el Ayuntamiento de Tiana, entonces gobernado por ERC, trasladó los hechos al juzgado de instrucción número 2 de Mataró y frenó un expediente sancionador previo de 1,5 millones de euros. La propiedad en cuestión consta de 2.782 metros cuadrados y está ubicada en plena Serralada de Marina, un parque forestal protegido por su alto interés natural. Mientras la acusación sostiene que se construyó a sabiendas de la ilegalidad urbanística en suelo protegido, la defensa argumenta que adquirieron una vivienda residencial ya existente y que únicamente acometieron labores de reforma creyendo de buena fe que se trataba de suelo urbano.",
+    "cafe": "Un recordatorio claro de que las normas de protección ambiental y urbanística se aplican por igual, afectando de lleno a figuras del ecosistema empresarial y de las redes sociales. Atenta a: la decisión final del juez sobre la demolición de la mansión y la inhabilitación solicitada para el propietario de Audax Renovables y La Sirena.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "Las minutas de la Fed detallarán el debate sobre la inflación y cambios económicos a largo plazo",
+   "title": "Euríbor de diciembre al 3,33%: cuánto subirá en enero una hipoteca variable tras la subida de tipos del BCE",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMVBOMkpiNmtvZzdzeFpCSHp2WnpRZ3ZGbDRJZ0trVjR4aTc1SHNRU2h3V3hWRHUzZEhkc1RLaEMtSkhXUm4xYmFuUHAtZEhvREJZVVVvVnVwXzBXTVZYRUFfeUdXMmxhT2hMR2dYb09YWkhHdU14SEZtNEo4eU0xbVRZSWJydHdBazZFd1FCaXc1eXJnalYtUkdKR096ZERyOXoxeWNxZEtpUjZDSzRxSGtvZ2ZhLUpMLXFzUVVZVzNLd3RmamdBY0lUTndOZzdrM1hWX3l0WDBkQ3NOSEZCbmxFXzNLeWs?oc=5",
-   "source": "MarketScreener España",
-   "date": "2026-12-30T11:23:07+00:00",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vT2tDbVhnMThiXzh0VUk5ejBDTnJ1SnBYVE5JZ1YwUU9ZSTAtTU1EZU5lWGJ1SDlXaGVqaTdJay1FcGNMM3pRVnkxdjhZSmFOQlNtcGZRSGotTy1tLXVTNXFWLWlRdjRxNlRleGFSaWE1bjY5eUpRMzVuNjFuZw?oc=5",
+   "source": "Dxtadaptado",
+   "date": "2026-12-30T12:30:00+00:00",
    "others": [],
    "score": 2,
    "image": "",
-   "inst": "Fed",
-   "sub": "mundo",
-   "id": "s26"
+   "inst": "BCE",
+   "sub": "bolsillo",
+   "id": "s24"
   },
   {
    "sec": "economia",
-   "lang": "es",
+   "lang": "en",
    "region": null,
-   "title": "El Oro se mantiene cerca de mínimos mensuales antes de las Minutas de la reunión de la Fed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaVZHY2tLVEduUElDM2p2ZE1MNUt5UjkwVkNuekhDMGZobE1kaDh6UkxXRmZhYWIzUHAxdmtyZDQzUTJ4cVdraDdaTnZXUUJ6N2YybW9GaUhSLWhXLWRvZmtaNG9MSzBNYXR2cjVsRWEyNV9vZ19QbHdOVm1rRU9nVDEzbnVoRUV2VWR2RmtGcW1zNlcwS0ZLRDNsUDl0bnRSUWN2aVcxX1hWV1NlNF9SZnF6WlA0QzhQTXlUTm1UeUp6eWxo?oc=5",
-   "source": "FXStreet",
-   "date": "2026-12-30T10:49:49+00:00",
-   "others": [],
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Business",
+   "date": "2026-12-30T10:47:35+00:00",
+   "others": [
+    {
+     "source": "BBC · Technology",
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
    "score": 2,
-   "image": "",
-   "inst": "Fed",
-   "sub": "mundo",
-   "id": "s27"
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+   "sub": "empresas",
+   "id": "s25",
+   "ai": {
+    "esencial": "Piratas informáticos robaron el código fuente de dos modelos avanzados de inteligencia artificial de Google, Gemini 4 Hydrogen y Carbon, durante las navidades.",
+    "porque": "Constituye la primera filtración pública de este tipo en una gran tecnológica, elevando las alarmas sobre la seguridad en plataformas de pruebas.",
+    "contexto": "El ataque cibernético ocurrió entre el 24 y el 25 de diciembre tras vulnerar la credencial de un empleado en una plataforma de testeo digital. Aunque los equipos de seguridad lograron cortar el acceso del atacante sin comprometer los datos de los usuarios, el incidente se suma a una oleada de ataques globales vinculados al auge de sistemas de IA capaces de automatizar campañas de hackeo a gran escala.",
+    "cafe": "Pone sobre la mesa la fragilidad de los sistemas informáticos con los que estudias, trabajas e investigas a diario, donde el robo de propiedad intelectual acelera a la competencia de forma ilegal. Atenta a: las conclusiones de la investigación conjunta que Google lleva a cabo con el FBI.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -693,7 +747,14 @@
    "score": 2,
    "image": "https://imagenes.elpais.com/resizer/v2/TQ7XMPTSMNPWVFCDXZWNZX4NSI.jpg?auth=c04c5ab9e3b575396d20ef067367a75ccc5b96748f1648bb8c25ca46ab9b7e0e",
    "sub": "bolsillo",
-   "id": "s28"
+   "id": "s26",
+   "ai": {
+    "esencial": "El INE cifra en el 9,9% la tasa de ahorro de los hogares españoles en el tercer trimestre, marcando su mínimo desde 2022.",
+    "porque": "El incremento del consumo familiar duplica con creces al de los ingresos, obligando a los hogares a duplicar su necesidad de financiación externa.",
+    "contexto": "El indicador encadena ya siete trimestres consecutivos a la baja, alejándose sustancialmente del 12,9% registrado al cierre de 2024. Entre julio y septiembre, la renta disponible creció un 4,4% hasta los 252.889 millones de euros, pero el gasto en consumo se disparó un 7,2% impulsado por el encarecimiento generalizado de los precios, situándose en 247.657 millones. Esta brecha redujo el ahorro familiar a casi la mitad respecto al mismo periodo del ejercicio anterior, dejándolo en 5.779 millones de euros. Como contrapartida, el resto de actores económicos como las empresas, los bancos y las administraciones públicas sí generaron capacidad de ahorro, permitiendo que la economía española en su conjunto cerrara el trimestre con una capacidad de financiación frente al exterior equivalente al 5,3% del PIB.",
+    "cafe": "A la hora de gestionar un presupuesto universitario o compartir piso, esta tendencia ilustra la presión del coste de vida sobre los bolsillos, donde mantener el nivel de gasto exige tirar de ahorros pasados o buscar financiación. Atenta a: los próximos datos del INE para comprobar si el consumo navideño frena o profundiza esta caída continuada de la capacidad de reserva de las familias.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -709,15 +770,15 @@
    "image": "",
    "inst": "FMI",
    "sub": "empresas",
-   "id": "s29"
+   "id": "s27"
   },
   {
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "El BCE destaca la importancia de tener efectivo para emergencias: la caja de seguridad de Amazon que parece un libro",
+   "title": "El BCE destaca la importancia de tener efectivo para emergencias: la caja de seguridad de Amazon que parece un",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVRCSnR1dmUyYzhGZFRERjdmZVVYZzRqTF9rVEQxUXFacDRSS21jeFRqNmJvWnUzQkJ4c2hoS05xNDJUczlXa01uZU96Sjd2RTRLTzVxOENDbW1YajN6VWhTdXRxZ0J2Nllod2FBYUFCRGU4dzdnUjZJbFROaWlLZHZSZUViTEYybXRidjZB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVRCSnR1dmUyYzhGZFRERjdmZVVYZzRqTF9rVEQxUXFacDRSS21jeFRqNmJvWnUzQkJ4c2hoS05xNDJUczlXa01uZU96Sjd2RTRLTzVxOENDbW1YajN6VWhTdXRxZ0J2Nllod2FBYUFCRGU4dzdnUjZJbFROaWlLZHZSZUViTEYybXRidjZB0gGiAUFVX3lxTE9qYkpZVmU5aG5ycnhaRUtQb08yWDJFNy1JTlRJYmlTM2pfclR2Z3NMS2dkNFVXdWVwMU9EMHBjZ3dDc0IxcWdnMVIyWjd4WmdYc09ES000QmVMN21kbm51QkhHdEhFY29qQnZTNmpHZUVoTFg2NkNmWkNTMVRidDRDemJMT3hxMUhIa0Rrb1pXYWtXdXpKUzQ4djBHNVBWdFhfQQ?oc=5",
    "source": "Diario AS",
    "date": "2026-12-30T10:00:00+00:00",
    "others": [],
@@ -725,7 +786,7 @@
    "image": "",
    "inst": "BCE",
    "sub": "empresas",
-   "id": "s30"
+   "id": "s28"
   },
   {
    "sec": "economia",
@@ -741,7 +802,7 @@
    "image": "",
    "inst": "FMI",
    "sub": "mundo",
-   "id": "s31"
+   "id": "s29"
   },
   {
    "sec": "economia",
@@ -757,42 +818,83 @@
    "image": "",
    "inst": "BCE",
    "sub": "mundo",
+   "id": "s30"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "El INE publicará hoy el dato adelantado del IPC de diciembre tras un año marcado por la subida de precios",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1JJbFhlWlJ2LS00QjNSTXA2Yk1EU1lMTGx5TkMtRFlnMzU5ZVJJV0EtcjZfYWpNQWFIWVAyVHpzTFo5d3ZSVVQ0TmZSUU0wRzJ3MVE3bnNLS2ZoeGNQdWM3YmhITzZMS2tJS3lkaXVsbjZQZ0R1cnl3cjdKZUExekFwU3MzdC0taERfa20zTi1QZFVlWkE0VWNUaHlPUkdLVjR0SDV2QnlKQWc5d25ST1huTnJVc0Q5SVdNTGRoSm5NdG8?oc=5",
+   "source": "Servimedia",
+   "date": "2026-12-30T07:25:00+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "Datos oficiales",
+   "sub": "bolsillo",
+   "id": "s31"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "El euríbor despedirá el año en el 3,33%, un máximo desde 2024... y encarecerá las hipotecas hasta 2.089 euros",
+   "summary": "El principal indicador para los préstamos variables registra su séptimo mes consecutivo al alza ante la expectativa de que el BCE pueda seguir subiendo los tipos",
+   "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euribor-despedira-ano-3-33-encarecera-las-hipotecas-hasta-2-000-euros_7078769_0.html",
+   "source": "20minutos",
+   "date": "2026-12-30T05:00:00+01:00",
+   "others": [
+    {
+     "source": "El Debate",
+     "title": "La hipoteca media se encarecerá 86 euros tras subir el euríbor al 3,33 %",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcGpVV3lwUlhCbVdBd0llLTYyZjNxVFh4S1ZjelBBVmRxdjl3Y09lOHprdU9TMlZiSzVDakx3XzhTaFRkNjI4TkQ4R1V2eFV5VThheTBCSTdyM0d5eC11bzdScG1Ib2M0ZTVzR0ZGWkYyeGFCcFVfUno2WlNnczdtdVE4Y0dmVjNRWk1wVklKQnpWRXRlV3FfVDBpT2hSSDlpM1JsUGZDaEhoZ3PSAbABQVVfeXFMTy1xc2tEbTN6cXpYdmhBNUgwTkRuMkNmMEZ3SmpLX2tOOENuN0lMcnB4SlRobUNDbHJDNkFrYXozSVRjWk5jMlNudGxCZUxXSFROZVo0c0VGclRZLXREN3lPNEY4Q29GamgtU2pMelVoaUUtNHJhZGxwM1dLM1F2NjBEdjluWENkQi1CZHVObGVkMkpUZnEzamdIR0c2dEgtZDMweW1XU1BTZHNyTDVWQjM?oc=5"
+    }
+   ],
+   "score": 2,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/03/15/69b729ca497be9-54889798.jpeg",
+   "sub": "bolsillo",
    "id": "s32"
   },
   {
    "sec": "international",
    "lang": "en",
    "region": "us",
-   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+   "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+   "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
    "source": "BBC · US & Canada",
-   "date": "2026-12-30T11:20:22+00:00",
+   "date": "2026-12-30T10:29:39+01:00",
    "others": [
     {
-     "source": "The Guardian",
-     "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnRqZ3ZZMGxXYnVWM0lSeVpRdFhaMVZER3RIYUR6R2lHYjQtQnBUd2t6cTFOUXFwTy1ZSmpMMmh4VVQxS29uRjZzSzVDempaMVBkNTBPM3NRWjJwb3N4NVlWN29oWUowbzV1bXh5dEpCd213dWNFQ3F0RFktX3RYMjZTbm92SThyZmVLdUFDbHg1dTBiNGVsSVVRUkFyRnJHVndVRDdxQ2plU3YzYXIxLQ?oc=5"
-    },
-    {
      "source": "BBC · Latin America",
-     "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+     "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+     "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian · World",
-     "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-     "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+     "source": "20minutos",
+     "title": "Alina Fernández, hija de Fidel Castro, tras el ataque de EEUU: \"Ningún cubano con sentido común quisiera seguir viviendo en la miseria\"",
+     "link": "https://www.20minutos.es/internacional/alina-fernandez-hija-fidel-castro-tras-ataque-eeuu-ningun-cubano-con-sentido-comun-quisiera-seguir-viviendo-miseria_7079005_0.html"
+    },
+    {
+     "source": "BBC · Europe",
+     "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+     "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
     }
    ],
    "score": 4,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg",
+   "more": [
+    "Alina Fernández acusa al Gobierno cubano de haber llenado Estados Unidos de espías y pide a sus dirigentes que reconozcan que \"han perdido\".",
+    "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
+   ],
    "id": "s33",
    "ai": {
-    "esencial": "El secretario de Estado Marco Rubio negocia las exigencias de Washington con representantes de la isla bajo la advertencia de que la paciencia norteamericana es limitada.",
-    "porque": "El bombardeo desató condenas globales —la ONU lo tildó de ilegal— y eleva la presión sobre la Casa Blanca para que pruebe la amenaza militar atribuida al país caribeño.",
-    "contexto": "El lunes, fuerzas estadounidenses ejecutaron un ataque de precisión contra un astillero en La Habana tras meses de bloqueo petrolero que habían agravado la crisis económica local. Ante líderes latinoamericanos de la coalición Shield of the Americas, el presidente acusó al país de armar drones similares a los empleados en Ucrania y sugirió sin pruebas un posible suministro iraní. Varios analistas de defensa dudan de que los aparatos fotografiados supongan un riesgo real, aunque informes de inteligencia israelí del año pasado apuntaban a envíos de Teherán capaces de alcanzar la residencia presidencial de Mar-a-Lago.",
-    "cafe": "Que una gran potencia ejecute operaciones armadas invocando inteligencia sin publicar reabre el debate sobre la acción preventiva y tensiona las normas diplomáticas globales. Una escalada bélica en el Caribe alteraría de lleno la estabilidad regional, los flujos migratorios y las rutas comerciales o turísticas hacia Latinoamérica, además de provocar fricciones con los socios europeos por el uso unilateral de la fuerza. Atenta a: si se difunden pruebas sobre el supuesto arsenal ofensivo o si el estancamiento de las conversaciones deriva en nuevas incursiones.",
+    "esencial": "Alina Fernández celebró la ofensiva militar estadounidense en la isla y exigió a los dirigentes de La Habana reconocer públicamente que han perdido el poder.",
+    "porque": "Sus declaraciones refuerzan la narrativa de sectores del exilio que avalan la intervención armada extranjera frente al rechazo diplomático internacional expresado en Naciones Unidas.",
+    "contexto": "Residente en Norteamérica y crítica histórica del régimen que encabezó su padre, la opositora confesó sentir una mezcla de angustia y esperanza al conocer los bombardeos, argumentando que ningún ciudadano con sentido común desea seguir viviendo en la miseria. Además de sostener que el Ejecutivo caribeño ha causado un enorme daño internacional, acusó a las autoridades de haber infiltrado numerosos espías fuera de la isla. Su postura contrasta con la condena de varias potencias mundiales, que cuestionan la legitimidad de emplear la fuerza para forzar un cambio político en la región.",
+    "cafe": "En debates universitarios o redes sociales sobre conflictos exteriores, es habitual ver chocar dos posturas irreconciliables: quienes priorizan derrocar un sistema autoritario por cualquier vía y quienes defienden el derecho internacional frente a invasiones. El testimonio de figuras simbólicas, como familiares directos de líderes revolucionarios históricos, sirve a menudo para legitimar ante la opinión pública occidental acciones militares muy cuestionadas legalmente. Atenta a: si el respaldo de voces destacadas de la diáspora convence a la Casa Blanca de intensificar su presión sobre el gobierno isleño.",
     "v": 2
    }
   },
@@ -870,6 +972,94 @@
   },
   {
    "sec": "international",
+   "lang": "en",
+   "region": "europe",
+   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+   "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+   "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Europe",
+   "date": "2026-12-30T13:02:45+00:00",
+   "others": [
+    {
+     "source": "The Independent",
+     "title": "Pope Leo welcomes new Chow Chow puppy at The Vatican for Christmas",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmRULVNteE1LNUhVc2pTNmJ5ZGVGcnhJWDdFWUkwRnR2ODhJbG92Y251eV8tSHRYTG5UWHRmMDZrUlJUYU0tTFpqMDNaQXpSeC1Nd0ZuNzVBRkp1Q0EyT2FYbWtDWXNjRm1EczdBRkZLZWVoeUxFaEppR1BITG9hMHdLLVhRR3NrSzNmNg?oc=5"
+    },
+    {
+     "source": "The Guardian · World",
+     "title": "Pope raises concern over welfare of Cuban people after US attack",
+     "link": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
+   "more": [
+    "Leo urges Washington and Havana to peacefully resolve confrontation in first public response to strike on naval shipyard US attack on Cuba – latest updates Pope Leo has expressed concern at the welfare of Cuban people in the aftermath of the US attack on the island and called for urgent diplomacy between the two countries. Speaking on Wednesday at the…"
+   ],
+   "id": "s36",
+   "ai": {
+    "esencial": "El Vaticano ha incorporado a su séquito un cachorro de la raza Chow Chow llamado Max como regalo anónimo para el pontífice.",
+    "porque": "Su presencia ha generado revuelo al romper simbólicamente con la prohibición estricta de mantener animales domésticos en la residencia papal.",
+    "contexto": "El animal ha quedado al cuidado directo de las cinco monjas y los dos secretarios personales que integran el hogar pontificio para fomentar un ambiente familiar y repartir las tareas de cuidado.",
+    "cafe": "Hasta las instituciones más rígidas actualizan sus normas de convivencia cuando se trata de integrar una mascota en el día a día laboral. Atenta a: si el Vaticano emite más directrices sobre la presencia de animales en recintos oficiales.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "es",
+   "region": "europe",
+   "title": "Sin noticias de Irene Montero: el Parlamento Europeo no ha recibido su renuncia un mes después del 29N",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWlfQ3FOS1pQQmd3SW05ZG5oTWJpbEt3dS12TTNxa0NNSkQ5Q2VZRWRXdThZNHVBVXp2NG1oalFndGdtbUtvMmJfUkZOTEZhMjdlTFlOX2dfVWpnRHdUaWg4NEFVc2RZNWxGSWVWWXVJXzRZMFA2NnoxbnlRT3VYQjhUWUNqYlpybXA2VUFWMEZIdXNhMEtRU3NJaC1aMW5VaHJhSzRNVl8zSk1rRFdVVVNpOHZaTDRNYmRtT1dDeFh6MXE1b1M3a0ZhOXBHVUtjcmo5UHEtTjNmazFEc1VBekNMWmUybFVxUHhTNEJ5VzhWd9IB_AFBVV95cUxQN2E0WUJ4QVhJMXlFckkwS3FucnRMaDg3TGI0cmJtN2l2bW9BUHF5cWdneFE1WHoyLTRmeDB1UlRLQ3lpaUpReXNtNXZyUHJmQVBvclZzUkdqNU9vcW5BYzFieWJSZzdZZTM5cHVwVXNGSWpGMUpDVmxQRC1yQ0tQakkwVTJXeENtWkxmSkttUWs2alctSTdSX3E2aU9oaUg4eFhXTzduemp1STVQYnBnbXhHR2dIMjV1VWpqdzQyQWhVQUxJcDBrdl8zeTRRLVpoS3BMYzRONjFueWIyS3pwMDlBQ3JfemRLVjRWQ2c0QXUwcF9adVlQUVByOWM?oc=5",
+   "source": "Libertad Digital",
+   "date": "2026-12-30T12:33:45+00:00",
+   "others": [
+    {
+     "source": "La Gaceta de la Iberosfera",
+     "title": "El Parlamento Europeo no ha recibido la renuncia de Irene Montero un mes después de anunciar su dimisión...",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSWNGazhhOHg2eXJSS0N6M0drcjZhX1l5X2dHZFhwdHdSWFgwTkszcEhSNkhsSDVVLWcyXzd2VGdSRGJ6ZTluVmpGUWFtRjhOR0Y5QmVNSUdfZ1JvazBQeUY0NzRNU253elFzdVkyN1R3OWtKWkdpcExyTVI0S1dTMHBleGlySklGaDlGekRMU3ZuQkpEUnNMb214QXBINFpQdDFxUW02WVg0dndQTXJnTmtWT3QybFBHQXpXbXZ1TTh4M2sxQ0pKUlZFZ1BNQTBvX2VJYk15b3hPdXk5Nkphams2SmxQa1Z3elFGWGlBQmFnSnIzZ2tqYzFWd3lMUdIBgwJBVV95cUxORkVLbEhocW9WaUg1d2ZwbG4zRlVYQ3BVS1pEc1RQZ2lzUGk1WXV1S2VMLVluUXBJd2UtOW5JT21mdElCa1I4Smp0Ul9LUzFuWXBFaXR4bl82MkR0YUhmNTQ3UEU0YVlTSHBFSFVxWThwQ2ZHeFVwNGh3enp5RHZEZ0ZHcWY1bktEWjlMTkpxTWFoSHFkQXRuLWg5UVZRdEdaOGFINzhIeXF4a3BLVC0taHI1WXFNRXBtNUYxaTlyaFZRMml1NXcyalRVZUhmb3ZzWVlwQVdsOFFkUFgxYXhiZjI0SUxjS3VWS2lGbnZTZ3VGVmRBbUFuQ09ESW9yb0EySGJj?oc=5"
+    }
+   ],
+   "score": 3,
+   "image": "",
+   "inst": "UE",
+   "id": "s37"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "What reasons are US leaders giving for Cuba strikes?",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · US & Canada",
+   "date": "2026-12-30T11:43:44+00:00",
+   "others": [
+    {
+     "source": "BBC",
+     "title": "What reasons are US leaders giving for Cuba strikes?",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5"
+    },
+    {
+     "source": "BBC · Latin America",
+     "title": "What reasons are US leaders giving for Cuba strikes?",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8528/live/3b44cb10-029a-11f2-8bae-f330ea4b322a.jpg",
+   "id": "s38",
+   "ai": {
+    "esencial": "Estados Unidos ha bombardeado una base militar y un astillero naval en La Habana en una operación calificada de éxito por la administración norteamericana.",
+    "porque": "La escalada militar abre una crisis internacional de primer orden y desata la condena unánime del gobierno cubano y de las Naciones Unidas.",
+    "contexto": "El presidente estadounidense ha justificado el ataque alegando la existencia de un programa armamentístico secreto con drones y torpedos avanzados, insinuando un posible suministro de armamento por parte de Irán.",
+    "cafe": "Cualquier alteración geopolítica en el Caribe repercute de inmediato en los mercados energéticos globales y en la estabilidad diplomática occidental. Atenta a: la evolución de la crisis y las posibles represalias en la región.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
    "lang": "es",
    "region": "us",
    "title": "El Papa llama a detener \"la espiral de violencia\" en Cuba tras el ataque de Estados Unidos",
@@ -887,47 +1077,12 @@
    "score": 3,
    "image": "https://static.eldiario.es/clip/6610ffd2-df9a-44eb-bbf3-2aa1f9ec3f4e_16-9-discover-aspect-ratio_default_1158863.jpg",
    "inst": "ONU",
-   "id": "s36",
+   "id": "s39",
    "ai": {
     "esencial": "Este miércoles, el pontífice León XIV pidió desde el Vaticano un diálogo constructivo basado en el respeto a las libertades civiles y la soberanía nacional.",
     "porque": "Un recrudecimiento militar agravaría la ya grave crisis económica de la isla, aumentando la incertidumbre y el desabastecimiento que golpean especialmente a los hogares más pobres.",
     "contexto": "El pronunciamiento respalda la nota difundida el pasado lunes por la Conferencia de Obispos Católicos de Cuba, justo después de que aviones norteamericanos bombardearan una instalación militar en el puerto de La Habana. El clero local reclamó entonces a ambos gobiernos anteponer el bienestar ciudadano a cualquier otra consideración política o estratégica. Mientras la Casa Blanca justifica su ofensiva y recibe fuertes críticas en Naciones Unidas, la Iglesia intenta posicionarse como mediadora humanitaria ante el temor de que la escalada bélica desestabilice aún más la vida cotidiana en el país caribeño.",
     "cafe": "Aunque la diplomacia religiosa no tiene ejército ni puede frenar operaciones militares directamente, su peso moral sigue siendo relevante en países de tradición católica y actúa como altavoz internacional cuando las vías políticas fracasan. Para una universitaria en la isla, este escenario supone sumar al deterioro financiero del país el temor constante a que las comunicaciones, los estudios o la posibilidad de viajar queden bloqueados. Atenta a: si Washington o La Habana aceptan alguna mediación eclesiástica o si la presión internacional contiene nuevas incursiones aéreas.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "us",
-   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-   "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-   "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · US & Canada",
-   "date": "2026-12-30T10:29:39+01:00",
-   "others": [
-    {
-     "source": "BBC · Latin America",
-     "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-     "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "20minutos",
-     "title": "Alina Fernández, hija de Fidel Castro, tras el ataque de EEUU: \"Ningún cubano con sentido común quisiera seguir viviendo en la miseria\"",
-     "link": "https://www.20minutos.es/internacional/alina-fernandez-hija-fidel-castro-tras-ataque-eeuu-ningun-cubano-con-sentido-comun-quisiera-seguir-viviendo-miseria_7079005_0.html"
-    }
-   ],
-   "score": 3,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg",
-   "more": [
-    "Alina Fernández acusa al Gobierno cubano de haber llenado Estados Unidos de espías y pide a sus dirigentes que reconozcan que \"han perdido\"."
-   ],
-   "id": "s37",
-   "ai": {
-    "esencial": "Alina Fernández celebró la ofensiva militar estadounidense en la isla y exigió a los dirigentes de La Habana reconocer públicamente que han perdido el poder.",
-    "porque": "Sus declaraciones refuerzan la narrativa de sectores del exilio que avalan la intervención armada extranjera frente al rechazo diplomático internacional expresado en Naciones Unidas.",
-    "contexto": "Residente en Norteamérica y crítica histórica del régimen que encabezó su padre, la opositora confesó sentir una mezcla de angustia y esperanza al conocer los bombardeos, argumentando que ningún ciudadano con sentido común desea seguir viviendo en la miseria. Además de sostener que el Ejecutivo caribeño ha causado un enorme daño internacional, acusó a las autoridades de haber infiltrado numerosos espías fuera de la isla. Su postura contrasta con la condena de varias potencias mundiales, que cuestionan la legitimidad de emplear la fuerza para forzar un cambio político en la región.",
-    "cafe": "En debates universitarios o redes sociales sobre conflictos exteriores, es habitual ver chocar dos posturas irreconciliables: quienes priorizan derrocar un sistema autoritario por cualquier vía y quienes defienden el derecho internacional frente a invasiones. El testimonio de figuras simbólicas, como familiares directos de líderes revolucionarios históricos, sirve a menudo para legitimar ante la opinión pública occidental acciones militares muy cuestionadas legalmente. Atenta a: si el respaldo de voces destacadas de la diáspora convence a la Casa Blanca de intensificar su presión sobre el gobierno isleño.",
     "v": 2
    }
   },
@@ -957,12 +1112,44 @@
    "more": [
     "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro."
    ],
-   "id": "s38",
+   "id": "s40",
    "ai": {
     "esencial": "Analistas diplomáticos descartan que Washington logre instalar en La Habana un régimen títere afín, tras bombardear la capital después de un año de bloqueo petrolero.",
     "porque": "Si fracasa la estrategia de forzar una traición interna, la Casa Blanca corre el riesgo de quedar atrapada en una escalada militar sin salida política ni acuerdos comerciales rápidos.",
     "contexto": "El 3 de enero de 2026, fuerzas norteamericanas capturaron a Nicolás Maduro, tomaron el control de sus reservas de crudo y auparon a la vicepresidenta Delcy Rodríguez; desde entonces, al menos catorce exfuncionarios y donantes republicanos han buscado negocios en Caracas. Sin embargo, el exembajador John Feeley y el académico Michael Bustamante subrayan que el modelo no es exportable. Mientras la revolución bolivariana iniciada en 1999 derivó en una estructura clientelar fácil de cooptar, la isla caribeña acumula casi siete décadas de partido único comunista desde 1959. Aunque parte de la cúpula podría abrir sectores económicos al capital extranjero, los especialistas consideran inviable que alguien desbanque a Raúl Castro, de 95 años, para servir de aliado dócil.",
     "cafe": "En geopolítica, intentar replicar una receta que funcionó en un país vecino suele fallar cuando las estructuras internas son opuestas, algo parecido a intentar aplicar las mismas normas de convivencia en pisos compartidos completamente distintos. Aquí la clave está en la cohesión de las élites: sin un socio interno dispuesto a pactar, la presión externa solo suele cerrar filas dentro del poder. Atenta a: si surgen fracturas reales en la cúpula militar de la isla o si la asfixia energética termina endureciendo aún más al sistema.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · US & Canada",
+   "date": "2026-12-30T09:04:00+00:00",
+   "others": [
+    {
+     "source": "The Guardian",
+     "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUnRqZ3ZZMGxXYnVWM0lSeVpRdFhaMVZER3RIYUR6R2lHYjQtQnBUd2t6cTFOUXFwTy1ZSmpMMmh4VVQxS29uRjZzSzVDempaMVBkNTBPM3NRWjJwb3N4NVlWN29oWUowbzV1bXh5dEpCd213dWNFQ3F0RFktX3RYMjZTbm92SThyZmVLdUFDbHg1dTBiNGVsSVVRUkFyRnJHVndVRDdxQ2plU3YzYXIxLQ?oc=5"
+    },
+    {
+     "source": "BBC · Latin America",
+     "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg",
+   "id": "s41",
+   "ai": {
+    "esencial": "El secretario de Estado Marco Rubio negocia las exigencias de Washington con representantes de la isla bajo la advertencia de que la paciencia norteamericana es limitada.",
+    "porque": "El bombardeo desató condenas globales —la ONU lo tildó de ilegal— y eleva la presión sobre la Casa Blanca para que pruebe la amenaza militar atribuida al país caribeño.",
+    "contexto": "El lunes, fuerzas estadounidenses ejecutaron un ataque de precisión contra un astillero en La Habana tras meses de bloqueo petrolero que habían agravado la crisis económica local. Ante líderes latinoamericanos de la coalición Shield of the Americas, el presidente acusó al país de armar drones similares a los empleados en Ucrania y sugirió sin pruebas un posible suministro iraní. Varios analistas de defensa dudan de que los aparatos fotografiados supongan un riesgo real, aunque informes de inteligencia israelí del año pasado apuntaban a envíos de Teherán capaces de alcanzar la residencia presidencial de Mar-a-Lago.",
+    "cafe": "Que una gran potencia ejecute operaciones armadas invocando inteligencia sin publicar reabre el debate sobre la acción preventiva y tensiona las normas diplomáticas globales. Una escalada bélica en el Caribe alteraría de lleno la estabilidad regional, los flujos migratorios y las rutas comerciales o turísticas hacia Latinoamérica, además de provocar fricciones con los socios europeos por el uso unilateral de la fuerza. Atenta a: si se difunden pruebas sobre el supuesto arsenal ofensivo o si el estancamiento de las conversaciones deriva en nuevas incursiones.",
     "v": 2
    }
   },
@@ -989,7 +1176,7 @@
    ],
    "score": 3,
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg",
-   "id": "s39",
+   "id": "s42",
    "ai": {
     "esencial": "Especialistas en defensa dudan de que el programa no tripulado mostrado por la Casa Blanca tras el ataque del lunes posea capacidad ofensiva real.",
     "porque": "Si se confirma que el peligro era mínimo, la justificación oficial del bombardeo perdería credibilidad jurídica y diplomática tanto dentro como fuera del país.",
@@ -1020,7 +1207,7 @@
     "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by relatives of Jane Austen…",
     "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by relatives of Jane Austen…"
    ],
-   "id": "s40",
+   "id": "s43",
    "ai": {
     "esencial": "Una publicación de la Universidad de Queensland retiró los relatos de Kailum Graves al negarse este ganador de ocho premios en 2026 a colaborar.",
     "porque": "El caso reabre la desconfianza en el sector editorial sobre los límites de los correctores digitales y la fiabilidad de los detectores automáticos frente al fraude creativo.",
@@ -1048,7 +1235,7 @@
    "score": 3,
    "image": "https://imagenes.elpais.com/resizer/v2/5FFVJ3II3ZAEZBHMW5LSC2SWRA.JPG?auth=fd9401652718782ff7ba9b0b741c37e1c2b66076624c6d99095127521bc58942",
    "inst": "ONU",
-   "id": "s41",
+   "id": "s44",
    "ai": {
     "esencial": "Cazas F-35 lanzaron 32 bombas sobre un astillero habanero sin aval del Congreso, desatando una condena casi unánime en el Consejo de Seguridad.",
     "porque": "Pese al rechazo diplomático, el derecho de veto norteamericano bloqueará cualquier resolución condenatoria, evidenciando la parálisis de la legalidad global al cierre de un año bélico.",
@@ -1058,95 +1245,80 @@
    }
   },
   {
-   "sec": "international",
-   "lang": "en",
-   "region": "us",
-   "title": "My family fled Castro’s regime. This is what Cubans are telling me about Trump’s strike",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ0hCek5od2wtS1dBejlDb1g5bXpVVTRQNmxlekpna1JJY2R5Ynp1TDhUWmx3b0ZhRlJHdVhJd2R3Y2hfQ2tMWlZPb3hoY2JFamlxQk1tdkplVmxkZWMzXzN3UlNOWHFPSHlhU2JRUWJ3MHRRZThDZnhLbEFCYmZPb2hfcE12WENFN1lFZXY1LU1rRUdaY2c?oc=5",
-   "source": "The i Paper",
-   "date": "2026-12-30T04:42:29-05:00",
-   "others": [
-    {
-     "source": "BBC · Latin America",
-     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-     "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR · World",
-     "title": "Historian shares what Cubans want for the island's future",
-     "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future"
-    }
-   ],
-   "score": 3,
-   "image": "",
-   "more": [
-    "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-    "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future."
-   ],
-   "id": "s42",
-   "ai": {
-    "esencial": "El ataque aéreo estadounidense contra un astillero en La Habana ha sembrado el desconcierto generalizado entre la población cubana y la diáspora en Estados Unidos.",
-    "porque": "La operación militar abre una etapa de profunda zozobra sobre el rumbo político de la isla y la seguridad en el Caribe.",
-    "contexto": "La intervención militar norteamericana en territorio cubano ha desatado una ola de ansiedad entre los ciudadanos de la isla y sus familiares en el extranjero. Historiadores y expertos en relaciones internacionales apuntan a que este episodio rompe con dinámicas anteriores y genera un clima de máxima imprevisibilidad respecto a la estabilidad del régimen y los derechos de la población.",
-    "cafe": "Cuando ocurren este tipo de crisis geopolíticas, los lazos familiares y el intercambio de información con el extranjero se vuelven vitales y frágiles a la vez. Atenta a: cómo evolucionen las tensiones militares y si se traducen en nuevas restricciones para viajar o enviar remesas.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "international",
+   "sec": "moda",
    "lang": "es",
-   "region": "europe",
-   "title": "Ursula von der Leyen: “La adhesión de Bulgaria a la UE le trae venjatas”",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRC1rbTVqcTktbGhPWWVwWG02RFhWNVBPamtkRFdJTzVRMDlySUVzYVpkNnFGbWxrdDcwQnVLdHpScFRuTDRWRGVPdnVoVlVraVFqOFBBNnZ3UFZLZDE0ZW9Xa3BwR1lvN1FxSGJZOV9hR0J6aGUzWnAyMWVMZlhZdXVlVV9jVzdtbGlHTkUxdkh5SDloQzljUzExOWVHNGwyR0hIZTJ3?oc=5",
-   "source": "БНР Новини",
-   "date": "2026-12-30T11:48:43+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "UE",
-   "id": "s43"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "us",
-   "title": "What reasons are US leaders giving for Cuba strike?",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · US & Canada",
-   "date": "2026-12-30T11:43:44+00:00",
+   "region": null,
+   "title": "Cortes de pelo 2027: las 6 tendencias que marcarán el año",
+   "summary": "Los estilistas capilares más relevantes del panorama nacional nos revelan las mayores tendencias. ¿Una constante? Todos son personalizables (y, por tanto, de lo más favorecedores)",
+   "link": "https://www.vogue.es/articulos/cortes-de-pelo-tendencias-2027",
+   "source": "Vogue España",
+   "date": "2026-12-30T12:45:25+00:00",
    "others": [
     {
-     "source": "BBC · Latin America",
-     "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-     "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
+     "source": "Vanidad",
+     "title": "El año de los primeros encuentros: los DEBUTS CREATIVOS que marcarán el 2027",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUERLQnZoWUlxdkZLY0lLMkhMNFlzcVlRX0xGNnp0VHdzS1hSM1RrSDdoU3lVQkNvNG44NGR4QTNaMldiMnU1cWhKbk1sd0IxY1ptVlNDUThnbm1xeWt4WTVLaDREOW1HRG4zTEZBOVB3YWRDb0dqd1B6Sk5BSXhjMG1JSkh3YlduNzZFM3RXR2lVUVEwbTdKTHNsbw?oc=5"
     }
    ],
    "score": 2,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8528/live/3b44cb10-029a-11f2-8bae-f330ea4b322a.jpg",
-   "id": "s44"
+   "image": "https://media.vogue.es/photos/6b250af3ed3319922e43bb39/master/pass/Paris%20str%20S23%202206.jpg",
+   "id": "s45"
   },
   {
    "sec": "moda",
    "lang": "es",
    "region": null,
-   "title": "Las 6 faldas midi de Zara, Mango y Massimo Dutti que son tendencias y que, como editora de moda, quiero en mi armario en 2027",
+   "title": "Acaba de llegar a Zara el corpiño de terciopelo azul que parece de alta costura y cuesta 50 euros",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHNVNkhSYV9UYnZHZThMSE1DYWl4eTZGbkFBTVNWc1A1cGVTRkZpaVphc2J2YTF2WU1YQVVYcnZicVR3OW1jek04aEpaY1RWUzRlUzVYdGg0TlhMWGRScTNBTzhib0VEU0x0d1JzM2RWWl9ORHQxX04zV19mY3FDNi1VS03SAYQBQVVfeXFMTTVXcngyVy04d3ZRcnU0V2dvODNaeF9oWEEzS0Z3QmNLZUxEYUhlZnBlSVlZaGRZclFsazl5TXl2Q0RrYlQ3SXpQa3F3VERyMXAxVW5ZMGgta3QtYjBOQUJxeGJCcU1JX2ktZ1R4d0dWTldQeTdEMGVPekdncUZPQkpuOTlj?oc=5",
-   "source": "Telva",
-   "date": "2026-12-30T06:44:18+00:00",
-   "others": [
-    {
-     "source": "InStyle",
-     "title": "Soy editora de moda y apuesto por estas 6 tendencias de bolsos para 2027",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uSUQ2V01mbkhsUTNhYkU3U1JKbnktVUZEZ3R0cy1NYThER2s2UzlxWTFlaFBHa0pLTnpzRDB2MExFTlB3cGhub18yS1hIUVhvVnk0NGthd0tua3FXVm5ETg?oc=5"
-    }
-   ],
-   "score": 2,
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTU5VeVBaM2FRMTZhY01VbmNzT0xFQXdEUlU1NWpxaXh5SHNMeDY4MzVhVERLcjRUNEZSNURfVGZ2Q05FRXY5a3A3WnBJSUVjQWQteWRtV0l0Wk1lUkNKUTJXdkZmUEQtMkpYNkFlaVBLVktMNGp1TlVvX09XYVRPZDdlVEZTOU1odDFxeEgyMmlUOEtVbGxvUl9jMzhWV3ZOanBPSmg4azFMbWxSUHNpQzJPaWFEN2tm?oc=5",
+   "source": "Harper's BAZAAR",
+   "date": "2026-12-30T13:06:34+00:00",
+   "others": [],
+   "score": 1,
    "image": "",
-   "id": "s45"
+   "id": "s46"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Paula Echevarría y su madre reaparecen juntas con looks a juego en marrón chocolate",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM1M3N3BLaHB4U3VaY2lUelAxUVk1QW1Pd3dsdFc1WlhIX01aRi0xVUhsUGhiQ194MVYyUk1nekJRY0xtNDFKb0tuTGtLZC1qR2g2ZHdGUDZJeUQ0b2toSEZLUEFvVl85aWN3WWIzM2lSWndiTDB1QmhaNTR3REduUzJOdjZSZUowRlZKZ1hqX3pvTkgxMzFpUGgwdHJtcHgteDctZ0xYSkF2T2hIVDdWaw?oc=5",
+   "source": "ELLE",
+   "date": "2026-12-30T12:35:04+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s47"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Los mejores restaurantes de Madrid (edición 2027)",
+   "summary": "El nuevo año trae consigo una infinidad de propuestas donde comer, beber y disfrutar del mejor ambiente de la capital",
+   "link": "https://www.vogue.es/living/galerias/mejores-restaurantes-madrid",
+   "source": "Vogue España",
+   "date": "2026-12-30T12:06:49+00:00",
+   "others": [],
+   "score": 1,
+   "image": "https://media.vogue.es/photos/6b34f30bc19c902d18e9b48b/master/pass/okJOT_Valeria_Sorolla_0074%20(1).jpg",
+   "id": "s48"
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "El top 6 del 2026: las colecciones que han elevado la moda a la categoría de arte",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRU1ycEhtVmNDcUM1X0M4SmRkcjI4aWNVOTlZbjhMN0RpLW45RS1KWEFpaU01MFN3OVVFcDB0dW9RR3pmWVgtZWZJSTZOblUwOTdiaUpzS1NYWEdLU2xhN3FtazdzaEZzblZ5UjdqOVI1YTk3em9SNVZJOEtGZnZETURpSDlRRjBxY3VUYTBOTkJFY1lMV2c?oc=5",
+   "source": "20 Minutos",
+   "date": "2026-12-30T12:06:22+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s49"
   },
   {
    "sec": "moda",
@@ -1157,62 +1329,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb3V4U2VLU0pzaFZOZUpzVUJGTUwxNFdNOFhRZkduSnR5UHh2YTJ2cHdCRGxySWhUZEx0M2dvS3FoYU9YeHJZS3lTdHgwVEs4cTZ2bWs3dlZoRVZ1NURSdHE5WTgzWGNrTW5BOE5EYVZIc3VlOVhfQ2lxQlZzQ3VQeks4ZTExNFZTVnA1d05jOVl5N1dkWmpsaXRuMTdEQ0pPcFBtS2o0cGw2dXpyMjJMdlp6MEY2MmJmNEtFMXVxQVQ?oc=5",
    "source": "Harper's BAZAAR",
    "date": "2026-12-30T11:45:53+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s46"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "Bella Hadid ha recuperado la prenda de abrigo que adoraban nuestras madres en los 2000",
-   "summary": "Una pieza que reinó en los armarios a principios de siglo y que ahora la modelo ha sabido hacer suya",
-   "link": "https://www.vogue.es/articulos/bella-hadid-poncho-abrigo-30-12-2026",
-   "source": "Vogue España",
-   "date": "2026-12-30T11:37:51+00:00",
-   "others": [],
-   "score": 1,
-   "image": "https://media.vogue.es/photos/6b34de9a1747d2f727d2f1ef/master/pass/983076648_1718492339831211_7052882943950483023_n.png",
-   "id": "s47"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "24 bolsos de ante en tendencia (y repletos de estilo) seleccionados por la editora de compras de Vogue",
-   "summary": "Los bolsos de ante son la pieza clave del 2026 por la que suspiran las que más saben de moda",
-   "link": "https://www.vogue.es/articulos/compras-tendencias-bolso-ante",
-   "source": "Vogue España",
-   "date": "2026-12-30T11:09:43+00:00",
-   "others": [],
-   "score": 1,
-   "image": "https://media.vogue.es/photos/68d64274606bcc0213f71224/master/pass/GettyImages-2173191840.jpg",
-   "id": "s48"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "Jesús Reyes, experto en moda: \"Para el look de Silvia Abril en las Campanadas apostaría por una silueta que definiera la cintura y permitiera libertad de movimiento, pero con un escote favorecedor\"",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPVnc1ZHIzdUlCNWVKOC1hZ25zSEJkZ0JUVS1mNUNEeUlLUXoyQ0NvV0lUQWlMVTlNWV9hYzltSXczaktzVVNqUk9ER2Z1UnQwUEl1ZXlmYXltS0ZxbElJaE51YTZnVXlVVldvbFUxWUdpbWllNVpHOEtNM0swS2F3MUVjMEo2bHR0cGJMMXJ5b3d0a3VCSjUwODZkQXotQUR4QWNtdkxhU25yMnA5cnB4N0xZX3Q0Vzl2Y2drOG1hVnJqYkZLOHA2RjQtMHZDWlcwbUhQeDZ3cmxzSG9BaWZDSFJJa0JOMlVrRFAwZVA2UUV0R3hvMFJGWEg2WUFOQjBxWENJbm5OSktEblk2MUxFQ1ZLSW5nV1ByWDZCbg?oc=5",
-   "source": "Semana",
-   "date": "2026-12-30T11:03:00+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s49"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "Isabel Preysler rescata el vestido de Etro que estrenó hace 11 años para una cena con amigas en Madrid",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2FGQVFTVHl5akU2blFtX2k0RHAtckhrZU9NVUp6U1FlNVNPLVhqZS1zWU9fWnBxUEY1R01xbE9nRW5HSV9uWlMyTjluRTlQbWYwb2tsbk1ST194RDZrckRIYXYtTldHbnVISDNtd1JGaWlUQl9QMy1rcVNGQUpvSlR3WkxpS25PWU5ZYUZiOVJyUG9VVEZvQlR1VzZqZTlsdnlPczYySGMxRGJ0bWVvT3loQnBSTHNZNlBQX3JuNS1OX1dIWDd3ZDZMbjhHYWwybDU2YzNRRFc4MWItcnNLeGNYeTlZRGxXMGM4atIBgAJBVV95cUxQWEhJYVNqdnV1Z0RqWlNKeDFwRS01VXBoV2M3UVg4Y2JudmIyeHlWak12ZHB1Q2FWdGxsVFZlNGdPbFZYNW1udW5LMWVMWHFlSXdNRGdtYUhicmtFUk5VWklzR0Q4cXYta2kzTEg4cTlQR3h0dGZ2RXN1NDV2SVRYZ3g2NDIyME0zYlo1aldGRm5RZW9kblF2NDdBZllacVdJc0ZuNE1xa3R3SnRsanE4Vk9nalA0UEpKd2hhRmdUY0toMmx2TWl0dGhhS3dIdG9nX01DVUhjOUhkcjFUbzN3dG9ndEdRMFEyY2FZamdWYi01LXFicGtzLUlKbEdwYXgy?oc=5",
-   "source": "La Razón",
-   "date": "2026-12-30T11:00:13+00:00",
    "others": [],
    "score": 1,
    "image": "",
@@ -1229,19 +1345,11 @@
    "size": "m"
   },
   {
-   "id": "s22",
+   "id": "s33",
    "size": "m"
   },
   {
-   "id": "s33",
-   "size": "s"
-  },
-  {
    "id": "s34",
-   "size": "s"
-  },
-  {
-   "id": "s23",
    "size": "s"
   },
   {
@@ -1250,6 +1358,14 @@
   },
   {
    "id": "s12",
+   "size": "s"
+  },
+  {
+   "id": "s1",
+   "size": "s"
+  },
+  {
+   "id": "s2",
    "size": "s"
   }
  ],
@@ -1297,7 +1413,7 @@
   {
    "name": "Google Noticias · España",
    "ok": true,
-   "items": 36
+   "items": 35
   },
   {
    "name": "Google Noticias · Economía",
@@ -1312,7 +1428,7 @@
   {
    "name": "Google Noticias · Moda",
    "ok": true,
-   "items": 24
+   "items": 22
   },
   {
    "name": "El País",
@@ -1327,12 +1443,12 @@
   {
    "name": "El Mundo",
    "ok": true,
-   "items": 22
+   "items": 20
   },
   {
    "name": "El Mundo · Economía",
    "ok": true,
-   "items": 17
+   "items": 14
   },
   {
    "name": "elDiario.es",
@@ -1347,12 +1463,12 @@
   {
    "name": "ABC",
    "ok": true,
-   "items": 19
+   "items": 20
   },
   {
    "name": "20minutos",
    "ok": true,
-   "items": 33
+   "items": 30
   },
   {
    "name": "Expansión",
@@ -1362,7 +1478,7 @@
   {
    "name": "Cinco Días",
    "ok": true,
-   "items": 24
+   "items": 25
   },
   {
    "name": "BBC · Europe",
@@ -1372,7 +1488,7 @@
   {
    "name": "BBC · US & Canada",
    "ok": true,
-   "items": 16
+   "items": 14
   },
   {
    "name": "BBC · Asia",
@@ -1387,22 +1503,22 @@
   {
    "name": "BBC · Middle East",
    "ok": true,
-   "items": 0
+   "items": 1
   },
   {
    "name": "BBC · Africa",
    "ok": true,
-   "items": 4
+   "items": 6
   },
   {
    "name": "The Guardian · World",
    "ok": true,
-   "items": 21
+   "items": 22
   },
   {
    "name": "Al Jazeera",
    "ok": true,
-   "items": 21
+   "items": 20
   },
   {
    "name": "NPR · World",
@@ -1422,7 +1538,7 @@
   {
    "name": "Vogue España",
    "ok": true,
-   "items": 24
+   "items": 25
   },
   {
    "name": "The Guardian · Fashion",
@@ -1432,7 +1548,7 @@
   {
    "name": "El País · Internacional",
    "ok": true,
-   "items": 16
+   "items": 17
   },
   {
    "name": "The Guardian · Business",
@@ -1447,7 +1563,7 @@
   {
    "name": "The Economist · Finance & economics",
    "ok": true,
-   "items": 1
+   "items": 4
   },
   {
    "name": "NPR · Business",
@@ -1477,7 +1593,7 @@
   {
    "name": "BBC · Politics",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "name": "El País · Política",
@@ -1496,8 +1612,8 @@
   },
   {
    "name": "Google Noticias · Reserva Federal",
-   "ok": true,
-   "items": 4
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Google Noticias · FMI",
