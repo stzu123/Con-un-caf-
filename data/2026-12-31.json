@@ -1,11 +1,73 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T12:16+00:00",
- "headline": "El BCE celebra con representación visual los 25 años del euro en efectivo",
- "headline_sec": "economia",
- "sources_ok": 45,
+ "generated_at": "2026-12-31T13:29+00:00",
+ "headline": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+ "headline_sec": "politica",
+ "sources_ok": 44,
  "sources_total": 49,
  "stories": [
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Adif limita a 120 km/h un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
+   "summary": "Se trata de una Limitación Temporal de Velocidad (LTV) que afecta a un tramo en Ciudad Real donde se llevarán a cabo trabajos de mantenimiento. Claves de los descuentos al transporte y de los abonos para viajeros habituales en 2027 Adif ha limitado la velocidad a 120 kilómetros por hora (km/h) en un tramo de 20 kilómetros (km) en la línea de alta velocidad…",
+   "link": "https://www.eldiario.es/economia/adif-limita-velocidad-120-km-h-20-kilometros-linea-alta-velocidad-madrid-andalucia_1_13768193.html",
+   "source": "elDiario.es",
+   "date": "2026-12-31T13:05:52+01:00",
+   "others": [
+    {
+     "source": "20minutos",
+     "title": "Adif limita a 120 km/h la velocidad de los trenes de Alta Velocidad en un tramo de 20 kilómetros de la línea Madrid-Sevilla",
+     "link": "https://www.20minutos.es/nacional/adif-limita-120-km-h-velocidad-los-trenes-alta-velocidad-un-tramo-20-kilometros-linea-madrid-sevilla_7079479_0.html"
+    },
+    {
+     "source": "El Mundo · Economía",
+     "title": "Adif limita la velocidad a 120 km/h en un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
+     "link": "https://www.elmundo.es/economia/2026/12/31/6b36396021efa00e778b4599.html"
+    }
+   ],
+   "score": 3,
+   "image": "https://static.eldiario.es/clip/2208b3d7-6820-4f4b-bf3f-320ef5c6a401_16-9-discover-aspect-ratio_default_0.jpg",
+   "more": [
+    "La retención influye entre el punto kilométrico 163 y 183 por vía dos, entre el municipio de Malagón y la comarca del Campo de Calatrava, dirección Madrid Leer"
+   ],
+   "id": "s1",
+   "ai": {
+    "esencial": "Adif ha limitado la velocidad a 120 km/h en un tramo de 20 kilómetros en Ciudad Real debido a trabajos de mantenimiento nocturnos.",
+    "porque": "La medida busca garantizar la seguridad tras el reciente restablecimiento de la línea, condicionado por reparaciones en la vía y los sistemas de señalización.",
+    "contexto": "La restricción afecta al trayecto entre Malagón y el Campo de Calatrava, en dirección a Madrid, y se aplica exclusivamente en vía dos. La operadora ferroviaria ha reducido paulatinamente la limitación inicial desde los 25 km afectados tras las obras acometidas. Esta línea recuperó la normalidad comercial hace apenas dos semanas, tras el grave siniestro ferroviario ocurrido en el municipio toledano de Urda el pasado mes de octubre.",
+    "cafe": "Si viajas en AVE entre Andalucía y la capital, ten en cuenta posibles ligeros desajustes en los horarios mientras continúan las labores nocturnas en la vía. Atenta a: futuros comunicados de Adif sobre la retirada definitiva de la limitación temporal de velocidad.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Absuelto un joven que con 18 años tuvo sexo con una menor, de 12, por la cláusula de Romeo y Julieta",
+   "summary": "La condena a este joven fue parte de un caso de mayor alcance, con otros condenados por lo sucedido en el verano de 2021 Leer",
+   "link": "https://www.elmundo.es/espana/2026/12/31/6b360ccae9cf4a120d8b457a.html",
+   "source": "El Mundo",
+   "date": "2026-12-31T13:49:21+01:00",
+   "others": [
+    {
+     "source": "20minutos",
+     "title": "El Supremo aplica la cláusula 'Romeo y Julieta' y absuelve a un joven que con 18 años tuvo sexo con una menor de 12 años",
+     "link": "https://www.20minutos.es/andalucia/cadiz/supremo-aplica-clausula-romeo-julieta-absuelve-un-joven-que-con-18-anos-tuvo-sexo-con-una-menor-12_7079495_0.html"
+    }
+   ],
+   "score": 2,
+   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2024/12/20/17347160584646.jpg",
+   "id": "s2",
+   "ai": {
+    "esencial": "El Tribunal Supremo rechaza el recurso de la Fiscalía y confirma la decisión del tribunal andaluz que anuló una condena inicial de diez años.",
+    "porque": "La resolución sienta un precedente delicado sobre hasta dónde pueden los jueces eximir de responsabilidad penal a adultos jóvenes cuando aprecian un desarrollo similar con menores en contextos de riesgo.",
+    "contexto": "La causa se remonta al verano de 2021, cuando la niña, junto a dos adolescentes de 15 años, acudía a quedadas con varios adultos que les suministraban alcohol y cocaína. Por aquellos hechos fueron condenados tres hombres: uno de 45 años a 14 años de prisión por pagar hoteles, darles droga y realizar tocamientos; otro a ocho años por violar a una joven ebria y drogada; y un tercero a dos años. Aunque las tres víctimas necesitaron desintoxicarse y sufrieron secuelas psíquicas, la chica declaró estar enamorada del acusado, cuya defensa invocó la eximente prevista cuando hay cercanía en edad y madurez.",
+    "cafe": "En España la edad de consentimiento sexual está fijada en los 16 años, por lo que mantener relaciones con alguien más joven es delito aunque no haya violencia. La excepción legal aplicada nació para no criminalizar noviazgos entre adolescentes de edades próximas —como 15 y 17 años—, pero deja en manos de los jueces decidir cuándo existe simetría emocional, un margen muy cuestionado ante una brecha de seis años en plena pubertad. Atenta a: si el debate lleva a plantear límites numéricos exactos en el Código Penal.",
+    "v": 2
+   }
+  },
   {
    "sec": "espana",
    "lang": "es",
@@ -24,7 +86,14 @@
    ],
    "score": 2,
    "image": "https://static.eldiario.es/clip/b1c8d22e-5354-40df-b92e-b87fe1f3e5e7_16-9-discover-aspect-ratio_default_0.jpg",
-   "id": "s1"
+   "id": "s3",
+   "ai": {
+    "esencial": "La Sala de lo Penal desestima el recurso de casación y ratifica la decisión del tribunal andaluz que anuló una pena inicial de diez años.",
+    "porque": "El criterio judicial consolida la regla de resolver cualquier duda razonable a favor del acusado, aunque esto implique exculpar relaciones con menores en entornos de consumo de drogas.",
+    "contexto": "La Audiencia Provincial de Cádiz condenó primero al procesado, pero la instancia superior autonómica le aplicó la cláusula de Romeo y Julieta del Código Penal, que exime de delito los actos consentidos con menores de 16 años si hay cercanía vital. La Fiscalía recurrió alegando que faltaba analizar el desarrollo psicológico del chico para medir la asimetría real entre ambos. Sin embargo, los magistrados validaron que en aquel verano de 2021 hubo una relación estable, sin presiones ni amenazas, pese a darse en fiestas con alcohol y cocaína organizadas por un adulto de 45 años, y confirmaron las penas a otros tres implicados.",
+    "cafe": "Para entender el desenlace, conviene recordar que la casación no repite el juicio desde cero: solo revisa si la sentencia previa interpretó bien la norma y justificó sus argumentos. Al dejar la ley conceptos abiertos sin fijar una diferencia máxima de años, los tribunales conservan margen interpretativo cuando no ven acreditada la desigualdad entre las partes. Atenta a: si colectivos jurídicos o grupos parlamentarios impulsan una reforma para fijar topes numéricos exactos en estas exenciones.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
@@ -44,7 +113,14 @@
    ],
    "score": 2,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986594768926.jpg",
-   "id": "s2"
+   "id": "s4",
+   "ai": {
+    "esencial": "Gerardo Iracheta defiende la precisión de los sondeos del 29 de noviembre, con apenas 0,34 puntos de error, en pleno relevo en La Moncloa.",
+    "porque": "Tras una campaña marcada por la desconfianza hacia las encuestas, este balance busca rehabilitar la credibilidad estadística para interpretar el fin de ocho años y medio de gobiernos progresistas.",
+    "contexto": "El texto se publica en pleno traspaso de poderes hacia lo que apunta a ser el primer Ejecutivo estatal de coalición en el espectro de la derecha. Según el articulista, este vuelco ratifica la tendencia iniciada en las autonómicas de 2023 y responde al peso creciente de la inmigración, la inflación y la vivienda. Aunque la participación del pasado mes superó en dos o tres puntos lo esperado —marcando el mayor registro desde 1982—, esa movilización masiva aceleró el cambio de mayorías en lugar de beneficiar a la izquierda, desmontando una creencia habitual en España.",
+    "cafe": "Para entender este debate técnico, conviene saber que los demoscópicos distinguen entre el voto directo y la llamada «cocina», que estima el comportamiento de quienes ocultan su papeleta o dudan hasta el último día. Más allá de los porcentajes, el arranque de 2027 trae un estreno de ciclo que reorientará becas, impuestos o regulación laboral al iniciar legislatura. Atenta a: los estudios poselectorales que detallarán el comportamiento por franjas de edad y los primeros decretos del nuevo Consejo de Ministros.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
@@ -67,7 +143,98 @@
    "more": [
     "Desde ámbitos de Inteligencia y policiales se ha repetido hasta la saciedad que Rabat utiliza como poder blando, y a veces no tan blando, su condición de zona de paso de la migración africana Leer"
    ],
-   "id": "s3"
+   "id": "s5",
+   "ai": {
+    "esencial": "La juez María Tardón reúne grabaciones de 18 mandos alauíes y testimonios protegidos sobre una posible acción coordinada en Ceuta.",
+    "porque": "Se dirimen posibles responsabilidades penales —hoy centradas en dos cargos españoles— y si Rabat utiliza el control migratorio como presión política pese a las ayudas financieras europeas.",
+    "contexto": "El episodio ocurrió los días 30 y 31 de julio y ha dividido a los propios servicios de seguridad nacionales. Mientras el Centro Nacional de Inmigración y Fronteras sostiene que existió un plan por encima de los cuerpos policiales —con agentes de paisano dando órdenes comunes—, el CNI y la Guardia Civil niegan que hubiera impulso político. Desde Inteligencia se advierte desde hace años de que la zona de paso africana se emplea como poder blando pese a la sintonía con Moncloa. Aunque el Ejecutivo ya da por superada la emergencia aguda, la ciudad autónoma acoge aún a 11.000 migrantes y no ha logrado devolver a ningún menor.",
+    "cafe": "Para entender este embrollo conviene mirar la pieza jurídica: aunque la vigilancia se delega en un tercer país, la Audiencia Nacional apenas tiene margen para juzgar a autoridades extranjeras y suele centrar el tiro en la gestión propia por acción u omisión. A pie de calle, esa parálisis supone derechos en suspenso —con miles de personas ocultas en bosques, acantilados y pisos-patera— y la exigencia local de un plan estatal con incentivos fiscales. Atenta a: si las diligencias suman nuevos nombres a la causa o reactivan la tensión diplomática.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Un 'influencer' demuestra la verdad de los cursos para ser millonario: \"Viven su mejor vida mientras sus víctimas lo pagan\"",
+   "summary": "Kappah aseguró que los estafadores fingen una vida llena de lujos a pesar de que la realidad es muy diferente.",
+   "link": "https://www.20minutos.es/gente/un-influencer-demuestra-verdad-los-cursos-para-ser-millonario-viven-su-mejor-vida-mientras-sus-victimas-pagan_7079490_0.html",
+   "source": "20minutos",
+   "date": "2026-12-31T13:59:24+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b364a603e8072-62117493.png",
+   "id": "s6",
+   "ai": {
+    "esencial": "El creador de contenido Kappah demostró en TikTok y YouTube que montar una vida falsa en Dubái cuesta menos de 8.000 euros.",
+    "porque": "Detrás de esa escenografía aparente, quienes compran estas formaciones acumulan deudas durante años tras perder sus ahorros, llegando en los casos más graves a plantearse el suicidio por la desesperación económica.",
+    "contexto": "La proliferación de supuestos mentores financieros en redes sociales ha popularizado un catálogo estandarizado de ostentación para captar seguidores. Durante su experimento, el protagonista alquiló deportivos y mansiones y compartió un yate entre ocho personas por menos de cien euros por cabeza, señalando que proporcionalmente su mayor gasto fue broncearse varias veces para encarnar el estereotipo. Desde que anunció que destaparía estas tácticas, recibe decenas de correos diarios de personas atrapadas en el engaño. Para dar voz a estos testimonios y desgranar las tarifas reales de los programas, ha estrenado la serie «Eskappah de la Matrix».",
+    "cafe": "A los veintiún años, con alquileres altos y primeros sueldos ajustados, los algoritmos multiplican los reclamos que prometen independencia financiera rápida sin pasar por un empleo convencional. Conviene recordar que contratar un decorado lujoso durante unas horas resulta asequible si se reparte entre varios, y que exhibir coches o viajes suele ser una inversión publicitaria para vender enseñanza no reglada, nunca la garantía de un método real. Atenta a: si las autoridades de consumo o las propias plataformas digitales endurecen las medidas contra la publicidad engañosa y si los afectados impulsan denuncias colectivas.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "El Córdoba CF y un 2026 de altibajos para alimentar el sueño del ascenso a Primera División",
+   "summary": "Hacía tiempo que el cordobesismo no se permitía el lujo de hacer cuentas para saber qué necesitaba su equipo para disputar un play off de ascenso a Primera División . Una ilusión que apareció a comienzos de 2026, que se desvaneció cuando menos se esperaba y que volvió a instalarse en El Arcángel cuando el año comenzaba a tocar a su fin.Por el camino, el…",
+   "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-2026-altibajos-alimentar-sueno-ascenso-primera-20261231223527-nts.html",
+   "source": "ABC",
+   "date": "2026-12-31T13:56:02+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/01/cordobacf-celebracion-girona-RGejclPIiIs5nKkFq7jOr8O-1200x840@diario_abc.jpg",
+   "id": "s7",
+   "ai": {
+    "esencial": "El club andaluz encara el cambio de año mirando al play off con Iván Ania en el banquillo, aunque su continuidad sigue abierta.",
+    "porque": "Está en juego consolidar un proyecto deportivo capaz de devolver a la entidad a la élite tras una temporada anterior en la que se quedó a las puertas, además de acertar con los refuerzos invernales.",
+    "contexto": "El 1 de enero, la institución anunció la renovación de su entrenador hasta junio de 2027 para encadenar cuatro campañas en El Arcángel. Tras ganar al Burgos y remontar en Huesca, Carlos Isaac pagó su cláusula para marcharse junto a Jan Salas, llegando Trilli, Mikel Goti y Diego Percan. Triunfos ante Las Palmas, Valladolid y Leganés acercaron la promoción, pero las derrotas frente a Almería y Ceuta relegaron al cuadro a la novena plaza con 61 puntos. Luego encadenó tropiezos ante Andorra, Racing de Santander, Real Sociedad B y Burgos, una crisis profunda en la que la directiva ratificó al técnico para reconstruir la plantilla.",
+    "cafe": "En la categoría de plata, la tabla es tan estrecha que pasar de la zona media a luchar por subir depende de rachas muy cortas. La apertura de la ventana de fichajes ofrece un margen clave para ajustar piezas —ahora con la mirada puesta en la medular— antes de afrontar el tramo decisivo del campeonato, donde cada desliz penaliza el doble. Atenta a: qué incorporaciones concreta la dirección deportiva en las próximas semanas y si el rendimiento del equipo despeja la incógnita sobre la dirección técnica del siguiente curso.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "Gominolas por uvas, terrazas llenas y brindis entre amigos: así despide Córdoba el último día del 2026",
+   "summary": "Aunque en Córdoba todavía no tiene el arraigo que en los últimos años ha logrado la 'Tardebuena', el buen tiempo del 31 de diciembre animó a numerosos cordobeses a echarse a la calle para disfrutar de una 'Tardevieja' en la que los más pequeños se convirtieron en los grandes protagonistas . Desde la emblemática plaza de las Tendillas, fueron los primeros en…",
+   "link": "https://www.abc.es/espana/andalucia/cordoba/gominolas-uvas-terrazas-llenas-brindis-amigos-despide-20261231132313-nts.html",
+   "source": "ABC",
+   "date": "2026-12-31T13:42:31+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/PRECAMPANADASCOR-17-RjwXbObH6aA6yB7PuDMtlxO-1200x840@diario_abc.jpg",
+   "id": "s8",
+   "ai": {
+    "esencial": "La plaza de las Tendillas adelantó doce horas el paso a 2027 con unas campanadas infantiles al mediodía que reunieron a familias y niños.",
+    "porque": "Esta fórmula permite que los más pequeños participen en una tradición que suele pillarles dormidos, al tiempo que consolida la «Tardevieja» como un nuevo motor de ocio diurno y consumo en la hostelería local.",
+    "contexto": "Aunque la celebración matinal de fin de año todavía no iguala el arraigo que ha ganado la «Tardebuena» en la capital andaluza, la jornada arrancó a las diez de la mañana con un parque gratuito de castillos hinchables hasta la una y media. Tras el repique simbólico, a las doce y cuarto tomó el relevo la compañía Acuario Teatro con una obra participativa centrada en el valor del trabajo en equipo. Pese a que la mañana amaneció con niebla y amenaza de lluvia, la tímida aparición del sol animó al público a llenar las calles céntricas de forma espontánea antes de las cenas nocturnas.",
+    "cafe": "El auge del tardeo ha cambiado la forma de vivir estas fechas en muchas ciudades españolas: quedar al filo de la tarde permite alargar la reunión con amigos sin esperar a la madrugada y compatibilizarlo con los planes en casa. A la vez, los ayuntamientos adaptan sus agendas para incluir actividades gratuitas dirigidas a la infancia, convirtiendo el centro urbano en un punto de encuentro intergeneracional. Atenta a: si esta cita logra equipararse en próximos calendarios a Nochebuena y qué balance de afluencia presentan los locales tras el cierre navideño.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "espana",
+   "lang": "es",
+   "region": null,
+   "title": "La última compra a contrarreloj y mirando el bolsillo en la mañana de Nochevieja: \"La broma sale por un pico y parte del otro\"",
+   "summary": "Los clientes del mercado de Santa María de la Cabeza ajustan las cantidades y cambian sus menús para Nochevieja ante la subida de los precios y la falta de algunos productos.",
+   "link": "https://www.20minutos.es/nacional/contrarreloj-mirando-bolsillo-ultima-compra-ano-para-nochevieja-broma-ha-salido-por-un-pico-parte-otro_7079469_0.html",
+   "source": "20minutos",
+   "date": "2026-12-31T13:30:14+01:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s9",
+   "ai": {
+    "esencial": "Los alimentos típicos navideños han subido un 8,7% en el último año según la OCU, forzando cambios de menú y recortes entre los compradores.",
+    "porque": "La escalada penaliza especialmente a quienes cobran a final de mes y no pueden adelantar las compras: pierden acceso a existencias más baratas y acaban gastando más de 300 euros por una cena familiar.",
+    "contexto": "En el mercado de Santa María de la Cabeza, en el distrito madrileño de Arganzuela, muchos clientes combinaron el cálculo presupuestario con la escasez de género. Georgina Caopois, de 54 años y residente en España desde hace más de tres décadas, no pudo acudir hasta cobrar su nómina esa misma mañana; al llegar ya no quedaba cochinillo, descartó el cordero por su coste y optó por cerdo cuando ya acumulaba casi 200 euros en el carro. Otros ciudadanos, como Carmen, de 60 años, constataron la subida respecto a la semana anterior, aunque mantuvieron su propuesta habitual con solomillo, gambas y langostinos.",
+    "cafe": "Aunque compartas piso y no organices grandes banquetes, la dinámica de precios de diciembre muestra cómo funciona la economía doméstica cuando no hay margen para anticiparse: si dependes de la fecha en que entra la beca o el sueldo, acudes al súper justo cuando la demanda dispara las tarifas y quedan menos opciones asequibles. Además, los artículos de mesa festiva reflejan aumentos muy superiores a la media general. Atenta a: la evolución del coste de los frescos tras el fin de las fiestas y si la cuesta de enero modera los importes de carne y marisco.",
+    "v": 2
+   }
   },
   {
    "sec": "espana",
@@ -77,95 +244,59 @@
    "summary": "Con tres golpes de martillo y un giro de llave, el arzobispo de Santiago, Francisco José Prieto, ha abierto este jueves la Puerta Santa de la Catedral compostelana, dando comienzo al Año Santo de 2027. Una celebración para la que el Papa León XIV ha pedido a la Iglesia gallega que permanezca abierta a recibir a cuantos «con fe o sin ella se acercan al…",
    "link": "https://www.abc.es/espana/galicia/puerta-santa-20261231125642-nt.html",
    "source": "ABC",
-   "date": "2026-12-31T13:03:04+01:00",
+   "date": "2026-12-31T13:29:30+01:00",
    "others": [],
    "score": 1,
    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/1522230909-Rn7Ts3UJBaTZ7r4UMZyK3JI-1200x840@diario_abc.jpg",
-   "id": "s4"
+   "id": "s10",
+   "ai": {
+    "esencial": "El arzobispo Francisco José Prieto abrió este jueves la Puerta Santa de la Catedral de Santiago para inaugurar el Año Santo 2027.",
+    "porque": "Arrancan doce meses de celebración jubilar llamados a atraer a miles de visitantes con o sin motivación religiosa, cuyo alcance internacional se multiplicaría si finalmente se confirma la presencia papal en Galicia.",
+    "contexto": "El rito comenzó con tres golpes de martillo y un giro de llave sobre el acceso catedralicio. Minutos antes, en la plaza de la Quintana, el vicario general José Andrés Fernández Farto dio lectura a la misiva pontificia, donde el Papa recurrió a la etimología tradicional de «campo de estrellas» para equiparar a los caminantes con el firmamento. También pidió a los sacerdotes dedicar tiempo al sacramento de la reconciliación y recordó su visita apostólica a España del pasado junio. Pese a que el prelado compostelano le invitó en el Vaticano en agosto de 2025, la carta omitió cualquier anuncio sobre su regreso.",
+    "cafe": "Si tienes en mente hacer el Camino de Santiago, conviene saber que este calendario especial solo se activa cuando el 25 de julio cae en domingo, lo que multiplica la afluencia respecto a un curso normal. Eso implica mayor competencia por plazas en albergues, tarifas más exigentes en alojamientos y una agenda cultural reforzada de enero a diciembre. Atenta a: si la Santa Sede confirma la agenda del Pontífice para esta cita y cómo evolucionan las reservas en las distintas rutas de cara al verano.",
+    "v": 2
+   }
   },
   {
-   "sec": "espana",
+   "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "Nochevieja y Año Nuevo llegan con mucho frío, nevadas y olas de hasta 8 metros en el norte",
-   "summary": "Eric, la quinta borrasca de gran impacto de la temporada, influirá en el clima general de los próximos días, especialmente durante el viernes, cuando se intensificarán los vientos y continuará el temporal marítimo Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/31/6b363cfbfc6c8310238b4587.html",
-   "source": "El Mundo",
-   "date": "2026-12-31T12:37:41+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987169819167.jpg",
-   "id": "s5"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "El Córdoba CF ficha a Dani Herrera y negocia su cesión a un equipo de Primera Federación",
-   "summary": "El Córdoba CF ha formalizado la incorporación del joven delantero Daniel Herrera Sánchez, que firma con la entidad blanquiverde para las próximas dos temporadas. Sin embargo, su estreno con la elástica cordobesista tendrá que esperar. Tal y como ha podido saber ABC, e l futbolista saldrá cedido a un equipo de Primera Federación con el que el club mantiene…",
-   "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-ficha-dani-herrera-negocia-cesion-equipo-20261231122517-nts.html",
-   "source": "ABC",
-   "date": "2026-12-31T12:25:17+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/WhatsApp%20Image%202026-12-31%20at%2012.05.32-RgJjlMz4RmH9eEMqI5HXCxM-1200x840@diario_abc.jpeg",
-   "id": "s6"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "El peaje de las autopistas concesionadas sube entre 4,54% y 5,67% en 2027 y las de gestión estatal, un 2%",
-   "summary": "El encarecimiento se debe a la inflación, a pesar de que 2027 será el primer año en el que se dejará de repercutir el pago por la limitación de la subida de los peajes al 4% que se acordó en 2022 como consecuencia de otra crisis inflacionaria, entones por la guerra de Ucrania.",
-   "link": "https://www.20minutos.es/nacional/peaje-las-autopistas-concesionadas-sube-entre-4-54-5-67-2027-las-gestion-estatal-un-2_7079446_0.html",
-   "source": "20minutos",
-   "date": "2026-12-31T12:19:32+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/07/21/peaje-de-la-ap-9.jpeg",
-   "id": "s7"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "La mujer culpa al piloto de la muerte de su marido y su hijo: \"Puso en marcha la lancha y no volvió\"",
-   "summary": "Maria Clara Coutinho ha emitido un comunicado en el que relata su versión de lo ocurrido en el trágico accidente en el que perdieron la vida el portero del Santos y el hijo que ambos tenían en común, de 11 meses.",
-   "link": "https://www.20minutos.es/deportes/futbol/mujer-diogenes-culpa-piloto-ya-detenido-muerte-su-marido-su-hijo-puso-marcha-lancha-no-volvio_7079420_0.html",
-   "source": "20minutos",
-   "date": "2026-12-31T12:11:44+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/31/6b362bd02eab18-98886185.r_d.1410-842.jpeg",
-   "id": "s8"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "El mejor castillo de España está en un pueblo de Andalucía: acaba de entrar en el 'top 25' mundial",
-   "summary": "La majestuosa Fortaleza de la Mota en la localidad jiennense de Alcalá la Real pone a Jaén en la cabeza del ranking de los mejores castillos y fortalezas del mundo elaborado por Worldworthy para 2026. El conjunto monumental ocupa el primer puesto de la clasificación en España y el número 25 del mundo, por delante de todos los castillos y fortalezas…",
-   "link": "https://www.abc.es/espana/andalucia/jaen/fortaleza-mota-situa-jaen-cabeza-ranking-worldworthy-20261231115038-nts.html",
-   "source": "ABC",
-   "date": "2026-12-31T12:00:04+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/fortaleza-la-mota-R5ugLdUT0yKysTaVPhI7TjM-1200x840@diario_abc.png",
-   "id": "s9"
-  },
-  {
-   "sec": "espana",
-   "lang": "es",
-   "region": null,
-   "title": "Castilla-La Mancha financiará 1.700 asesoramientos especializados a agricultores y ganaderos",
-   "summary": "El Gobierno de Castilla-La Mancha prevé financiar alrededor de 1.700 asesoramientos a explotaciones agrícolas y ganaderas de la región a través de una nueva convocatoria de ayudas dotada con 1,2 millones de euros, dirigida a las entidades que prestan estos servicios a los profesionales del campo.La convocatoria, publicada el pasado martes en el Diario…",
-   "link": "https://www.abc.es/espana/castilla-la-mancha/castillala-mancha-financiara-1700-asesoramientos-especializados-agricultores-20261231114955-nt.html",
-   "source": "ABC",
-   "date": "2026-12-31T11:52:42+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/AYUDAS%20ASESORAMIENTO%205-RFZbsFwWsGabHIc1CI4qWhL-1200x840@diario_abc.jpg",
-   "id": "s10"
+   "title": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+   "summary": "El BNG considera que es una \"escenificación propagandística\" y los republicanos lamentan, además, la exclusión de EH Bildu de las reuniones Feijóo aprovecha las fiestas para acelerar la negociación bajo el radar con Vox e intenta sumar a algún partido más El PSOE acudirá a la ronda de contactos convocada por el candidato a la investidura, Alberto Núñez…",
+   "link": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+   "source": "elDiario.es",
+   "date": "2026-12-31T13:23:34+01:00",
+   "others": [
+    {
+     "source": "20minutos",
+     "title": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
+     "link": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html"
+    },
+    {
+     "source": "La Vanguardia",
+     "title": "BNG y ERC no acudirán a la cita con Feijóo antes de la investidura",
+     "link": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html"
+    },
+    {
+     "source": "20minutos",
+     "title": "ERC, BNG y Compromís no irán a la ronda de Feijóo y Rufián critica que se excluya a Bildu: \"Mal empiezan\"",
+     "link": "https://www.20minutos.es/nacional/rufian-critica-que-bildu-no-forme-parte-ronda-contactos-feijoo-afirma-que-erc-tampoco-ira-mal-empiezan_7079476_0.html"
+    }
+   ],
+   "score": 4,
+   "image": "https://static.eldiario.es/clip/04e8c6ad-0983-433c-87b9-09628e64177f_16-9-discover-aspect-ratio_default_0_x1023y429.jpg",
+   "more": [
+    "Las reuniones empezarán a partir del jueves de la próxima semana, cinco días antes de la celebración del pleno de investidura",
+    "Ni Compromís ni el BNG acudirán tampoco a la reunión convocada por el PP porque no desean ser parte de una \"escenificación propagandística\"."
+   ],
+   "id": "s11",
+   "ai": {
+    "esencial": "Francina Armengol representará a los socialistas el 7 de enero, mientras los nacionalistas gallegos y catalanes rechazan participar por considerarlo un acto de propaganda.",
+    "porque": "El aspirante busca proyectar una imagen de diálogo institucional y presionar a otras fuerzas políticas mientras afianza los apoyos necesarios para sacar adelante su investidura en el Congreso.",
+    "contexto": "Las conversaciones arrancan cinco días antes del debate parlamentario, con la exclusión deliberada de EH Bildu, motivo central esgrimido por los republicanos para ausentarse al compartir estrategia con la formación abertzale. El Bloque Nacionalista Galego censura además los intentos de vetar la lengua gallega en la Cámara Baja y acusa a los populares de asumir la agenda reaccionaria de la ultraderecha. Por su parte, la dirección socialista cuestiona los temas a tratar ante la falta de detalles sobre el programa que se negocia paralelamente con Vox en plenas fechas navideñas.",
+    "cafe": "Estas reuniones previas a una investidura suelen ser puro trámite de cara a la galería cuando los números ya están perfilados, pero marcan el tono de convivencia que habrá en el Parlamento durante los próximos años en temas como becas o vivienda. Aunque parezca un baile protocolario lejano, fija qué alianzas influirán en las leyes que te afecten el resto de tu carrera. Atenta a: los posibles contactos discretos con otras minorías y a si el candidato revela las concesiones acordadas con sus socios.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -194,7 +325,7 @@
     "En una carta a las bases socialistas, la presidenta de la gestora pide defender el legado de Sánchez “con la cabeza alta”",
     "La presidenta del Congreso da a entender que eliminará los “pinganillos” de la Cámara y la dirigente socialista avisa de un “error de calado” que “puede radicalizar mucho”"
    ],
-   "id": "s11",
+   "id": "s12",
    "ai": {
     "esencial": "Francina Armengol convocará a los líderes territoriales del PSOE para fijar el calendario de sucesión tras la investidura de Alberto Núñez Feijóo.",
     "porque": "Condiciona la estabilidad interna del partido y su capacidad para reorganizarse como principal fuerza de oposición al nuevo Ejecutivo.",
@@ -229,7 +360,7 @@
    "more": [
     "El presidente en funciones ya visitó en 2019 y 2021 el cementerio francés donde el presidente de la Segunda República fue enterrado en el exilio"
    ],
-   "id": "s12",
+   "id": "s13",
    "ai": {
     "esencial": "El jefe del Ejecutivo se ha desplazado en un Falcon de la Fuerza Aérea hasta Montauban junto al ministro Ángel Víctor Torres.",
     "porque": "La visita escenifica un choque directo sobre la memoria histórica ante el firme propósito del bloque conservador de derogar la actual normativa y reemplazarla.",
@@ -246,7 +377,7 @@
    "summary": "El líder del PP se dirige por carta a las fuerzas parlamentarias para anunciarles los encuentros y emplazarse a \"escuchar sus planteamientos\" Leer",
    "link": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html",
    "source": "El Mundo",
-   "date": "2026-12-31T12:50:00+01:00",
+   "date": "2026-12-31T14:00:02+01:00",
    "others": [
     {
      "source": "ABC",
@@ -256,7 +387,14 @@
    ],
    "score": 2,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987064582997.jpg",
-   "id": "s13"
+   "id": "s14",
+   "ai": {
+    "esencial": "El candidato popular ya suma 186 escaños —diez sobre la mayoría absoluta— para la sesión de investidura fijada el 12 y 13 de enero.",
+    "porque": "Con la aritmética resuelta, se negocia la entrada de su socio principal en el Consejo de Ministros y la relación con la oposición para poder sacar adelante leyes durante el mandato.",
+    "contexto": "El encargo del Rey llegó el martes y este jueves el equipo del partido ha remitido una misiva a las bancadas parlamentarias invocando el respeto a la soberanía nacional para abordar una «reconstrucción». Su bloque agrupa 133 diputados propios, 52 de Vox y la única representante de Unión del Pueblo Navarro. Dejar fuera a un adversario de estos encuentros previos ya ocurrió en 2023, cuando Pedro Sánchez abrió conversaciones antes de ser reelegido excluyendo entonces a la fuerza que hoy apoya al aspirante.",
+    "cafe": "Para entender este gesto conviene distinguir entre liturgia institucional y cálculo parlamentario: aunque el resultado esté atado, sentarse con todos los grupos sirve para exhibir perfil de Estado y tantear si habrá bloqueo total o pactos puntuales en normas que afectan a la vivienda, las becas o el empleo. Al mismo tiempo, los vetos dibujan las líneas rojas de la legislatura desde el arranque. Atenta a: cómo reaccionan los portavoces convocados a partir de la próxima semana y qué condiciones de programa trascienden antes del debate.",
+    "v": 2
+   }
   },
   {
    "sec": "politica",
@@ -279,62 +417,12 @@
    "more": [
     "«Nunca un gobierno había hecho tanto contra su región capital». Así ha resumido la presidenta regional madrileña, Isabel Díaz Ayuso, la política del Gobierno de Pedro Sánchez que han afectado de forma negativa a la Comunidad de Madrid en los últimos años. En concreto, Ayuso se refiere en este caso a la información que ha publicado ABC , en la que se subraya…"
    ],
-   "id": "s14"
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
-   "summary": "El BNG considera que es una \"escenificación propagandística\" y los republicanos lamentan, además, la exclusión de EH Bildu de las reuniones Feijóo aprovecha las fiestas para acelerar la negociación bajo el radar con Vox e intenta sumar a algún partido más El PSOE acudirá a la ronda de contactos convocada por el candidato a la investidura, Alberto Núñez…",
-   "link": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
-   "source": "elDiario.es",
-   "date": "2026-12-31T12:04:22+00:00",
-   "others": [
-    {
-     "source": "La Vanguardia",
-     "title": "BNG y ERC no acudirán a la cita con Feijóo antes de la investidura",
-     "link": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html"
-    }
-   ],
-   "score": 2,
-   "image": "https://static.eldiario.es/clip/04e8c6ad-0983-433c-87b9-09628e64177f_16-9-discover-aspect-ratio_default_0_x1023y429.jpg",
-   "more": [
-    "Las reuniones empezarán a partir del jueves de la próxima semana, cinco días antes de la celebración del pleno de investidura"
-   ],
    "id": "s15",
    "ai": {
-    "esencial": "Francina Armengol representará a los socialistas el 7 de enero, mientras los nacionalistas gallegos y catalanes rechazan participar por considerarlo un acto de propaganda.",
-    "porque": "El aspirante busca proyectar una imagen de diálogo institucional y presionar a otras fuerzas políticas mientras afianza los apoyos necesarios para sacar adelante su investidura en el Congreso.",
-    "contexto": "Las conversaciones arrancan cinco días antes del debate parlamentario, con la exclusión deliberada de EH Bildu, motivo central esgrimido por los republicanos para ausentarse al compartir estrategia con la formación abertzale. El Bloque Nacionalista Galego censura además los intentos de vetar la lengua gallega en la Cámara Baja y acusa a los populares de asumir la agenda reaccionaria de la ultraderecha. Por su parte, la dirección socialista cuestiona los temas a tratar ante la falta de detalles sobre el programa que se negocia paralelamente con Vox en plenas fechas navideñas.",
-    "cafe": "Estas reuniones previas a una investidura suelen ser puro trámite de cara a la galería cuando los números ya están perfilados, pero marcan el tono de convivencia que habrá en el Parlamento durante los próximos años en temas como becas o vivienda. Aunque parezca un baile protocolario lejano, fija qué alianzas influirán en las leyes que te afecten el resto de tu carrera. Atenta a: los posibles contactos discretos con otras minorías y a si el candidato revela las concesiones acordadas con sus socios.",
-    "v": 2
-   }
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "Intelectuales y académicos firman un manifiesto que exige a PP y Vox recuperar los topónimos provinciales Gerona y Lérida junto a su actual denominación en catalán",
-   "summary": "Convivencia Cívica Catalana pide a Feijóo y Abascal que la reforma legal se apruebe en los primeros 100 días de la legislatura Leer",
-   "link": "https://www.elmundo.es/cataluna/2026/12/30/6b352f0be85ece752d8b45ad.html",
-   "source": "El Mundo",
-   "date": "2026-12-31T10:50:24+01:00",
-   "others": [
-    {
-     "source": "ABC",
-     "title": "Más de 650 personalidades suscriben un manifiesto para recuperar la oficialidad de Gerona y Lérida",
-     "link": "https://www.abc.es/espana/cataluna/650-personalidades-suscriben-manifiesto-recuperar-oficialidad-gerona-20261231104932-nt.html"
-    }
-   ],
-   "score": 2,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/30/17986475321150.jpg",
-   "id": "s16",
-   "ai": {
-    "esencial": "Convivencia Cívica Catalana reunió 648 firmas de juristas y catedráticos para exigir que el Congreso restituya la validez jurídica de ambas formas en castellano.",
-    "porque": "De prosperar la iniciativa, los organismos públicos estatales y autonómicos deberán admitir la denominación tradicional en castellano en documentos administrativos, cartelería oficial y títulos académicos.",
-    "contexto": "La iniciativa impulsada por el letrado Ángel Escolano busca reformar la Ley 2/1992, aprobada bajo el mandato de Felipe González, que retiró el carácter oficial a los vocablos castellanos tras equiparar la denominación provincial con la que habían adoptado ambos municipios mediante decretos en 1980. La entidad civil apela directamente a la mayoría absoluta que suman las bancadas conservadoras tras los comicios generales del 29 de noviembre para que tramiten la modificación en los primeros cien días del nuevo mandato.",
-    "cafe": "Si has tenido que rellenar formularios oficiales de matrícula, oposiciones o pedir duplicados de títulos universitarios, sabrás que la toponimia determina cómo figuran tus datos de residencia o nacimiento en las bases del Estado. Modificar estas nomenclaturas reabre un debate sensible sobre convivencia lingüística y símbolos en la burocracia diaria. Atenta a: si los grupos parlamentarios de la derecha registran la proposición de ley en las Cortes durante sus primeros meses de mandato.",
+    "esencial": "En una declaración institucional, la dirigente madrileña respalda implícitamente las acciones de Donald Trump contra La Habana, acercándose más a la postura de Vox.",
+    "porque": "El desmarque expone dos almas en el conservadurismo español ante la estrategia de Washington: el equilibrio institucional de la dirección central frente a un mensaje sin matices que disputa espacio en el mismo flanco ideológico.",
+    "contexto": "El lunes, el presidente del partido había reclamado una transición pacífica hacia la democracia apelando a las normas globales. En cambio, Santiago Abascal avaló cualquier medida que limite al régimen isleño. La jefa del Ejecutivo regional cargó contra el mandato de Miguel Díaz-Canel por décadas de torturas, exilio y escasez de suministros básicos, tachando de hipócritas a quienes callan o se lucran con él. También arropó a los exiliados residentes en su comunidad, mientras mantiene un pulso paralelo con Pedro Sánchez por las políticas hacia la capital.",
+    "cafe": "Aunque las autonomías carecen de competencias en política exterior, estos mensajes marcan agenda interna y apelan directamente a una numerosa diáspora joven que estudia y trabaja aquí tras dejar el país caribeño. Además, ilustran la tensión clásica entre quien aspira a representar la diplomacia de Estado —cuidando los consensos multilaterales— y un perfil autonómico libre de ataduras protocolarias. Atenta a: si el aparato nacional corrige públicamente este giro o endurece su tono ante los próximos movimientos de la Casa Blanca.",
     "v": 2
    }
   },
@@ -356,7 +444,7 @@
    ],
    "score": 2,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985706426280.jpg",
-   "id": "s17",
+   "id": "s16",
    "ai": {
     "esencial": "El debate de investidura quedó fijado para el 12 y 13 de enero, fecha límite para acordar si la formación conservadora asume carteras ministeriales.",
     "porque": "Integrar a los de Abascal en el Consejo de Ministros garantizaría estabilidad parlamentaria al futuro Ejecutivo, pero condicionaría las carteras ministeriales y las políticas de reconstrucción nacional.",
@@ -369,108 +457,83 @@
    "sec": "politica",
    "lang": "es",
    "region": null,
-   "title": "El ministro de Hacienda en funciones admite que hay que \"correr más\" para prevenir los ciberataques",
-   "summary": "Advierte al nuevo Gobierno que será necesario un \"esfuerzo suplementario\" de protección Leer",
-   "link": "https://www.elmundo.es/espana/2026/12/31/6b3553b9e4d4d84a0c8b456f.html",
-   "source": "El Mundo",
-   "date": "2026-12-31T12:50:54+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987176432068.jpg",
-   "id": "s18"
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "Los presidentes socialistas de Navarra y Asturias advierten a Feijóo de que no darán \"ni un paso atrás\" en derechos y que la victoria electoral \"no es un cheque en blanco\"",
-   "summary": "Chivite, que gobierna la comunidad foral con el respaldo de EH Bildu, enarbola el \"autogobierno\" ante el \"avance de las posiciones reaccionarias\" y Barbón ofrece \"lealtad institucional\", pero avisa de que mantendrá \"firmeza\" en sus reivindicaciones Leer",
+   "title": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"",
+   "summary": "Los socialistas Chivite y Barbón advierten que no darán \"ni un paso atrás\" y que la victoria electoral \"no es un cheque en blanco\" y Pradales pide la implicación de los vascos en la defensa de \"derechos y libertades\" Leer",
    "link": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
    "source": "El Mundo",
-   "date": "2026-12-31T11:57:40+01:00",
+   "date": "2026-12-31T14:16:46+01:00",
    "others": [],
    "score": 1,
    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987095981137.jpg",
-   "id": "s19"
-  },
-  {
-   "sec": "politica",
-   "lang": "es",
-   "region": null,
-   "title": "María Jesús Montero cobrará 2.272 euros más de sueldo en 14 pagas tras su elección como vicepresidenta del Senado",
-   "summary": "María Jesús Montero ganará 2.272,13 euros más en 14 pagas tras su nombramiento como vicepresidenta segunda del Senado respecto a lo que percibía como portavoz adjunta del Grupo Socialista en la Cámara Alta en la pasada legislatura. Su entrada en la Mesa del Senado representa un salto cuantitativo en su nómina. La secretaria general del PSOE andaluz tendrá…",
-   "link": "https://www.abc.es/espana/andalucia/maria-jesus-montero-cobrara-2272-euros-sueldo-20261231065756-nts.html",
-   "source": "ABC",
-   "date": "2026-12-31T11:10:06+01:00",
-   "others": [],
-   "score": 1,
-   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/monsssss-RU3pqXPdJ2U5EA9vfVVE1ON-1200x840@diario_abc.jpg",
-   "id": "s20"
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "El BCE celebra con representación visual los 25 años del euro en efectivo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVHVucG9oX3Z6OWtOV1BxSUVweWhTZGNfT2s2QUxpMWdYVTl1RGFVYlkwcHBOSHVzb2tiQlVyX0E4c1RlUHd0bFRUT0M4UGVzZDVDTFdCWkhCNVgxdFVoTDNiNU1JY3V4TGZaNlNMemdBVlJMbm10TE95ZmpPd0JVemZrbHJpU0NnTDQ2S3RHZ2F3QUxvMVUySGtTNGU3R3I5Q0VZVHIzZkJNZUR4ZXI1Y0tQU0tLUQ?oc=5",
-   "source": "Diario de Santiago",
-   "date": "2026-12-31T12:12:12+00:00",
-   "others": [
-    {
-     "source": "ABC",
-     "title": "El BCE en Fráncfort prueba la iluminación especial por los 25 años de la puesta en circulación del euro",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHF4a3pJQ0ZNUUhjRzFkU1kyeHJJRTlHSjZzQ0ZLZTFFeHpqbmVoZlhTVzJMd0RiX2Z3VDFQVWtRcjhYRU41bFdMZU9tWFozT3lVZWNGc2JtdnRLVWJtZVE3djZVYUZnS0xDNG4tRWpyYmdzNTVTY3hhanlfdWVkR3J1c2pmNk9ZOTZzSmFDVUR1eVlWWTBvZm5qTThwc3E2Wjlid3l30gGrAUFVX3lxTE14bk5taV9jcDNueVRTZFpVMnFSRzYxWldTa1NFUU5jVjBCTWFqdkFlcC1xRjdwc2Z6cFNNVkxyZzhwZnhITjhnTXJ3YUpSa1ByeDV5M2libzc2VjFBYWZpZXpLVHF1OTk1c3BzdjRyQk5ycDNGTVNsZnFfeFhSM09NZDg4aU8yU2MwRnBCQXQ1NkMtenRzVHRFVi1qV0lyTUtIT0VyS0FTUVNzWQ?oc=5"
-    }
-   ],
-   "score": 4,
-   "image": "",
-   "inst": "BCE",
-   "sub": "mundo",
-   "more": [],
-   "id": "s21",
+   "id": "s17",
    "ai": {
-    "esencial": "El Banco Central Europeo organizó un despliegue lumínico en su sede de Fráncfort para conmemorar los veinticinco años desde que los billetes y monedas entraron en circulación.",
-    "porque": "Busca reforzar la confianza ciudadana en la moneda común ante los retos económicos globales y el avance de los pagos estrictamente digitales.",
-    "contexto": "El euro físico se estrenó a principios de 2002 en doce países de la Unión Europea tras años de preparación financiera y logística. Desde entonces, el bloque monetario ha crecido significativamente, integrando a más naciones y consolidándose como una de las divisas de referencia a nivel internacional. Las celebraciones actuales buscan destacar la estabilidad aportada por el billete único frente a las sucesivas crisis inflacionarias y de deuda soberana vividas en las últimas dos décadas.",
-    "cafe": "Tus compras en efectivo siguen dependiendo de esos billetes diseñados hace un cuarto de siglo, aunque hoy casi todo lo pagues con el móvil o la tarjeta sin contacto en el campus. Atenta a: posibles anuncios de nuevas medidas de seguridad en el diseño de futuros billetes físicos para combatir la falsificación digital.",
+    "esencial": "Los presidentes autonómicos fijaron en sus discursos de Nochevieja las demandas territoriales que presentarán al próximo Ejecutivo central.",
+    "porque": "El nuevo Ejecutivo deberá negociar el reparto de agua, obras públicas y recursos económicos con gobiernos regionales de distinto signo en la nueva legislatura.",
+    "contexto": "Las intervenciones llegan con un Ejecutivo en funciones tras las elecciones generales del 29 de noviembre. Desde Orihuela, Peñíscola y Valencia, Juanfran Pérez Llorca reclamó frenar el recorte del trasvase Tajo-Segura —amenazado por el reciente Plan Hidrológico del Segura—, impulsar el Corredor Mediterráneo y las Cercanías, y crear un fondo de nivelación transitoria para compensar décadas de infrafinanciación. Por su parte, María Chivite y Adrián Barbón advirtieron que una victoria electoral «no es un cheque en blanco», mientras Imanol Pradales pidió implicación ciudadana para proteger derechos y libertades.",
+    "cafe": "Cuando los barones reclaman más recursos autonómicos, están peleando por el dinero que paga las becas propias, las plantillas médicas o los trenes diarios para ir a clase. Las comunidades buscan blindar sus cuentas públicas antes de que se negocien los próximos presupuestos generales. Atenta a: las primeras reuniones bilaterales tras la investidura para comprobar qué partidas logran prioridad en el arranque de la legislatura.",
     "v": 2
    }
   },
   {
-   "sec": "economia",
-   "lang": "en",
+   "sec": "politica",
+   "lang": "es",
    "region": null,
-   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · Business",
-   "date": "2026-12-31T05:37:00+00:00",
-   "others": [
-    {
-     "source": "BBC · Technology",
-     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian · World",
-     "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
-     "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
-    }
-   ],
-   "score": 4,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-   "sub": "bolsillo",
-   "more": [
-    "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-    "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. The Woolworths announcement to the ASX on New Year’s eve came as embattled…"
-   ],
-   "id": "s22",
+   "title": "Así serán las Campanadas para recibir el 2027: los presentadores que darán las uvas en cada cadena",
+   "summary": "De la Puerta del Sol a Elche, pasando por Santiago: las Campanadas ya tienen famosos para darlas y desde dónde hacerlo",
+   "link": "https://www.20minutos.es/television/asi-seran-las-campanadas-para-recibir-2027-estos-son-los-presentadores-que-daran-las-uvas-cada-cadena_7069915_0.html",
+   "source": "20minutos",
+   "date": "2026-12-31T14:15:08+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/04/6b12cbb06caca6-54809253.jpeg",
+   "id": "s18",
    "ai": {
-    "esencial": "Un ciberataque masivo a la cadena australiana Woolworths provocó pérdidas de unos mil millones de dólares en ventas durante el mes de diciembre.",
-    "porque": "Pone de relieve la extrema vulnerabilidad de las grandes infraestructuras de distribución ante ofensivas informáticas en momentos de pico de consumo.",
-    "contexto": "Los piratas informáticos vulneraron una base de datos con información privada de catorce millones de personas, lo que obligó a apagar las plataformas digitales del gigante comercial y de su filial Big W. La filtración de datos personales al mercado negro afectó también a otros sectores estratégicos del país, desde el servicio postal hasta ministerios gubernamentales. Las autoridades australianas investigan el papel del desarrollo acelerado de la inteligencia artificial en la automatización de estos delitos.",
-    "cafe": "Si alguna vez compras online en plataformas internacionales, este incidente demuestra lo fácil que es que tus datos personales queden expuestos si una brecha de seguridad paraliza el sistema de pagos de una multinacional. Atenta a: la recuperación total de los servicios digitales de la compañía prevista para finales de enero.",
+    "esencial": "RTVE ficha a Silvia Abril, Manuel Carrasco y Jesús Vázquez en la Puerta del Sol, mientras Mediaset emitirá desde Santiago de Compostela.",
+    "porque": "Las televisiones compiten por liderar la noche más vista del año combinando caras nuevas con formatos ya consolidados.",
+    "contexto": "La cadena pública releva así a Chenoa y Estopa tras la retirada de Andreu Buenafuente por motivos de salud mental, baja que ya impidió participar a la humorista el año pasado. Para ella y para el cantante será su debut, mientras el gallego regresa siete años después de presentarlas en 2019 junto a Paz Padilla en otro canal. Atresmedia mantiene su apuesta por Cristina Pedroche y Alberto Chicote, y las autonómicas repartirán sus emisiones por puntos como Elche.",
+    "cafe": "La noche del 31 de diciembre funciona como un examen de imagen para la televisión tradicional, que mezcla nostalgia y fichajes musicales para evitar que el público joven siga la cuenta atrás en plataformas digitales. Sacar las cámaras de la capital busca además generar conversación regional. Atenta a: los datos de seguimiento del primer día de enero para comprobar si la renovación de la pública supera a su rival privada.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "Azcón elige dos símbolos de Aragón para pedir a Feijóo una financiación autonómica más justa",
+   "summary": "Jorge Azcón Navarro (Zaragoza, 1973) sabe que la elección del escenario para lanzar su mensaje de fin de año es tan o más importante que las propias palabras escogidas para la intervención. Por eso, esta Nochevieja se ha apuntado el tanto de Aragón 1-Cataluña 0 solo con esa decisión. Además, el presidente aragonés debía compatibilizar la satisfacción por el…",
+   "link": "https://www.abc.es/espana/aragon/azcon-elige-dos-simbolos-aragon-pedir-feijoo-20261231140028-nt.html",
+   "source": "ABC",
+   "date": "2026-12-31T14:04:08+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/L3060222-RHZFwKBl6EahyS3KOazBL1K-1200x840@diario_abc.jpg",
+   "id": "s19",
+   "ai": {
+    "esencial": "El dirigente regional grabó su discurso de Nochevieja en el Monasterio de Sijena acompañado por un cuadro baturro.",
+    "porque": "Con esta puesta en escena, busca ganar peso ante el próximo Ejecutivo central frente a las cesiones que atribuye a los partidos independentistas.",
+    "contexto": "El escenario oscense y la música tradicional celebran dos hitos de 2026: el regreso de las pinturas profanas tras el litigio con Cataluña y la declaración de la jota como Patrimonio Inmaterial de la Humanidad por la Unesco. El presidente aragonés, que encadena su segundo mandato tras ganar las autonómicas del 8 de febrero y las generales del 29 de noviembre, prometió mantener las mismas exigencias que planteó a Pedro Sánchez, aunque confió en una nueva etapa libre de «planteamientos de carácter insolidario».",
+    "cafe": "En política territorial, los decorados pesan tanto como las palabras: exhibir patrimonio recuperado refuerza el relato de agravio frente a territorios vecinos cuando toca repartir el presupuesto estatal. Para quienes viven fuera de las grandes áreas metropolitanas, esta estrategia pretende evitar que las inversiones en infraestructuras o servicios queden relegadas. Atenta a: si el nuevo Gobierno prioriza el criterio de población o el de despoblación y superficie al diseñar el próximo sistema de reparto económico.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "politica",
+   "lang": "es",
+   "region": null,
+   "title": "El lehendakari sitúa 2027 como “el año de los resultados” y apela a la “esperanza” ante las incertidumbres",
+   "summary": "Pradales apela al compromiso de los ciudadanos con el bienestar colectivo y reivindica el papel protector de las instituciones vascas",
+   "link": "https://www.lavanguardia.com/local/paisvasco/20261231/11720279/lehendakari-situa-2027-ano-resultados-apela-esperanza-incertidumbres.html",
+   "source": "La Vanguardia",
+   "date": "2026-12-31T14:00:00+01:00",
+   "others": [],
+   "score": 1,
+   "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b364d9df3d4a.r_d.669-442-3507.jpeg",
+   "id": "s20",
+   "ai": {
+    "esencial": "Imanol Pradales prometió avances en vivienda, empleo industrial, seguridad y poder adquisitivo mientras defendió el autogobierno vasco ante posibles tentaciones recentralizadoras.",
+    "porque": "El Ejecutivo autonómico busca proteger su margen de gestión y responder al malestar por el coste de la vida ante el cambio de ciclo estatal.",
+    "contexto": "Sin citar expresamente el relevo en Madrid, el mandatario situó las instituciones propias como «el mejor refugio» frente a desafíos globales como las guerras, el cambio climático o la inteligencia artificial. Para reivindicar un pacto basado en derechos y deberes, evocó el primer mensaje navideño de José Antonio Agirre durante la Guerra Civil. Además de abordar la soledad y las dificultades de conciliación, entonó una autocrítica poco habitual al admitir que su Gobierno no siempre acierta en la gestión diaria.",
+    "cafe": "Cuando un presidente autonómico evita nombrar al futuro Gobierno central pero blinda la sanidad, la educación o el euskera, está marcando el límite de lo negociable. Como esas áreas dependen directamente de los presupuestos locales, cualquier recorte o cambio normativo estatal afecta al funcionamiento de tu universidad o tu centro de salud. Atenta a: las primeras reuniones bilaterales entre ambos ejecutivos para comprobar si hay choque competencial o acuerdos discretos en transferencias.",
     "v": 2
    }
   },
@@ -501,7 +564,7 @@
    "more": [
     "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
    ],
-   "id": "s23",
+   "id": "s21",
    "ai": {
     "esencial": "Alexandr Wang, máximo responsable de inteligencia artificial en Meta, pidió perdón tras filtrarse un audio donde tildaba a la humanidad de estúpida.",
     "porque": "Genera un fuerte debate ético sobre la verdadera visión que los altos ejecutivos tecnológicos tienen respecto al impacto laboral y social de sus algoritmos.",
@@ -530,12 +593,43 @@
    "image": "",
    "inst": "Datos oficiales",
    "sub": "mundo",
-   "id": "s24",
+   "id": "s22",
    "ai": {
     "esencial": "El Índice de Precios de Consumo se ha reducido cinco décimas en el último mes del año hasta situarse en el 3,5%.",
     "porque": "Esta bajada marca el cierre anual con la tasa más baja registrada en este periodo, aliviando ligeramente la presión sobre la cesta de la compra.",
     "contexto": "",
     "cafe": "Un IPC más bajo frena la pérdida de poder adquisitivo con la que pagas el súper o la gasolina cada semana. Atenta a: los datos definitivos del INE de enero para comprobar si esta tendencia a la baja se consolida en el arranque del año.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "economia",
+   "lang": "en",
+   "region": null,
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Business",
+   "date": "2026-12-31T01:52:39+00:00",
+   "others": [
+    {
+     "source": "BBC · Technology",
+     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+   "sub": "bolsillo",
+   "more": [
+    "The retailer shut down its website earlier this month after hackers gained access to its systems."
+   ],
+   "id": "s23",
+   "ai": {
+    "esencial": "Un ciberataque masivo a la cadena australiana Woolworths provocó pérdidas de unos mil millones de dólares en ventas durante el mes de diciembre.",
+    "porque": "Pone de relieve la extrema vulnerabilidad de las grandes infraestructuras de distribución ante ofensivas informáticas en momentos de pico de consumo.",
+    "contexto": "Los piratas informáticos vulneraron una base de datos con información privada de catorce millones de personas, lo que obligó a apagar las plataformas digitales del gigante comercial y de su filial Big W. La filtración de datos personales al mercado negro afectó también a otros sectores estratégicos del país, desde el servicio postal hasta ministerios gubernamentales. Las autoridades australianas investigan el papel del desarrollo acelerado de la inteligencia artificial en la automatización de estos delitos.",
+    "cafe": "Si alguna vez compras online en plataformas internacionales, este incidente demuestra lo fácil que es que tus datos personales queden expuestos si una brecha de seguridad paraliza el sistema de pagos de una multinacional. Atenta a: la recuperación total de los servicios digitales de la compañía prevista para finales de enero.",
     "v": 2
    }
   },
@@ -559,7 +653,7 @@
    "image": "",
    "inst": "Fed",
    "sub": "mundo",
-   "id": "s25",
+   "id": "s24",
    "ai": {
     "esencial": "Los registros oficiales del organismo estadounidense apuntan a nuevas alzas en el precio oficial del dinero a lo largo de 2027.",
     "porque": "La decisión anticipa un encarecimiento continuado del crédito que afectará directamente a las condiciones de financiación globales.",
@@ -590,7 +684,7 @@
    "more": [
     "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
    ],
-   "id": "s26",
+   "id": "s25",
    "ai": {
     "esencial": "Un ciberataque perpetrado entre Nochebuena y Navidad ha comprometido los códigos de los modelos Gemini 4 Hydrogen y Carbon.",
     "porque": "La brecha de seguridad expone por primera vez la propiedad intelectual de los sistemas más avanzados de una gran tecnológica ante posibles imitadores.",
@@ -603,30 +697,27 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "Adif limita la velocidad a 120 km/h en un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-   "summary": "La retención influye entre el punto kilométrico 163 y 183 por vía dos, entre el municipio de Malagón y la comarca del Campo de Calatrava, dirección Madrid Leer",
-   "link": "https://www.elmundo.es/economia/2026/12/31/6b36396021efa00e778b4599.html",
-   "source": "El Mundo · Economía",
-   "date": "2026-12-31T12:31:33+01:00",
+   "title": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+   "summary": "El combustible se encarece un 0,09% tras doce semanas de descensos, mientras que el diésel vuelve a bajar un 0,64% y acumula ocho caídas consecutivas",
+   "link": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html",
+   "source": "El País · Economía",
+   "date": "2026-12-31T12:14:14+00:00",
    "others": [
     {
-     "source": "elDiario.es",
-     "title": "Adif limita a 120 km/h un tramo de 20 kilómetros de la línea de alta velocidad Madrid-Andalucía",
-     "link": "https://www.eldiario.es/economia/adif-limita-velocidad-120-km-h-20-kilometros-linea-alta-velocidad-madrid-andalucia_1_13768193.html"
+     "source": "Cinco Días",
+     "title": "La gasolina rompe su racha de bajadas y repunta hasta los 1,4 euros por litro",
+     "link": "https://elpais.com/economia/2026-12-31/la-gasolina-rompe-su-racha-de-bajadas-y-repunta-hasta-los-14-euros-por-litro.html"
     }
    ],
    "score": 2,
-   "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987165932510.jpg",
-   "sub": "mundo",
-   "more": [
-    "Se trata de una Limitación Temporal de Velocidad (LTV) que afecta a un tramo en Ciudad Real donde se llevarán a cabo trabajos de mantenimiento. Claves de los descuentos al transporte y de los abonos para viajeros habituales en 2027 Adif ha limitado la velocidad a 120 kilómetros por hora (km/h) en un tramo de 20 kilómetros (km) en la línea de alta velocidad…"
-   ],
-   "id": "s27",
+   "image": "https://imagenes.elpais.com/resizer/v2/H4MBJ22NONDK5IRMVJICBTVFFY.jpg?auth=17a3cead771a76336d688719690db2281321fb48706b7bcd9576abc2d716d17d",
+   "sub": "bolsillo",
+   "id": "s26",
    "ai": {
-    "esencial": "La restricción afecta a la vía dos en Ciudad Real, entre Malagón y Campo de Calatrava sentido Madrid, por labores nocturnas de mantenimiento.",
-    "porque": "Provoca retrasos acumulados en los trenes de pasajeros que conectan el sur peninsular con la capital, afectando la puntualidad habitual de los operadores ferroviarios en plena temporada navideña.",
-    "contexto": "El tramo afectado comprendía inicialmente 25 kilómetros, pero las cuadrillas de operarios lograron reducirlo a 20 tras iniciar reparaciones nocturnas sin tráfico comercial. La conexión ferroviaria entre la capital y las ciudades andaluzas se había reabierto el 17 de diciembre, exactamente 51 días después del grave siniestro ocurrido en Urda en octubre, que obligó a reconstruir los sistemas de señalización, el tendido de electrificación y las vías dañadas.",
-    "cafe": "Si viajas en Renfe, Iryo u Ouigo para volver a la universidad o visitar a tu familia tras las vacaciones, prepárate para posibles demoras en el trayecto. En alta velocidad, bajar el velocímetro a la mitad en 20 kilómetros descuadra los horarios de enlace de metro o cercanías en Atocha y puede dar derecho a indemnizaciones según el compromiso de puntualidad de tu billete. Atenta a: si los técnicos retiran definitivamente la limitación tras completar las revisiones en las vías.",
+    "esencial": "El litro sin plomo sube un 0,09%, hasta 1,429 euros, tras doce semanas de caídas, mientras el diésel cede un 0,64% hasta 1,596.",
+    "porque": "La evolución de los surtidores presiona el gasto de hogares y transportistas justo cuando expira el año y queda por ver si el barril obliga a mantener las bonificaciones.",
+    "contexto": "Según el Boletín Petrolero comunitario, el gasóleo encadena ocho descensos consecutivos desde los 1,606 euros. El alivio otoñal respondió a las ayudas sobre el Impuesto sobre Hidrocarburos tras el estallido del conflicto en Oriente Próximo en febrero: rebajas escalonadas de 20, 13 y seis céntimos desde octubre con prórroga automática ligada al crudo, devolviendo los importes bajo los 1,47 euros previos. Aunque lejos de los máximos de 2022 —superiores a dos euros—, llenar 55 litros de gasóleo cuesta hoy 87,76 euros —10,76 más que hace un año—, por 78,61 el otro carburante.",
+    "cafe": "Si compartes coche para volver a casa o planeas una escapada, la paradoja del mercado sigue intacta: pese a encadenar recortes, llenar un depósito convencional sale unos nueve euros más barato que la alternativa más asociada al transporte pesado. Ese sobrecoste logístico no se queda solo en la carretera, porque acaba trasladándose a los envíos de paquetería y a la cesta diaria. Atenta a: cómo arranca enero el mercado energético y si Hacienda confirma la continuidad o la retirada del descuento.",
     "v": 2
    }
   },
@@ -649,7 +740,7 @@
    "score": 2,
    "image": "https://imagenes.elpais.com/resizer/v2/5ELYHVD6AVAY7O7SYSF56ICOJ4.jpg?auth=cc1deed0f2a44fef30d0aea2ee4361e744d405ecd2afc231bf4a7a8c029af0c7",
    "sub": "mundo",
-   "id": "s28",
+   "id": "s27",
    "ai": {
     "esencial": "La Ley de Seguridad de Vehículos Conectados veta empresas con más del 25% de capital asiático, umbral que bajará al 20% en 2030.",
     "porque": "Bloquea el acceso al mercado automovilístico más rentable del planeta, acelerando la fragmentación tecnológica y provocando posibles represalias comerciales de Pekín contra grandes firmas occidentales.",
@@ -662,40 +753,24 @@
    "sec": "economia",
    "lang": "es",
    "region": null,
-   "title": "La política restrictiva de la Fed lleva al oro a su peor año desde 2013",
+   "title": "El Yen se estabiliza mientras los operadores sopesan las perspectivas de la Fed y los riesgos de intervención",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtYk9yQ0diTVdKSTVNVEJNY0RMT05XQTBfTFY0Q2dzZHpPSkd3NTk5MDA1YXdaU1RobXhIQjVxMk9pZHFfRHlWb21hUUVQRHUtdmR3Z2xkRk9tdE53dlhiZmoyZnVhRG5UcHNXa3RJNi1EZGVzVmp3?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-31T11:25:49+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRVJkV3hXNWFpVGM4Y0h4UXpyNmJYVFpJb2RYRjV0V0pxeTAtYlVPNXJ3djdZZmFqNTdfcUMybk9DNFREZm9YSkpfZTJ6ZUpZTS1oc2lvZkx6R090NUNGVThkc1dPUVhubTB6NnZHNU12M0t4Sl91OUZzWHB1RnQ0N2o1TmZ6dWJ6dWdBZTBFTzF4cVYta19mVkpyb2FoLWhBRzR5SU1uZUdBRWVkbE1Jczk0U3RUNTRhbjBLMHNrX0pkQnpYSXVLRkhpNHo0ci1aOVItR19PcWdubHhuaVZmQTRoNEszMGtlWm1HOFVn?oc=5",
+   "source": "FXStreet",
+   "date": "2026-12-31T11:50:52+00:00",
    "others": [],
    "score": 2,
    "image": "",
    "inst": "Fed",
    "sub": "mundo",
-   "id": "s29",
+   "id": "s28",
    "ai": {
     "esencial": "",
-    "porque": "Al elevarse el rendimiento de la deuda pública y del dólar, los inversores retiraron capital de los activos refugio que no pagan intereses directos.",
-    "contexto": "El metal precioso tradicionalmente actúa como cobertura contra la subida de precios y las crisis geopolíticas en los mercados mundiales. Sin embargo, la persistente subida del coste del dinero por parte de las autoridades bancarias norteamericanas para contener la carestía de la vida impulsó la cotización del billete verde. Al resultar más costoso almacenar metales y más rentable adquirir títulos de deuda pública, los inversores institucionales abandonaron sus posiciones tradicionales en lingotes, cortando la tendencia de revalorizaciones de ejercicios previos.",
-    "cafe": "Cuando los bancos centrales encarecen los préstamos, no solo se frena la compra de metales en Wall Street: sube lo que pagas por financiar una tarjeta de crédito, encarece las hipotecas y deprime la rentabilidad de fondos donde inviertes tus primeros ahorros. Además, marca el fin de la era del dinero fácil que inflaba bienes sin rendimiento directo. Atenta a: las próximas reuniones sobre tipos de interés por si inician recortes que devuelvan el atractivo a los valores refugio.",
+    "porque": "La cotización frente al dólar define cuánto paga el país asiático por su energía y sus alimentos importados, además de marcar la competitividad de sus grandes exportadoras tecnológicas e industriales.",
+    "contexto": "El cruce entre ambas divisas refleja el desfase entre el precio del dinero en Estados Unidos y una política monetaria tradicionalmente más laxa en Tokio. Cuando la autoridad estadounidense mantiene rentabilidades elevadas, los inversores priorizan el billete verde y debilitan la moneda nipona hasta activar las alarmas del Ministerio de Finanzas. Falta por conocer la cota exacta en la que frena hoy el descenso, qué pista aguarda el mercado sobre futuros recortes de tasas en Washington y si las autoridades pasarán de los avisos verbales a operar directamente.",
+    "cafe": "Si planeas un viaje de fin de carrera a Japón o sueles comprar cámaras, consolas y tecnología de sus marcas, este pulso financiero se nota en el bolsillo: un cambio débil abarata hoteles, trenes y compras para quien llega con euros. Para entender la noticia, una «intervención» consiste en que la banca central compre su propio circulante de golpe para frenar el desplome. Atenta a: los próximos indicadores norteamericanos, que condicionarán los tipos y la estabilidad cambiaria.",
     "v": 2
    }
-  },
-  {
-   "sec": "economia",
-   "lang": "es",
-   "region": null,
-   "title": "El fundador del Foro Económico Mundial dice que hubo una conspiración contra él y Lagarde",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3h0Z3ZfSHktcE90UWd6dlJmMFZNYXFvYUZ5X3BwQzQ5Vmh2RjZoUHozUGYzVzRLbklhcTQzSVB1enMwcXFmaWdLZGptbWFlQWtDYW16TnF3VVJYS2VrcndKR1F6LUxNbDNnNDVxSnpXdFpGTkxSZXY1eFJoTmdkN05ERE44T1F1YUhVanRQVnNtZ2ljaG5hVjVOYw?oc=5",
-   "source": "El Confidencial",
-   "date": "2026-12-31T10:27:00+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "BCE",
-   "sub": "mundo",
-   "id": "s30"
   },
   {
    "sec": "economia",
@@ -711,7 +786,14 @@
    "image": "",
    "inst": "Datos oficiales",
    "sub": "mundo",
-   "id": "s31"
+   "id": "s29",
+   "ai": {
+    "esencial": "",
+    "porque": "La evolución de los precios condiciona desde la actualización de las pensiones y los convenios salariales hasta el poder adquisitivo real de los hogares y el margen de maniobra monetaria en la eurozona.",
+    "contexto": "El seguimiento mensual de la cesta de la compra corre a cargo del Instituto Nacional de Estadística, que publica primero un indicador adelantado y semanas después el desglose por grupos como alimentación, energía, vivienda o servicios. Para interpretar las estimaciones del nuevo ejercicio resulta clave distinguir el índice general de la tasa subyacente, que excluye los componentes más volátiles. Sin el detalle completo, quedan por concretar el último registro interanual, las partidas exactas al alza y las horquillas previstas por el Banco de España o Bruselas.",
+    "cafe": "Aunque la estadística oficial resuma el conjunto del país en un solo porcentaje, tu coste real de la vida depende de en qué gastas: si tu beca o sueldo se va sobre todo en habitación, abono transporte y supermercado, un repunte ahí te golpea mucho más que una bajada en ocio. Además, esta referencia suele aplicarse al actualizar rentas de arrendamiento o negociar un primer contrato. Atenta a: los próximos comunicados mensuales sobre el recibo de la luz y los productos frescos al arrancar el año.",
+    "v": 2
+   }
   },
   {
    "sec": "economia",
@@ -732,71 +814,96 @@
    "score": 2,
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
    "sub": "bolsillo",
-   "id": "s32"
+   "id": "s30",
+   "ai": {
+    "esencial": "El veto regirá al menos hasta 2042 —prorrogable indefinidamente—, incluye tecnología conectada y suma aranceles del 15% al cobre refinado desde enero.",
+    "porque": "Pekín acusa a Washington de politizar el comercio y promete represalias, lo que amenaza la reciente distensión bilateral y tensiona las cadenas globales de suministro automotriz e industrial.",
+    "contexto": "Aunque las tarifas aduaneras vigentes ya frenaban la entrada de turismos asiáticos, el Congreso aprobó con apoyo bipartidista el 17 de diciembre la Ley de Seguridad de Vehículos Conectados para blindar el bloqueo, ampliándolo a autobuses y camiones pesados hasta 2032 y a países como Rusia, Irán o Corea del Norte. Paralelamente, tras una investigación iniciada en febrero de 2025, la Casa Blanca duplicará al 30% el gravamen sobre ese metal y sus aleaciones al año siguiente, mientras el secretario de Comercio, Howard Lutnick, evalúa la capacidad de refino nacional a finales de junio. La portavoz Mao Ning denunció una vulneración de las normas de mercado.",
+    "cafe": "Aunque ocurra al otro lado del Atlántico, esta barrera empuja a las marcas excluidas a volcar aún más su oferta en Europa, intensificando la guerra de precios de los coches eléctricos y la presión sobre la industria comunitaria. Además, encarecer materias primas clave para cables, baterías y electrónica suele trasladarse al coste de móviles, portátiles y energías renovables. Atenta a: las posibles medidas de respuesta de Bruselas y a posibles aranceles de réplica desde Asia.",
+    "v": 2
+   }
   },
   {
-   "sec": "international",
-   "lang": "en",
-   "region": "us",
-   "title": "Watch: On the ground in Cuba after US strikes",
-   "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · US & Canada",
-   "date": "2026-12-31T11:18:21+00:00",
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "Finalización del acuerdo con el FMI",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZDFuWDdDMmhvcjZCNy1XWklFUjRSbkdVVzBtdWFxYjdZYTVpdThPMXQyeFV5NV9Eak5VOWp4VXdUR0ZYNS1VMkZjaUMwajltanFKLXdyOS03TGd6QWJXZERIbmJoeGJtaThNblZnckg1MUFwdEZGcU9hWjlPRkQwb21B?oc=5",
+   "source": "www.laprensa.hn",
+   "date": "2026-12-31T06:12:00+00:00",
+   "others": [],
+   "score": 2,
+   "image": "",
+   "inst": "FMI",
+   "sub": "mundo",
+   "id": "s31"
+  },
+  {
+   "sec": "economia",
+   "lang": "es",
+   "region": null,
+   "title": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
+   "summary": "El organismo de Hacienda rastrea comportamientos anómalos para bloquear cuanto antes los accesos no autorizados",
+   "link": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html",
+   "source": "El País · Economía",
+   "date": "2026-12-31T04:30:01+00:00",
    "others": [
     {
-     "source": "The Independent",
-     "title": "US-Cuba strikes latest: Cuban president says ‘we will not kneel before empire’ and calls drone threat ‘ridiculous’",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZzRfbG5COUkzVzNZTGo3UWlEa2FRRWFCcDd3T01GUk9neWlfeHRabzdlLXpuM1R6QWY1dmxTZ1AzNDNUX2l6X0lwOFhGdkwxLUp3YnVjTzBPbnVadzZfU2hJSi02bFdRNEZ4eHpNRXFmbzBpaFBCVFloWXN2eW9yVEgzejBrc2hZeTQxYTVkLVJheFBJbGc0LUp6WGdNUERqdmdldE95OThlMFMzN0pVVTFn?oc=5"
-    },
-    {
-     "source": "BBC · Latin America",
-     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-     "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
-     "link": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss"
+     "source": "Cinco Días",
+     "title": "La Agencia Tributaria intensifica los controles en sus sistemas tras las dos fugas de información",
+     "link": "https://elpais.com/economia/2026-12-31/la-agencia-tributaria-intensifica-los-controles-en-sus-sistemas-tras-las-dos-fugas-de-informacion.html"
     }
    ],
-   "score": 4,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg",
-   "id": "s33",
+   "score": 2,
+   "image": "https://imagenes.elpais.com/resizer/v2/JRHTMJIYWZEAZDIZJEEVDHFMWE.jpg?auth=74a4a34d09e379fd967fbc37bbe40ef6623266fa0bc502e278896b2d510e02f9",
+   "sub": "mundo",
+   "id": "s32",
    "ai": {
-    "esencial": "El periodista Will Grant viajó a Cuba tras el bombardeo estadounidense contra una nave en el puerto de La Habana.",
-    "porque": "Marca un repunte drástico en la tensión geopolítica bilateral y obliga al gobierno cubano a recalcular su estrategia de resistencia diplomática.",
-    "contexto": "La administración norteamericana justificó la acción militar asegurando que el recinto albergaba instalaciones clandestinas para fabricar drones de ataque. En respuesta, las autoridades de la isla condenaron la agresión tildándola de injerencia inaceptable, mientras Washington matizó que mantiene abiertos canales regulares de interlocución a través del Departamento de Estado para evitar una escalada mayor.",
-    "cafe": "Comprender la política exterior de Estados Unidos hacia América Latina sigue dependiendo de movimientos drásticos que alteran la estabilidad regional de forma inesperada. Atenta a: la evolución de las conversaciones bilaterales entre ambos países tras este ataque en territorio cubano.",
+    "esencial": "Los incidentes del 4-9 y del 26 de diciembre usaron certificados de colaboradores sociales, comprometiendo nombres, fechas de nacimiento y direcciones.",
+    "porque": "Los datos sustraídos permiten perfeccionar estafas por suplantación y mensajes fraudulentos, mientras las medidas de contención pueden derivar en bloqueos de direcciones IP o cierres temporales de formularios.",
+    "contexto": "Tras detectar la primera brecha —que se prolongó cinco días y se comunicó ocho después—, el organismo dependiente de Hacienda reforzó los barridos habituales sobre su sede electrónica y herramientas de ayuda. Esa vigilancia permitió frenar rápidamente la segunda intrusión al rastrear entradas masivas y volúmenes inusuales de consultas realizadas mediante credenciales de profesionales autorizados para tramitar impuestos de terceros. Por el patrón técnico y el perfil de la información buscada, los técnicos atribuyen ambos episodios a los mismos autores mientras evalúan el alcance real de lo sustraído.",
+    "cafe": "Cuando un fraude incorpora información privada auténtica resulta mucho más creíble que un aviso genérico. Si recibes un SMS o correo urgente sobre devoluciones o multas fiscales, desconfía de los enlaces y accede siempre tecleando la web oficial o mediante Cl@ve. Asimismo, quienes tramitan declaraciones o gestiones tributarias por gestoría podrían notar demoras puntuales por las revisiones técnicas. Atenta a: si las autoridades detallan la cifra final de afectados y envían notificaciones preventivas.",
     "v": 2
    }
   },
   {
    "sec": "international",
-   "lang": "es",
-   "region": "global",
-   "title": "Guterres despide una \"década de extremos\" al frente de una ONU en crisis y sin relevo",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPemphekZNSGtzTXZJN0tyZExDWlhaaERmZV8tT05jbW1yclVqZGlhVjcxX2ZEcjF1MWJqVHVCSktDWklpWVlaLVhkQlF3eWxHTlJJdDQ1cHExTndIaGV5V2JLUFNTbmN0VDdaSXk3dHZXelNuTGo2SE9zck5zSVYzRWd5c0lQSy04bFI4N0tib09DYS1zUmdIR1ZXRmdCalgxU0h5RTA4V29hYmVpWXpQTUo0RXNCWWtfdGZRd1paM0J2Qkp5akZoWGFNVldJWmU4dGMwQkE0ZkhnZ9IB2gFBVV95cUxOSm04aXVBVlRrS0ltMk02M2dOTlNkckY4SFNrbkdQcVdweVh6N1lQS2xCUXF6c0VJelVaOFRhMmZvbW5oYUtQUUI2WGZEek9abVk2VUFHWVl6NnZmLUNyZWhoMVN0UnlwMXE0bjFVMUxsYUVFbFg3ZFQ1TlhzZkdOZ1dNWEJhTkgwUEtKZ2tvWnRBd0ViV0VpaGp3b3NuLTJHSFJZRVM3Y1RYQ1RRVVVWS2t4ZlJySF9vVmtTYS1tc29UTXEyN01FNVNBNDdhUEwtTk04WW42MVlnUQ?oc=5",
-   "source": "LaSexta",
-   "date": "2026-12-31T08:23:27+00:00",
+   "lang": "en",
+   "region": "latam",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · Latin America",
+   "date": "2026-12-31T13:19:06+00:00",
    "others": [
     {
-     "source": "Cadena SER",
-     "title": "Acaba el mandato de Guterres con una ONU cada vez más impotente frente a la escalada de violencia mundial",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWFZNOUw1cW9mLVl2MzdTM3VXNGNQTHlWR0lKVVlNcXpEX1dXNFFCVnctY2NTZ1BBNjdmRUZsWFBTbWZpRmItMXV6V0N0cVhRZnNHVkJLRDdNa1NCclo3UUdzZ1dhTFdLS19RdFliQm92cFZlX3k3RUNpcDZzemduR2VIUHlLT3o2bHRIX3ZhYUpESXF4ckZCNm0wOUNJNUtuVVdNVFNnbmdpNFRfZlBhUXg5NXVDNWdMT05KczBRWWZENmU5cVZmQmxzaTNQTFgzRVdzcnJoZnh1ZXJxUlJuWkdidE5zazh6Y2RoQVlGWWJqZ0gyb0NEeFFTU2lubXFPVUhGZdIBhAJBVV95cUxPWFZNOUw1cW9mLVl2MzdTM3VXNGNQTHlWR0lKVVlNcXpEX1dXNFFCVnctY2NTZ1BBNjdmRUZsWFBTbWZpRmItMXV6V0N0cVhRZnNHVkJLRDdNa1NCclo3UUdzZ1dhTFdLS19RdFliQm92cFZlX3k3RUNpcDZzemduR2VIUHlLT3o2bHRIX3ZhYUpESXF4ckZCNm0wOUNJNUtuVVdNVFNnbmdpNFRfZlBhUXg5NXVDNWdMT05KczBRWWZENmU5cVZmQmxzaTNQTFgzRVdzcnJoZnh1ZXJxUlJuWkdidE5zazh6Y2RoQVlGWWJqZ0gyb0NEeFFTU2lubXFPVUhGZQ?oc=5"
+     "source": "BBC",
+     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ZDFWZUVEUUJCZnNuSmpxLURVQlc2RVdaY3VNNERpSXB0N1BEY003U2ZuU0JXTFktRnVPa0FHS1VFTUpPc05SOGF2SkE2emt5bk5MWFZGS1lSMFU?oc=5"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+     "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
+    },
+    {
+     "source": "NPR · World",
+     "title": "Historian shares what Cubans want for the island's future",
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future"
     }
    ],
    "score": 4,
-   "image": "",
-   "inst": "ONU",
-   "more": [],
-   "id": "s34",
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
+   "more": [
+    "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future."
+   ],
+   "id": "s33",
    "ai": {
-    "esencial": "António Guterres concluye su mandato al frente de Naciones Unidas en un contexto marcado por la impotencia institucional ante conflictos globales.",
-    "porque": "Deja vacante la cúpula de la mayor organización multilateral sin un sucesor claro que pueda desbloquear la parálisis diplomática actual.",
-    "contexto": "Los últimos diez años han estado marcados por profundas divisiones en el Consejo de Seguridad, con vetos cruzados que han impedido respuestas eficaces a crisis humanitarias internacionales y guerras recientes. La secretaría general ha visto mermada su capacidad de mediación tradicional debido al auge de la polarización geopolítica entre potencias.",
-    "cafe": "Ilustra cómo los grandes organismos internacionales creados para garantizar la paz global se quedan a menudo sin herramientas reales cuando los líderes mundiales optan por el enfrentamiento. Atenta a: el nombramiento del próximo secretario general y las reformas que plantee para reactivar la diplomacia internacional.",
+    "esencial": "El año en Cuba ha estado marcado por la caída de Maduro, un embargo petrolero y ataques aéreos estadounidenses cerca de La Habana.",
+    "porque": "La población afronta una profunda crisis sin precedentes recientes, dividida entre el deseo de emigrar y el agotamiento ante un sistema que consideran insostenible.",
+    "contexto": "La situación actual revive tensiones históricas no vistas desde la invasión de Playa Girón. Pese al discurso oficial de resistencia frente a la presión exterior, la falta de oportunidades económicas erosiona el apoyo popular al régimen. Pescadores y desempleados en La Habana coinciden en que la presión geopolítica busca doblegar a la isla, aunque muchos jóvenes ya solo contemplan la salida del país como única salida.",
+    "cafe": "Imagina planear tu futuro profesional en un país donde la economía colapsa por sanciones internacionales y la escasez energética paraliza el día a día. Atenta a: posibles nuevas acciones de Washington que agraven la crisis migratoria y el desabastecimiento interno.",
     "v": 2
    }
   },
@@ -812,8 +919,13 @@
    "others": [
     {
      "source": "Sky News",
-     "title": "New Year ceasefire between Russia and Ukraine takes effect - after two sides exchange prisoners of war",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGxQOG44ZGpQV0tXNzRQMmVXWThYcTZXSWk0MGx3S1dVdTBaZmZrVV9QZHIwN3VLY1RWZVJ2V1Q1OG9pQ3J6aVdpVXIxSEtOWWdfXzh2Y1lKNHczQ0lMRjFQMUJiY3htbFZHNmdyS3VxSFR6QzdkbjdWUVNjdVNweFc3NFY2MEFBbmJjOTJSRUVBREkyRXFfVEFsRGVrQ2dBd18ta1NCaUh4SjFoamJIRldfS0RTRDdMYjVkaUhWVXZSWXI2eXhWcjExdm1OaXlldmc?oc=5"
+     "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZTFTaVRjTU1EOWV4czU5b2padUU2ck9HbnFsaG8xV3VIdVVwdVE4VFVJTHNFaHpuWGhRZFZ3WXVxQnMwNmlhS2FSdV9SdmZxNjVYaGlURVlDa2dHY25DS1k2cWViNExURHpaRjVpbzhSSFFESUljUlFfT0xqWFIyb3U0R1ZDRDlta1NXbmRXWmpob1UxTllFakh0VlBUZDhtZlJRQQ?oc=5"
+    },
+    {
+     "source": "BBC",
+     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iTmh6M2w1eXFhR1ZjRHhfS0JmaUhWNWt5MGhuTmlvd3o2N3MtY0VFT2xJVjA5Y0UwMkVYLXE4cEVYdFE1RDJZRk8zWUxWTU1CODVoNUFlUXRuMGs?oc=5"
     },
     {
      "source": "NPR · World",
@@ -821,9 +933,9 @@
      "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
     }
    ],
-   "score": 3,
+   "score": 4,
    "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "id": "s35",
+   "id": "s34",
    "ai": {
     "esencial": "Un total de 700 prisioneros de guerra han sido liberados en Bielorrusia durante la tregua, completando un intercambio de 1.400 en dos días.",
     "porque": "El alto el fuego alivia temporalmente la tensión en los frentes, aunque la población local duda de su eficacia real ante la intensidad de los ataques previos.",
@@ -835,35 +947,204 @@
   {
    "sec": "international",
    "lang": "es",
-   "region": "us",
-   "title": "La CIA contradice a Trump y niega que los drones cubanos pudieran alcanzar EEUU",
-   "summary": "Un análisis del espionaje estadounidense desvelado por las cadenas CNN y CBS asegura que los aparatos no tenían autonomía suficiente para llegar al continente Rudimentarios, antiguos y baratos: así son los drones que usó Trump para presentar a Cuba como una amenaza La Agencia Central de Inteligencia (CIA) de EEUU estima que los drones de fabricación cubana…",
-   "link": "https://www.eldiario.es/internacional/cia-contradice-trump-niega-drones-cubanos-pudieran-alcanzar-eeuu_1_13767891.html",
-   "source": "elDiario.es",
-   "date": "2026-12-31T09:38:19+00:00",
+   "region": "global",
+   "title": "Guterres elogia a la fuerza de la ONU en el Líbano al finalizar su mandato",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRzhVcEkwQ1dKN1ZIREllNEZuYmNYVVpHZUhscEtLUjJPYU9hNEJqZ1QyN2NJbFBzajJtVVRzUXY5SVNDVnRvNG5nU2xZWFp5MUc5ZWNYRXFPS2dqODB6MmhUMEljZFpuT1NNaXppTHlBR08wdERKa0JxNUpGc1cyR21CV3U2R3NTaHYtYmFXcHJ1aVZFU2V5Q1IzZUlqUzNQYXlJVVlrc3lXeUk0anVQelo0UFc0NjRHOFFGaGs4Ty1LeEZkdExN?oc=5",
+   "source": "RFI",
+   "date": "2026-12-31T11:22:32+00:00",
    "others": [
     {
-     "source": "20minutos",
-     "title": "La CIA contradice a Trump y concluye que los drones cubanos no podían alcanzar territorio estadounidense",
-     "link": "https://www.20minutos.es/internacional/cia-contradice-trump-concluye-que-los-drones-cubanos-no-podian-alcanzar-territorio-estadounidense_7079351_0.html"
+     "source": "Cadena SER",
+     "title": "Acaba el mandato de Guterres con una ONU cada vez más impotente frente a la escalada de violencia mundial",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWFZNOUw1cW9mLVl2MzdTM3VXNGNQTHlWR0lKVVlNcXpEX1dXNFFCVnctY2NTZ1BBNjdmRUZsWFBTbWZpRmItMXV6V0N0cVhRZnNHVkJLRDdNa1NCclo3UUdzZ1dhTFdLS19RdFliQm92cFZlX3k3RUNpcDZzemduR2VIUHlLT3o2bHRIX3ZhYUpESXF4ckZCNm0wOUNJNUtuVVdNVFNnbmdpNFRfZlBhUXg5NXVDNWdMT05KczBRWWZENmU5cVZmQmxzaTNQTFgzRVdzcnJoZnh1ZXJxUlJuWkdidE5zazh6Y2RoQVlGWWJqZ0gyb0NEeFFTU2lubXFPVUhGZdIBhAJBVV95cUxPWFZNOUw1cW9mLVl2MzdTM3VXNGNQTHlWR0lKVVlNcXpEX1dXNFFCVnctY2NTZ1BBNjdmRUZsWFBTbWZpRmItMXV6V0N0cVhRZnNHVkJLRDdNa1NCclo3UUdzZ1dhTFdLS19RdFliQm92cFZlX3k3RUNpcDZzemduR2VIUHlLT3o2bHRIX3ZhYUpESXF4ckZCNm0wOUNJNUtuVVdNVFNnbmdpNFRfZlBhUXg5NXVDNWdMT05KczBRWWZENmU5cVZmQmxzaTNQTFgzRVdzcnJoZnh1ZXJxUlJuWkdidE5zazh6Y2RoQVlGWWJqZ0gyb0NEeFFTU2lubXFPVUhGZQ?oc=5"
+    }
+   ],
+   "score": 4,
+   "image": "",
+   "inst": "ONU",
+   "more": [],
+   "id": "s35"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "global",
+   "title": "Photos: New Year 2027 celebrations around the world",
+   "summary": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
+   "link": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-31T13:19:51+00:00",
+   "others": [
+    {
+     "source": "BBC",
+     "title": "Watch New Year's Eve celebrations live as world rings in 2027",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaWdvVjRpV1Q2M0w3aEtWay1XZ253NDdCVXdwTUtTNkZuNHdhYmo2d0N4M0VKbnBMN3EtT0NZY3NvRmlTYXFGdVNpdUxrWUpBd2RiVl8yUE4?oc=5"
     },
     {
-     "source": "El País · Internacional",
-     "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
-     "link": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+     "source": "The Guardian",
+     "title": "New Zealand welcomes in 2027 as world celebrates New Year’s Eve – latest updates",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1RsTTRQOFJJWlExX0NCUGxIaDJXWlZ2LW5iZ01OV2dwbkZCZzZjZHhxZEJzSmxDbmVyYWxyOFBTMG50ZURCWEQ4cDdxSldTT19UOGJSc3Z4aTI2eU54TWhmcUExOXdmZThEcEhEZVluNEtQYkE2MDBlcl9jS2NRT0J6MmJYOVRyYjFJNEhPQ3ZnbUpTaVFRZ2h5ZXpjbDdLdWttbDEyYWdMUlNVYTZ1SDZhUkJib1RaNUwxQ1ln?oc=5"
     }
    ],
    "score": 3,
-   "image": "https://static.eldiario.es/clip/dce1bf79-895d-453e-9a6c-9ae4e7c45738_16-9-discover-aspect-ratio_default_0.jpg",
-   "more": [
-    "El mandatario justificó los ataques contra la isla aludiendo a un supuesto programa militar clandestino que suponía una amenaza para su país"
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-31T101133Z_1917667224_RC2YIPA6SGW9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1798711943.jpg?resize=1920%2C1440",
+   "id": "s36"
+  },
+  {
+   "sec": "international",
+   "lang": "es",
+   "region": "global",
+   "title": "Guterres aplaude el trabajo de la FINUL en Líbano al inicio del proceso de retirada",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRmJmaEpvYmswa0t2bENraTYyMzZTYVV1NkRjbVA0UlJaZ0ItVFJMalJZanZGZ1JNWnJwb2IxeUItdjZGN2x2Y3dxYk51bHpLcklfeUo0SzU1V2ZpZEhiVFlSTDhLNmJicE9TLUJXOFc5a0RGcEFucEZRZTNZOXdlM0pHamk0V1dOV2NWSVJTV3RYX29xNkhiVWpFTVFMMlI5aVNjSVhGV3FTOV91djdodjNWdG9BNy1vNTlSSDNYRTUtOG9VQ2R2Y3Jn?oc=5",
+   "source": "Europa Press",
+   "date": "2026-12-31T13:13:50+00:00",
+   "others": [
+    {
+     "source": "La Vanguardia",
+     "title": "Los cascos azules españoles se marchan de Líbano... sin cumplir la misión",
+     "link": "https://www.lavanguardia.com/politica/20261230/11719003/cascos-azules-espanoles-marchan-libano-cumplir-mision.html"
+    }
    ],
-   "id": "s36",
+   "score": 3,
+   "image": "",
+   "inst": "ONU",
+   "more": [
+    "La Fuerza Provisional de Naciones Unidas en Líbano (Finul) dejará de operar con su actual mandato el próximo 31 de diciembre"
+   ],
+   "id": "s37"
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+   "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "date": "2026-12-31T12:16:31+00:00",
+   "others": [
+    {
+     "source": "Euronews.com",
+     "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNakJGX2JQS0dXTVp5a0VZQmhEV0c0SUpkRjh4eVhWZTBGOEhZNlZaOFBuNGdLNmxpby1wS3Qwd0ZVeVhHUlhlOXQtSWtNN056S1BaTWhSOG9xTXBBYzZEZmdWM0dLYV9pRWtXTFJHM0NmNmNORVdjVTIzaDJmQ2NfQS1zYlRxNWxISVpaeUI0Y2hXLXEtblNtNk4tR2dIYlJFR1EteUxNZ2dodTBSNldwb01QLXdtOWc?oc=5"
+    },
+    {
+     "source": "Reuters",
+     "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
+    }
+   ],
+   "score": 3,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341185432618-1798701695_423f88-1798703182.jpg?resize=1200%2C630&quality=80",
+   "more": [],
+   "id": "s38",
    "ai": {
-    "esencial": "Los informes desclasificados por la cadena CBS y la CNN aseguran que los aparatos no poseían el radio de acción necesario para alcanzar el territorio continental.",
-    "porque": "El informe debilita la justificación oficial esgrimida por la Casa Blanca para llevar a cabo los bombardeos contra cuatro almacenes en La Habana.",
-    "contexto": "La operación militar ordenada el lunes se centró en destruir depósitos que albergaban armamento y aparatos aéreos no tripulados. El presidente había señalado que estos artefactos constituían un peligro severo para los buques mercantes y sugirió una posible procedencia iraní de los componentes, una teoría rechazada por Teherán mientras crecen las críticas internas en el Congreso por parte de legisladores demócratas.",
-    "cafe": "Cualquier tensión internacional de este calibre altera de inmediato los mercados energéticos y los costes de transporte de mercancías que luego compras en tiendas. Atenta a: la respuesta oficial de la diplomacia cubana en la ONU y las reacciones en el Senado estadounidense.",
+    "esencial": "El crudo Brent ha subido más de un 4,5% y roza los 88 dólares tras filtrarse planes de Washington para atacar objetivos iraníes.",
+    "porque": "La inestabilidad geopolítica amenaza con encarecer de nuevo la energía mundial y bloquear el tránsito comercial en una ruta clave para el suministro.",
+    "contexto": "Los mercados reaccionan con volatilidad extrema debido al bajo volumen de negociación por las fiestas navideñas. Trece petroleros han chocado contra minas marinas en el estrecho de Ormuz en apenas cuarenta y ocho horas, zona por la que transita una quinta parte del petróleo mundial. El crudo ya experimentó picos de hasta 122 dólares tras el inicio del conflicto en febrero, y los analistas alertan de una posible respuesta militar simétrica por parte de Teherán si se concretan los bombardeos.",
+    "cafe": "Cualquier escalada bélica en Oriente Medio se traduce de inmediato en un encarecimiento de los carburantes y del transporte, afectando al coste de la vida cotidiana. Atenta a: la confirmación oficial de la Casa Blanca sobre el ataque y su impacto directo en la factura energética de principios de año.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · US & Canada",
+   "date": "2026-12-31T11:18:21+00:00",
+   "others": [
+    {
+     "source": "BBC · Latin America",
+     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+     "link": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+   "id": "s39",
+   "ai": {
+    "esencial": "Horas después de que Donald Trump asegurara mantener «muy buenas conversaciones» en la isla, el dirigente respondió al ataque contra un astillero habanero.",
+    "porque": "Una intervención directa de este tipo rompe décadas de contención militar en el Caribe, abre una grave crisis diplomática y podría desestabilizar tanto el equilibrio regional como cualquier vía de entendimiento bilateral.",
+    "contexto": "El embajador estadounidense ante la ONU, Mike Waltz, justificó la operación del martes alegando que en las instalaciones atacadas se desarrollaban drones suicidas de forma encubierta. Desde La Habana replican que las pruebas son falsas y que allí se fabricaban electrodomésticos y ollas. El secretario general de Naciones Unidas, António Guterres, calificó la acción de ilegal, y Alemania cuestionó su encaje jurídico el miércoles. Mientras Rusia, China y México condenaron la incursión, Colombia y Argentina respaldaron a Washington, y el papa León pidió conversaciones constructivas.",
+    "cafe": "Para entender el choque jurídico, conviene saber que el derecho internacional solo autoriza el uso de la fuerza en legítima defensa ante una agresión inminente, lo que explica la exigencia de pruebas verificables. En el plano práctico, un conflicto abierto en el Caribe suele traducirse rápido en cierres del espacio aéreo, cancelación de vuelos turísticos y trabas bancarias para envíos de dinero. Atenta a: si la Casa Blanca aporta evidencias independientes o si prosperan los contactos reservados que mencionó su presidente.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "Watch: On the ground in Cuba after US strikes",
+   "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · US & Canada",
+   "date": "2026-12-31T08:33:53+00:00",
+   "others": [
+    {
+     "source": "Reuters",
+     "title": "Trump's Cuba strikes open new chapter with no clear endgame",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5"
+    },
+    {
+     "source": "BBC · Latin America",
+     "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg",
+   "id": "s40",
+   "ai": {
+    "esencial": "El periodista Will Grant viajó a Cuba tras el bombardeo estadounidense contra una nave en el puerto de La Habana.",
+    "porque": "Marca un repunte drástico en la tensión geopolítica bilateral y obliga al gobierno cubano a recalcular su estrategia de resistencia diplomática.",
+    "contexto": "La administración norteamericana justificó la acción militar asegurando que el recinto albergaba instalaciones clandestinas para fabricar drones de ataque. En respuesta, las autoridades de la isla condenaron la agresión tildándola de injerencia inaceptable, mientras Washington matizó que mantiene abiertos canales regulares de interlocución a través del Departamento de Estado para evitar una escalada mayor.",
+    "cafe": "Comprender la política exterior de Estados Unidos hacia América Latina sigue dependiendo de movimientos drásticos que alteran la estabilidad regional de forma inesperada. Atenta a: la evolución de las conversaciones bilaterales entre ambos países tras este ataque en territorio cubano.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "international",
+   "lang": "en",
+   "region": "us",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC · US & Canada",
+   "date": "2026-12-31T07:23:21-05:00",
+   "others": [
+    {
+     "source": "BBC · US & Canada",
+     "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+     "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR · World",
+     "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+     "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
+    }
+   ],
+   "score": 3,
+   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+   "more": [
+    "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+    "A powerful storm is upending New Year's plans across California. And, Morning Edition hosts revisit the conversations that stayed with them in 2026."
+   ],
+   "id": "s41",
+   "ai": {
+    "esencial": "El temporal que paraliza el evento de Pasadena ha sumergido vehículos, derribado un muelle y movilizado a más de 1.100 efectivos estatales.",
+    "porque": "Las alertas por inundaciones repentinas complican los desplazamientos de Fin de Año en la costa oeste y mantienen en vilo otras grandes celebraciones previstas para los próximos días.",
+    "contexto": "Esta cita de carrozas florales y bandas musicales solo se había cancelado cuatro veces en sus 137 años de historia: en 2021 por la pandemia y tres ocasiones durante la Segunda Guerra Mundial. El gobernador saliente, Gavin Newsom, activó además 30 equipos de rescate tras varias evacuaciones, mientras el servicio meteorológico prevé días adicionales de vientos fuertes y acumulación de nieve en las montañas. Los organizadores comunicarán el jueves la nueva fecha, aunque mantienen para el viernes el duelo universitario Rose Bowl entre Texas y Wake Forest. Hace un mes, el centenario desfile de Acción de Gracias neoyorquino vivió un freno inédito similar.",
+    "cafe": "Aunque parezca una anécdota festiva lejana, que dos grandes tradiciones al aire libre en Estados Unidos sufran frenazos inéditos por lluvia ilustra cómo los fenómenos extremos alteran calendarios que parecían intocables. Para quienes se desplazan en vacaciones, estas suspensiones repentinas suelen implicar cancelaciones de transporte y dudas sobre las coberturas de los seguros por fuerza mayor. Atenta a: si el estadio logra acoger finalmente su encuentro deportivo y qué nueva jornada fijan los responsables.",
     "v": 2
    }
   },
@@ -888,132 +1169,74 @@
    "more": [
     "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
    ],
-   "id": "s37"
+   "id": "s42",
+   "ai": {
+    "esencial": "Snap Inc. cerrará la investigación de 38 fiscales generales por diseñar una aplicación adictiva con un pago inicial de 350 millones en ocho años.",
+    "porque": "La resolución marca un precedente al responsabilizar económicamente a las tecnológicas por cómo programan sus interfaces y obliga a rediseñar funciones pensadas hasta ahora para maximizar el tiempo de conexión.",
+    "contexto": "El compromiso, pendiente de aval judicial, entrará en vigor el 1 de febrero de 2027 para usuarios de entre 13 y 17 años en los territorios adheridos. Incluirá límites nocturnos, mejor verificación de edad, filtros contra imágenes inapropiadas y acceso parental a listas de amigos y chats grupales. El tope diario será de 90 minutos, reducible a una hora si rivales como TikTok aplican medidas parejas. California recibirá 49 millones, cifra ampliable si se unen más estados. Esta ofensiva sigue al acuerdo récord de Meta en agosto, de hasta 18.000 millones por Instagram y Facebook, y alcanza también a Google.",
+    "cafe": "Aunque estas restricciones se aplican por ahora en el mercado estadounidense, las plataformas suelen unificar sus herramientas de control globalmente para ahorrar costes, mientras en Europa la Ley de Servicios Digitales ya vigila las mecánicas que atrapan la atención juvenil. Para quien usa redes a diario o tiene hermanos menores, este giro supone pasar de confiar en la fuerza de voluntad individual a bloqueos automáticos y mayor vigilancia familiar sobre la privacidad. Atenta a: si la justicia valida el calendario previsto y si las aplicaciones rivales aceptan límites equivalentes.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
    "lang": "en",
    "region": "global",
-   "title": "Photos: New Year 2027 celebrations around the world",
-   "summary": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
-   "link": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
-   "source": "Al Jazeera",
-   "date": "2026-12-31T12:00:39+00:00",
+   "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+   "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them…",
+   "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+   "source": "The Guardian · World",
+   "date": "2026-12-31T13:00:51+00:00",
    "others": [
     {
-     "source": "BBC",
-     "title": "Watch New Year's Eve celebrations live as world rings in 2027",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xaWdvVjRpV1Q2M0w3aEtWay1XZ253NDdCVXdwTUtTNkZuNHdhYmo2d0N4M0VKbnBMN3EtT0NZY3NvRmlTYXFGdVNpdUxrWUpBd2RiVl8yUE4?oc=5"
+     "source": "The Guardian · World",
+     "title": "Tens of thousands of NHS patients needing urgent care taken to hospital by taxi",
+     "link": "https://www.theguardian.com/society/2026/dec/31/nhs-patients-urgent-care-hospital-taxi"
     }
    ],
    "score": 2,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-31T101133Z_1917667224_RC2YIPA6SGW9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1798711943.jpg?resize=1920%2C1440",
-   "id": "s38"
+   "image": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3fab54bbb2a03756063b785d00930929",
+   "more": [
+    "Exclusive: Widespread use of taxis across England and Scotland has sparked fears patients could deteriorate en route Tens of thousands of patients are being taken to hospital by taxi after asking the NHS for urgent or emergency medical care, the Guardian has found. The NHS’s widespread use of taxis in England and Scotland has raised concerns that patients…"
+   ],
+   "id": "s43",
+   "ai": {
+    "esencial": "Unos 27.000 nómadas mahamid han huido a Nigeria y otros 10.000 a Chad antes del plazo del 31 de diciembre fijado por la junta militar.",
+    "porque": "Al quedar indocumentadas y sin asistencia esencial, miles de personas afrontan un vacío legal y el hacinamiento en campos improvisados, agravando la emergencia humanitaria y securitaria en la frontera.",
+    "contexto": "El ministro del Interior, Mohamed Toumba, decretó la medida en abril alegando vínculos con milicias yihadistas regionales, y la televisión estatal señaló supuestos lazos con las Fuerzas de Apoyo Rápido de Sudán, extremos que la comunidad niega. Organizaciones como Human Rights Watch condenan una represalia indiscriminada que niega acceso a agua, sanidad y educación. Los militares que derrocaron a Mohamed Bazoum en julio de 2023 justificaron el golpe por la inseguridad y sustituyeron a Francia y Estados Unidos por Rusia, aunque los ataques han crecido. En el estado fronterizo de Yobe, los recién llegados están siendo retenidos e identificados.",
+    "cafe": "Quedarse sin registro nacional tras una expulsión convierte a miles de civiles en apátridas: sin pasaporte, empleo formal ni amparo legal, una práctica prohibida por el derecho internacional al sancionar a todo un grupo. Además, el deterioro del Sahel suele presionar las rutas migratorias hacia el norte de África y el Mediterráneo. Atenta a: si agencias de la ONU asisten los asentamientos y qué sucede con quienes permanezcan en territorio nigerino.",
+    "v": 2
+   }
   },
   {
    "sec": "international",
-   "lang": "en",
+   "lang": "es",
    "region": "us",
-   "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-   "summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington. The foreign minister, Abbas Araghchi…",
-   "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-   "source": "The Guardian · World",
-   "date": "2026-12-31T11:43:09+00:00",
+   "title": "¿Puede Trump repetir en Cuba lo que hizo en Venezuela? Esto es lo que piensan los expertos",
+   "summary": "Un exdiplomático estadounidense y otros analistas consideran que la historia de Cuba y sus dinámicas internas son muy diferentes a las de Venezuela, lo que hace más improbable colocar a una 'Delcy cubana' De Venezuela a Cuba pasando por Irán: Estados Unidos cierra 2026 con el doble de ataques a otros países El “delirio tropical” de Donald Trump de convertir…",
+   "link": "https://www.eldiario.es/internacional/theguardian/trump-repetir-cuba-hizo-venezuela-piensan-expertos_1_13766894.html",
+   "source": "elDiario.es",
+   "date": "2026-12-31T11:00:49+00:00",
    "others": [
     {
-     "source": "The Guardian",
-     "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5"
+     "source": "The Guardian · World",
+     "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+     "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump"
     }
    ],
    "score": 2,
-   "image": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eeb800a9d9d26c7d2a0c855d209d302b",
-   "id": "s39"
-  },
-  {
-   "sec": "international",
-   "lang": "es",
-   "region": "global",
-   "title": "Guterres elogia a la fuerza de la ONU en el Líbano al finalizar su mandato",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRzhVcEkwQ1dKN1ZIREllNEZuYmNYVVpHZUhscEtLUjJPYU9hNEJqZ1QyN2NJbFBzajJtVVRzUXY5SVNDVnRvNG5nU2xZWFp5MUc5ZWNYRXFPS2dqODB6MmhUMEljZFpuT1NNaXppTHlBR08wdERKa0JxNUpGc1cyR21CV3U2R3NTaHYtYmFXcHJ1aVZFU2V5Q1IzZUlqUzNQYXlJVVlrc3lXeUk0anVQelo0UFc0NjRHOFFGaGs4Ty1LeEZkdExN?oc=5",
-   "source": "RFI",
-   "date": "2026-12-31T11:22:32+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "ONU",
-   "id": "s40"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "europe",
-   "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
-   "summary": "Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001 The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to his New Mexico ranch, according to an account in a report by US investigators. The report also cites a former housekeeper’s account that Andrew…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
-   "source": "The Guardian · World",
-   "date": "2026-12-31T10:47:07+00:00",
-   "others": [
-    {
-     "source": "BBC",
-     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53NDRTWjNfQml4QXFxNjU5M1BTS29RalV4YTFrY0FNOHV5ZldxbXZNcDlOVWtYN2xyX1J6MjJJV1J2R01mdVp1VFAyQmtGTENiQlNiVjZvQkQ4WTQ?oc=5"
-    }
+   "image": "https://static.eldiario.es/clip/8b406904-957a-4bcb-a130-2e50a932f169_16-9-discover-aspect-ratio_default_1158895.jpg",
+   "more": [
+    "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban…"
    ],
-   "score": 2,
-   "image": "https://i.guim.co.uk/img/media/a01b5e3abc87603e882b19625f1ad94af670b928/179_0_2886_2309/master/2886.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=daaf790b479bbde3495e858734847b34",
-   "id": "s41"
-  },
-  {
-   "sec": "international",
-   "lang": "en",
-   "region": "mea",
-   "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC · Africa",
-   "date": "2026-12-31T10:26:02+00:00",
-   "others": [
-    {
-     "source": "BBC",
-     "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SdWlaMTBIWGI3ZmUxQloxZ2N6dzFuX29hamJsUG5pTTZQMHlCSnJnb0lTY29CWFNUN0otd1ZUeWhaWXVMWkhMcGMwOUc2bWZKUjR2RFRJYmFlQ28?oc=5"
-    }
-   ],
-   "score": 2,
-   "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
-   "id": "s42"
-  },
-  {
-   "sec": "international",
-   "lang": "es",
-   "region": "europe",
-   "title": "Nuevas propuestas de la Comisión Europea sobre el bienestar de las aves de corral",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnBCWlhxLVJvbXNjR3FYc0loMW1TclpMaUNNQThUR1lpRVR5Z2VMQk5pSUh1ODZqMFY0YVhIZ0NsbGktbkw1ZEFCa0xweWpkUWw1R3ZzZnlyMVI4MjFIcTlsb2I3T0Vjdko1TXNCc2JTM0NWU3did0lZX05DQTYxRS1FUDlORUk3c2xqUDFTTnQtaDhXWWZUVTd4eGo?oc=5",
-   "source": "Diario de Gastronomía",
-   "date": "2026-12-31T10:24:45+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "UE",
-   "id": "s43"
-  },
-  {
-   "sec": "international",
-   "lang": "es",
-   "region": "global",
-   "title": "El director de la OMS agradece a Guterres una década de liderazgo y compromiso con la paz",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU1TTktrZlVMS1pJWHhNX3BGSG1DNzJEQzM3QzZEZHZRa3R4eWN1NU93eGZZd2JaNVUxbVJaVjl3ZW5wSGN3WEFFSE1KcDZZQ1h2b3p3S1ZEdEJsSGZNQ1AyZ3lLVWp3TnJWdjJJWWZQZlRvUGliODc4T0ZRQl9jZ0tnM1RFY3pyZzZMMHhDRWh2MXdXQzdDbWNjM0NreTJwRHpPd0E0Unp1Tm93bXYxd2JR?oc=5",
-   "source": "Servimedia",
-   "date": "2026-12-31T10:22:00+00:00",
-   "others": [],
-   "score": 2,
-   "image": "",
-   "inst": "ONU",
-   "id": "s44"
+   "id": "s44",
+   "ai": {
+    "esencial": "Tras el bombardeo del lunes a La Habana y un año de bloqueo petrolero, el congresista Mario Díaz-Balart y varios analistas descartan un relevo dócil.",
+    "porque": "Mientras Washington cierra 2026 duplicando sus ataques en el exterior, forzar una transición sin interlocutores internos viables puede desembocar en un colapso desordenado o en una escalada militar sin salida clara.",
+    "contexto": "El 3 de enero de 2026, Estados Unidos capturó a Nicolás Maduro en una incursión, tomó el control del crudo venezolano y aupó a la vicepresidenta Delcy Rodríguez, un esquema bajo el que al menos 14 exfuncionarios, donantes o aliados de la Casa Blanca han buscado o cerrado negocios. Sin embargo, el exembajador en Panamá hasta 2018 John Feeley señala que casi siete décadas de partido único comunista desde 1959 crearon en la isla un aparato mucho más disciplinado que el movimiento bolivariano surgido en 1999, al que describe como una cleptocracia familiar. Michael Bustamante, de la Universidad de Miami, añade que la Administración pasó todo el año buscando sin éxito ese perfil. Pese a coincidir en esa ausencia, el republicano de Florida prevé que el Ejecutivo castrista caerá antes de que termine el mandato estadounidense.",
+    "cafe": "Más allá de la geopolítica, entender por qué una estrategia no se puede copiar y pegar entre países explica los límites del poder militar frente a regímenes muy cohesionados. Para España, además, cualquier agravamiento bélico o desabastecimiento energético en territorio cubano repercute directamente en vuelos, turismo, hotelería e intercambios universitarios con lazos estrechos. Atenta a: si aumentan las acciones armadas o las sanciones y a la postura diplomática que adopten Bruselas y Madrid.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
@@ -1057,7 +1280,28 @@
    "more": [
     "La filtración de unas palabras de Luca de Meo en la que también decía que los compradores estaban \"enfermos\" ha provocado un desplome en bolsa Leer"
    ],
-   "id": "s46"
+   "id": "s46",
+   "ai": {
+    "esencial": "Luca de Meo pidió disculpas tras la filtración de un audio donde también tachaba de «enfermos» a quienes compran sus artículos.",
+    "porque": "La reacción de los inversores ha sido inmediata: la caída bursátil ha devuelto la cotización del conglomerado francés a niveles de 2016, dañando la reputación de sus marcas.",
+    "contexto": "El grupo engloba a firmas como Saint Laurent, Balenciaga o Bottega Veneta, cuyo modelo de negocio se sostiene sobre la percepción de exclusividad y el trato aspiracional al comprador. En un sector acostumbrado a justificar continuas subidas de precios por el valor simbólico y la artesanía, unos comentarios despectivos hacia la base de consumo chocan frontalmente con el discurso oficial. Todavía no ha trascendido en qué encuentro privado se registró la grabación ni si la cúpula directiva tomará medidas tras lo ocurrido.",
+    "cafe": "Cuando pagas cientos o miles de euros por un bolso o unas zapatillas de firma, gran parte del importe no corresponde al coste del material, sino al relato de prestigio y pertenencia que vende la casa. Si un alto cargo admite en privado que ve a su público como simple ganado rentable, rompe la magia que justifica ese sobreprecio y espanta tanto a la clientela como a los accionistas. Atenta a: si los consumidores boicotean las tiendas de sus etiquetas o si la junta acaba forzando la salida de su máximo responsable.",
+    "v": 2
+   }
+  },
+  {
+   "sec": "moda",
+   "lang": "es",
+   "region": null,
+   "title": "Los abanicos pasaron de moda: la nueva tendencia para el verano 2027 que permite refrescarse sin ocupar las manos",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOHl5Z19FRmxvcVNsSTZRZHZabXd2dmJBM1BzVHM5RWlNVEhjSnM1dEFnZmRBc1puajR0UUlLN1FlYzJTQkVxQXRKdE9JdVJYVDc2Mk9haFI2b2ZTVFVmbFN4Rl9RVDhCQ0w1N0kwS19HcXp6bWprMWVhajFUb2ZOMWVaWTFERVNwZkQ4Ujd6YUdGM283RDRZcTFSeG9jQ2JVZ2h2Tk42QktIb1lFNXMzaTJHSmJ0dHA4SFJUbW5PRFhtQTJTVVNrbFpGTUQ1ZS1raFhqcXBPVW1ac282aWloNEYxMDlUQdIB-gFBVV95cUxNdVltVmRhSFQ5VE1DcXpZajVKTDJ1N3hHRzRBT3dlT3A1bmxGa2FOUWdwRHFFTUQ3WV84WkdWWVVNdGRxNW0xZGVPTnZBSUVIbnVKRW4zRjdERGFJMk9WWmJqN28yMEpVT1pjOF9QUHJJMUNlWnlWamJWLUVmaWRncHVFSW5vQ3Q2a2szMTNCLVI3WmtfMlAwbEtHaHJ1TGZqUWZOU1V2SjBCNE9JSEdJNTk4anJILWFWMmUxZ3hOYkVnMjU5V2hXb1FaczhfY0NVN3NDWmQwZ2ZHaUUzU2ljOUNrVnZFalUwSEpHaVgzVGNQdkVwallrUEN3?oc=5",
+   "source": "TN",
+   "date": "2026-12-31T13:15:24+00:00",
+   "others": [],
+   "score": 1,
+   "image": "",
+   "id": "s47"
   },
   {
    "sec": "moda",
@@ -1071,7 +1315,7 @@
    "others": [],
    "score": 1,
    "image": "",
-   "id": "s47"
+   "id": "s48"
   },
   {
    "sec": "moda",
@@ -1085,7 +1329,14 @@
    "others": [],
    "score": 1,
    "image": "",
-   "id": "s48"
+   "id": "s49",
+   "ai": {
+    "esencial": "",
+    "porque": "Marcar el rumbo estético con tanta antelación obliga a las cadenas competidoras a recalibrar sus pedidos de fabricación y define qué ocupará los escaparates en futuras temporadas.",
+    "contexto": "Durante los últimos años, el calzado urbano ha estado dominado por la comodidad de las zapatillas deportivas y las bailarinas planas. Sin embargo, la industria del vestir alterna el minimalismo relajado con propuestas más formales y estructuradas. Para ajustar sus fábricas, los grandes grupos analizan archivos históricos y pasarelas mucho antes de producir en masa. Trabajar pieles rígidas con acabado brillante exige hormas específicas y proveedores especializados, por lo que lanzar pequeñas cápsulas previas permite medir la demanda real y evitar que queden excedentes en almacén.",
+    "cafe": "Si necesitas calzado formal para graduaciones, prácticas o cenas especiales, no hace falta gastar ahora en novedades de temporada. En plataformas de segunda mano y tiendas vintage abundan pares clásicos de décadas pasadas a precios muy inferiores, además de ser una opción habitual en los armarios familiares. Antes de comprar, valora el uso real que vas a darles frente a opciones más todoterreno para tu presupuesto mensual. Atenta a: si otras marcas asequibles replican este estilo en sus próximos catálogos de primavera.",
+    "v": 2
+   }
   },
   {
    "sec": "moda",
@@ -1099,26 +1350,19 @@
    "others": [],
    "score": 1,
    "image": "",
-   "id": "s49"
-  },
-  {
-   "sec": "moda",
-   "lang": "es",
-   "region": null,
-   "title": "La vuelta al pasado de Dior, Chanel y Balenciaga que ha marcado la moda de lujo en 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb2ZJbGcxUElkVWtkN1IwVEFDaEtKUmVCVzdoU2NoOUV2d1VPV2pQQ1RXUUZmSnBHVjJ3Zjc1THVCT1FPZ0JqNXZtVUdDZ1lKOFNlOU9PRlJ6WTBoY2JlaHUxZktzZU5KOFNYQnQ0MUlZQWljdEVwTzZNVDhzMUtYZ09GYzJLdkRXSFN2c0EzTnJ1U1lTNU1HQXRsTnhLcHlOLUlFMVlJZzdUcjY5VDRkN2dMa0R6ZXlpdWlCMVd0WmhHY0U?oc=5",
-   "source": "20 Minutos",
-   "date": "2026-12-31T11:02:28+00:00",
-   "others": [],
-   "score": 1,
-   "image": "",
-   "id": "s50"
+   "id": "s50",
+   "ai": {
+    "esencial": "",
+    "porque": "Atraer el presupuesto navideño con diseños inspirados en la alta gama permite a las cadenas accesibles captar a quienes buscan estética cuidada sin asumir precios de cuatro cifras.",
+    "contexto": "La enseña portuguesa creció en Europa apostando por colecciones rápidas de accesorios, bisutería y marroquinería sintética a tarifas populares. Durante los últimos años, el encarecimiento del coste de la vida ha impulsado la búsqueda de líneas limpias, formas estructuradas y ausencia de logotipos visibles, rasgos que el gran consumo adopta con rapidez. En España, la recta final de las fiestas concentra buena parte del gasto anual en regalos y da paso inmediato a la gran campaña comercial de enero.",
+    "cafe": "Si estás preparando tu lista de deseos o buscas un detalle con bolsillo ajustado, conviene revisar en tienda el peso de las cremalleras, las costuras y el tacto del material antes de comprar. Cuando vas a cargar apuntes o el portátil a diario para ir a clase, a veces compensa comparar si una pieza económica aguantará el trote del cuatrimestre o si merece la pena esperar a descuentos en piel auténtica. Atenta a: el arranque de las rebajas de invierno justo después del día 6, cuando este tipo de artículos suele recortar aún más su importe.",
+    "v": 2
+   }
   }
  ],
  "top": [
   {
-   "id": "s21",
+   "id": "s11",
    "size": "xl"
   },
   {
@@ -1130,23 +1374,23 @@
    "size": "m"
   },
   {
+   "id": "s35",
+   "size": "s"
+  },
+  {
+   "id": "s21",
+   "size": "s"
+  },
+  {
+   "id": "s1",
+   "size": "s"
+  },
+  {
    "id": "s22",
    "size": "s"
   },
   {
    "id": "s23",
-   "size": "s"
-  },
-  {
-   "id": "s35",
-   "size": "s"
-  },
-  {
-   "id": "s11",
-   "size": "s"
-  },
-  {
-   "id": "s12",
    "size": "s"
   }
  ],
@@ -1204,12 +1448,12 @@
   {
    "name": "Google News · World",
    "ok": true,
-   "items": 32
+   "items": 35
   },
   {
    "name": "Google Noticias · Moda",
    "ok": true,
-   "items": 17
+   "items": 15
   },
   {
    "name": "El País",
@@ -1224,12 +1468,12 @@
   {
    "name": "El Mundo",
    "ok": true,
-   "items": 26
+   "items": 25
   },
   {
    "name": "El Mundo · Economía",
    "ok": true,
-   "items": 16
+   "items": 14
   },
   {
    "name": "elDiario.es",
@@ -1239,17 +1483,17 @@
   {
    "name": "La Vanguardia",
    "ok": true,
-   "items": 14
+   "items": 15
   },
   {
    "name": "ABC",
    "ok": true,
-   "items": 21
+   "items": 22
   },
   {
    "name": "20minutos",
    "ok": true,
-   "items": 29
+   "items": 31
   },
   {
    "name": "Expansión",
@@ -1259,7 +1503,7 @@
   {
    "name": "Cinco Días",
    "ok": true,
-   "items": 23
+   "items": 22
   },
   {
    "name": "BBC · Europe",
@@ -1284,7 +1528,7 @@
   {
    "name": "BBC · Middle East",
    "ok": true,
-   "items": 1
+   "items": 2
   },
   {
    "name": "BBC · Africa",
@@ -1294,17 +1538,17 @@
   {
    "name": "The Guardian · World",
    "ok": true,
-   "items": 25
+   "items": 28
   },
   {
    "name": "Al Jazeera",
    "ok": true,
-   "items": 20
+   "items": 19
   },
   {
    "name": "NPR · World",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "name": "Politico Europe",
@@ -1314,7 +1558,7 @@
   {
    "name": "BBC · Business",
    "ok": true,
-   "items": 13
+   "items": 12
   },
   {
    "name": "Vogue España",
@@ -1329,7 +1573,7 @@
   {
    "name": "El País · Internacional",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "name": "The Guardian · Business",
@@ -1339,7 +1583,7 @@
   {
    "name": "The Guardian · Technology",
    "ok": true,
-   "items": 10
+   "items": 11
   },
   {
    "name": "The Economist · Finance & economics",
@@ -1374,7 +1618,7 @@
   {
    "name": "BBC · Politics",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "name": "El País · Política",
@@ -1388,8 +1632,8 @@
   },
   {
    "name": "Google Noticias · BCE",
-   "ok": true,
-   "items": 4
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "name": "Google Noticias · Reserva Federal",
@@ -1437,5 +1681,5 @@
    "items": 1491
   }
  ],
- "ai_engine": "generativelanguage.googleapis.com · gemini-flash-latest"
+ "ai_engine": "generativelanguage.googleapis.com · gemini-4-hydrogen"
 }
